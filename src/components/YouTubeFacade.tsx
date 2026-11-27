@@ -6,16 +6,19 @@ import { useState } from "react";
 interface YouTubeFacadeProps {
   title: string;
   videoId: string;
+  useStandardEmbed?: boolean;
 }
 
-export default function YouTubeFacade({ title, videoId }: YouTubeFacadeProps) {
+export default function YouTubeFacade({ title, videoId, useStandardEmbed = false }: YouTubeFacadeProps) {
   const [isPlaying, setIsPlaying] = useState(false);
   const [useFallbackThumbnail, setUseFallbackThumbnail] = useState(false);
 
   if (isPlaying) {
+    const embedHost = useStandardEmbed ? "www.youtube.com" : "www.youtube-nocookie.com";
+
     return (
       <iframe
-        src={`https://www.youtube-nocookie.com/embed/${videoId}?autoplay=1&rel=0`}
+        src={`https://${embedHost}/embed/${videoId}?autoplay=1&rel=0`}
         title={title}
         className="h-full w-full border-0"
         allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"

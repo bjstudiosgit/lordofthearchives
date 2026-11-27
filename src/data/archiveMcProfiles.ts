@@ -71,6 +71,7 @@ interface ArchiveBattle {
   views?: number;
   note?: string;
   winner?: string;
+  communityVerdict?: boolean;
 }
 
 const catalogueBattles: ArchiveBattle[] = [
@@ -83,9 +84,10 @@ const catalogueBattles: ArchiveBattle[] = [
     videoUrl: battle.videoUrl, views: battle.views,
     note: "Result not verified",
   })),
-  ...lordOfTheMicsBattles.map((battle) => {
-    const winner = battle.winner && battle.winner !== "unknown" && battle.winner !== "draw"
-      ? [battle.mc1, battle.mc2].find((name) => getArchiveMcId(name) === getArchiveMcId(battle.winner!))
+  ...lordOfTheMicsBattles.map((battle): ArchiveBattle => {
+    const winnerName = battle.communityVerdict?.winner ?? battle.winner;
+    const winner = winnerName && winnerName !== "unknown" && winnerName !== "draw"
+      ? [battle.mc1, battle.mc2].find((name) => getArchiveMcId(name) === getArchiveMcId(winnerName))
       : undefined;
     return {
       id: battle.id,
@@ -98,7 +100,10 @@ const catalogueBattles: ArchiveBattle[] = [
       videoUrl: battle.videoUrl,
       views: undefined as number | undefined,
       winner,
-      note: battle.judgementSummary?.verdict ?? (winner ? `${getArchiveMcName(winner)} wins` : battle.statusNote),
+      communityVerdict: Boolean(battle.communityVerdict),
+      note: battle.communityVerdict && winner
+        ? `Community verdict: ${getArchiveMcName(winner)} wins`
+        : battle.judgementSummary?.verdict ?? (winner ? `${getArchiveMcName(winner)} wins` : battle.statusNote),
     };
   }),
   ...talkIsCheapSeries.flatMap((series) => series.battles.map(([mc1, mc2, videoId]) => {
@@ -195,7 +200,7 @@ for (const battle of archiveMcBattles) {
         id, slug: getMcProfileSlug(id), name: base?.name ?? canonicalName(name),
         battles: 0, wins: 0, losses: 0, scoredBattles: 0,
         style: base?.style ?? "Unknown", image: base?.image ?? `/${id}.webp`,
-        bio: `Catalogue profile for ${canonicalName(name)}. The appearances below document the matchups currently held in this archive. Results and biographical details have not yet been reviewed.`,
+        bio: `Catalogue profile for ${canonicalName(name)}. The appearances below document the matchups currently held in this archive. Battle results are shown where available.`,
       });
     }
     profiles.get(id)!.battles += 1;

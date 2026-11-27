@@ -109,7 +109,6 @@ export default function McDetailClient({ slug }: { slug: string }) {
     (battle) => isLeagueEligibleBattle(battle) && isUnresolvedBattle(battle),
   ).length;
   const battleCount = mc.battles;
-  const totalPoints = mc.wins * 3;
   const totalBattleViews = battleHistory.reduce((total, battle) => total + parseViews(battle.views), 0);
   const mcPropertyItems = propertyItems
     .filter((item) => item.usedById === mc.id)
@@ -234,11 +233,11 @@ export default function McDetailClient({ slug }: { slug: string }) {
 
           <div className="order-1 space-y-8 lg:col-span-8 lg:col-start-1 lg:row-start-1">
             <div className="rounded-2xl border border-white/10 bg-zinc-900/40 p-5">
-              <div className="mb-5 grid grid-cols-2 gap-4 border-b border-white/10 pb-5 sm:grid-cols-4">
+              <div className="mb-5 grid grid-cols-3 gap-4 border-b border-white/10 pb-5">
                 <div>
                   <p className="text-[9px] font-black uppercase tracking-[0.2em] text-zinc-500">Record</p>
                   <p className="mt-1 font-display text-2xl italic text-brand">
-                    {catalogueOnly ? "Archive" : `${wins}-${losses}${draws > 0 ? `-${draws}` : ""}`}
+                    {catalogueOnly && !mc.scoredBattles ? "Archive" : `${wins}-${losses}${draws > 0 ? `-${draws}` : ""}`}
                   </p>
                 </div>
                 <div>
@@ -249,12 +248,6 @@ export default function McDetailClient({ slug }: { slug: string }) {
                   <p className="text-[9px] font-black uppercase tracking-[0.2em] text-zinc-500">Views</p>
                   <p className="mt-1 font-display text-2xl italic text-white">
                     {catalogueOnly && !battleHistory.some((battle) => battle.views != null) ? "—" : formatViews(totalBattleViews)}
-                  </p>
-                </div>
-                <div>
-                  <p className="text-[9px] font-black uppercase tracking-[0.2em] text-zinc-500">Points</p>
-                  <p className="mt-1 font-display text-2xl italic text-white">
-                    {catalogueOnly ? "—" : totalPoints}
                   </p>
                 </div>
               </div>
@@ -379,7 +372,7 @@ export default function McDetailClient({ slug }: { slug: string }) {
                           <span
                             className={`${outcomeClass} text-[8px] font-black px-1.5 py-0.5 rounded uppercase tracking-widest`}
                           >
-                            {outcome}
+                            {catalogueEntry?.communityVerdict && (outcome === "WIN" || outcome === "LOSS") ? `Community ${outcome.toLowerCase()}` : outcome}
                           </span>
                         </div>
                         <h3 className={`font-display italic uppercase text-xl ${themeHoverClass} transition-colors truncate`}>

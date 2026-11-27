@@ -71,7 +71,11 @@ export default async function LordOfTheMicsBattlePage({ params }: Props) {
   const next = seriesBattles[index + 1];
 
   const battleUrl = `${SITE_URL}/lord-of-the-mics/${slug}`;
-  const uploadDate = battle.date ? `${battle.date}T12:00:00Z` : undefined;
+  const recordingDate = battle.videoUploadDate ?? battle.date;
+  const uploadDate = recordingDate ? `${recordingDate}T12:00:00Z` : undefined;
+  const videoUploadDate = battle.videoUploadDate
+    ? new Intl.DateTimeFormat("en-GB", { dateStyle: "medium", timeZone: "UTC" }).format(new Date(battle.videoUploadDate))
+    : undefined;
   const videoStructuredData = videoId && uploadDate ? {
     "@context": "https://schema.org",
     "@type": "VideoObject",
@@ -137,7 +141,7 @@ export default async function LordOfTheMicsBattlePage({ params }: Props) {
               </h1>
               <p className="mt-5 text-center text-sm text-zinc-400 md:text-base">{battle.customEp} · {date}</p>
               <section aria-label="Battle recording" className="relative mt-8 aspect-video overflow-hidden rounded-3xl border border-white/10 bg-zinc-900 shadow-2xl">
-                {videoId ? <YouTubeFacade videoId={videoId} title={`${battle.title} — ${battle.customEp}`} /> : (
+                {videoId ? <YouTubeFacade videoId={videoId} title={`${battle.title} — ${battle.customEp}`} useStandardEmbed /> : (
                   <div className="flex h-full flex-col items-center justify-center p-6 text-center">
                     <Film size={36} className="mb-5 text-brand" />
                     <h2 className="font-display text-2xl uppercase italic">Recording not available</h2>
@@ -145,31 +149,50 @@ export default async function LordOfTheMicsBattlePage({ params }: Props) {
                   </div>
                 )}
               </section>
+              {battle.videoUrl && (
+                <a href={battle.videoUrl} target="_blank" rel="noopener noreferrer" className="mt-3 inline-flex text-sm font-medium text-brand hover:underline">
+                  Watch on YouTube
+                </a>
+              )}
               {battle.statusNote === "Full DVD upload" && <p className="mt-3 text-sm text-zinc-400">This recording contains the full DVD, including this clash.</p>}
             </div>
             <section className="rounded-3xl border border-white/5 bg-zinc-900/50 p-6 md:p-8">
-              <div className="mb-8 text-center">
-                <h2 className="font-display text-2xl uppercase italic">Battle Result</h2>
-                <p className="mt-2 text-sm uppercase tracking-widest text-brand">
-                  {battle.judgementSummary?.verdict ?? (battle.winner && battle.winner !== "unknown" ? `${battle.winner.toUpperCase()} wins` : "Result not yet recorded")}
-                </p>
-                {battle.judgementSummary?.summary && (
-                  <p className="mx-auto mt-3 max-w-xl text-sm font-light text-zinc-300">
-                    {battle.judgementSummary.summary}
+              {!battle.communityVerdict && (
+                <div className="mb-8 text-center">
+                  <h2 className="font-display text-2xl uppercase italic">Battle Result</h2>
+                  <p className="mt-2 text-sm uppercase tracking-widest text-brand">
+                    {battle.judgementSummary?.verdict ?? (battle.winner && battle.winner !== "unknown" ? `${battle.winner.toUpperCase()} wins` : "Result not yet recorded")}
                   </p>
-                )}
-              </div>
+                  {battle.judgementSummary?.summary && (
+                    <p className="mx-auto mt-3 max-w-xl text-sm font-light text-zinc-300">
+                      {battle.judgementSummary.summary}
+                    </p>
+                  )}
+                </div>
+              )}
               <div className="grid grid-cols-2 gap-4 md:gap-8">
                 {[battle.mc1, battle.mc2].map((name) => {
-                  const isWinner = battle.winner?.toLowerCase() === name.toLowerCase();
+                  const isWinner = (battle.communityVerdict?.winner ?? battle.winner)?.toLowerCase() === name.toLowerCase();
                   return (
                     <Link key={name} href={getArchiveMcHref(name)} className={`min-w-0 rounded-2xl border p-5 text-center font-display text-2xl uppercase italic hover:text-brand md:p-8 md:text-3xl ${isWinner ? "border-brand/40 bg-brand/5 text-brand" : "border-white/5 bg-zinc-900/30"}`}>
-                      {isWinner && <span className="mb-2 flex items-center justify-center gap-1.5 font-sans text-[10px] font-bold not-italic tracking-widest"><Trophy size={14} /> Winner{battle.resultSource === "lota" ? " · LOTA result" : ""}</span>}
-                      {name}
+                      <span className="inline-flex items-center gap-2">
+                        {isWinner && (
+                          <>
+                            <Trophy size={18} className="shrink-0" aria-hidden="true" />
+                            <span className="sr-only">{battle.communityVerdict ? "Community winner: " : battle.resultSource === "lota" ? "LOTA winner: " : "Winner: "}</span>
+                          </>
+                        )}
+                        {name}
+                      </span>
                     </Link>
                   );
                 })}
               </div>
+              {battle.communityVerdict?.summary && (
+                <p className="mt-5 text-left text-sm leading-relaxed text-zinc-300">
+                  {battle.communityVerdict.summary}
+                </p>
+              )}
               <div className="mt-10 border-t border-white/10 pt-8">
                 <h3 className="mb-4 font-display text-xl uppercase italic text-brand">Clash Summary</h3>
                 {battle.clashSummary ? (
@@ -272,9 +295,12 @@ export default async function LordOfTheMicsBattlePage({ params }: Props) {
                   ["Series", battle.customEp],
                   ["Archive date", date],
                   ...(battle.host ? [["Host", battle.host]] : []),
-                  ...(battle.views ? [["Views", String(battle.views)]] : []),
+                  ...(battle.views ? [["Views", battle.views.toLocaleString("en-GB")]] : []),
+                  ...(videoUploadDate ? [["YouTube upload", videoUploadDate]] : []),
                   ["Recording", battle.statusNote],
-                  ["Result", battle.judgementSummary?.verdict ?? (battle.winner && battle.winner !== "unknown" ? `${battle.winner.toUpperCase()} wins` : "Not recorded")],
+                  battle.communityVerdict
+                    ? ["Community verdict", `${battle.communityVerdict.winner} wins`]
+                    : ["Result", battle.judgementSummary?.verdict ?? (battle.winner && battle.winner !== "unknown" ? `${battle.winner.toUpperCase()} wins` : "Not recorded")],
                 ].map(([label, value]) => (
                   <div key={label} className="flex justify-between gap-6 border-b border-white/5 pb-3 last:border-0">
                     <dt className="text-zinc-500">{label}</dt><dd className="text-right text-zinc-200">{value}</dd>

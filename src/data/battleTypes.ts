@@ -11,6 +11,7 @@ export interface Battle {
   displayTitle?: NullableString;
   date?: string;
   dateType?: "upload";
+  videoUploadDate?: string;
   membersOnly?: boolean;
   videoUrl?: NullableString;
   battlePageEnabled?: boolean;
@@ -18,6 +19,7 @@ export interface Battle {
   winner?: string;
   winner2?: string;
   resultSource?: "official" | "lota";
+  communityVerdict?: { winner: string; summary: string };
   isUnreleased?: boolean;
   theme: string;
   season: number | string;
