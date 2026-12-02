@@ -1,0 +1,12 @@
+{
+  // Cloudflare Workers Static Assets configuration for Lord of the Archives.
+  // Explicitly points to the Next.js static export (`out`) so Wrangler deploys
+  // pure static assets without auto-detecting or installing OpenNext.
+  "name": "lordofthearchives",
+  "compatibility_date": "2026-12-01",
+  "assets": {
+    "directory": "./out",
+    "html_handling": "auto-trailing-slash",
+    "not_found_handling": "404-page"
+  }
+}

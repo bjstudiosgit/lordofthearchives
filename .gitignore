@@ -1,10 +1,12 @@
 # Dependencies
 node_modules/
 
-# Next.js
+# Next.js & Cloudflare local state
 .next/
 _next/
 out/
+.wrangler/
+.dev.vars
 
 # Static export artefacts generated at the repository root
 /battle/
