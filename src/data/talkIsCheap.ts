@@ -2,11 +2,22 @@
 export * from "./talkIsCheapClashData";
 
 export const getTalkIsCheapBattleSlug = (mc1: string, mc2: string) =>
-  `${mc1}-vs-${mc2}`.replace(/Roman \(Fergz\)/g, "Fergz").toLowerCase().replace(/['’]/g, "").replace(/[^a-z0-9]+/g, "-").replace(/^-|-$/g, "");
+  `${mc1}-vs-${mc2}`.replace(/7\s*Wxve/gi, "7-Wxve").replace(/Roman \(Fergz\)/g, "Fergz").toLowerCase().replace(/['’]/g, "").replace(/[^a-z0-9]+/g, "-").replace(/^-|-$/g, "");
 
 export const talkIsCheapSeries = [
   {
-    name: "Proving Grounds",
+    name: "The Chosen Pt. 1",
+    date: "2026-11-07",
+    venue: "Made In Brum Studio, Birmingham",
+    sourceUrl: "https://www.eventbrite.co.uk/e/talk-is-cheap-the-chosen-pt1-tickets-2003874583823",
+    battles: [
+      ["GVO Mikez", "Sam Essay", "XFk_M8tfFMQ"],
+      ["7Wxve", "Kaizen", "oulvQlACPY0"],
+      ["Flowen", "Penno", "ajZWmpJvMmc"],
+    ],
+  },
+  {
+    name: "Proving Grounds Pt. 2",
     date: "2026-09-12",
     venue: "Made In Brum Studio, Birmingham",
     battles: [
@@ -20,7 +31,7 @@ export const talkIsCheapSeries = [
     date: "2026-08-22",
     venue: "ULTRA, Leeds",
     battles: [
-      ["7 Wxve", "Akzzey", "T_arXX4oB7s"],
+      ["7Wxve", "Akzzey", "T_arXX4oB7s"],
       ["Sam Essay", "Hytz", "SjZeQ_a5c6M"],
       ["Flowen", "TY", "e5fz59kt-4c"],
     ],
@@ -37,23 +48,15 @@ export const talkIsCheapSeries = [
     ],
   },
   {
-    name: "Aftermath",
-    date: "2025-12-20",
-    venue: "Fusion Bar & Cocktail Lounge, Leeds",
-    sourceUrl: "https://www.eventbrite.co.uk/e/talk-is-cheap-aftermath-tickets-1975333188742",
-    note: "The upload title says 2026; the Aftermath event was dated 20 December 2025.",
-    battles: [["Afrodon", "Ricko", "127uCZgUEjM"]],
-  },
-  {
     name: "Resurgence",
     date: "2024-11-23",
     venue: "Freedom Mills, Leeds",
     sourceUrl: "https://ra.co/events/2039357",
-    note: "The event advertised four clashes; three identified uploads are catalogued here.",
     battles: [
       ["TheRealRP", "Gaztime", "nEfenS2ik2w"],
       ["Flowen", "Blxtz", "mHWCLMrw2nE"],
       ["Shelton", "Relapse", "OOZJhf8Pdtk"],
+      ["Afrodon", "Ricko", "127uCZgUEjM"],
     ],
   },
   {
@@ -78,6 +81,7 @@ export const talkIsCheapSeries = [
       ["Zen", "Tantskii", "it5m1bz8jQQ"],
       ["Lady Shocker", "Badee Harz", "PNNUinZ87RI"],
       ["Icey", "Roman (Fergz)", "M99-b0VfqSw"],
+      ["Trickyy", "Ricko", "p-HdzRNdJwA"],
     ],
   },
 ] satisfies { name: string; date: string; venue: string; sourceUrl?: string; showResearchSource?: boolean; note?: string; battles: [string, string, string][] }[];

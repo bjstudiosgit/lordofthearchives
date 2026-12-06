@@ -1,5 +1,5 @@
 import Link from "next/link";
-import { notFound } from "next/navigation";
+import { notFound, permanentRedirect } from "next/navigation";
 import { ArrowLeft, Trophy } from "lucide-react";
 import YouTubeFacade from "../../../components/YouTubeFacade";
 import {
@@ -32,7 +32,7 @@ type Props = { params: Promise<{ slug: string }> };
 export const dynamicParams = false;
 
 export function generateStaticParams() {
-  return battles.map(({ slug }) => ({ slug }));
+  return [...battles.map(({ slug }) => ({ slug })), { slug: "tricksta-vs-ricko" }];
 }
 
 export async function generateMetadata({ params }: Props) {
@@ -81,6 +81,7 @@ export async function generateMetadata({ params }: Props) {
 
 export default async function TalkIsCheapBattlePage({ params }: Props) {
   const { slug } = await params;
+  if (slug === "tricksta-vs-ricko") permanentRedirect("/talk-is-cheap/trickyy-vs-ricko");
   const battle = battles.find((b) => b.slug === slug);
   if (!battle) notFound();
   const { event, mc1, mc2, videoId } = battle;

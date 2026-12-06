@@ -1699,7 +1699,7 @@ export const mcs: MC[] = [
   {
     "id": "7wxve",
     "slug": "7wxve",
-    "name": "7WXVE",
+    "name": "7Wxve",
     "realName": "Torrin Mitchell",
     "battles": 1,
     "wins": 0,
@@ -1792,8 +1792,7 @@ mcs.push(
     losses: 0,
     style: "Versatile",
     image: `/${name.toLowerCase().replace(/[^a-z0-9]/g, "")}.png`,
-    bio: id === "trickyy" ? "PenGame Academy artist, also competing as Tricksta in Clash Money." : "PenGame Academy artist.",
-    ...(id === "trickyy" ? { nickname: "Tricksta" } : {}),
+    bio: "PenGame Academy artist.",
   })),
   {
     id: "jm-clash-money",

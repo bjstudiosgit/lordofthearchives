@@ -1,6 +1,6 @@
 import { hasCompletedBattleAnalysis, type Battle } from "./battleTypes";
 
-export const lastUpdated = "27 Nov 2026";
+export const lastUpdated = "6 Dec 2026";
 
 export const hasBattleArchiveData = (battle: Battle): boolean =>
   hasCompletedBattleAnalysis(battle);
@@ -12,9 +12,9 @@ export const pengameBattles: Battle[] = [
     "mc1": "nowcivillian",
     "mc2": "brandz",
     "title": "NOWCIVILLIAN vs BRANDZ",
-    "date": "2026-11-20",
+    "date": "2026-12-02",
     "dateType": "upload",
-    "videoUrl": "https://www.youtube.com/watch?v=QsaV1P_pRc0",
+    "videoUrl": "https://www.youtube.com/watch?v=5yrcUNPk5ts",
     "battlePageEnabled": true,
     "theme": "pengame",
     "season": "2026",
@@ -25,9 +25,9 @@ export const pengameBattles: Battle[] = [
     "customEp": "26x25",
     "winner": "unknown",
     "archiveStatus": "in-progress",
-    "statusNote": "Members only",
-    "membersOnly": true,
-    "views": "0"
+    "statusNote": "Video released",
+    "membersOnly": false,
+    "views": "26006"
   },
   {
     "id": "pg-2026-tQCR7NvsQ40",
@@ -35,7 +35,7 @@ export const pengameBattles: Battle[] = [
     "mc1": "rasiah",
     "mc2": "jm",
     "title": "RA'SIAH vs JM",
-    "date": "2026-11-18",
+    "date": "2026-11-28",
     "dateType": "upload",
     "videoUrl": "https://www.youtube.com/watch?v=tQCR7NvsQ40",
     "battlePageEnabled": true,
@@ -48,9 +48,9 @@ export const pengameBattles: Battle[] = [
     "customEp": "26x24",
     "winner": "unknown",
     "archiveStatus": "in-progress",
-    "statusNote": "Members only",
-    "membersOnly": true,
-    "views": "0"
+    "statusNote": "Video released",
+    "membersOnly": false,
+    "views": "64700"
   },
   {
     "id": "pg-2026-4aKeYj7vgr4",
@@ -367,7 +367,7 @@ export const pengameBattles: Battle[] = [
     "mc1": "anbu-sensei",
     "mc2": "iiiberealz",
     "title": "ANBU SENSEI vs iiiBEREALZ",
-    "date": "2026-10-19",
+    "date": "2026-11-07",
     "dateType": "upload",
     "videoUrl": "https://www.youtube.com/watch?v=xPmaLfrEcLU",
     "battlePageEnabled": true,
@@ -380,9 +380,9 @@ export const pengameBattles: Battle[] = [
     "customEp": "CL",
     "winner": "unknown",
     "archiveStatus": "in-progress",
-    "statusNote": "Members only",
-    "membersOnly": true,
-    "views": "94k"
+    "statusNote": "Video released",
+    "membersOnly": false,
+    "views": "116021"
   },
   {
     "id": "pg-2026-ieVtzoqod1s",
@@ -390,7 +390,7 @@ export const pengameBattles: Battle[] = [
     "mc1": "marcel",
     "mc2": "monroe",
     "title": "MARCEL vs MONROE",
-    "date": "2026-09-18",
+    "date": "2026-12-05",
     "dateType": "upload",
     "videoUrl": "https://www.youtube.com/watch?v=ieVtzoqod1s",
     "battlePageEnabled": true,
@@ -401,9 +401,9 @@ export const pengameBattles: Battle[] = [
     "stage": null,
     "winner": "unknown",
     "archiveStatus": "in-progress",
-    "statusNote": "Members only",
-    "membersOnly": true,
-    "views": "0"
+    "statusNote": "Video released",
+    "membersOnly": false,
+    "views": "31812"
   },
   {
     "id": "pg-2026-zvUgc-ONzvw",
@@ -472,7 +472,7 @@ export const pengameBattles: Battle[] = [
   { "id": "pg-cl-2026-sf1-rp-vs-dan-dannah", "slug": "cl-2026-sf1-rp-vs-dan-dannah", "mc1": "rp", "mc2": "dan-dannah", "title": "RP vs DAN DANNAH", "date": "2026-11-21", "theme": "pengame", "season": "Champions League", "competition": "Champions League", "subGroup": "Semi-finals · Ministry of Sound", "stage": "Semi-final", "customEp": "SF1", "seasonOrder": -5, "winner": "unknown", "statusNote": "Video released", "archiveStatus": "in-progress", "membersOnly": false, "battlePageEnabled": true, "videoUrl": "https://www.youtube.com/watch?v=MOF02bhg-ZY", "views": "54k" },
   { "id": "pg-cl-2026-qf1-rp-vs-skamz", "slug": "cl-2026-qf1-rp-vs-skamz", "mc1": "rp", "mc2": "skamz", "title": "RP vs SKAMZ", "date": "2026-10-18", "theme": "pengame", "season": "Champions League", "competition": "Champions League", "subGroup": "Quarter-finals · Ministry of Sound", "stage": "Quarter-final", "customEp": "QF1", "seasonOrder": -4, "winner": "unknown", "statusNote": "Video released", "archiveStatus": "in-progress", "membersOnly": false, "battlePageEnabled": true, "videoUrl": "https://www.youtube.com/watch?v=B3XY1EIUvnI" },
   { "id": "pg-cl-2026-qf2-dan-dannah-vs-kmarh", "slug": "cl-2026-qf2-dan-dannah-vs-kmarh", "mc1": "dan-dannah", "mc2": "kmarh", "title": "DAN DANNAH vs KMARH", "date": "2026-10-18", "theme": "pengame", "season": "Champions League", "competition": "Champions League", "subGroup": "Quarter-finals · Ministry of Sound", "stage": "Quarter-final", "customEp": "QF2", "seasonOrder": -3, "winner": "unknown", "statusNote": "Video released", "archiveStatus": "in-progress", "membersOnly": false, "battlePageEnabled": true, "videoUrl": "https://www.youtube.com/watch?v=wgrfGYzQQm0", "views": "70k" },
-  { "id": "pg-cl-2026-qf3-whoisorion-vs-monroe", "slug": "cl-2026-qf3-whoisorion-vs-monroe", "mc1": "whoisorion", "mc2": "monroe", "title": "WHOISORION vs MONROE", "date": "2026-10-18", "theme": "pengame", "season": "Champions League", "competition": "Champions League", "subGroup": "Quarter-finals · Ministry of Sound", "stage": "Quarter-final", "customEp": "QF3", "seasonOrder": -2, "winner": "unknown", "statusNote": "Video released", "archiveStatus": "in-progress", "membersOnly": false, "battlePageEnabled": true, "videoUrl": "https://www.youtube.com/watch?v=6GnZKa2E9lA" },
+  { "id": "pg-cl-2026-qf3-whoisorion-vs-monroe", "slug": "cl-2026-qf3-whoisorion-vs-monroe", "mc1": "whoisorion", "mc2": "monroe", "title": "WHOISORION vs MONROE", "date": "2026-10-18", "theme": "pengame", "season": "Champions League", "competition": "Champions League", "subGroup": "Quarter-finals · Ministry of Sound", "stage": "Quarter-final", "customEp": "QF3", "seasonOrder": -2, "membersOnly": false, "battlePageEnabled": true, "videoUrl": "https://www.youtube.com/watch?v=6GnZKa2E9lA", "winner": "unknown", "statusNote": "Video released", "archiveStatus": "in-progress" },
   {
     "id": "pg-cl-2026-qf4-anbu-sensei-vs-varntae",
     "slug": "cl-2026-qf4-anbu-sensei-vs-varntae",

@@ -132,6 +132,7 @@ export default function McDetailClient({ slug }: { slug: string }) {
   const getOutcome = (battle: Battle) => {
     const catalogueEntry = catalogueById.get(battle.id);
     if (catalogueEntry) {
+      if (catalogueEntry.upcoming) return "UPCOMING";
       const winner = "winner" in catalogueEntry ? catalogueEntry.winner : undefined;
       if (typeof winner !== "string" || !winner) return "UNREVIEWED";
       return getArchiveMcId(winner) === mc.id ? "WIN" : "LOSS";

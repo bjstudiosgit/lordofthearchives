@@ -13,7 +13,7 @@ type Props = {
 export const dynamicParams = false;
 
 const SITE_URL = "https://www.lordofthearchives.co.uk";
-const mergedProfileSlugs: Record<string, string> = { tricky: "trickyy", tricksta: "trickyy", swiftzz: "swiftz", flawzz: "flawz", therealrp: "rp", korrupt: "korrupt-citizen", "marni-gramz": "grams" };
+const mergedProfileSlugs: Record<string, string> = { tricky: "trickyy", swiftzz: "swiftz", flawzz: "flawz", therealrp: "rp", korrupt: "korrupt-citizen", "marni-gramz": "grams" };
 
 const serializeStructuredData = (value: object) =>
   JSON.stringify(value).replace(/</g, "\\u003c");

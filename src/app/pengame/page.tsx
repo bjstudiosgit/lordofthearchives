@@ -423,7 +423,7 @@ export default function PengamePage() {
                       return (
                         <React.Fragment key={battle.id}>
                           {battleSection && battleSection !== previousBattleSection && (
-                            <tr className="bg-[#bf212f]/25">
+                            <tr className="border-y border-white/10 bg-transparent">
                               <th colSpan={5} className="px-4 py-4 md:px-6 text-left text-xs md:text-sm font-semibold text-brand">
                                 {battleSection}
                               </th>

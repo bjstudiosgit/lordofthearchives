@@ -21,7 +21,6 @@ const aliases: Record<string, string> = {
   "Swiftzz": "Swiftz",
   "Flawzz": "Flawz",
   "Tricky": "Trickyy",
-  "Tricksta": "Trickyy",
   "Z,K": "Z.K",
   "RP": "TheRealRP",
   "Korrupt": "Korrupt Citizen",
@@ -72,9 +71,20 @@ interface ArchiveBattle {
   note?: string;
   winner?: string;
   communityVerdict?: boolean;
+  upcoming?: boolean;
 }
 
 const catalogueBattles: ArchiveBattle[] = [
+  {
+    id: "tic-trappy-vs-zen",
+    names: ["Trappy", "Zen"],
+    event: "Talk Is Cheap · Clash of the Titans",
+    date: "2027-01-29",
+    yearOnly: false,
+    archiveHref: "/talk-is-cheap",
+    battleHref: "/talk-is-cheap/trappy-vs-zen",
+    upcoming: true,
+  },
   ...dontFlopBattles.map((battle): ArchiveBattle => ({
     id: battle.id, names: battle.sides.flat(),
     sides: battle.sides.map(side => side.map(getArchiveMcId)),

@@ -20,6 +20,915 @@ export type TalkIsCheapClashRecord = Partial<
 >;
 
 export const talkIsCheapClashData: Record<string, TalkIsCheapClashRecord> = {
+  "trickyy-vs-ricko": {
+    archiveStatus: "complete",
+    winner: "Trickyy",
+    resultSource: "lota",
+    statusNote: "Trickyy wins (LOTA result)",
+    clashSummary:
+      "Trickyy and Ricko opened Verbal Warning, the first-ever Talk Is Cheap event, at Belgrave Music Hall in Leeds on 23 February 2019. The host introduced Trickyy under the name Tricksta, from Burnley and Ricko from Blackpool, then gave Ricko the first round.",
+    coolMoments: [
+      "The host opened with shout-outs to the event sponsors and credited the people supporting the league before bringing in the first two MCs.",
+      "Ricko gave Trickyy and the room a shout-out as he stepped up to start the clash.",
+    ],
+    postBattleContext:
+      "Talk Is Cheap said audio problems at the venue prevented it from releasing all the clashes from its first event on its official channel. The organisers praised both MCs and sent the footage to the artists so the battle could still be released. TMTV PR published the recording.",
+  },
+  "flowen-vs-penno": {
+    "winner": "Flowen",
+    "resultSource": "lota",
+    "statusNote": "Flowen wins (LOTA result)",
+    "archiveStatus": "complete",
+    "clashSummary": "Flowen and Penno met in the second clash of The Chosen Pt. 1 at Made In Brum Studio, Birmingham, on 7 November 2026. Across three rounds, Flowen leaned on repeatable hooks and extended character schemes. Penno used grime-league references, cartoon imagery and a closing run of comparisons.\n\nFlowen opened by spelling Penno's name and turning its ending into a recurring answer about his CV and battle record. He then used Wigan's Pie Eaters nickname, a bakery reference and the old mobile game Snake to give the first round a second thread. Penno answered with the Dot Rotten and Dot Cotton switch, then worked the names of Talk Is Cheap, Lord of the Mics, Words Are Weapons, Don't Flop, PenGame and King of the Ronalds into one passage. Penno's league sequence was the strongest answer of the round, but Flowen's opener gave him the edge.\n\nPenno's second included the matchstick setup and the South Park comparison. Flowen answered with a freezer, Visa and Beamer rhyme run, then flipped a dealer boast into a cleaner joke. He moved from Wigan's mill into a Simpsons sequence with Bart, Homer and Barney Gumbel. The round also included an interruption over an underwear prop from a previous battle. The host praised both MCs before moving into the third.\n\nPenno's final round grouped cars, trainers, jewellery and flights into a repeated comparison pattern. His gas-bill punch later flipped the meaning of cold. Flowen countered with the Richie Rich run, the Steve McClaren umbrella reference and a callback to the opening N-O hook. Penno takes the third on this scorecard for the breadth and structure of his comparison run.",
+    "performanceAnalysis": [
+      {
+        "performer": "Flowen",
+        "overview": "Flowen's strongest sequences have an obvious phrase or sound to return to. The N-O refrain gives his opener a clear identity, and the freezer-to-Simpsons stretch shows how he can change subjects without losing the rhyme.",
+        "lyricalThemes": "Name flips, Wigan references, television characters, football and callbacks.",
+        "keyTechnicalHighlights": [
+          {
+            "title": "Round 1: Penno becomes N-O",
+            "description": "The spelling gives the sequence a fixed answer that he can apply to his opponent's CV, releases and clash record."
+          },
+          {
+            "title": "Round 2: Freezer, Visa, Beamer and the Simpsons",
+            "description": "The long vowel ties together the opening run. The later move through Bart, Homer and Barney gives the round a second sustained idea."
+          },
+          {
+            "title": "Round 3: Brolly punch and the N-O callback",
+            "description": "The McClaren image pays off the rain setup, and the return to N-O gives the close a link to his opener."
+          }
+        ]
+      },
+      {
+        "performer": "Penno",
+        "overview": "Penno does his best work when the audience can hear a pattern developing. His league-name run rewards familiarity with the scene, while his final comparisons use a repeated sentence structure to land quickly.",
+        "lyricalThemes": "Grime platforms, cartoon imagery, competitive status and consumer comparisons.",
+        "keyTechnicalHighlights": [
+          {
+            "title": "Round 1: Dot Rotten to Dot Cotton",
+            "description": "The shared name starts a rhyme run that moves into a separate sequence built from the names of battle platforms."
+          },
+          {
+            "title": "Round 2: Matchstick to South Park",
+            "description": "He moves from a compact double meaning to a cartoon image that completes the setup about splitting someone into two pieces."
+          },
+          {
+            "title": "Round 3: Mazda to private jet",
+            "description": "The repeated versus pattern keeps the sequence coherent as he changes the subject from cars to trainers, jewellery and flights."
+          }
+        ]
+      }
+    ],
+    "notableBars": [
+      {
+        "performer": "Flowen",
+        "theme": "Spell it out",
+        "bar": "P-E-Double N-O",
+        "explanation": "Splits Penno's name into a signature opening and the answer to his own questions."
+      },
+      {
+        "performer": "Flowen",
+        "theme": "Battle CV",
+        "bar": "Has he got a grand C-V? N-O",
+        "explanation": "The question turns the name flip into a critique of his opponent's record."
+      },
+      {
+        "performer": "Flowen",
+        "theme": "Big battles",
+        "bar": "But has he won any big battles, really?",
+        "explanation": "Moves from the CV setup to Penno's actual standing as a battler."
+      },
+      {
+        "performer": "Flowen",
+        "theme": "Pie Eaters",
+        "bar": "You're from Wigan, home of the Pie Eaters",
+        "explanation": "Uses the town nickname as the entry to a local food scheme."
+      },
+      {
+        "performer": "Flowen",
+        "theme": "Galloways",
+        "bar": "Went down Galloways and met a whole pig",
+        "explanation": "A named bakery makes the bacon setup specific to the angle."
+      },
+      {
+        "performer": "Flowen",
+        "theme": "Old brick",
+        "bar": "Like the game when you get an old brick",
+        "explanation": "The phone reference ties the preceding snake image to the old mobile game."
+      },
+      {
+        "performer": "Flowen",
+        "theme": "Old quick",
+        "bar": "Hairline looks like you're getting old quick",
+        "explanation": "The end sound carries the phone sequence into a visual jab."
+      },
+      {
+        "performer": "Flowen",
+        "theme": "Dungeon",
+        "bar": "Then I'd spin guys in the dungeon",
+        "explanation": "The Lord of the Mics reference turns a general boast into a grime-clash claim."
+      },
+      {
+        "performer": "Flowen",
+        "theme": "Junction",
+        "bar": "Like trying to turn right at the junction",
+        "explanation": "A commonplace traffic delay becomes a picture of bars getting stuck."
+      },
+      {
+        "performer": "Flowen",
+        "theme": "Halloween",
+        "bar": "I was writing bars on Halloween night / This pagan was lighting a pumpkin",
+        "explanation": "The seasonal setup contrasts his own preparation with a visual joke."
+      },
+      {
+        "performer": "Flowen",
+        "theme": "Freezer and Visa",
+        "bar": "Declined at the bar with your maxed out visa",
+        "explanation": "Extends the freezer rhyme into a short scene about being unable to pay."
+      },
+      {
+        "performer": "Flowen",
+        "theme": "Music on Instagram",
+        "bar": "You need more music on your Insta",
+        "explanation": "Sets music output against the used-car material that follows."
+      },
+      {
+        "performer": "Flowen",
+        "theme": "Used Beamer",
+        "bar": "Stop tryin' to sell us that clacked out Beamer",
+        "explanation": "Keeps the long vowel from freezer and Visa while changing the scene."
+      },
+      {
+        "performer": "Flowen",
+        "theme": "Dealer to cleaner",
+        "bar": "But he does chores he's a trap house cleaner",
+        "explanation": "Changes one role in the same phrase to deflate the preceding boast."
+      },
+      {
+        "performer": "Flowen",
+        "theme": "Bart's blackboard",
+        "bar": "You do white lines like Bart on the blackboard",
+        "explanation": "The repeated writing in the cartoon intro supplies the double meaning."
+      },
+      {
+        "performer": "Flowen",
+        "theme": "Homer",
+        "bar": "Tell me why you're so fat like Homer",
+        "explanation": "Keeps the Simpsons sequence going after the Bart line."
+      },
+      {
+        "performer": "Flowen",
+        "theme": "Barney Gumbel",
+        "bar": "This guy looks like Barney Gumbel",
+        "explanation": "Adds another character to the same scheme instead of opening a new one."
+      },
+      {
+        "performer": "Flowen",
+        "theme": "Richie Rich",
+        "bar": "He spits like Richie Rich",
+        "explanation": "Starts a repeated rich and itch sound that the passage can return to."
+      },
+      {
+        "performer": "Flowen",
+        "theme": "Wally with a brolly",
+        "bar": "You'll be the Wally with a brolly like Steve McLaren",
+        "explanation": "The football reference gives the rain and umbrella setup its payoff."
+      },
+      {
+        "performer": "Flowen",
+        "theme": "Return to N-O",
+        "bar": "Penner, has he got a good pen? / No",
+        "explanation": "Brings back the opening name flip in the closing round."
+      },
+      {
+        "performer": "Penno",
+        "theme": "War and smoke",
+        "bar": "Flowin' ain't never gonna win this war / You ain't the guy that's smoky at all",
+        "explanation": "Starts with the opponent's name and disputes the image he projects."
+      },
+      {
+        "performer": "Penno",
+        "theme": "Toothpick",
+        "bar": "I'll snap you in half, you're built like a toothpick",
+        "explanation": "The object makes the size jab visual and sets up the image of snapping."
+      },
+      {
+        "performer": "Penno",
+        "theme": "Dot Rotten",
+        "bar": "Mad flows like got rotten, you've not got them",
+        "explanation": "The raw transcript muddles the name. The later tribute identifies Dot Rotten as the reference point."
+      },
+      {
+        "performer": "Penno",
+        "theme": "Dot Cotton",
+        "bar": "Your flows are sounding old, buddy, you're dot cotton",
+        "explanation": "Keeps the Dot sound and changes the reference to make a dated-flow joke."
+      },
+      {
+        "performer": "Penno",
+        "theme": "Popolino's",
+        "bar": "But you was on King Street at Popolino's Pizza",
+        "explanation": "The specific shop name extends the popping sound from the previous line."
+      },
+      {
+        "performer": "Penno",
+        "theme": "Clocking",
+        "bar": "In time, my brother, please go clocking",
+        "explanation": "Time and clocking pick up the preceding attack on work and timing."
+      },
+      {
+        "performer": "Penno",
+        "theme": "Talk Is Cheap",
+        "bar": "I'm fully on grime, my rep talk is cheap",
+        "explanation": "The host league becomes the starting point for a chain of archive references."
+      },
+      {
+        "performer": "Penno",
+        "theme": "Words Are Weapons",
+        "bar": "Your words ain't weapons, you're boring neek",
+        "explanation": "Turns a clash-platform name into a direct attack on writing."
+      },
+      {
+        "performer": "Penno",
+        "theme": "PenGame",
+        "bar": "But your pen game drops like autumn leaf",
+        "explanation": "The league name doubles as a claim about Flowen's pen."
+      },
+      {
+        "performer": "Penno",
+        "theme": "King of the Ronalds",
+        "bar": "Clown, you're a king of the Ronald",
+        "explanation": "Uses the league name to close the sequence with a clown image."
+      },
+      {
+        "performer": "Penno",
+        "theme": "Built like a match",
+        "bar": "Y'all built like a match that you can get sparked",
+        "explanation": "The object links the appearance jab and the verb in one punch."
+      },
+      {
+        "performer": "Penno",
+        "theme": "South Park",
+        "bar": "Like the Canadians in South Park",
+        "explanation": "The cartoon's split-head animation pays off the setup about two pieces."
+      },
+      {
+        "performer": "Penno",
+        "theme": "Comeback king",
+        "bar": "You ain't a comeback king if you never come back",
+        "explanation": "Repeats the same phrase as both the title being challenged and the condition it fails."
+      },
+      {
+        "performer": "Penno",
+        "theme": "Brittle and old",
+        "bar": "You ain't cold, you're brittle and old",
+        "explanation": "Reframes cold as a material weakness and builds on the broken-home wording around it."
+      },
+      {
+        "performer": "Penno",
+        "theme": "Dimples on dimples",
+        "bar": "That's why your dimples got dimples",
+        "explanation": "The same word becomes the setup and the exaggeration."
+      },
+      {
+        "performer": "Penno",
+        "theme": "Sports betting",
+        "bar": "I bet 365 people that he shouts Britannia",
+        "explanation": "The Bet365 wording sets up the subsequent Stoke reference."
+      },
+      {
+        "performer": "Penno",
+        "theme": "Mazda and Benz",
+        "bar": "This one a Mazda vs a Benz",
+        "explanation": "Opens the third-round comparison run with an everyday contrast."
+      },
+      {
+        "performer": "Penno",
+        "theme": "Moissanite and VVS",
+        "bar": "This Moissanite vs VVS",
+        "explanation": "Changes the subject to jewellery while keeping the repeated comparison structure."
+      },
+      {
+        "performer": "Penno",
+        "theme": "Private jet",
+        "bar": "This Ryan Urvers a private jet",
+        "explanation": "The raw transcript runs Ryanair and versus together. The comparison extends the same pattern to air travel."
+      },
+      {
+        "performer": "Penno",
+        "theme": "Gas bill",
+        "bar": "The only time that flowing is cold / Is when his gas bill hasn't been paid",
+        "explanation": "Turns cold from praise for an MC into a joke about heating."
+      }
+    ],
+    "coolMoments": [
+      "Flowen brought the opening N-O refrain back in the third round.",
+      "Penno threaded six battle-platform references through his first round.",
+      "A mid-round exchange clarified that the underwear mentioned in the bars had been bought as a prop for an earlier clash."
+    ],
+    "judgementSummary": {
+      "verdict": "Flowen wins 2\u20131 (LOTA result)",
+      "summary": "Flowen edges round one with the N-O refrain and Wigan sequence, then takes round two with the dealer-to-cleaner flip and sustained Simpsons run. Penno takes round three with the comparison sequence and gas-bill punch."
+    },
+    "postBattleContext": "The host praised both MCs after the second round, and the supplied transcript ends with the event and matchup named. The transcript contains restarts and some unclear wording. The 2-1 score is the archive's editorial verdict based on the material available."
+  },
+  "7-wxve-vs-kaizen": {
+    "winner": "Kaizen",
+    "resultSource": "lota",
+    "statusNote": "Kaizen wins (LOTA result)",
+    "archiveStatus": "complete",
+    "clashSummary": "7Wxve and Kaizen closed The Chosen Pt. 1 on 7 November 2026 at Made In Brum Studio, Birmingham. The hosts billed both MCs as threats and set up three rounds. The clash developed around two recurring angles: Kaizen challenged 7Wxve's originality through Marvin references, while 7Wxve turned Kaizen's Arsenal shirt into material across more than one round.\n\nRound one laid the groundwork for the callbacks. Kaizen used the plasterer and Gollum comparisons alongside the Marvin accusation, mixing specific visual jokes with a run through fine art, Primark and sidearm. 7Wxve answered with the L2 and BBL sound link, then brought in Rambo and Django to challenge Kaizen on flow. The raw transcript contains repeated sections from restarts; those passages are treated as one sequence each.\n\nRound two gave Kaizen his clearest sustained run. The seven seas moved into seven graves and seven mates, keeping 7Wxve's name in play. He then brought Marvin back into the cinnamon-bun rhyme sequence and told him to collect his son. 7Wxve had a direct answer on the Marvin comparison and built his own attack around the Arsenal shirt. The host singled out the pull-ups before announcing the third.\n\nRound three gave 7Wxve the stronger closing stretch on this scorecard. He made 01543 into a hook and countdown, shifted into a run of domestic commands, and came back to Arsenal with the Gervinho comparison. Kaizen's best reply was the dry-lines punch, which paid off the plasterer comparison from the first round. The hosts closed by praising the clash. The archive scorecard edges rounds one and two to Kaizen and gives round three to 7Wxve.",
+    "performanceAnalysis": [
+      {
+        "performer": "7Wxve",
+        "overview": "7Wxve is most distinctive when a personal observation turns into a punch that can travel across multiple bars. His game-controller rhyme in the opener is compact, while the Arsenal and domestic angles give him more room to develop the joke.",
+        "lyricalThemes": "Gaming, football shirts, film references, Cannock identity and domestic comedy.",
+        "keyTechnicalHighlights": [
+          {
+            "title": "Round 1: L2 into BBL",
+            "description": "The controller reference tees up the BBL and too sound, giving the insult a short, repeatable cadence."
+          },
+          {
+            "title": "Round 2: Arsenal shirt and Marvin rebuttal",
+            "description": "7Wxve uses the visible shirt as a prop for his writing and answers the accusation that he sounds like Marvin."
+          },
+          {
+            "title": "Round 3: 01543 into Gervinho",
+            "description": "He turns the dialling code into a hook, then moves through domestic observations before giving the Arsenal angle a fresh payoff with Gervinho."
+          }
+        ]
+      },
+      {
+        "performer": "Kaizen",
+        "overview": "Kaizen builds momentum through linked sounds and callbacks. His best sequences keep coming back to his opponent's name, influences or trade, so the longer runs still feel written for this clash.",
+        "lyricalThemes": "The seven and wave name scheme, Marvin, plastering, previous clashes and grime cadence.",
+        "keyTechnicalHighlights": [
+          {
+            "title": "Round 1: Plasterer and Gollum",
+            "description": "The unusually specific visual comparisons give the round identifiable punches despite the restarts."
+          },
+          {
+            "title": "Round 2: Seven seas into Marvin",
+            "description": "The number scheme opens the round, then the jarring, starving and barring sounds lead back to the accusation that 7Wxve borrows from Marvin."
+          },
+          {
+            "title": "Round 3: The dry-lines callback",
+            "description": "Kaizen brings back the trade from his opener and uses dry as a criticism of the writing, paying off an angle across rounds."
+          }
+        ]
+      }
+    ],
+    "notableBars": [
+      {
+        "performer": "7Wxve",
+        "theme": "L2",
+        "bar": "You be holding it L2",
+        "explanation": "A controller input sets up the sound pattern for the next punch."
+      },
+      {
+        "performer": "7Wxve",
+        "theme": "BBL too",
+        "bar": "Your nan's got breast implants and a BBL2",
+        "explanation": "The transcript runs BBL and too together, echoing the preceding L2 sound."
+      },
+      {
+        "performer": "7Wxve",
+        "theme": "Pull up",
+        "bar": "Man, I'll just pull up and show you",
+        "explanation": "The vowel sound carries the sequence out of the opening insult."
+      },
+      {
+        "performer": "7Wxve",
+        "theme": "Jinx",
+        "bar": "Don't look at Jinx, bro / He ain't gonna help you",
+        "explanation": "Addressing a third person briefly widens the exchange before bringing the focus back to Kaizen."
+      },
+      {
+        "performer": "7Wxve",
+        "theme": "Name recognition",
+        "bar": "I told you your name doesn't ring",
+        "explanation": "7Wxve questions how much recognition Kaizen carries into the room."
+      },
+      {
+        "performer": "7Wxve",
+        "theme": "Fast flows",
+        "bar": "You can bring all your fast flows in",
+        "explanation": "He acknowledges his opponent's speed and makes it the setup for his answer."
+      },
+      {
+        "performer": "7Wxve",
+        "theme": "Rambo",
+        "bar": "I beast out on a Rambo ting when I stack those wins",
+        "explanation": "The film reference turns the delivery boast into a claim about his battle record."
+      },
+      {
+        "performer": "7Wxve",
+        "theme": "Mango into Django",
+        "bar": "I'm unchained on a Django ting",
+        "explanation": "The mango rhyme leads into Django, and unchained completes the film reference."
+      },
+      {
+        "performer": "7Wxve",
+        "theme": "Clear the stage",
+        "bar": "When I start spraying, better clear the stage",
+        "explanation": "The end rhyme gives him a short setup before the shirt angle."
+      },
+      {
+        "performer": "7Wxve",
+        "theme": "Arsenal shirt",
+        "bar": "He's got an arsenal shirt / It says Kaizen 14",
+        "explanation": "He points to the visible shirt and makes the number part of the attack."
+      },
+      {
+        "performer": "7Wxve",
+        "theme": "Hearing aid",
+        "bar": "And I don't snatch handbags / But I might tell you grandma's hearing aid",
+        "explanation": "The raw transcript is unclear on the verb, but the switch from handbag to hearing aid carries the absurdity of the punch."
+      },
+      {
+        "performer": "7Wxve",
+        "theme": "Marvin response",
+        "bar": "Don't say I sound like Marvin, you nerd",
+        "explanation": "A direct rebuttal to Kaizen's comparison gives the verse a clear point of contact."
+      },
+      {
+        "performer": "7Wxve",
+        "theme": "Market shirt",
+        "bar": "And a Turkish market arsenal shirt",
+        "explanation": "He brings back the Arsenal top and recasts it as a cheap imitation."
+      },
+      {
+        "performer": "7Wxve",
+        "theme": "Targeting first",
+        "bar": "When I'm targeting first, you be pardoning the verse",
+        "explanation": "The internal sounds carry across targeting, pardoning and verse as the delivery accelerates."
+      },
+      {
+        "performer": "7Wxve",
+        "theme": "Cannock area code",
+        "bar": "I'm from the 015, 015, 015 / 01543",
+        "explanation": "Repeating the opening digits turns the local dialling code into a rhythmic hook."
+      },
+      {
+        "performer": "7Wxve",
+        "theme": "Countdown",
+        "bar": "Time's running out like 5-4",
+        "explanation": "The final digits from the area-code sequence become a countdown."
+      },
+      {
+        "performer": "7Wxve",
+        "theme": "Work and chores",
+        "bar": "Your girl goes out and grafts all day / Well, you stay at home and you clean and cook",
+        "explanation": "He switches from confrontation to a domestic scene, setting up the chore list."
+      },
+      {
+        "performer": "7Wxve",
+        "theme": "Wipe and spray",
+        "bar": "Wipe that side and spray that freezer",
+        "explanation": "Short commands make the domestic scene sound like a checklist delivered on beat."
+      },
+      {
+        "performer": "7Wxve",
+        "theme": "Cat and pizza",
+        "bar": "You better feed that cat and plate that pizza",
+        "explanation": "The concrete details keep extending the same joke without changing its setting."
+      },
+      {
+        "performer": "7Wxve",
+        "theme": "Gervinho",
+        "bar": "It's ironic he's an Arsenal fan, because he's / got a forehead like Gervini",
+        "explanation": "The raw transcript renders Gervinho as Gervini. The comparison pays off the Arsenal setup with a player from the same club."
+      },
+      {
+        "performer": "Kaizen",
+        "theme": "Where to start",
+        "bar": "Yes, yo, yo, where do I start with Seventh?",
+        "explanation": "Kaizen addresses his opponent immediately and resets to the same question on the restart."
+      },
+      {
+        "performer": "Kaizen",
+        "theme": "Pirated flows",
+        "bar": "Don't get irate when you're pirating Marvin's flaws and beg him",
+        "explanation": "The transcript renders flows as flaws. Irate and pirating echo each other as Kaizen introduces the imitation angle."
+      },
+      {
+        "performer": "Kaizen",
+        "theme": "Peasant and pleasant",
+        "bar": "You're a little sly snake, you're a little peasant / You're going to die, mate, it's not pleasant",
+        "explanation": "The paired end sounds make the insults land in a regular grime cadence."
+      },
+      {
+        "performer": "Kaizen",
+        "theme": "Plasterer",
+        "bar": "Look like a Slovakian plasterer",
+        "explanation": "The unusual trade comparison is specific enough to stand out and becomes a callback in the third."
+      },
+      {
+        "performer": "Kaizen",
+        "theme": "Match Attax",
+        "bar": "I come from the age of match attacks",
+        "explanation": "The football-card reference gives his generation-gap angle an everyday cultural marker."
+      },
+      {
+        "performer": "Kaizen",
+        "theme": "Previous clash",
+        "bar": "After the rock while I chewed you up, you're on a losing streak",
+        "explanation": "The preceding line names Rottweiler. Kaizen uses the earlier clash as a springboard into repeated-loss jabs."
+      },
+      {
+        "performer": "Kaizen",
+        "theme": "Gollum",
+        "bar": "You look like a homeless Polish, Croatian, Swedish version of Gollum",
+        "explanation": "An escalating list postpones the recognisable character comparison until the end."
+      },
+      {
+        "performer": "Kaizen",
+        "theme": "Fine art",
+        "bar": "My bars are like pieces of fine art",
+        "explanation": "Fine art starts an end-rhyme chain that later reaches Primark and sidearm."
+      },
+      {
+        "performer": "Kaizen",
+        "theme": "Creps and Primark",
+        "bar": "I come through with a freshest crep step correct / You get your girls from Primark",
+        "explanation": "Crep and step bounce internally before Primark lands the contrast between the two images."
+      },
+      {
+        "performer": "Kaizen",
+        "theme": "Seven seas",
+        "bar": "You're not waving like the seven seas",
+        "explanation": "Both the number and the wave in 7Wxve's name become material for the setup."
+      },
+      {
+        "performer": "Kaizen",
+        "theme": "Seven mates",
+        "bar": "I'll dig seven graves for your seven mates / And send them all off to the cemetery",
+        "explanation": "He keeps seven as the repeated stress and changes the image from sea to cemetery."
+      },
+      {
+        "performer": "Kaizen",
+        "theme": "Tempest T",
+        "bar": "I'm on the next type like Tempest T",
+        "explanation": "The grime reference adds another link to the round's run of matching end sounds."
+      },
+      {
+        "performer": "Kaizen",
+        "theme": "Marvin comparison",
+        "bar": "Marvin is what you pretend to be",
+        "explanation": "Kaizen returns to the imitation angle introduced in the first round."
+      },
+      {
+        "performer": "Kaizen",
+        "theme": "Cinnamon bun",
+        "bar": "Need a cinnamon bun, I'm barring",
+        "explanation": "Bun and barring help bridge the short food image into the next string of rhymes."
+      },
+      {
+        "performer": "Kaizen",
+        "theme": "Come and collect him",
+        "bar": "Yo Marvin / Come and pick up your son",
+        "explanation": "The imitation angle becomes a mock family relationship and gives the rhyme run a direct punch."
+      },
+      {
+        "performer": "Kaizen",
+        "theme": "City of Steel",
+        "bar": "He's from this city of steel",
+        "explanation": "Sheffield's nickname sets up the next line about whether his opponent would back a blade."
+      },
+      {
+        "performer": "Kaizen",
+        "theme": "FIFA cards",
+        "bar": "You make grime MCs into FIFA cards",
+        "explanation": "Kaizen opens the third with a specific gaming reference before carrying cards into the following lines."
+      },
+      {
+        "performer": "Kaizen",
+        "theme": "Marvin shades",
+        "bar": "How could you turn up to a clash / and he still remember these marvin shades?",
+        "explanation": "The raw wording is rough, but the Marvin reference clearly revisits the earlier imitation angle."
+      },
+      {
+        "performer": "Kaizen",
+        "theme": "Dry plaster",
+        "bar": "It's ironic Torren's a plasterer, because he's always / coming with the driest lines",
+        "explanation": "Dry describes the material and the writing at once, paying off the first-round plasterer jab."
+      },
+      {
+        "performer": "Kaizen",
+        "theme": "Two sixteens",
+        "bar": "Fit two 16s and dead him twice",
+        "explanation": "The number of verses becomes the setup for the closing boast."
+      }
+    ],
+    "coolMoments": [
+      "The host acknowledged the second-round pull-ups before bringing both MCs back for the third.",
+      "The Arsenal shirt and plasterer jabs each returned with a new payoff in the final round."
+    ],
+    "judgementSummary": {
+      "verdict": "Kaizen wins 2\u20131 (LOTA result)",
+      "summary": "Kaizen edges the opener with the plasterer and Gollum punches and takes round two with the seven-name scheme and sustained Marvin run. 7Wxve takes round three with the 01543 hook, domestic sequence and Gervinho callback."
+    },
+    "postBattleContext": "The hosts praised the clash in the closing remarks. The YouTube comments sampled were split. Afrodon called it a draw, favouring 7Wxve for punchlines and Kaizen for flow and delivery. Other viewers backed either MC or said it was too close to call. The LOTA scorecard edges it to Kaizen."
+  },
+  "gvo-mikez-vs-sam-essay": {
+    "winner": "GVO Mikez",
+    "resultSource": "lota",
+    "statusNote": "GVO Mikez wins (LOTA result)",
+    "archiveStatus": "complete",
+    "clashSummary": "GVO Mikez and Liverpool's Sam Essay opened The Chosen Pt. 1 at Made In Brum Studio, Birmingham, on 7 November 2026. The hosts introduced three rounds of grime, with both MCs returning from earlier Talk Is Cheap events.\n\nRound one set up the clash's two main angles. Mikez corrected the pronunciation of his name before using Sam's previous clash reception, the Hermione comparison and the repeated no-chin hook to make his attack easy to follow over the beat. Sam countered with the £10-note angle, using it to mock Mikez for complaining online, and flipped his opponent's name back into microphone wordplay.\n\nRound two was closer. Sam connected West Ham's nickname to a hammer and spanner scheme, then turned the league's name into a punchline about expensive taste and cheap talk. Sam returned to the football angle with a relegation jab, giving the opening scheme a second payoff later in the verse. Mikez answered by questioning Sam's claim to be the best in the room and comparing his bars to a water gun. Sam's writing had the clearer through-line in this round: the club nickname set up the tools, and the tools set up the insult. The host acknowledged several reloads before the third.\n\nMikez had the stronger final round. His Megamind setup gave the forehead and future punchline a clear payoff, and he followed it with attacks on Sam's promo, previous footage and clash record. Sam had a strong answer in the repeated blame-Mike hook, escalating from personal grievances to world events before moving into the GTA 6 and acapella jabs. Mikez also returned to his opening name correction with the Mikez and Michael flip, while his Escobar wordplay and the film-title rhyme run gave him room to change cadence. Sam's refrain had its own structure: the ending stayed fixed while the subjects grew more absurd. He then changed tack with a GTA 6 setup about booking time off, attacked Mikez's clarity over beats, and linked uppercut to upper hand. The recording closes with the hosts praising the clash. LOTA gives Mikez the edge for the first and third rounds, with the second going to Sam.",
+    "performanceAnalysis": [
+      {
+        "performer": "GVO Mikez",
+        "overview": "Mikez was strongest when he kept the setup short and returned to a phrase the room could repeat. The no-chin refrain supplied that anchor in round one, and the Megamind sequence did the same job in the third.",
+        "lyricalThemes": "Name recognition, previous clash reception, appearance, promotional clips and battle credibility.",
+        "keyTechnicalHighlights": [
+          {
+            "title": "Round 1: Name correction into a hook",
+            "description": "The GVO and COD opening establishes his cadence before the repeated no-chin phrase gives the crowd a clear cue."
+          },
+          {
+            "title": "Round 2: Water gun punchline",
+          "description": "Mikez compares Sam's bars to a water gun. After questioning Sam's claim to be the best in the room, he uses that image to make his opponent's punches sound harmless."
+        },
+        {
+          "title": "Round 3: Megamind setup and payoff",
+            "description": "The character comparison sets up the forehead and future punchline. The repeated passage keeps both the setup and payoff intact through the reloads."
+          }
+        ]
+      },
+      {
+        "performer": "Sam Essay",
+        "overview": "Sam's strongest writing linked several punches through the same idea. His football and tools sequence was his cleanest stretch, while the final-round refrain showed how well his dry delivery worked with repetition.",
+        "lyricalThemes": "West Ham, tools, PenGame fandom, online reactions, gaming and comic exaggeration.",
+        "keyTechnicalHighlights": [
+          {
+            "title": "Round 1: The ten-pound note",
+          "description": "Sam picks up the missing tenner and uses it to mock Mikez for complaining online. He follows it by flipping the Mikez name into a microphone jab."
+        },
+        {
+          "title": "Round 2: West Ham and the toolbox",
+            "description": "Sam uses West Ham's Hammers nickname to move into a spanner insult and later revisits football with a relegation punch."
+          },
+          {
+            "title": "Round 3: Blame-Mike refrain",
+            "description": "Each repetition keeps the same ending while making the accusation more absurd, turning a direct insult into a comic routine."
+          }
+        ]
+      }
+    ],
+    "notableBars": [
+      {
+        "performer": "GVO Mikez",
+        "theme": "GVO and COD",
+        "bar": "It's GVO, not G-O-V / Spent too much time on a C-O-D",
+        "explanation": "Spelling out both initials gives the opening a repeated rhythmic shape."
+      },
+      {
+        "performer": "GVO Mikez",
+        "theme": "Clash reception",
+        "bar": "In my clash, they say that I smashed it / In your clash, nobody watched it",
+        "explanation": "The parallel openings turn audience attention into the first comparison between their performances."
+      },
+      {
+        "performer": "GVO Mikez",
+        "theme": "Comments counter",
+        "bar": "There was a few comments and guess what fam? / They all said that you lost it",
+        "explanation": "The apparent correction makes the original jab worse by introducing hostile feedback."
+      },
+      {
+        "performer": "GVO Mikez",
+        "theme": "Hermione's brother",
+        "bar": "I don't want to hear no jokes about Potter / when you got me battling Hermione's brother",
+        "explanation": "He pivots from a joke he anticipates to one aimed at Sam."
+      },
+      {
+        "performer": "GVO Mikez",
+        "theme": "No-chin refrain",
+        "bar": "No chin, no chin / How's this boy there, got no chin?",
+        "explanation": "The repeated phrase works as a hook across the restarts."
+      },
+      {
+        "performer": "GVO Mikez",
+        "theme": "Floating on the beat",
+        "bar": "Give me a rhythm and I come floating",
+        "explanation": "A short boast provides a clean rhythmic release after the repeated jab."
+      },
+      {
+        "performer": "GVO Mikez",
+        "theme": "Zeus and Dr. Seuss",
+        "bar": "I'm gonna spark him like Zeus / Looking like any character from a Dr. Seuss",
+        "explanation": "The rhyme moves abruptly from a threat to a cartoon comparison."
+      },
+      {
+        "performer": "GVO Mikez",
+        "theme": "Football game",
+        "bar": "Won't be a FIFA glitch when [EXPLETIVE] kicks off",
+        "explanation": "Kicks off keeps the video-game setup in play while shifting to confrontation."
+      },
+      {
+        "performer": "GVO Mikez",
+        "theme": "Fireman Sam",
+        "bar": "Sam can never be my apprentice / After this, I have the fireman Sam",
+        "explanation": "The apprentice setup lets Mikez turn Sam's name into a cartoon punchline."
+      },
+      {
+        "performer": "GVO Mikez",
+        "theme": "Best in the room",
+        "bar": "Sam said he was the best spitter in here",
+        "explanation": "Mikez starts with Sam's own boast and sets up a reversal about his writing."
+      },
+      {
+        "performer": "GVO Mikez",
+        "theme": "One good bar",
+        "bar": "Think I heard one sick bar from you",
+        "explanation": "The faint praise gives the dismissal that follows a setup and payoff."
+      },
+      {
+        "performer": "GVO Mikez",
+        "theme": "Water gun",
+        "bar": "Your bars gonna part of a water gun",
+        "explanation": "The water-gun image reduces the force of Sam's threats to child's play."
+      },
+      {
+        "performer": "GVO Mikez",
+        "theme": "Send him home",
+        "bar": "Go back north, I'm sending it back home",
+        "explanation": "Geography gives the final round a direct opening and a repeated sound."
+      },
+      {
+        "performer": "GVO Mikez",
+        "theme": "Pablo and Escobar",
+        "bar": "I'm crashing with these Esco bars / You can say that my first name's Pablo",
+        "explanation": "Splitting Escobar into Esco and bars turns the reference into a boast about his writing."
+      },
+      {
+        "performer": "GVO Mikez",
+        "theme": "Career spin",
+        "bar": "Your career is falling, you're factually tripping / That's a merry-go-round",
+        "explanation": "Falling and spinning link the career insult to a playground image."
+      },
+      {
+        "performer": "GVO Mikez",
+        "theme": "Mikez and Michael",
+        "bar": "Name is Mike's not Michael",
+        "explanation": "Mikez returns to the name correction that opened his first round."
+      },
+      {
+        "performer": "GVO Mikez",
+        "theme": "Megamind",
+        "bar": "You could have told me at the time / that my opponent was Megamind",
+        "explanation": "The name supplies both a rhyme and the visual setup for the next punch."
+      },
+      {
+        "performer": "GVO Mikez",
+        "theme": "Forehead and future",
+        "bar": "Your forehead is bigger than your future",
+        "explanation": "The payoff folds appearance and career prospects into the same comparison."
+      },
+      {
+        "performer": "GVO Mikez",
+        "theme": "Flow and film",
+        "bar": "Raging bull, I'll cave his skull / Check this flow, I'm paid in full",
+        "explanation": "The title-like phrases anchor a tight run of end rhymes after the reload."
+      },
+      {
+        "performer": "GVO Mikez",
+        "theme": "Prior footage",
+        "bar": "How does it feel to flop on a don't-flop cypher, Sam?",
+        "explanation": "Flop doubles as a criticism and a play on the name of the platform."
+      },
+      {
+        "performer": "Sam Essay",
+        "theme": "The missing tenner",
+        "bar": "Crying online because you got robbed off a 10-pound note",
+        "explanation": "The small amount is central to the joke about the size of Mikez's reaction."
+      },
+      {
+        "performer": "Sam Essay",
+        "theme": "Recycled bars",
+        "bar": "Your trash sure needs to be recycled, bro",
+        "explanation": "The rubbish comparison sets up the move into cycling and reused material."
+      },
+      {
+        "performer": "Sam Essay",
+        "theme": "Cycle and microphone",
+        "bar": "Cycle home, you just stole them back, my bro",
+        "explanation": "The recycling language continues into an accusation of borrowing material."
+      },
+      {
+        "performer": "Sam Essay",
+        "theme": "Title claim",
+        "bar": "In battling, I'm taking the title, though",
+        "explanation": "Sam closes the run by turning a critique of Mikez's material into a claim of his own."
+      },
+      {
+        "performer": "Sam Essay",
+        "theme": "Mikez on the mic",
+        "bar": "How you called mics?",
+        "explanation": "Sam uses his opponent's name as the setup for a microphone jab."
+      },
+      {
+        "performer": "Sam Essay",
+        "theme": "PenGame fan",
+        "bar": "How they got me battling a pen game fan?",
+        "explanation": "Sam casts Mikez as a spectator before moving into the lead-role comparison."
+      },
+      {
+        "performer": "Sam Essay",
+        "theme": "Lead role",
+        "bar": "Side character while I'm the main man",
+        "explanation": "The contrast compresses his status angle into a single line."
+      },
+      {
+        "performer": "Sam Essay",
+        "theme": "West Ham and the toolbox",
+        "bar": "How do you support West Ham? / When you've never seen a hammer?",
+        "explanation": "The club nickname is the bridge into the tools scheme."
+      },
+      {
+        "performer": "Sam Essay",
+        "theme": "Spanner",
+        "bar": "I got the tools for the work / You're nothing but a spanner",
+        "explanation": "The tool name doubles as an insult and pays off the preceding hammer setup."
+      },
+      {
+        "performer": "Sam Essay",
+        "theme": "Expensive taste",
+        "bar": "Got expensive taste / But your talk is cheap",
+        "explanation": "Sam turns the host league's name into the landing line."
+      },
+      {
+        "performer": "Sam Essay",
+        "theme": "Relegation",
+        "bar": "Like West Ham, you're getting relegated",
+        "explanation": "The later football reference gives the earlier club scheme a callback."
+      },
+      {
+        "performer": "Sam Essay",
+        "theme": "Matchstick",
+        "bar": "Man, I can't bear this [EXPLETIVE], he's ginger / You know that he's scared of a matchstick",
+        "explanation": "The punch moves from hair colour to a tiny flame, extending the visual jab."
+      },
+      {
+        "performer": "Sam Essay",
+        "theme": "Morrison reference",
+        "bar": "I'll dance on your grave, that's Morrison",
+        "explanation": "Sam uses the Morrison reference to open the final-round attack."
+      },
+      {
+        "performer": "Sam Essay",
+        "theme": "Blame-Mike refrain",
+        "bar": "Climate change, that's cause of you, Mike",
+        "explanation": "The repeated ending gets funnier as the things he blames on Mike grow more absurd."
+      },
+      {
+        "performer": "Sam Essay",
+        "theme": "Beer story",
+        "bar": "Stop posting with a beer on your story, you're hard",
+        "explanation": "The sarcastic ending mocks the gap between a social post and the image it projects."
+      },
+      {
+        "performer": "Sam Essay",
+        "theme": "GTA 6",
+        "bar": "Bet you booked time off work for GTA 6",
+        "explanation": "The gaming reference sets up the follow-up about whether Mikez has a job."
+      },
+      {
+        "performer": "Sam Essay",
+        "theme": "Warm-up sessions",
+        "bar": "This one ain't the warm-up sessions",
+        "explanation": "Sam uses the familiar grime-session phrase to frame the clash as a step up in stakes."
+      },
+      {
+        "performer": "Sam Essay",
+        "theme": "Acapella switch",
+        "bar": "You should go back to acapella clashes",
+        "explanation": "Sam turns delivery and intelligibility into a claim about Mikez's fit for the format."
+      },
+      {
+        "performer": "Sam Essay",
+        "theme": "Playback and on demand",
+        "bar": "Everyone's saying that you're losing 3-0 / Whether live playback or on demand",
+        "explanation": "The media terms extend Sam's prediction from the room to anyone watching later."
+      },
+      {
+        "performer": "Sam Essay",
+        "theme": "Upper hand",
+        "bar": "I won't uppercut this man / Cause Mike's has always got an upper hand",
+        "explanation": "Uppercut and upper hand create a sound link between the threat and the idiom."
+      }
+    ],
+    "coolMoments": [
+      "Mikez repeated the Megamind passage through the third-round reloads.",
+      "The host called out the reloads after round two and praised both MCs at the close."
+    ],
+    "postBattleContext": "The hosts praised both MCs at the close and left the result open. Early YouTube reactions were split across the 16 comments and replies reviewed. Two viewers scored it 2-1 for Mikez, and another gave him the edge bar for bar while praising Sam's humour. Viewers who leaned toward Sam pointed to his experience, and Penno gave Sam the clash while crediting Mikez's improvement. Mikez also thanked Talk Is Cheap and Sam in the comments. LOTA scored the clash 2-1 for Mikez.",
+    "judgementSummary": {
+      "verdict": "GVO Mikez wins 2\u20131 (LOTA result)",
+      "summary": "Mikez edges round one with the clearer hooks and takes round three with the Megamind sequence and stronger follow-through. Sam takes round two on the strength of his West Ham, tools and league-name punches."
+    }
+  },
   "zen-vs-tantskii": {
     winner: "Zen",
     resultSource: "lota",
@@ -215,7 +1124,9 @@ export const talkIsCheapClashData: Record<string, TalkIsCheapClashRecord> = {
     },
   },
   "lady-shocker-vs-badee-harz": {
-    statusNote: "No official decision · Community split",
+    winner: "Lady Shocker",
+    resultSource: "lota",
+    statusNote: "Lady Shocker wins (LOTA result)",
     archiveStatus: "complete",
     clashSummary:
       "Lady Shocker vs Badee Harz was the second clash of Talk Is Cheap: Verbal Warning on 23 February 2019 at Belgrave Music Hall in Leeds. Pitched as a North vs South showcase in the UK female grime battle scene, the clash brought East London veteran Lady Shocker into hostile West Yorkshire territory to take on Bradford's own Badee Harz (spelled also as Lady Badd / Badihaz). With female MCs historically underrepresented on mainstream grime clash platforms, this matchup stood out as a fierce, high-tempo statement of intent for Talk Is Cheap's launch event, drawing over 24,000 views on YouTube and sparking sustained underground debate.\n\nAcross two intense rounds, the battle pivoted on a stark stylistic and psychological contrast. Lady Shocker entered with the calm nonchalance of an established scene veteran, opening round one by deliberately downplaying the hostility and toying with Badee Harz through playful sexual innuendo, fit-checks, and nonchalant dismissals ('checked your fit... yeah, she's all right / Might take her home cos she's all right'). When the instrumental dropped into higher gear, Shocker transitioned smoothly into her signature rapid-fire, skippy London flow, asserting her longevity, scene pedigree, and superior breath control.\n\nBadee Harz responded with raw Northern ferocity and direct confrontation, leveraging her Bradford proximity and feeding off the Yorkshire crowd. Refusing to be patronized by Shocker's veteran credentials or nonchalant approach, Badee attacked Shocker's age, relevance, and London arrogance with unyielding aggression, direct insults, and high-energy pacing. While Badee brought commendable grit and localized support, Shocker's experience in high-pressure battle arenas allowed her to control the stage tempo and effortlessly ride the grime beats.\n\nConcluded without an official judges' scorecard in true grassroots grime clash fashion, the battle was left to the crowd and online viewers to decide. Fan consensus widely recognized Lady Shocker's technical polish, cadential variety, and veteran composure, while giving strong credit to Badee Harz for bringing relentless intensity and fearless aggression to the Talk Is Cheap platform.",
@@ -340,7 +1251,7 @@ export const talkIsCheapClashData: Record<string, TalkIsCheapClashRecord> = {
     postBattleContext:
       "Lady Shocker vs Badee Harz remains one of Talk Is Cheap's most viewed early clashes, clocking almost 25,000 views. It set a precedent for the league featuring competitive female clashes and highlighted the vibrant rivalry between Yorkshire MCs and visiting London veterans.",
     judgementSummary: {
-      verdict: "No Official Decision / Community Split",
+      verdict: "Lady Shocker wins (LOTA result)",
       summary:
         "Delivered as an unjudged clash at Talk Is Cheap: Verbal Warning, the battle was left to crowd and viewer debate. Lady Shocker demonstrated superior flow mechanics, cadential control, and seasoned ring generalship, while Badee Harz provided relentless forward pressure, direct personal shots, and authentic Northern energy.",
     },
@@ -1565,14 +2476,14 @@ export const talkIsCheapClashData: Record<string, TalkIsCheapClashRecord> = {
     statusNote: "Flowen won by decision",
     archiveStatus: "complete",
     clashSummary:
-      "Flowen vs Blxtz clashed at Talk Is Cheap: Resurgence on 23 November 2024 at Freedom Mills in Leeds, adding high-octane Northern grime energy to the promotion's winter card. The matchup brought together two established underground contenders: Flowen, coming off a strong run as a Prizefighter Season 6 finalist, and Blxtz, the fierce Dog Squad frontman representing Burnley and the North West. Contested in an aggressive 'two 16s a round' grime clash format over hammering 140 BPM instrumentals hosted by Dialect, the battle pitted Flowen's surgical British television satire, witty character assassinations, and relentless cadence against Blxtz's explosive physical energy, Dog Squad loyalty, and rhythmic contrast flows.\n\nRound one set a blistering pace. Flowen opened with menacing street bars before pausing briefly to pay homage to fallen scene figures (Yaz, Interact, and Ruska). Once restarted, Flowen detonated a multi-layered television scheme merging The Inbetweeners with Peep Show ('You went on a date with a schoolgirl, now you're in between her, Mark Donovan / She's giving you Peep Show, Mark Corrigan'), before roasting Blxtz's facial features with a Morrisons supermarket nose and chin joke. He capped his first 16 by mocking Blxtz's Prizefighter appearances and attributing his online tough talk to being safely tucked away in Burnley. Blxtz answered with an energetic verse deconstructing Flowen's moniker into his real name ('Is it cause your real name's Owen, bro?'), alleging Flowen was drowning in ketamine and lean debts to the point of pawning his phone. Flowen's second 16 quickly neutralized Blxtz's attack, reminding the room of Blxtz's prior loss to 7 Wxve and ruthlessly mocking Dog Squad's groupie selection.\n\nRound two delivered the clash's highest peak of back-and-forth competition. Flowen dismantled Blxtz's financial and battle rap trajectory, pointing out that after a decade on the mic he still had no savings ('Simon's friends don't see him till he pops up out of the blue and says, spot me a tenner'). He followed up with an outrageous personal revelation about Blxtz living on a farm in Rossendale top-and-tailing in bed with teammate Tricky, converting Blxtz's typical 'whips and chains' road talk into BDSM handcuffs. To close his round, Flowen flipped Blxtz's infamous past quote regarding 7 Wxve's mother into a devastating LGBTQ Dog Squad joke. Blxtz mounted an electrifying comeback: after mocking Flowen's shouting delivery and comparing himself to a mountain goat, he dropped retail shelf-stacking jabs ('See me, I sweep the shelf, you stack it') before detonating his battle-defining 'That's me / that's you' antithesis scheme ('BLXT to the Z, that's me! / Flowing badly on beat, that's you! / Shutdown shows on raves, that's me! / Shelling your own bedroom, that's you!'). The rhythmic cadence triggered an instant, deafening crowd reload.\n\nRound three proved decisive. Flowen stepped up for the final round and unleashed an uninterrupted barrage of personal and lifestyle takedowns. He roasted Blxtz's catalog ('1,000 tunes and not one hit'), mocked him for hotboxing tobacco because he couldn't afford cannabis, dropped a hilarious Ed Sheeran 'Shape of You' oblong body punchline, and dismantled Blxtz's geographical claims. Flowen exposed Blxtz for claiming to live in Manchester when he actually resided in surrounding Lancashire mill towns, painting an absurd visual of Blxtz and Tricky waking up at dawn to milk cows. He finished by stripping away Blxtz's trap-rap persona, exposing him as an ex-skater working as a restaurant waiter ('Talking about serving up all that food, like say that you're not a waiter! That's what you do for a job!'). Blxtz attempted to answer with explosive OG bars and fingerprint wordplay alongside Tricky, but his momentum fractured; he stumbled through hasty, unrefined lines and trailed off into a rushed conclusion.\n\nFlowen earned a clear decision victory, showcasing elite pen-game, devastating situational humor, and relentless grime pacing across all three rounds.",
+      "Flowen vs Blxtz clashed at Talk Is Cheap: Resurgence on 23 November 2024 at Freedom Mills in Leeds, adding high-octane Northern grime energy to the promotion's winter card. The matchup brought together two established underground contenders: Flowen, coming off a strong run as a Prizefighter Season 6 finalist, and Blxtz, the fierce Dog Squad frontman representing Burnley and the North West. Contested in an aggressive 'two 16s a round' grime clash format over hammering 140 BPM instrumentals hosted by Dialect, the battle pitted Flowen's surgical British television satire, witty character assassinations, and relentless cadence against Blxtz's explosive physical energy, Dog Squad loyalty, and rhythmic contrast flows.\n\nRound one set a blistering pace. Flowen opened with menacing street bars before pausing briefly to pay homage to fallen scene figures (Yaz, Interact, and Ruska). Once restarted, Flowen detonated a multi-layered television scheme merging The Inbetweeners with Peep Show ('You went on a date with a schoolgirl, now you're in between her, Mark Donovan / She's giving you Peep Show, Mark Corrigan'), before roasting Blxtz's facial features with a Morrisons supermarket nose and chin joke. He capped his first 16 by mocking Blxtz's Prizefighter appearances and attributing his online tough talk to being safely tucked away in Burnley. Blxtz answered with an energetic verse deconstructing Flowen's moniker into his real name ('Is it cause your real name's Owen, bro?'), alleging Flowen was drowning in ketamine and lean debts to the point of pawning his phone. Flowen's second 16 quickly neutralized Blxtz's attack, reminding the room of Blxtz's prior loss to 7Wxve and ruthlessly mocking Dog Squad's groupie selection.\n\nRound two delivered the clash's highest peak of back-and-forth competition. Flowen dismantled Blxtz's financial and battle rap trajectory, pointing out that after a decade on the mic he still had no savings ('Simon's friends don't see him till he pops up out of the blue and says, spot me a tenner'). He followed up with an outrageous personal revelation about Blxtz living on a farm in Rossendale top-and-tailing in bed with teammate Tricky, converting Blxtz's typical 'whips and chains' road talk into BDSM handcuffs. To close his round, Flowen flipped Blxtz's infamous past quote regarding 7Wxve's mother into a devastating LGBTQ Dog Squad joke. Blxtz mounted an electrifying comeback: after mocking Flowen's shouting delivery and comparing himself to a mountain goat, he dropped retail shelf-stacking jabs ('See me, I sweep the shelf, you stack it') before detonating his battle-defining 'That's me / that's you' antithesis scheme ('BLXT to the Z, that's me! / Flowing badly on beat, that's you! / Shutdown shows on raves, that's me! / Shelling your own bedroom, that's you!'). The rhythmic cadence triggered an instant, deafening crowd reload.\n\nRound three proved decisive. Flowen stepped up for the final round and unleashed an uninterrupted barrage of personal and lifestyle takedowns. He roasted Blxtz's catalog ('1,000 tunes and not one hit'), mocked him for hotboxing tobacco because he couldn't afford cannabis, dropped a hilarious Ed Sheeran 'Shape of You' oblong body punchline, and dismantled Blxtz's geographical claims. Flowen exposed Blxtz for claiming to live in Manchester when he actually resided in surrounding Lancashire mill towns, painting an absurd visual of Blxtz and Tricky waking up at dawn to milk cows. He finished by stripping away Blxtz's trap-rap persona, exposing him as an ex-skater working as a restaurant waiter ('Talking about serving up all that food, like say that you're not a waiter! That's what you do for a job!'). Blxtz attempted to answer with explosive OG bars and fingerprint wordplay alongside Tricky, but his momentum fractured; he stumbled through hasty, unrefined lines and trailed off into a rushed conclusion.\n\nFlowen earned a clear decision victory, showcasing elite pen-game, devastating situational humor, and relentless grime pacing across all three rounds.",
     performanceAnalysis: [
       {
         performer: "Flowen",
         overview:
           "Flowen put on a clinical display of modern grime battle writing, combining relentless 140 BPM pocket control with devastating situational humor. Rather than relying on generic badman threats, Flowen weaponized hyper-specific pop-culture satire and real-world embarrassments to systematically dismantle Blxtz. Across three rounds, he connected television schemes (The Inbetweeners, Peep Show), deconstructed Blxtz's finances ('Simon spot me a tenner'), exposed his living situation (milking cows in Rossendale with Tricky), and punctured his trap-rap facade by revealing his skater background and restaurant waiter job. His composure, recovery from early sound checks, and stamina across the two-16s format solidified his dominance.",
         lyricalThemes:
-          "British television and sitcom mashups (The Inbetweeners' Mark Donovan, Peep Show's Mark Corrigan); facial caricature (Morrison's nose and chin, oblong bodies); financial stagnation and borrowing money (Simon spot me a tenner); rural living and farming (milking cows on a Rossendale farm with Tricky); BDSM subversion of road talk (whips and chains); flipping opponent quotes (7 Wxve mother line); exposing day jobs (restaurant waiter vs trap artist, ex-skater); catalog mockery (1,000 tunes, no hits); tobacco hotbox degradation.",
+          "British television and sitcom mashups (The Inbetweeners' Mark Donovan, Peep Show's Mark Corrigan); facial caricature (Morrison's nose and chin, oblong bodies); financial stagnation and borrowing money (Simon spot me a tenner); rural living and farming (milking cows on a Rossendale farm with Tricky); BDSM subversion of road talk (whips and chains); flipping opponent quotes (7Wxve mother line); exposing day jobs (restaurant waiter vs trap artist, ex-skater); catalog mockery (1,000 tunes, no hits); tobacco hotbox degradation.",
         keyTechnicalHighlights: [
           {
             title: "The Inbetweeners & Peep Show Nonce Mashup",
@@ -1585,9 +2496,9 @@ export const talkIsCheapClashData: Record<string, TalkIsCheapClashRecord> = {
               "In Round 2, Flowen takes aim at Blxtz's real identity (Simon), exposing his financial struggles ('Simon's friends don't see him till he pops up out of the blue and says, spot me a tenner'). He escalates the mockery by detailing Blxtz's rural domestic arrangement living on a farm in Rossendale with teammate Tricky, transforming tough road rhetoric into top-and-tailing farm comedy.",
           },
           {
-            title: "The 7 Wxve Mother Bar Reversal",
+            title: "The 7Wxve Mother Bar Reversal",
             description:
-              "Flowen weaponizes Blxtz's own notorious battle rap past, quoting a controversial line Blxtz once spat about fellow MC 7 Wxve's mother. Flowen flips the quote on its head, dissecting the phrasing to mock Blxtz's sexual posture and branding Dog Squad an LGBTQ collective.",
+              "Flowen weaponizes Blxtz's own notorious battle rap past, quoting a controversial line Blxtz once spat about fellow MC 7Wxve's mother. Flowen flips the quote on its head, dissecting the phrasing to mock Blxtz's sexual posture and branding Dog Squad an LGBTQ collective.",
           },
           {
             title: "Potter Payper Parody & Restaurant Waiter Expose",
@@ -1662,10 +2573,10 @@ export const talkIsCheapClashData: Record<string, TalkIsCheapClashRecord> = {
       },
       {
         performer: "Flowen",
-        theme: "Round 2 — 7 Wxve Mother Bar Reversal",
+        theme: "Round 2 — 7Wxve Mother Bar Reversal",
         bar: "Said you wouldn't shag Seven Wave's mom with the next man's dick! What did you mean by that, yo? / Batty man, why would you scream like that? You had everybody in BSR thinking brother, you could end up a meme like that / Dog Squad reppin' that LGBTQ, yeah you're in a team like that!",
         explanation:
-          "Flowen resurrects an infamous bar Blxtz once spat about fellow MC 7 Wxve's mother. By interrogating why Blxtz would invoke another man's anatomy, Flowen turns Blxtz's own line into an embarrassing, viral meme against him.",
+          "Flowen resurrects an infamous bar Blxtz once spat about fellow MC 7Wxve's mother. By interrogating why Blxtz would invoke another man's anatomy, Flowen turns Blxtz's own line into an embarrassing, viral meme against him.",
       },
       {
         performer: "Flowen",
@@ -1741,7 +2652,7 @@ export const talkIsCheapClashData: Record<string, TalkIsCheapClashRecord> = {
     oddMoments: [
       "Flowen briefly pausing his Round 1 verse to adjust his sound and shout out fallen scene figures (Yaz, Interact, Ruska).",
       "Blxtz having to restart his Round 1 verse and his Round 3 opening after tripping over his words.",
-      "Flowen bringing up Blxtz's infamous past bar about 7 Wxve's mother, causing awkward gasps, nervous groans, and laughter across the venue.",
+      "Flowen bringing up Blxtz's infamous past bar about 7Wxve's mother, causing awkward gasps, nervous groans, and laughter across the venue.",
       "Blxtz losing his rhythm in the second half of Round 3, stumbling through disjointed lines ('roll through Vector, Ford or Vespa') before hastily ending the clash.",
     ],
     postBattleContext:
@@ -1765,7 +2676,7 @@ export const talkIsCheapClashData: Record<string, TalkIsCheapClashRecord> = {
         overview:
           "Relapse delivered a masterclass in modern UK battle rap comedy, combining relentless 140 BPM pocket control with devastating situational humor. Embracing his own heavy frame with self-deprecating charm (the Michelin Man comparison), Relapse completely disarmed Shelton's physical attacks before turning his sights on Shelton's career, appearance, and personal life. His performance was packed with instant classic quotables: the legendary 'fridge freezer only got butter in' poverty bar, deconstructing Shelton's BGMedia history ('only known cause of Afghan and a Little T'), and a barrage of visual pop-culture caricatures (Uncle Fester, Peter Kay, Toad from The Wind in the Willows, and armadillos). His breath control and comedic timing across all three rounds made this a signature performance.",
         lyricalThemes:
-          "British working-class poverty and council-estate reality (fridge freezers with only butter, working in a bakery); pop-culture and cartoon caricatures (Uncle Fester, Hannibal Lecter, Peter Kay, Wayne Rooney, Toad from The Wind in the Willows, armadillos); BGMedia history and coattail riding (Afghan Dan, Little T, Callyman Sam); battle rap failures (Prizefighter rumble no-show, 7 Wxve spin); vintage 1990s wardrobe mockery (No Fear clothing, MC Burberry); absurd shock-humor (auntie's bra, farting in jars); playschemes and questionable domestic relationships.",
+          "British working-class poverty and council-estate reality (fridge freezers with only butter, working in a bakery); pop-culture and cartoon caricatures (Uncle Fester, Hannibal Lecter, Peter Kay, Wayne Rooney, Toad from The Wind in the Willows, armadillos); BGMedia history and coattail riding (Afghan Dan, Little T, Callyman Sam); battle rap failures (Prizefighter rumble no-show, 7Wxve spin); vintage 1990s wardrobe mockery (No Fear clothing, MC Burberry); absurd shock-humor (auntie's bra, farting in jars); playschemes and questionable domestic relationships.",
         keyTechnicalHighlights: [
           {
             title: "The 'Fridge Freezer Only Got Butter In' Haymaker",
@@ -1783,7 +2694,7 @@ export const talkIsCheapClashData: Record<string, TalkIsCheapClashRecord> = {
               "Across Round 3, Relapse executes an extraordinary cascade of unflattering visual comparisons: Uncle Fester, Hannibal Lecter, Peter Kay eating cake backstage, Wayne Rooney, and ultimately the Toad from The Wind in the Willows and an armadillo alongside Ricko. The visual comedy completely owned the room.",
           },
           {
-            title: "Prizefighter Rumble No-Show & 7 Wxve Humiliation",
+            title: "Prizefighter Rumble No-Show & 7Wxve Humiliation",
             description:
               "Relapse attacks Shelton's competitive battle record with surgical precision in Round 2: 'You got spun around the room at Prizefighter and you didn't turn up to your rumble!' Reminding the audience of Shelton's previous platform losses and no-shows reinforced his vulnerability under pressure.",
           },
@@ -1946,46 +2857,46 @@ export const talkIsCheapClashData: Record<string, TalkIsCheapClashRecord> = {
     },
   },
   "7-wxve-vs-akzzey": {
-    winner: "7 Wxve",
+    winner: "7Wxve",
     resultSource: "lota",
-    statusNote: "7 Wxve won by decision",
+    statusNote: "7Wxve won by decision",
     archiveStatus: "complete",
     clashSummary:
-      "7 Wxve vs Akzzey took place at Talk Is Cheap: Proving Grounds on 22 August 2026 at ULTRA in Leeds, presenting an electric 140 BPM clash between two of the underground grime scene's most lethal young contenders. The battle pit Sheffield's 7 Wxve (Torrin)—fresh off his tournament-winning campaign in Prizefighter Season 6—against Birmingham (0121) representative Akzzey (Axie), known for his rapid-fire delivery and bassline-infused energy. Contested in an aggressive 'two 16s a round' grime clash format hosted by Dialect with DJ Rem 1 spinning heavy instrumentals, the clash produced a fierce stylistic collision between 7 Wxve's cold, multi-syllabic cadences and brutal personal angles, and Akzzey's relentless tempo and group-chat revelations.\n\nRound one set an intensely personal pace. 7 Wxve opened on the offensive, attacking Akzzey's thin physique and posture before dropping a hilarious domestic jab accusing him of borrowing his girlfriend's clothes. Akzzey countered with devastating underground scene gossip: he accused 7 Wxve of biting grime veteran Marvin's flow, referenced an altercation where Kaizen pushed 7 Wxve off the mic, and dropped a viral group-chat expose revealing that 7 Wxve had allegedly stolen a girl's handbag and learned her identity from her stolen belongings ('The same way that you stole every flow that you have!'). The personal specificity earned Akzzey an instant crowd wheel-up. 7 Wxve responded in his second 16 with a sharp drag-dancing scheme about Akzzey and his dad, while Akzzey maintained relentless pressure with further jabs about 7 Wxve crying over past tournament losses.\n\nRound two raised the competitive stakes. 7 Wxve delivered his most technically accomplished sequence of the clash, weaving a rapid rhyme chain connecting high-fashion skirts with Skepta before dropping a venomous physical comparison mocking Akzzey's diminutive height: 'He can't play football for shit, but he's the same height as Messi!' The venue detonated into an immediate reload. Akzzey fired back by targeting 7 Wxve's tournament history, reminding the room of Flowen beating him on Prizefighter ('Flowen took you to school like you missed a bus!') and mocking his BSR cypher antics. However, 7 Wxve's heavy vocal projection, superior instrumental pocket control, and aggressive ring generalship edged the round.\n\nRound three proved decisive. 7 Wxve stepped up for the final round and unloaded an unforgiving barrage: he ridiculed Akzzey's relationship with Prizefighter peer LC ('You glaze LC so much, it sounds like you wanna get brains off man'), uncorked an outrageous shock-punch about using severe illnesses as weight loss plans, and systematically dissected Akzzey's diet and frame with an absurd 'vegan dyke' scheme. Akzzey fought back with high energy, flipping 7 Wxve's name into a wet Jet Ski and invoking a Harry Potter 'Wingardium Leviosa' MMA levitation bar alongside G-Zone references. However, Akzzey stumbled on his delivery during the closing moments, allowing 7 Wxve's consistent structure, lethal quotables, and vocal dominance to seal the victory.\n\n7 Wxve earned a hard-fought 2-1 decision victory by LOTA Archive Judgement, solidifying his status as one of Yorkshire's premier clash champions, while Akzzey proved his mettle as a formidable Birmingham away-fighter who pushed the champion to his limits.",
+      "7Wxve vs Akzzey took place at Talk Is Cheap: Proving Grounds on 22 August 2026 at ULTRA in Leeds, presenting an electric 140 BPM clash between two of the underground grime scene's most lethal young contenders. The battle pit Sheffield's 7Wxve (Torrin)—fresh off his tournament-winning campaign in Prizefighter Season 6—against Birmingham (0121) representative Akzzey (Axie), known for his rapid-fire delivery and bassline-infused energy. Contested in an aggressive 'two 16s a round' grime clash format hosted by Dialect with DJ Rem 1 spinning heavy instrumentals, the clash produced a fierce stylistic collision between 7Wxve's cold, multi-syllabic cadences and brutal personal angles, and Akzzey's relentless tempo and group-chat revelations.\n\nRound one set an intensely personal pace. 7Wxve opened on the offensive, attacking Akzzey's thin physique and posture before dropping a hilarious domestic jab accusing him of borrowing his girlfriend's clothes. Akzzey countered with devastating underground scene gossip: he accused 7Wxve of biting grime veteran Marvin's flow, referenced an altercation where Kaizen pushed 7Wxve off the mic, and dropped a viral group-chat expose revealing that 7Wxve had allegedly stolen a girl's handbag and learned her identity from her stolen belongings ('The same way that you stole every flow that you have!'). The personal specificity earned Akzzey an instant crowd wheel-up. 7Wxve responded in his second 16 with a sharp drag-dancing scheme about Akzzey and his dad, while Akzzey maintained relentless pressure with further jabs about 7Wxve crying over past tournament losses.\n\nRound two raised the competitive stakes. 7Wxve delivered his most technically accomplished sequence of the clash, weaving a rapid rhyme chain connecting high-fashion skirts with Skepta before dropping a venomous physical comparison mocking Akzzey's diminutive height: 'He can't play football for shit, but he's the same height as Messi!' The venue detonated into an immediate reload. Akzzey fired back by targeting 7Wxve's tournament history, reminding the room of Flowen beating him on Prizefighter ('Flowen took you to school like you missed a bus!') and mocking his BSR cypher antics. However, 7Wxve's heavy vocal projection, superior instrumental pocket control, and aggressive ring generalship edged the round.\n\nRound three proved decisive. 7Wxve stepped up for the final round and unloaded an unforgiving barrage: he ridiculed Akzzey's relationship with Prizefighter peer LC ('You glaze LC so much, it sounds like you wanna get brains off man'), uncorked an outrageous shock-punch about using severe illnesses as weight loss plans, and systematically dissected Akzzey's diet and frame with an absurd 'vegan dyke' scheme. Akzzey fought back with high energy, flipping 7Wxve's name into a wet Jet Ski and invoking a Harry Potter 'Wingardium Leviosa' MMA levitation bar alongside G-Zone references. However, Akzzey stumbled on his delivery during the closing moments, allowing 7Wxve's consistent structure, lethal quotables, and vocal dominance to seal the victory.\n\n7Wxve earned a hard-fought 2-1 decision victory by LOTA Archive Judgement, solidifying his status as one of Yorkshire's premier clash champions, while Akzzey proved his mettle as a formidable Birmingham away-fighter who pushed the champion to his limits.",
     performanceAnalysis: [
       {
-        performer: "7 Wxve",
+        performer: "7Wxve",
         overview:
-          "7 Wxve delivered a commanding, high-tempo performance that demonstrated why he holds elite status on the UK battle rap circuit following his Prizefighter Season 6 championship. Riding DJ Rem 1's 140 BPM selections with natural poise, 7 Wxve combined razor-sharp multi-syllabic rhymes with ruthless physical and lifestyle mockery. His second-round Messi height punchline was the defining technical highlight of the clash, earning a thunderous venue reload. While he faced intense pressure from Akzzey's group-chat revelations in Round 1, 7 Wxve's vocal clarity, superior breath control, and devastating third-round barrage (the LC glazing and dietary schemes) secured him the victory.",
+          "7Wxve delivered a commanding, high-tempo performance that demonstrated why he holds elite status on the UK battle rap circuit following his Prizefighter Season 6 championship. Riding DJ Rem 1's 140 BPM selections with natural poise, 7Wxve combined razor-sharp multi-syllabic rhymes with ruthless physical and lifestyle mockery. His second-round Messi height punchline was the defining technical highlight of the clash, earning a thunderous venue reload. While he faced intense pressure from Akzzey's group-chat revelations in Round 1, 7Wxve's vocal clarity, superior breath control, and devastating third-round barrage (the LC glazing and dietary schemes) secured him the victory.",
         lyricalThemes:
           "Physical stature and height mockery (Lionel Messi, dwarves, fleas and lice); high-fashion and pop-culture subversion (Skepta wearing skirts, Leicester shanks); tournament and scene hierarchy (Prizefighter, LC glazing); bizarre dietary and physical conditioning insults (vegan dyke, plate of ham, fleas and lice); domestic and gender-bending comedy (wearing girlfriend's clothes, dancing in drag with his dad); cold multi-syllabic grime cadences.",
         keyTechnicalHighlights: [
           {
             title: "The Lionel Messi Height Haymaker (Battle Defining)",
             description:
-              "In Round 2, 7 Wxve drops the battle's most explosive punchline: 'He can't play football for shit, but he's the same height as Messi!' Comparing Akzzey's short stature to the Argentine football icon while dismissing his athletic ability drew an immediate, deafening crowd reload across the ULTRA venue.",
+              "In Round 2, 7Wxve drops the battle's most explosive punchline: 'He can't play football for shit, but he's the same height as Messi!' Comparing Akzzey's short stature to the Argentine football icon while dismissing his athletic ability drew an immediate, deafening crowd reload across the ULTRA venue.",
           },
           {
             title: "Skepta Skirt & Leicester Shank Rhyme Scheme",
             description:
-              "7 Wxve opens Round 2 with an intricate internal rhyme run: 'If you ever blew from music I bet you start wearing skirts like Skepta did / Draw for the shanks and dip, body parts down where Leicester is / You can't drive so you can't even flex a whip, you best get a grip!' Connecting high-fashion trends with road violence showcased his sharp cadence.",
+              "7Wxve opens Round 2 with an intricate internal rhyme run: 'If you ever blew from music I bet you start wearing skirts like Skepta did / Draw for the shanks and dip, body parts down where Leicester is / You can't drive so you can't even flex a whip, you best get a grip!' Connecting high-fashion trends with road violence showcased his sharp cadence.",
           },
           {
             title: "The LC Glazing & Scene Hierarchy Punch",
             description:
-              "In Round 3, 7 Wxve targets Akzzey's alliance with Prizefighter opponent and collaborator LC: 'You glaze LC so much, it sounds like you wanna get brains off man!' The direct scene reference undercut Akzzey's tough-guy credibility by framing him as a subordinate sycophant.",
+              "In Round 3, 7Wxve targets Akzzey's alliance with Prizefighter opponent and collaborator LC: 'You glaze LC so much, it sounds like you wanna get brains off man!' The direct scene reference undercut Akzzey's tough-guy credibility by framing him as a subordinate sycophant.",
           },
           {
             title: "The 'Vegan Dyke' Dietary Breakdown",
             description:
-              "7 Wxve closes Round 3 with an absurd cascade of nutritional insults: 'As a kid he weren't eating right / Now he's built like a vegan dyke! / Akzzey's never had a decent bite, no peas or meat and pies!' The ridiculous visual imagery had the venue in stitches.",
+              "7Wxve closes Round 3 with an absurd cascade of nutritional insults: 'As a kid he weren't eating right / Now he's built like a vegan dyke! / Akzzey's never had a decent bite, no peas or meat and pies!' The ridiculous visual imagery had the venue in stitches.",
           },
         ],
       },
       {
         performer: "Akzzey",
         overview:
-          "Akzzey brought Birmingham's signature high-octane bassline and grime cadence to Leeds, maintaining a relentless pace across all three rounds. His preparation was evident in Round 1, where he uncorked deeply researched scene personals—specifically exposing 7 Wxve for allegedly stealing a woman's handbag to learn her identity, which earned him a well-deserved wheel-up. While his aggressive delivery and witty punchlines (the Jet Ski flip, Harry Potter levitation, and Flowen school bus angle) kept 7 Wxve on his toes, slight timing stumbles and unraveled endings in Round 3 ultimately prevented him from edging the decision.",
+          "Akzzey brought Birmingham's signature high-octane bassline and grime cadence to Leeds, maintaining a relentless pace across all three rounds. His preparation was evident in Round 1, where he uncorked deeply researched scene personals—specifically exposing 7Wxve for allegedly stealing a woman's handbag to learn her identity, which earned him a well-deserved wheel-up. While his aggressive delivery and witty punchlines (the Jet Ski flip, Harry Potter levitation, and Flowen school bus angle) kept 7Wxve on his toes, slight timing stumbles and unraveled endings in Round 3 ultimately prevented him from edging the decision.",
         lyricalThemes:
           "Behind-the-scenes group-chat exposes (stolen handbag, Pepe's hat theft); flow biting allegations (Marvin cosplay, Fangol hybrid); past battle rap losses and humiliations (Flowen school bus, Kaizen mic push, crying after Prizefighter); name flips (Seventh Wave to Jet Ski); cinematic and magical pop-culture (Jet Li, Kenji, Harry Potter's Wingardium Leviosa, Jimmy Savile); Birmingham road pedigree.",
         keyTechnicalHighlights: [
@@ -1997,12 +2908,12 @@ export const talkIsCheapClashData: Record<string, TalkIsCheapClashRecord> = {
           {
             title: "The Marvin & Fangol Cosplay Scheme",
             description:
-              "Akzzey deconstructs 7 Wxve's entire grime aesthetic: 'Seven Waves is a cosplay Marvin / Fangol hybrid, or better still he's just Afro-sagic / He stole a hat from Pepe's and wore it to cap on Mikey's!' The hyper-specific underground references resonated heavily with hardcore grime followers.",
+              "Akzzey deconstructs 7Wxve's entire grime aesthetic: 'Seven Waves is a cosplay Marvin / Fangol hybrid, or better still he's just Afro-sagic / He stole a hat from Pepe's and wore it to cap on Mikey's!' The hyper-specific underground references resonated heavily with hardcore grime followers.",
           },
           {
             title: "Flowen School Bus & Tournament Reality Check",
             description:
-              "In Round 2, Akzzey attacks 7 Wxve's competitive record by invoking his Prizefighter history: 'Flowen took you to school like you missed a bus! / Do you want a car right here? Let Richie touch you!' Reminding the crowd of 7 Wxve's past tournament struggles effectively challenged his unbeatable aura.",
+              "In Round 2, Akzzey attacks 7Wxve's competitive record by invoking his Prizefighter history: 'Flowen took you to school like you missed a bus! / Do you want a car right here? Let Richie touch you!' Reminding the crowd of 7Wxve's past tournament struggles effectively challenged his unbeatable aura.",
           },
           {
             title: "Wingardium Leviosa & Jet Ski Closer",
@@ -2014,95 +2925,95 @@ export const talkIsCheapClashData: Record<string, TalkIsCheapClashRecord> = {
     ],
     notableBars: [
       {
-        performer: "7 Wxve",
+        performer: "7Wxve",
         theme: "Round 1 — Drag Dancing & Father Angle",
         bar: "I don't think that Akzzey is bad, when he goes to the shops he holds hands with his dad! / They both go dancing in drag... last man stands in the clash so I'mma just stamp him and dash!",
         explanation:
-          "7 Wxve punctures Akzzey's tough road facade with absurd domestic imagery, painting a visual of him holding hands with his father and dancing in drag before threatening to physically stomp him out.",
+          "7Wxve punctures Akzzey's tough road facade with absurd domestic imagery, painting a visual of him holding hands with his father and dancing in drag before threatening to physically stomp him out.",
       },
       {
-        performer: "7 Wxve",
+        performer: "7Wxve",
         theme: "Round 2 — The Iconic Lionel Messi Height Haymaker",
         bar: "Said you're not on my level cause I've been Shelly / Gone through like a fight with Freddie and slice his belly / He can't play football for shit, but he's the same height as Messi!",
         explanation:
-          "The consensus knockout punch of the clash. 7 Wxve attacks Akzzey's short physical stature by comparing his height directly to football icon Lionel Messi, while dismissing his athletic skills, triggering a venue-wide crowd reload.",
+          "The consensus knockout punch of the clash. 7Wxve attacks Akzzey's short physical stature by comparing his height directly to football icon Lionel Messi, while dismissing his athletic skills, triggering a venue-wide crowd reload.",
       },
       {
-        performer: "7 Wxve",
+        performer: "7Wxve",
         theme: "Round 2 — Skepta Skirt & Leicester Shank Cadence",
         bar: "You might think that you are, but you ain't the best in this / If you ever blew from music I bet you start wearing skirts like Skepta did! / Draw for the shanks and dip, body parts down where Leicester is / You can't drive so you can't even flex a whip, you best get a grip!",
         explanation:
-          "7 Wxve executes an intricate multi-syllabic rhyme run linking Skepta's avant-garde fashion statements with street violence and geographic dumping grounds in Leicester, mocking Akzzey's inability to drive.",
+          "7Wxve executes an intricate multi-syllabic rhyme run linking Skepta's avant-garde fashion statements with street violence and geographic dumping grounds in Leicester, mocking Akzzey's inability to drive.",
       },
       {
-        performer: "7 Wxve",
+        performer: "7Wxve",
         theme: "Round 3 — LC Glazing & Scene Sycophancy",
         bar: "TikTok has brainwashed man, I'll erase off man / You glaze LC so much, it sounds like you wanna get brains off man!",
         explanation:
-          "7 Wxve mocks Akzzey's close relationship and public praise for fellow battle MC and Prizefighter opponent LC, framing Akzzey's admiration as shameless internet 'glazing'.",
+          "7Wxve mocks Akzzey's close relationship and public praise for fellow battle MC and Prizefighter opponent LC, framing Akzzey's admiration as shameless internet 'glazing'.",
       },
       {
-        performer: "7 Wxve",
+        performer: "7Wxve",
         theme: "Round 3 — The 'Vegan Dyke' & Malnutrition Scheme",
         bar: "Have you seen his eyes? As a kid he weren't eating right / Now he's built like a vegan dyke! / Akzzey's never had a decent bite, no peas or meat and pies! / I bring freezing rhymes, it's wavy like season tides!",
         explanation:
-          "7 Wxve mocks Akzzey's skinny, fragile physical build by alleging childhood malnutrition, culminating in the hilarious and jarring punchline comparing his physique to a 'vegan dyke'.",
+          "7Wxve mocks Akzzey's skinny, fragile physical build by alleging childhood malnutrition, culminating in the hilarious and jarring punchline comparing his physique to a 'vegan dyke'.",
       },
       {
         performer: "Akzzey",
         theme: "Round 1 — The Stolen Handbag & Flow Biting Haymaker",
         bar: "That's how I know you're a tramp, in the group chat you told us the facts / Knew her name and her dress cause you'd stolen her bag / The same way that you stole every flow that you have!",
         explanation:
-          "Akzzey's battle-defining expose in Round 1. He recounts an embarrassing private group-chat confession where 7 Wxve admitted to stealing a woman's handbag, cleverly linking the physical theft to 7 Wxve's alleged habit of biting other MCs' flows to earn an immediate reload.",
+          "Akzzey's battle-defining expose in Round 1. He recounts an embarrassing private group-chat confession where 7Wxve admitted to stealing a woman's handbag, cleverly linking the physical theft to 7Wxve's alleged habit of biting other MCs' flows to earn an immediate reload.",
       },
       {
         performer: "Akzzey",
         theme: "Round 1 — Marvin Cosplay & Stolen Pepe's Hat",
         bar: "Seven Waves is a cosplay Marvin / Fangol hybrid, or better still he's just Afro-sagic / He stole a hat from Pepe's and wore it to cap on Mikey's!",
         explanation:
-          "Akzzey attacks 7 Wxve's authenticity by portraying him as an unoriginal composite of underground MCs Marvin and Fangol, mocking him for wearing a stolen Pepe's hat to show off on the microphone.",
+          "Akzzey attacks 7Wxve's authenticity by portraying him as an unoriginal composite of underground MCs Marvin and Fangol, mocking him for wearing a stolen Pepe's hat to show off on the microphone.",
       },
       {
         performer: "Akzzey",
         theme: "Round 2 — Flowen School Bus & Tournament Mockery",
         bar: "You know I go cool, I don't care what you're saying on dubs / Outside B.S.R. you was picking up nubs / Flowen took you to school like you missed a bus! / Do you want a car right here? Let Richie touch you!",
         explanation:
-          "Akzzey invokes 7 Wxve's tournament history on Prizefighter, claiming rival Flowen 'took him to school' like a missed bus, while mocking his behavior outside BSR cyphers.",
+          "Akzzey invokes 7Wxve's tournament history on Prizefighter, claiming rival Flowen 'took him to school' like a missed bus, while mocking his behavior outside BSR cyphers.",
       },
       {
         performer: "Akzzey",
         theme: "Round 3 — Jet Ski & Water Name Flip",
         bar: "Oi, Torrin, you ain't a warlord like Jet Li / Chilling with men now, you get your kicks like Wembley / You link men and swing swords, Kenji / Name's Seventh Wave cause you're wet like a Jet Ski!",
         explanation:
-          "Akzzey addresses 7 Wxve by his real name (Torrin), deconstructing his stage moniker by connecting 'waves' with being 'wet' (soft/cowardly) like an aquatic Jet Ski, accompanied by martial arts Jet Li references.",
+          "Akzzey addresses 7Wxve by his real name (Torrin), deconstructing his stage moniker by connecting 'waves' with being 'wet' (soft/cowardly) like an aquatic Jet Ski, accompanied by martial arts Jet Li references.",
       },
       {
         performer: "Akzzey",
         theme: "Round 3 — Wingardium Leviosa MMA Scheme",
         bar: "Get your jaw spun / MMA ting, Wingardium Leviosa, levitate him bro, you want win here? Just amazing!",
         explanation:
-          "Akzzey fuses mixed martial arts striking with Harry Potter wizardry, claiming he will punch 7 Wxve so hard he will levitate into the air like the Wingardium Leviosa spell.",
+          "Akzzey fuses mixed martial arts striking with Harry Potter wizardry, claiming he will punch 7Wxve so hard he will levitate into the air like the Wingardium Leviosa spell.",
       },
     ],
     coolMoments: [
-      "7 Wxve's explosive Round 2 Lionel Messi height punchline, which brought the ULTRA venue to a complete halt and earned an immediate reload.",
+      "7Wxve's explosive Round 2 Lionel Messi height punchline, which brought the ULTRA venue to a complete halt and earned an immediate reload.",
       "Akzzey's brilliant Round 1 stolen handbag scheme connecting real-life group-chat gossip with artistic flow theft, securing a massive early wheel-up.",
-      "7 Wxve's seamless multi-syllabic opening to Round 2 linking Skepta's skirts with Leicester shanks.",
+      "7Wxve's seamless multi-syllabic opening to Round 2 linking Skepta's skirts with Leicester shanks.",
       "Akzzey's creative Wingardium Leviosa Harry Potter punchline delivered with high-tempo grime energy.",
       "DJ Rem 1 spinning heavyweight grime selections to keep the energy bubbling across a fast-paced 'two 16s a round' clash.",
     ],
     oddMoments: [
-      "7 Wxve briefly having to reset his Round 1 verse after stumbling over his opening shoe and foot bars.",
+      "7Wxve briefly having to reset his Round 1 verse after stumbling over his opening shoe and foot bars.",
       "Akzzey almost slipping on his words in Round 1 before being rescued by the crowd reload ('The wheel up saved me, the wheel up definitely saved me!').",
-      "The collective gasps and groans following 7 Wxve's extreme shock-value AIDS weight loss punchline in Round 3.",
+      "The collective gasps and groans following 7Wxve's extreme shock-value AIDS weight loss punchline in Round 3.",
       "Akzzey losing his cadence and rushing through his closing Round 3 bars before Dialect stepped in to call time ('Dead it, dead it').",
     ],
     postBattleContext:
-      "7 Wxve vs Akzzey served as a marquee battle at Talk Is Cheap: Proving Grounds, highlighting the elite standard of the new generation of UK grime clashers. For 7 Wxve, the victory continued his dominant streak following his Prizefighter Season 6 finals triumph, demonstrating his ability to absorb heavy personal hits and counter with room-shaking haymakers. For Akzzey, his performance showcased his deep research and high-tempo Birmingham grime flow, cementing his standing as one of the circuit's most dangerous away contenders despite falling just short on the scorecards.",
+      "7Wxve vs Akzzey served as a marquee battle at Talk Is Cheap: Proving Grounds, highlighting the elite standard of the new generation of UK grime clashers. For 7Wxve, the victory continued his dominant streak following his Prizefighter Season 6 finals triumph, demonstrating his ability to absorb heavy personal hits and counter with room-shaking haymakers. For Akzzey, his performance showcased his deep research and high-tempo Birmingham grime flow, cementing his standing as one of the circuit's most dangerous away contenders despite falling just short on the scorecards.",
     judgementSummary: {
-      verdict: "Decision for 7 Wxve (2-1)",
+      verdict: "Decision for 7Wxve (2-1)",
       summary:
-        "7 Wxve edged a fiercely competitive clash through superior technical consistency, room-shaking haymakers, and dominant ring generalship. Round 1 was razor-thin: Akzzey earned an electric reload with his stolen handbag group-chat expose, while 7 Wxve kept pace with sharp personal insults. 7 Wxve took Round 2 decisively with the battle's definitive moment—the Lionel Messi height punchline that earned an immediate venue reload. In Round 3, 7 Wxve sealed the victory with his LC glazing and 'vegan dyke' dietary schemes, capitalizing on Akzzey's disjointed finish to secure a 2-1 decision.",
+        "7Wxve edged a fiercely competitive clash through superior technical consistency, room-shaking haymakers, and dominant ring generalship. Round 1 was razor-thin: Akzzey earned an electric reload with his stolen handbag group-chat expose, while 7Wxve kept pace with sharp personal insults. 7Wxve took Round 2 decisively with the battle's definitive moment—the Lionel Messi height punchline that earned an immediate venue reload. In Round 3, 7Wxve sealed the victory with his LC glazing and 'vegan dyke' dietary schemes, capitalizing on Akzzey's disjointed finish to secure a 2-1 decision.",
     },
   },
   "flowen-vs-ty": {
@@ -3364,7 +4275,7 @@ export const talkIsCheapClashData: Record<string, TalkIsCheapClashRecord> = {
     statusNote: "Afrodon won by decision",
     archiveStatus: "complete",
     clashSummary:
-      "Afrodon vs Ricko went down at Talk Is Cheap: Aftermath on 20 December 2025 at Fusion Bar & Cocktail Lounge in Leeds, hosted by Dialect. Pitting Birmingham's dynamic freestyle and written heavyweight Afrodon against distinctive northern battle MC Ricko (widely known for his trademark heavy fringe haircut and chaotic delivery), the clash arrived as a highly anticipated inter-city collision between Midlands swagger and Yorkshire/Northern grit.\n\nRound 1 began with Ricko jumping in aggressively, labeling Afrodon a 'broke KSI' who texts underage girls, claims child benefits for a car, and hides dirt beneath his fingernails. However, an awkward false start and mid-track discussion with the DJ over whether it was a reload or a flop disrupted his momentum. Afrodon seized complete command of the venue immediately with an unforgettable visual roast, targeting Ricko's distinctive bald/fringe head by comparing him to former Premier League defender Sylvain Distin: 'He's got a head like Sylvain Distin! I and the boys want the hairstyle back, are you listening?' He followed with another pop-culture haymaker comparing Ricko to Jay from The Inbetweeners, sending the Fusion crowd into uproarious laughter.\n\nRound 2 saw Ricko attempt to strike back with PlayStation cocaine schemes and Jedward jabs, but his rhythm unraveled when he repeatedly looped and restarted a crude scheme referencing Jude Bellingham and dirty tampons. Afrodon responded with a devastating character assassination by dragging Ricko into the notorious Blackpool BGMedia battle rap universe. Afrodon dropped the viral 'Afghan Dan starter pack' punchline, mocked Ricko's mother getting involved with Blackpool scene veteran Callyman Sam ('Your mom still gets fucked up by Callyman Sam! Ran through Blackpool, buggered by a ram!'), and dropped an outrageous dad speedo line that decisively won him the round.\n\nRound 3 developed into a high-energy comedy exchange. Ricko landed his best material of the clash, mocking Afrodon's khaki attire and facial features by comparing him to Moe Szyslak from The Simpsons ('In this khaki, known as a victim: Why do you look like Moe from The Simpsons? Can I get a beer? Can I get a Duff Beer?'), before referencing Channel 5's Supersize vs Superskinny. However, Afrodon closed the night with superior punchline execution: roasting Ricko as a homeless geezer smoking shisha who looks 'too poor to rap', reminding him of his PenGame loss to Ryno, and dropping the memorable punchline: 'Look like any white guy from FIFA!' before capping the victory with the 'Reeky Milk' mother insult.\n\nAfrodon took home a clear and unanimous 3-0 decision, navigating away territory with effortless charisma, sharp timing, and iconic British pop-culture parodies.",
+      "Afrodon vs Ricko went down at Talk Is Cheap in Leeds, hosted by Dialect. Pitting Birmingham's dynamic freestyle and written heavyweight Afrodon against distinctive northern battle MC Ricko (widely known for his trademark heavy fringe haircut and chaotic delivery), the clash arrived as a highly anticipated inter-city collision between Midlands swagger and Yorkshire/Northern grit.\n\nRound 1 began with Ricko jumping in aggressively, labeling Afrodon a 'broke KSI' who texts underage girls, claims child benefits for a car, and hides dirt beneath his fingernails. However, an awkward false start and mid-track discussion with the DJ over whether it was a reload or a flop disrupted his momentum. Afrodon seized complete command of the venue immediately with an unforgettable visual roast, targeting Ricko's distinctive bald/fringe head by comparing him to former Premier League defender Sylvain Distin: 'He's got a head like Sylvain Distin! I and the boys want the hairstyle back, are you listening?' He followed with another pop-culture haymaker comparing Ricko to Jay from The Inbetweeners, sending the crowd into uproarious laughter.\n\nRound 2 saw Ricko attempt to strike back with PlayStation cocaine schemes and Jedward jabs, but his rhythm unraveled when he repeatedly looped and restarted a crude scheme referencing Jude Bellingham and dirty tampons. Afrodon responded with a devastating character assassination by dragging Ricko into the notorious Blackpool BGMedia battle rap universe. Afrodon dropped the viral 'Afghan Dan starter pack' punchline, mocked Ricko's mother getting involved with Blackpool scene veteran Callyman Sam ('Your mom still gets fucked up by Callyman Sam! Ran through Blackpool, buggered by a ram!'), and dropped an outrageous dad speedo line that decisively won him the round.\n\nRound 3 developed into a high-energy comedy exchange. Ricko landed his best material of the clash, mocking Afrodon's khaki attire and facial features by comparing him to Moe Szyslak from The Simpsons ('In this khaki, known as a victim: Why do you look like Moe from The Simpsons? Can I get a beer? Can I get a Duff Beer?'), before referencing Channel 5's Supersize vs Superskinny. However, Afrodon closed the night with superior punchline execution: roasting Ricko as a homeless geezer smoking shisha who looks 'too poor to rap', reminding him of his PenGame loss to Ryno, and dropping the memorable punchline: 'Look like any white guy from FIFA!' before capping the victory with the 'Reeky Milk' mother insult.\n\nAfrodon took home a clear and unanimous 3-0 decision, navigating away territory with effortless charisma, sharp timing, and iconic British pop-culture parodies.",
     performanceAnalysis: [
       {
         performer: "Afrodon",
@@ -3502,7 +4413,7 @@ export const talkIsCheapClashData: Record<string, TalkIsCheapClashRecord> = {
       "Afrodon's blistering Blackpool BGMedia callback in Round 2, invoking Afghan Dan and Callyman Sam.",
       "Afrodon's sharp 'look like any white guy from FIFA' closer in Round 3.",
       "Ricko's creative Round 3 comparison roasting Afrodon as Moe Szyslak from The Simpsons ordering a Duff Beer.",
-      "The electric cross-regional atmosphere inside Fusion Bar in Leeds.",
+      "The electric cross-regional atmosphere in Leeds.",
     ],
     oddMoments: [
       "Ricko suffering an awkward false start in Round 1, followed by a confused mid-track debate with the DJ over whether it was a double-wheel reload or a flop ('That's no double wheel innit? That's a flop, right?').",
@@ -3510,7 +4421,7 @@ export const talkIsCheapClashData: Record<string, TalkIsCheapClashRecord> = {
       "Afrodon stumbling briefly at the start of Round 3 before resetting his FIFA bar when the crowd chimed in with 'Black guy from FIFA!'.",
     ],
     postBattleContext:
-      "Afrodon vs Ricko provided a riotous headline spectacle at Talk Is Cheap: Aftermath in Leeds. Pitting Birmingham's sharp-witted lyricist Afrodon against northern cult figure Ricko, the clash delivered classic British battle rap comedy. Afrodon's performance solidified his reputation as an elite road traveler capable of winning over away territory through relatable pop-culture caricatures (Sylvain Distin, The Inbetweeners, and FIFA). For Ricko, the clash added another entertaining chapter to his Talk Is Cheap portfolio, though recurring delivery loops and false starts hindered his ability to match Afrodon on scorecards.",
+      "Afrodon vs Ricko provided a riotous headline spectacle at Talk Is Cheap in Leeds. Pitting Birmingham's sharp-witted lyricist Afrodon against northern cult figure Ricko, the clash delivered classic British battle rap comedy. Afrodon's performance solidified his reputation as an elite road traveler capable of winning over away territory through relatable pop-culture caricatures (Sylvain Distin, The Inbetweeners, and FIFA). For Ricko, the clash added another entertaining chapter to his Talk Is Cheap portfolio, though recurring delivery loops and false starts hindered his ability to match Afrodon on scorecards.",
     judgementSummary: {
       verdict: "Unanimous Decision Victory for Afrodon (3-0)",
       summary:

@@ -197,12 +197,14 @@ export default function KingOfTheRonaldsPage() {
                           </span>
                         </td>
                         <td className="px-3 py-4 text-right md:px-6">
-                          <Link
-                            href={`/king-of-the-ronalds/${battle.slug}`}
-                            className="inline-flex items-center gap-1 text-[11px] font-bold uppercase tracking-wider text-brand hover:underline"
-                          >
-                            {hasVideo ? <><Play size={12} /> Watch</> : <>Report</>}
-                          </Link>
+                          {hasVideo && (
+                            <Link
+                              href={`/king-of-the-ronalds/${battle.slug}`}
+                              className="inline-flex items-center gap-1 text-[11px] font-bold uppercase tracking-wider text-brand hover:underline"
+                            >
+                              <Play size={12} /> Watch
+                            </Link>
+                          )}
                         </td>
                       </BattleRow>
                     );

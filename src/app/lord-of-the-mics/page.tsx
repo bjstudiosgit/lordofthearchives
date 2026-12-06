@@ -2,7 +2,7 @@ import Link from "next/link";
 import Image from "next/image";
 import BattleRow from "../talk-is-cheap/BattleRow";
 import { getArchiveMcHref } from "../../data/archiveMcProfiles";
-import { Calendar, ExternalLink } from "lucide-react";
+import { Calendar, ExternalLink, Trophy } from "lucide-react";
 import { lordOfTheMicsBattles } from "../../data/lordOfTheMics";
 import { formatBattleDate } from "../../data/battleDates";
 import { formatViewCount } from "../../data/viewCounts";
@@ -160,31 +160,34 @@ export default function LordOfTheMicsPage() {
                       </tr>
                     </thead>
                     <tbody className="divide-y divide-white/5">
-                      {battles.map((battle, index) => (
-                        <BattleRow key={battle.id} href={`/lord-of-the-mics/${battle.slug}`}>
-                          <td className="px-2 py-3 md:px-6 md:py-6">
-                            <Link href={`/lord-of-the-mics/${battle.slug}`} className="whitespace-nowrap font-mono text-brand text-[10px] md:text-sm hover:underline" aria-label={`View ${series} EP ${index + 1}: ${battle.title}`}>{series} EP {index + 1}</Link>
-                          </td>
-                          <td className="px-2 py-3 md:px-6 md:py-6">
-                            <div className="flex flex-wrap items-center gap-1.5 md:gap-3 text-sm font-semibold text-zinc-100 md:text-lg group-hover:text-brand transition-colors">
-                              <Link href={getArchiveMcHref(battle.mc1)} className="hover:text-brand hover:underline">{battle.mc1}</Link>
-                              <Link href={`/lord-of-the-mics/${battle.slug}`} aria-label={`View ${battle.title}`} className="text-[10px] md:text-sm text-zinc-400 hover:text-brand">VS</Link>
-                              <Link href={getArchiveMcHref(battle.mc2)} className="hover:text-brand hover:underline">{battle.mc2}</Link>
-                            </div>
-                          </td>
-                          <td className="hidden md:table-cell px-2 py-3 md:px-6 md:py-6">
-                            <div className="flex items-center gap-2 text-zinc-400 text-xs"><Calendar size={14} className="opacity-50" />{formatLotmDate(battle.date)}</div>
-                          </td>
-                          <td className="hidden md:table-cell px-2 py-3 md:px-6 md:py-6">
-                            <div className="flex items-center gap-2 text-zinc-100 font-mono text-xs"><span className="w-1 h-1 rounded-full bg-brand/50" />{formatViewCount(battle.views, "—")}</div>
-                          </td>
-                          <td className="px-2 py-3 md:px-6 md:py-6 text-right md:text-left">
-                            <span className={`text-xs md:text-sm font-semibold tracking-wide ${battle.clashSummary?.trim() ? "text-emerald-300" : "text-brand"}`}>
-                              {battle.clashSummary?.trim() ? "Archived" : "Catalogued"}
-                            </span>
-                          </td>
-                        </BattleRow>
-                      ))}
+                      {battles.map((battle, index) => {
+                        const winner = (battle.communityVerdict?.winner ?? battle.winner)?.toLowerCase();
+                        return (
+                          <BattleRow key={battle.id} href={`/lord-of-the-mics/${battle.slug}`}>
+                            <td className="px-2 py-3 md:px-6 md:py-6">
+                              <Link href={`/lord-of-the-mics/${battle.slug}`} className="whitespace-nowrap font-mono text-brand text-[10px] md:text-sm hover:underline" aria-label={`View ${series} EP ${index + 1}: ${battle.title}`}>{series} EP {index + 1}</Link>
+                            </td>
+                            <td className="px-2 py-3 md:px-6 md:py-6">
+                              <div className="flex flex-wrap items-center gap-1.5 md:gap-3 text-sm font-semibold text-zinc-100 md:text-lg group-hover:text-brand transition-colors">
+                                <Link href={getArchiveMcHref(battle.mc1)} className="inline-flex items-center gap-1.5 hover:text-brand hover:underline">{winner === battle.mc1.toLowerCase() && <Trophy size={14} className="shrink-0 text-brand" role="img" aria-label={battle.communityVerdict ? "Community winner" : "Winner"} />}{battle.mc1}</Link>
+                                <Link href={`/lord-of-the-mics/${battle.slug}`} aria-label={`View ${battle.title}`} className="text-[10px] md:text-sm text-zinc-400 hover:text-brand">VS</Link>
+                                <Link href={getArchiveMcHref(battle.mc2)} className="inline-flex items-center gap-1.5 hover:text-brand hover:underline">{winner === battle.mc2.toLowerCase() && <Trophy size={14} className="shrink-0 text-brand" role="img" aria-label={battle.communityVerdict ? "Community winner" : "Winner"} />}{battle.mc2}</Link>
+                              </div>
+                            </td>
+                            <td className="hidden md:table-cell px-2 py-3 md:px-6 md:py-6">
+                              <div className="flex items-center gap-2 text-zinc-400 text-xs"><Calendar size={14} className="opacity-50" />{formatLotmDate(battle.date)}</div>
+                            </td>
+                            <td className="hidden md:table-cell px-2 py-3 md:px-6 md:py-6">
+                              <div className="flex items-center gap-2 text-zinc-100 font-mono text-xs"><span className="w-1 h-1 rounded-full bg-brand/50" />{formatViewCount(battle.views, "—")}</div>
+                            </td>
+                            <td className="px-2 py-3 md:px-6 md:py-6 text-right md:text-left">
+                              <span className={`text-xs md:text-sm font-semibold tracking-wide ${battle.clashSummary?.trim() ? "text-emerald-300" : "text-brand"}`}>
+                                {battle.clashSummary?.trim() ? "Archived" : "Catalogued"}
+                              </span>
+                            </td>
+                          </BattleRow>
+                        );
+                      })}
                     </tbody>
                   </table>
                 </div>
