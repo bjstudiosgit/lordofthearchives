@@ -1,3 +1,4 @@
+import BirthdayWeekend from "./BirthdayWeekend";
 import Image from "next/image";
 import { dontFlopBattles } from "../../data/dontFlop";
 import { getArchiveMcHref } from "../../data/archiveMcProfiles";
@@ -27,6 +28,21 @@ export default function DontFlopPage() {
             </p>
           </div>
         </header>
+        <BirthdayWeekend eventId="inxvitable" />
+        <BirthdayWeekend eventId="checkpoint-5" />
+        <BirthdayWeekend eventId="institution-xv" />
+        <BirthdayWeekend eventId="bristol-2019" />
+        <BirthdayWeekend eventId="a3c-2015" />
+        <BirthdayWeekend eventId="rapping-it-park-2015" />
+        <BirthdayWeekend eventId="birthday-6-5" />
+        <BirthdayWeekend eventId="raise-the-bar-brighton" />
+        <BirthdayWeekend eventId="raise-the-bar-nottingham" />
+        <BirthdayWeekend fifth />
+        <BirthdayWeekend eventId="set-the-standard-vi" />
+        <BirthdayWeekend />
+        <BirthdayWeekend eventId="to-the-test-8" />
+        <BirthdayWeekend eventId="north-vs-south-vol-2" />
+        <BirthdayWeekend eventId="second-quarter-manchester" />
         <BattleCatalogue battles={dontFlopBattles} mcLinks={mcLinks} />
       </div>
     </main>

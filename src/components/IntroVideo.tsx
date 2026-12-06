@@ -1,3 +1,4 @@
+import { urbanRoostersBattles, urbanRoostersName, urbanRoostersPath } from "../data/urbanRoosters";
 import Link from "next/link";
 import { dontFlopBattles } from "../data/dontFlop";
 import { allProfileMcs } from "../data/archiveMcProfiles";
@@ -354,6 +355,24 @@ const roadStops: RoadStop[] = [
       },
     ],
   },
+  {
+    step: "uruk",
+    year: "2025",
+    era: "2025\u2013ongoing",
+    name: urbanRoostersName,
+    tagline: "UK freestyle battles",
+    location: "United Kingdom",
+    story: "Urban Roosters UK showcases freestyle battles through its UK Battle Series and Road to FMS Teams events.",
+    landmarkBattles: "Genes1s vs Afrodon",
+    count: urbanRoostersBattles.length,
+    href: urbanRoostersPath,
+    leagueHref: null,
+    status: "Ongoing",
+    memoryMilestones: [
+      { year: "2025", season: "UK Battle Series", battles: "Eklipse vs Tenant", note: "A first-season matchup from the UK freestyle series.", href: urbanRoostersPath + "/sVLWwVgjFqA" },
+      { year: "2026", season: "Road to FMS Teams", battles: "Genes1s vs Afrodon", note: "The event was held in collaboration with Bluey Bluetooth.", href: urbanRoostersPath + "/4bRoZCdgtgg" },
+    ],
+  },
 ].sort((a, b) => Number(a.year) - Number(b.year));
 
 
@@ -465,6 +484,7 @@ export default function IntroVideo() {
   const sumViews = (battles: { views?: string | number | null }[]) =>
     battles.reduce((total, battle) => total + parseViewCount(battle.views), 0);
   const leagueViews: Record<string, number | null> = {
+    [urbanRoostersName]: sumViews(urbanRoostersBattles),
     "Don’t Flop": sumViews(dontFlopBattles),
     PenGame: sumViews(pengameBattles),
     "King of the Ronalds": null,
@@ -480,6 +500,7 @@ export default function IntroVideo() {
   };
   const recordedViewTotal = Object.values(leagueViews).reduce<number>((total, views) => total + (views ?? 0), 0);
   const leagueColours: Record<string, string> = {
+    [urbanRoostersName]: "#a3e635",
     "Don’t Flop": "#ffffff",
     PenGame: "#e63946",
     "King of the Ronalds": "#f59e0b",
@@ -537,7 +558,7 @@ export default function IntroVideo() {
             </h1>
 
             <p className="mt-8 max-w-2xl text-base leading-relaxed text-zinc-300 sm:text-lg sm:leading-8">
-              Explore more than two decades of UK battle rap, from pirate radio and classic DVD clashes to today’s live leagues. Browse <a href="#hero-archives" className="font-semibold text-white underline decoration-brand/60 underline-offset-4 transition-colors hover:text-brand focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-brand">{archivedBattleCount.toLocaleString("en-GB")} battles across eight leagues</a>, with <strong className="font-semibold text-white">{formatViewCount(recordedViewTotal)} recorded video views</strong> across the archive. Discover <Link href="/mcs" className="font-semibold text-white underline decoration-brand/60 underline-offset-4 transition-colors hover:text-brand focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-brand">{allProfileMcs.length.toLocaleString("en-GB")} MC profiles</Link>, revisit classic matchups and follow each artist’s battle history. Explore the results and <Link href="/league" className="font-semibold text-white underline decoration-brand/60 underline-offset-4 transition-colors hover:text-brand focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-brand">league standings</Link>, or trace the scene’s history through the archives below.
+              Explore more than two decades of UK battle rap, from pirate radio and classic DVD clashes to today’s live leagues. Browse <a href="#hero-archives" className="font-semibold text-white underline decoration-brand/60 underline-offset-4 transition-colors hover:text-brand focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-brand">{archivedBattleCount.toLocaleString("en-GB")} battles across {roadStops.length} leagues</a>, with <strong className="font-semibold text-white">{formatViewCount(recordedViewTotal)} recorded video views</strong> across the archive. Discover <Link href="/mcs" className="font-semibold text-white underline decoration-brand/60 underline-offset-4 transition-colors hover:text-brand focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-brand">{allProfileMcs.length.toLocaleString("en-GB")} MC profiles</Link>, revisit classic matchups and follow each artist’s battle history. Explore the results and <Link href="/league" className="font-semibold text-white underline decoration-brand/60 underline-offset-4 transition-colors hover:text-brand focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-brand">league standings</Link>, or trace the scene’s history through the archives below.
             </p>          </div>
         </div>
 
@@ -549,7 +570,7 @@ export default function IntroVideo() {
       <nav aria-label="Choose a battle league" className="border-b border-brand/20 bg-black py-12 sm:py-16">
         <div className="mx-auto w-full max-w-7xl px-4 sm:px-6 lg:px-8">
           <div className="mb-6 flex items-end justify-between gap-4 border-b border-white/15 pb-4">
-            <h2 className="font-display text-2xl uppercase italic text-white sm:text-3xl">8 leagues and counting…</h2>
+            <h2 className="font-display text-2xl uppercase italic text-white sm:text-3xl">{roadStops.length} leagues and counting.</h2>
           </div>
           <div className="grid grid-cols-2 gap-px border border-white/15 bg-black sm:grid-cols-3 lg:grid-cols-4">
             {[...roadStops].sort((a, b) => Number(b.year) - Number(a.year)).map((stop) => (
@@ -567,10 +588,10 @@ export default function IntroVideo() {
                   </span>
                   <ArrowUpRight size={18} className={`transition-transform group-hover:-translate-y-0.5 group-hover:translate-x-0.5 ${stop.name === "Gzone" ? "text-gzone" : "text-brand"}`} aria-hidden="true" />
                 </span>
-                {["Don’t Flop", "PenGame", "Gzone", "Lord of the Mics", "Talk Is Cheap", "Prizefighter", "King of the Ronalds", "Clash Money"].includes(stop.name) ? (
+                {["Don’t Flop", "PenGame", "Gzone", "Lord of the Mics", "Talk Is Cheap", "Prizefighter", "King of the Ronalds", "Clash Money", urbanRoostersName].includes(stop.name) ? (
                   <span className="flex items-center gap-3">
                     <Image
-                      src={stop.name === "Don’t Flop" ? "/assets/leagues/dont-flop-logo.png" : stop.name === "PenGame" ? "/assets/leagues/pengame-logo.png" : stop.name === "Gzone" ? "/assets/leagues/gzone-logo.png" : stop.name === "Lord of the Mics" ? "/assets/leagues/lord-of-the-mics-logo.png" : stop.name === "Talk Is Cheap" ? "/assets/leagues/talk-is-cheap-logo.png" : stop.name === "King of the Ronalds" ? "/assets/leagues/king-of-the-ronalds-logo.png" : stop.name === "Clash Money" ? "/assets/leagues/clash-money-logo.png" : "/assets/leagues/prizefighter-logo.png"}
+                      src={stop.href === urbanRoostersPath ? "/assets/leagues/urban-roosters-uk-logo.jpg" : stop.name === "Don’t Flop" ? "/assets/leagues/dont-flop-logo.png" : stop.name === "PenGame" ? "/assets/leagues/pengame-logo.png" : stop.name === "Gzone" ? "/assets/leagues/gzone-logo.png" : stop.name === "Lord of the Mics" ? "/assets/leagues/lord-of-the-mics-logo.png" : stop.name === "Talk Is Cheap" ? "/assets/leagues/talk-is-cheap-logo.png" : stop.name === "King of the Ronalds" ? "/assets/leagues/king-of-the-ronalds-logo.png" : stop.name === "Clash Money" ? "/assets/leagues/clash-money-logo.png" : "/assets/leagues/prizefighter-logo.png"}
                       alt={stop.name}
                       width={["Talk Is Cheap", "Prizefighter"].includes(stop.name) || stop.href === "/dont-flop" ? 96 : ["Gzone", "Lord of the Mics", "King of the Ronalds", "Clash Money"].includes(stop.name) ? 80 : 64}
                       height="64"
@@ -635,7 +656,7 @@ export default function IntroVideo() {
           {/* 140 BPM Origin Story Header directly above the Road Map (Spanning Across the Page) */}
           <div className="mb-16 sm:mb-20 lg:mb-28 w-full max-w-5xl lg:max-w-6xl pl-2 sm:pl-4">
             <p className="text-base sm:text-lg leading-relaxed text-zinc-300 font-sans">
-              When British street music broke away from UK Garage dancefloors in the early 2000s, MCs locked the tempo to an uncompromising <strong className="text-white font-semibold">140 BPM</strong>. In his Leytonstone basement (E17), Jammer captured that ferocious pirate radio energy on a single camcorder for <Link href="/lord-of-the-mics" className="text-white font-semibold underline decoration-white/30 underline-offset-4 hover:decoration-brand hover:text-brand transition-colors">Lord of the Mics</Link> — sparking two decades of clash culture cataloged here across <strong className="text-white font-semibold">{archivedBattleCount.toLocaleString("en-GB")} indexed battles</strong>, <a href="#hero-archives" className="text-white font-semibold underline decoration-white/30 underline-offset-4 hover:decoration-brand hover:text-brand transition-colors">8 historic eras</a>, and <Link href="/mcs" className="text-white font-semibold underline decoration-white/30 underline-offset-4 hover:decoration-brand hover:text-brand transition-colors">{allProfileMcs.length.toLocaleString("en-GB")} artists</Link>.
+              When British street music broke away from UK Garage dancefloors in the early 2000s, MCs locked the tempo to an uncompromising <strong className="text-white font-semibold">140 BPM</strong>. In his Leytonstone basement (E17), Jammer captured that ferocious pirate radio energy on a single camcorder for <Link href="/lord-of-the-mics" className="text-white font-semibold underline decoration-white/30 underline-offset-4 hover:decoration-brand hover:text-brand transition-colors">Lord of the Mics</Link> — sparking two decades of clash culture cataloged here across <strong className="text-white font-semibold">{archivedBattleCount.toLocaleString("en-GB")} indexed battles</strong>, <a href="#hero-archives" className="text-white font-semibold underline decoration-white/30 underline-offset-4 hover:decoration-brand hover:text-brand transition-colors">{roadStops.length} league archives</a>, and <Link href="/mcs" className="text-white font-semibold underline decoration-white/30 underline-offset-4 hover:decoration-brand hover:text-brand transition-colors">{allProfileMcs.length.toLocaleString("en-GB")} artists</Link>.
             </p>
           </div>
 

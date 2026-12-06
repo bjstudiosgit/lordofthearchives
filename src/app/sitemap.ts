@@ -1,4 +1,5 @@
 import type { MetadataRoute } from "next";
+import { urbanRoostersBattles, urbanRoostersPath } from "../data/urbanRoosters";
 import { getBattleHref, pengameBattles } from "../data/pengameBattles";
 import { gzoneBattles } from "../data/gzone";
 import { lordOfTheMicsBattles } from "../data/lordOfTheMics";
@@ -28,6 +29,13 @@ export default function sitemap(): MetadataRoute.Sitemap {
   };
 
   const staticPages: MetadataRoute.Sitemap = [
+    { url: SITE_URL + urbanRoostersPath, changeFrequency: "weekly", priority: 0.8 },
+    ...urbanRoostersBattles.map((battle) => ({
+      url: SITE_URL + battle.href,
+      lastModified: getLastModified(battle.releaseDate),
+      changeFrequency: "monthly" as const,
+      priority: 0.7,
+    })),
     { url: `${SITE_URL}/dont-flop`, lastModified: new Date("2026-11-16"), changeFrequency: "weekly", priority: 0.9 },
     ...dontFlopBattles.map(b => ({ url: `${SITE_URL}/dont-flop/${b.slug}`, lastModified: new Date("2026-11-16"), changeFrequency: "monthly" as const, priority: 0.7 })),
     { url: `${SITE_URL}/`, lastModified: new Date("2026-11-02"), changeFrequency: "daily", priority: 1 },

@@ -11,6 +11,7 @@ import { gzoneBattles } from "./gzone";
 import { parseViewCount } from "./viewCounts";
 import archiveVideoViews from "./archiveVideoViews.json";
 import { dontFlopBattles } from "./dontFlop";
+import { urbanRoostersBattles, urbanRoostersName, urbanRoostersPath } from "./urbanRoosters";
 
 const normalize = (name: string) => name.toLowerCase().replace(/[^a-z0-9]/g, "");
 const aliases: Record<string, string> = {
@@ -75,6 +76,19 @@ interface ArchiveBattle {
 }
 
 const catalogueBattles: ArchiveBattle[] = [
+  ...urbanRoostersBattles.map((battle): ArchiveBattle => ({
+    id: "uruk-" + battle.id,
+    names: battle.sides.flat(),
+    sides: battle.sides.map((side) => side.map(getArchiveMcId)),
+    event: urbanRoostersName,
+    date: battle.releaseDate,
+    dateLabel: battle.releaseDate ? formatBattleDate(battle.releaseDate) + " (release)" : "Release date not verified",
+    yearOnly: false,
+    archiveHref: urbanRoostersPath,
+    battleHref: battle.href,
+    videoUrl: battle.videoUrl,
+    views: battle.views,
+  })),
   {
     id: "tic-trappy-vs-zen",
     names: ["Trappy", "Zen"],

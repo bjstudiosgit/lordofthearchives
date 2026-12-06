@@ -1,5 +1,6 @@
 "use client";
 import Link from "next/link";
+import { urbanRoostersBattles, urbanRoostersName, urbanRoostersPath } from "../data/urbanRoosters";
 import { motion, AnimatePresence } from "motion/react";
 import {
   Users,
@@ -37,6 +38,7 @@ function TiktokIcon({ size = 18 }: { size?: number }) {
 }
 
 const leagues = [
+  { name: urbanRoostersName, href: urbanRoostersPath, count: String(urbanRoostersBattles.length), logo: "/assets/leagues/urban-roosters-uk-logo.jpg" },
   { name: "Don’t Flop", href: "/dont-flop", count: "1,277", logo: "/assets/leagues/dont-flop-logo.png" },
   { name: "PenGame", href: "/pengame", count: "450+", logo: "/assets/leagues/pengame-logo.png" },
   { name: "King of the Ronalds", href: "/king-of-the-ronalds", count: "270+", logo: "/assets/leagues/king-of-the-ronalds-logo.png" },
