@@ -1,10 +1,12 @@
 import { prizefighterVideos } from "./prizefighterVideos";
 import releaseDates from "./prizefighterReleaseDates.json";
+import archiveVideoViews from "./archiveVideoViews.json";
 import { prizefighterClashData, type PrizefighterClashRecord } from "./prizefighterClashData";
 
 export * from "./prizefighterClashData";
 
 const videoReleaseDates: Record<string, { releaseDate: string }> = releaseDates;
+const videoViewCounts: Record<string, number> = archiveVideoViews;
 
 export interface PrizefighterEdition {
   era: "Classic" | "Ozone";
@@ -18,6 +20,7 @@ export interface PrizefighterEdition {
     footage: string;
     videoId?: string;
     releaseDate?: string;
+    views?: number;
   }[];
 }
 
@@ -41,6 +44,7 @@ const edition = (
     side1, side2, round, format, footage: status ?? footage,
     videoId: prizefighterVideos[`${era}|${name}|${side1}|${side2}`],
     releaseDate: videoReleaseDates[prizefighterVideos[`${era}|${name}|${side1}|${side2}`]]?.releaseDate,
+    views: videoViewCounts[prizefighterVideos[`${era}|${name}|${side1}|${side2}`]],
   })),
 });
 
@@ -108,7 +112,6 @@ export const prizefighterEditions: PrizefighterEdition[] = [
     ["Relapse", "Jdot", "Opening round"],
     ["Jlmz", "Rygwan", "Semi-final"],
     ["Relapse", "Trickyy", "Semi-final"],
-    ["Trickyy", "Jlmz", "Final", "1v1", "Broadcast announced; standalone video unverified"],
     ["Relapse / Afrodon", "Trickyy / Jlmz", "Rumble", "Multi-MC"],
   ]),
   edition("Ozone", "Season 4", "2025", "Original video or playlist", [

@@ -12,6 +12,7 @@ export const prizefighterVideos: Record<string, string> = {
   "Classic|DVD collection|Chucky|Flawzz": "WXMMKPn2omE",
   "Classic|DVD collection|Jay3|Hoopa": "qcm0ZpURaPg",
   "Classic|Prizefighter 1 Season 2|Origin|Haughton": "tTFJqg1Z3gQ",
+  "Classic|Prizefighter 2|YB|ZK": "B24yYEBBNWg",
   "Ozone|Season 1|Cash|FlowzZ": "0Ah42ANOH3A",
   "Ozone|Season 1|Deanoh|Ricko": "fDwjTMCurMQ",
   "Ozone|Season 1|RGG Tech|Trickyy": "U5cXve-MSX4",

@@ -334,11 +334,11 @@ export const talkIsCheapClashData: Record<string, TalkIsCheapClashRecord> = {
     "postBattleContext": "The host praised both MCs after the second round, and the supplied transcript ends with the event and matchup named. The transcript contains restarts and some unclear wording. The 2-1 score is the archive's editorial verdict based on the material available."
   },
   "7-wxve-vs-kaizen": {
-    "winner": "Kaizen",
+    "winner": "7Wxve",
     "resultSource": "lota",
-    "statusNote": "Kaizen wins (LOTA result)",
+    "statusNote": "7Wxve wins (LOTA result)",
     "archiveStatus": "complete",
-    "clashSummary": "7Wxve and Kaizen closed The Chosen Pt. 1 on 7 November 2026 at Made In Brum Studio, Birmingham. The hosts billed both MCs as threats and set up three rounds. The clash developed around two recurring angles: Kaizen challenged 7Wxve's originality through Marvin references, while 7Wxve turned Kaizen's Arsenal shirt into material across more than one round.\n\nRound one laid the groundwork for the callbacks. Kaizen used the plasterer and Gollum comparisons alongside the Marvin accusation, mixing specific visual jokes with a run through fine art, Primark and sidearm. 7Wxve answered with the L2 and BBL sound link, then brought in Rambo and Django to challenge Kaizen on flow. The raw transcript contains repeated sections from restarts; those passages are treated as one sequence each.\n\nRound two gave Kaizen his clearest sustained run. The seven seas moved into seven graves and seven mates, keeping 7Wxve's name in play. He then brought Marvin back into the cinnamon-bun rhyme sequence and told him to collect his son. 7Wxve had a direct answer on the Marvin comparison and built his own attack around the Arsenal shirt. The host singled out the pull-ups before announcing the third.\n\nRound three gave 7Wxve the stronger closing stretch on this scorecard. He made 01543 into a hook and countdown, shifted into a run of domestic commands, and came back to Arsenal with the Gervinho comparison. Kaizen's best reply was the dry-lines punch, which paid off the plasterer comparison from the first round. The hosts closed by praising the clash. The archive scorecard edges rounds one and two to Kaizen and gives round three to 7Wxve.",
+    "clashSummary": "7Wxve and Kaizen closed The Chosen Pt. 1 on 7 November 2026 at Made In Brum Studio, Birmingham. The hosts billed both MCs as threats and set up three rounds. The clash developed around two recurring angles: Kaizen challenged 7Wxve's originality through Marvin references, while 7Wxve turned Kaizen's Arsenal shirt into material across more than one round.\n\nRound one laid the groundwork for the callbacks. Kaizen used the plasterer and Gollum comparisons alongside the Marvin accusation, mixing specific visual jokes with a run through fine art, Primark and sidearm. 7Wxve answered with the L2 and BBL sound link, then brought in Rambo and Django to challenge Kaizen on flow. The raw transcript contains repeated sections from restarts; those passages are treated as one sequence each.\n\nRound two gave Kaizen his clearest sustained run. The seven seas moved into seven graves and seven mates, keeping 7Wxve's name in play. He then brought Marvin back into the cinnamon-bun rhyme sequence and told him to collect his son. 7Wxve had a direct answer on the Marvin comparison and built his own attack around the Arsenal shirt. The host singled out the pull-ups before announcing the third.\n\nRound three gave 7Wxve the stronger closing stretch on this scorecard. He made 01543 into a hook and countdown, shifted into a run of domestic commands, and came back to Arsenal with the Gervinho comparison. Kaizen's best reply was the dry-lines punch, which paid off the plasterer comparison from the first round. The hosts closed by praising the clash. The archive scorecard gives rounds one and three to 7Wxve and round two to Kaizen.",
     "performanceAnalysis": [
       {
         "performer": "7Wxve",
@@ -626,10 +626,10 @@ export const talkIsCheapClashData: Record<string, TalkIsCheapClashRecord> = {
       "The Arsenal shirt and plasterer jabs each returned with a new payoff in the final round."
     ],
     "judgementSummary": {
-      "verdict": "Kaizen wins 2\u20131 (LOTA result)",
-      "summary": "Kaizen edges the opener with the plasterer and Gollum punches and takes round two with the seven-name scheme and sustained Marvin run. 7Wxve takes round three with the 01543 hook, domestic sequence and Gervinho callback."
+      "verdict": "7Wxve wins 2\u20131 (LOTA result)",
+      "summary": "7Wxve edges round one with the L2/BBL opener and Rambo/Django flow challenge, and seals round three with the 01543 hook, domestic sequence and Gervinho callback. Kaizen takes round two with the seven-name scheme and sustained Marvin run."
     },
-    "postBattleContext": "The hosts praised the clash in the closing remarks. The YouTube comments sampled were split. Afrodon called it a draw, favouring 7Wxve for punchlines and Kaizen for flow and delivery. Other viewers backed either MC or said it was too close to call. The LOTA scorecard edges it to Kaizen."
+    "postBattleContext": "The hosts praised the clash in the closing remarks. The YouTube comments sampled were split. Afrodon called it a draw, favouring 7Wxve for punchlines and Kaizen for flow and delivery. Other viewers backed either MC or said it was too close to call. The LOTA scorecard edges it to 7Wxve."
   },
   "gvo-mikez-vs-sam-essay": {
     "winner": "GVO Mikez",
@@ -2448,6 +2448,97 @@ export const talkIsCheapClashData: Record<string, TalkIsCheapClashRecord> = {
         explanation:
           "Gaztime's cleanest technical sequence in the clash. Rhyming engineer, careers, and rent arrears, he compares lyrical heat to melanoma and uses the textured lines of corduroy fabric as a metaphor for his rhyme density.",
       },
+      {
+        performer: "TheRealRP",
+        theme: "Round 1 — PPE & On-Site Graft",
+        bar: "Yo, so they call him Gaztime, but look at his YouTube views / No, but it's got time for Gaz — don't turn your back in a clash with me, punchlines'll make your spine collapse / ... On about PPE when I say that if it's on site!",
+        explanation:
+          "Opens Round 1 with construction PPE wordplay on 'on site'.",
+      },
+      {
+        performer: "TheRealRP",
+        theme: "Round 1 — 96 Bars of Grease & Lightning Flashes",
+        bar: "Just spat 96 bars of grease then said [EXPLETIVE] that, I'm on a musical mission / ... And I'll be lighting him up with the lightning flashes — it's about time that Gaztime vanished!",
+        explanation:
+          "Builds momentum in his opening sixteen with rapid-fire grime boasts.",
+      },
+      {
+        performer: "TheRealRP",
+        theme: "Round 1 — Gary & Pill-Taking Mother",
+        bar: "Treating Gary like a big boy's spliff, breaking him down and I'm looking to bill him / ... And the only reason she called him Gary is cause at the time his mother was pilling!",
+        explanation:
+          "Uses UK rave slang ('Garys' for ecstasy pills) to flip Gaztime's real name.",
+      },
+      {
+        performer: "TheRealRP",
+        theme: "Round 1 — 46-Year-Old Informant",
+        bar: "The naughty [EXPLETIVE] thought I was too old to clash till I got lined up with a guy that's 46! / My man talks to pigs and he's got long hair like some sort of [EXPLETIVE]!",
+        explanation:
+          "Turns the age angle back on Gaztime while accusing him of talking to police.",
+      },
+      {
+        performer: "TheRealRP",
+        theme: "Round 2 — Underage Screensavers",
+        bar: "In about ten years, man, it's truly been ages, but that don't give him the [EXPLETIVE] right to try to link teenagers / Look at the state of this div — you can tell the guy's a paedophile, your man's got pics of underage kids on his screensavers!",
+        explanation:
+          "Drops a heavy Round 2 personal attack questioning Gaztime's age gap.",
+      },
+      {
+        performer: "TheRealRP",
+        theme: "Round 2 — Plastic vs Organic & Crabsticks",
+        bar: "Teeth like crabsticks, feeling catfish — bro, I'm on top like fees and taxes / I cause panic, your [EXPLETIVE]'s processed, mine's organic!",
+        explanation:
+          "Chains internal rhymes contrasting processed vs organic.",
+      },
+      {
+        performer: "TheRealRP",
+        theme: "Round 3 — Ocean Backside & Bagpipe",
+        bar: "I stuck my [EXPLETIVE] in your Mrs's backside — it was like sticking my [EXPLETIVE] in the ocean because it was literally that wide / ... Your girl is a slug type, man, I love a blow on my [EXPLETIVE] like it was a bagpipe!",
+        explanation:
+          "Opens his Round 3 closer with crude visual comedy.",
+      },
+      {
+        performer: "TheRealRP",
+        theme: "Round 3 — OnlyFans / LonelyMans & Domestos",
+        bar: "He's got an OnlyFans, it's so dead though, he calls it LonelyMans / ... Guy probably lives on his Xbox, bedroom stinking, needing Domestos!",
+        explanation:
+          "Mocks Gaztime's online presence and living habits.",
+      },
+      {
+        performer: "TheRealRP",
+        theme: "Round 3 — Landmine & Senator",
+        bar: "Your girl's nickname for me is Landmine — why? Because I'll be blowing her legs off! / I'm an apex predator, I'm in charge, you can call me Senator!",
+        explanation:
+          "Delivers one of his sharpest Round 3 punchlines over the 140 BPM beat.",
+      },
+      {
+        performer: "TheRealRP",
+        theme: "Round 3 — Gary Bally & Prince Harry",
+        bar: "Are you listening, Gary? Go give your [EXPLETIVE] another kid you can carry / I don't care if the face is rough, man'll ever just cover it with a bally / ... This nonce reminds me of one of the princes — and the wrong one, thinking of Harry!",
+        explanation:
+          "Closes the clash with 'bally' and Prince Harry rhymes.",
+      },
+      {
+        performer: "Gaztime",
+        theme: "Round 2 — 5-to-1 Benzer & Groupie Doobie",
+        bar: "Stop being a presenter, it's not even cool, it's 5-to-1 Benzer / ... And your girl is a groupie, trust me, she gets passed round like a doobie!",
+        explanation:
+          "Attacks RP's presenter image and relationship in Round 2.",
+      },
+      {
+        performer: "Gaztime",
+        theme: "Round 2 — Beat It & D5V",
+        bar: "In your gang you're the weakest, got bars bigger than the gap in your teeth is / Take MJ's advice and just beat it, before you end up needing a D5V!",
+        explanation:
+          "Mixes a Michael Jackson 'Beat It' reference with a dental gap roast.",
+      },
+      {
+        performer: "Gaztime",
+        theme: "Round 2 — 'You Don't Want Round Three'",
+        bar: "I told him a dream and he [EXPLETIVE] bought it — you don't want round three, [EXPLETIVE] forfeit!",
+        explanation:
+          "Closes his second round by daring RP to forfeit.",
+      },
     ],
     coolMoments: [
       "TheRealRP's hilarious and culturally sharp 'Garys / ecstasy pills' naming scheme in Round 2, connecting Gaztime's real name with iconic British rave slang to immense crowd laughter.",
@@ -2641,6 +2732,90 @@ export const talkIsCheapClashData: Record<string, TalkIsCheapClashRecord> = {
         explanation:
           "Blxtz opens Round 3 with high-energy grime braggadocio, declaring ring dominance over Flowen and referencing Dog Squad partner Tricky with forensic glove and fingerprint imagery.",
       },
+      {
+        performer: "Flowen",
+        theme: "Round 1 — Food on Tick & Relapse Setup",
+        bar: "Nobody's heard of this useless [EXPLETIVE] apart from who sells him his food on tick / ... Your old boy Relapse organised this, so now you're getting buried, you can thank him!",
+        explanation:
+          "Flowen opens Round 1 by mocking Blxtz's obscurity and crediting Relapse for setting up the matchup.",
+      },
+      {
+        performer: "Flowen",
+        theme: "Round 1 — Berlin Shows & 7Wxve Spin",
+        bar: "The shows in Berlin, man, I've been with them — in fact now, Blxtz, you ain't even doing them / He used to get booked for shows and he'd ruin them / Spun by 7Wxve, oh my God! Blxtz, you go and pull the ugliest munters, so that's why you go join Dog Squad!",
+        explanation:
+          "Recalls Blxtz's past loss to 7Wxve and uses it to roast his Dog Squad crew.",
+      },
+      {
+        performer: "Flowen",
+        theme: "Round 2 — Skinny Wallet & 10 Years No Cheddar",
+        bar: "Skinny-ass guy with a skinny-ass wallet / ... You've been spitting bars every day for the last 10 years, and you still haven't got any better — he still hasn't got any cheddar!",
+        explanation:
+          "Attacks Blxtz's longevity without financial or lyrical progression.",
+      },
+      {
+        performer: "Flowen",
+        theme: "Round 2 — Gelatos & Sherbet Licorice",
+        bar: "The only time that you've got gelatos is when you buy ice cream for little kids / When you try to lure them in with sweets, is the only time you've got the sherbet licorice!",
+        explanation:
+          "Turns sweet-shop imagery into a dark Round 2 punchline.",
+      },
+      {
+        performer: "Flowen",
+        theme: "Round 3 — 1,000 Tunes & No Hit",
+        bar: "Don't rate these man, not one bit — 1,000 tunes and not one hit!",
+        explanation:
+          "Dismisses Blxtz's entire music catalog in a single couplet to open Round 3.",
+      },
+      {
+        performer: "Flowen",
+        theme: "Round 3 — Double-Dropped Perky & Relapse Irony",
+        bar: "I'm the doctor, you're about to get chopped, no surgery / Trying to win, have you double-dropped a perky following on his pharmaceutical journey? / ... Relapse like your boy, that's irony!",
+        explanation:
+          "Pairs medical and pharmaceutical imagery with a wordplay nod to Blxtz's friend Relapse.",
+      },
+      {
+        performer: "Blxtz",
+        theme: "Round 1 — Flow Zone & London Central",
+        bar: "Flow Zone, who really heard of the movement? Trying to piggyback off your bros, oh no / ... Your mum's house busy like London Central — I do this with ease, you'll find this [EXPLETIVE] stressful!",
+        explanation:
+          "Questions Flowen's Flow Zone collective and contrasts ease with stress.",
+      },
+      {
+        performer: "Blxtz",
+        theme: "Round 1 — Petrol & Extraterrestrial",
+        bar: "I'll soak him in petrol / Head-top bars, I'll melt a country and ball — more than a tiny spot, he's first pebble / They know about Blxtz, I'm extraterrestrial!",
+        explanation:
+          "Closes his Round 1 sixteen with escalating scale from pebble to extraterrestrial.",
+      },
+      {
+        performer: "Blxtz",
+        theme: "Round 2 — Badminton Racket & Bronze at Most",
+        bar: "Local flows and I might spell gold when I go for the gold — you're bronze at most! / ... Swing on you with a badminton racket!",
+        explanation:
+          "Contrasts Olympic medal tiers before landing a playful sporting threat.",
+      },
+      {
+        performer: "Blxtz",
+        theme: "Round 2 — Swerved Your Last CD",
+        bar: "Yeah, I swerved your last CD like avoiding a crash, because your bars are hit and miss!",
+        explanation:
+          "Uses driving imagery ('swerved', 'crash', 'hit and miss') to dismiss Flowen's recorded music.",
+      },
+      {
+        performer: "Blxtz",
+        theme: "Round 2 — Lamp & Trance",
+        bar: "Throw hands, dumb man's dance — no cap, right on, put him in a trance / You can't level with me or my gang — my team's on a ball, light into a lamp!",
+        explanation:
+          "Closes Round 2 with high-energy Dog Squad unity.",
+      },
+      {
+        performer: "Blxtz",
+        theme: "Round 3 — D-O-G & Ford or Vespa",
+        bar: "Everyone attest with a D-O-G, you don't want war with me and my team / ... Roll through — Vectra, Ford or Vespa!",
+        explanation:
+          "Closes out his final round with Dog Squad spelling and vehicle imagery.",
+      },
     ],
     coolMoments: [
       "Blxtz's electrifying 'That's me / that's you' antithesis scheme in Round 2, which had Freedom Mills chanting along and triggered a massive crowd reload.",
@@ -2833,6 +3008,104 @@ export const talkIsCheapClashData: Record<string, TalkIsCheapClashRecord> = {
         bar: "I'll get Callyman Sam, put his dick in your mum / Afghan Dan, put his dick in your mum / K to the O, throw a couple of bricks at your mum / And you're done, you got your full stock and your dad's bum!",
         explanation:
           "Shelton falls back on his Blackpool roots, name-dropping fellow BGMedia legends Callyman Sam and Afghan Dan to overwhelm Relapse with sheer Northern nostalgia.",
+      },
+      {
+        performer: "Relapse",
+        theme: "Round 1 — Limp Bizkit & Ricko Photo Angle",
+        bar: "I'm rolling like Limp Bizkit, it's simplistic, I'll leave him twisted / Ricko and Shelton are big [EXPLETIVE], send each other them sick [EXPLETIVE] pics!",
+        explanation:
+          "Pairs a Limp Bizkit reference with a crude jab linking Shelton and fellow Blackpool MC Ricko.",
+      },
+      {
+        performer: "Relapse",
+        theme: "Round 1 — Tricky Phone Callback & Dealer Tick List",
+        bar: "[EXPLETIVE] all the talk, it's cheap, it's big business — you run every dealer's tick list / Wormy geezer, looking like you're gonna back out your phone just like Trick did!",
+        explanation:
+          "Ties the league name into debt jokes and a callback to Tricky pulling out his phone.",
+      },
+      {
+        performer: "Relapse",
+        theme: "Round 2 — Blackpool Predator & Chucky",
+        bar: "You're a Blackpool predator — right now you're more than a beast and Chucky, you're evil and dotty, it's mucky / I didn't know about you until you got spoiled by Tricky!",
+        explanation:
+          "Stacks horror-doll imagery with another callback to Shelton's scene history.",
+      },
+      {
+        performer: "Relapse",
+        theme: "Round 2 — Rizla BMI & Muppet / Mongrel",
+        bar: "You've got the same BMI as a Rizla — are you a missus or mister? / ... You remind me of a Muppet or Mongrel!",
+        explanation:
+          "Mocks Shelton's thin build with a Rizla rolling-paper comparison.",
+      },
+      {
+        performer: "Relapse",
+        theme: "Round 3 — Uncle Fester & Hannibal Lecter",
+        bar: "You look like Uncle Fester, GTA's Lester / Child molester, chubby-looking Hannibal Lecter!",
+        explanation:
+          "Opens Round 3 with a rapid-fire trio of unsettling pop-culture comparisons.",
+      },
+      {
+        performer: "Relapse",
+        theme: "Round 3 — WhatsApp Group Chat & Blue Tack",
+        bar: "You know it's getting sticky like blue tack — my name's old weight, I don't need to prove that / You was at a kids' disco and we all sent it in a WhatsApp group chat!",
+        explanation:
+          "Builds on the Round 3 opener with modern group-chat mockery.",
+      },
+      {
+        performer: "Shelton",
+        theme: "Round 1 — Doner Meat & BTEC Potter Payper",
+        bar: "It's Talk Is Cheap, after the clash you be ordering doner meat / He's found where your grime's in — reject BTEC Potter Payper wannabe!",
+        explanation:
+          "Mocks Relapse's appetite and compares his style to a budget Potter Payper.",
+      },
+      {
+        performer: "Shelton",
+        theme: "Round 1 — Bogwash a Geek & Stalking Streets",
+        bar: "If I see him in the toilets, I'll bogwash a geek — he's nonstop a teen / ... You stalk teenage girls in the streets all week!",
+        explanation:
+          "Throws aggressive Round 1 schoolyard and street insults.",
+      },
+      {
+        performer: "Shelton",
+        theme: "Round 2 — Schooling a Man & Bank Bursaries",
+        bar: "Are you mad that I'm schooling a man? / ... Tramp, beg bursaries from the bank — claim you get Cali with your 3.5 bank!",
+        explanation:
+          "Questions Relapse's finances and drug claims in Round 2.",
+      },
+      {
+        performer: "Shelton",
+        theme: "Round 2 — Cali Spliff & Twigs",
+        bar: "I'm like a Cali spliff, you man are twigs and boss / Your life revolves around dicks and puffs — today you're a victim, bruv!",
+        explanation:
+          "Contrasts himself with Relapse's crew in his second Round 2 sixteen.",
+      },
+      {
+        performer: "Shelton",
+        theme: "Round 2 — Belly Slap & Deal With Your Dad",
+        bar: "After I [EXPLETIVE] your Mrs, I'll give my belly a slap / Calm down, son, cause you're gonna get dealt with properly if you try and yell at your dad!",
+        explanation:
+          "Uses paternal dominance framing to close his second round.",
+      },
+      {
+        performer: "Shelton",
+        theme: "Round 3 — Jay the Snake & Brummie Claim",
+        bar: "Growing up you were called Jay the Snake / Born Welsh, but your tams were raised — and he claimed you were a Brummie!",
+        explanation:
+          "Challenges Relapse's regional identity and past nickname.",
+      },
+      {
+        performer: "Shelton",
+        theme: "Round 3 — Wobble Away & Flamboy",
+        bar: "You obviously be going for the wobbly grave — yo, you don't walk, you just wobble away! / Fart boy, you're a fanboy, you're a flamboy, gay boy — your middle name's Becky!",
+        explanation:
+          "Targets Relapse's size and delivery with rapid-fire internal rhymes.",
+      },
+      {
+        performer: "Shelton",
+        theme: "Round 3 — Too Heavy for the Scale",
+        bar: "Can't step up on my scale, car — I think you're too heavy! Smelly, and your crew got [EXPLETIVE] fed in!",
+        explanation:
+          "Closes his third round with one final weight jab.",
       },
     ],
     coolMoments: [
@@ -3924,6 +4197,125 @@ export const talkIsCheapClashData: Record<string, TalkIsCheapClashRecord> = {
         explanation:
           "Afrodon closes the battle with an infectious new flow pattern repeating 'the other way round', culminating in an animated comparison to Po and villain Tai Lung from Kung Fu Panda.",
       },
+      {
+        performer: "Anbu Sensei",
+        theme: "Round 1 — Cyclops & Eye on the Prize",
+        bar: "I can't lie, you're somebody's X-Men / I don't understand you too much, but you know I got my eye on the prize like Cyclops!",
+        explanation:
+          "Opens his Round 1 freestyle by flipping X-Men mutant Cyclops into a focus pun.",
+      },
+      {
+        performer: "Anbu Sensei",
+        theme: "Round 1 — Liam Neeson Taken Wordplay",
+        bar: "I'm not Liam Neeson — one, two, three, this [EXPLETIVE] didn't get taken!",
+        explanation:
+          "Uses Liam Neeson's Taken franchise to dismiss Afrodon's threat level.",
+      },
+      {
+        performer: "Anbu Sensei",
+        theme: "Round 1 — SpongeBob, Ray J & Billy and Mandy",
+        bar: "Your girl was giving me dome, SpongeBob, it's like Sandy / I'm like Ray J, know that I'm relative to Brandy / Most of the people, they know it's gonna get Grim Adventures right now, like Billy and Mandy!",
+        explanation:
+          "Chains three rapid-fire pop-culture and cartoon rhymes (Sandy Cheeks, Ray J & Brandy, The Grim Adventures of Billy & Mandy).",
+      },
+      {
+        performer: "Anbu Sensei",
+        theme: "Round 1 — DBZ Final Flash, Bleach & Sasuke",
+        bar: "Put your head through the wall and I'm doing one Final Flash / ... I've bleached your skin, Senbonzakura / Most of the people, they see my eyes go red — Uchiha, Sasuke, that's them anime bars!",
+        explanation:
+          "Stacks Dragon Ball Z, Bleach, and Naruto anime references at 140 BPM.",
+      },
+      {
+        performer: "Anbu Sensei",
+        theme: "Round 2 — CEX Worker vs Sex Worker",
+        bar: "You're not getting paid for this clash, you're a free worker / Get a game like a C-E-X worker / I know your mum, she's like, she's a S-E-X worker!",
+        explanation:
+          "Uses phonetic spelling to pivot from UK retail chain CEX to a sex worker jab.",
+      },
+      {
+        performer: "Anbu Sensei",
+        theme: "Round 2 — Foster Home Shoes & Kids' Section",
+        bar: "I don't care about the shoes you got on, you got them shoes from a foster home / ... Floor said he saw you at the till when you were shopping in the kids' section!",
+        explanation:
+          "Mocks Afrodon's footwear and stature by claiming he shops in the children's department.",
+      },
+      {
+        performer: "Anbu Sensei",
+        theme: "Round 3 — Bryan Fury Tiger Knee & Hadouken",
+        bar: "Hit him with an uppercut, an uppercut, uppercut — it's not a Tiger Knee, even if it came from Bryan / ... This one here is a really Hadouken!",
+        explanation:
+          "Continues the fighting-game barrage with Tekken's Bryan Fury and Street Fighter's Hadouken.",
+      },
+      {
+        performer: "Anbu Sensei",
+        theme: "Round 3 — Eid & Ramadan Fasting Bar",
+        bar: "They already know that I don't even fast / ... Your mum was celebrating me on Eid, you know that she didn't eat me up on Ramadan!",
+        explanation:
+          "Plays on 'fast' (speed vs fasting) across Eid and Ramadan.",
+      },
+      {
+        performer: "Anbu Sensei",
+        theme: "Round 3 — Kenpachi Zaraki & Itachi",
+        bar: "Maybe I'll go with the sword like Kenpachi Zaraki / Know that I'll kill your kin like Itachi!",
+        explanation:
+          "Closes his third-round anime run with Bleach's Kenpachi and Naruto's Itachi.",
+      },
+      {
+        performer: "Afrodon",
+        theme: "Round 1 — Wheelchair Access & Consent",
+        bar: "Why Anbu's mum not here right now? Couldn't get through the wheelchair access! / ... I heard this guy slept with Kutcher, but the difference: she didn't consent to it!",
+        explanation:
+          "Afrodon opens the freestyle clash with immediate shock-value aggression.",
+      },
+      {
+        performer: "Afrodon",
+        theme: "Round 1 — Charity Match & Beard Roast",
+        bar: "You're just a charity match, they really do know it's a fact / ... You mad at me cause you can't grow no hair, you ain't got a beard!",
+        explanation:
+          "Dismisses Anbu's booking and mocks his lack of facial hair.",
+      },
+      {
+        performer: "Afrodon",
+        theme: "Round 2 — Goku Black, Zamasu & Callaloo",
+        bar: "I can't [EXPLETIVE] Goku, Blackout, Tigger, like Zamasu / This guy said it's spicy when he eats Callaloo!",
+        explanation:
+          "Mocks Anbu's Dragon Ball Super references alongside Caribbean food banter.",
+      },
+      {
+        performer: "Afrodon",
+        theme: "Round 2 — Kandi & Crying Callback",
+        bar: "I wouldn't mention Kandi if I was you, otherwise you might start crying again!",
+        explanation:
+          "Brings up Anbu's emotional reaction from his Kandi clash.",
+      },
+      {
+        performer: "Afrodon",
+        theme: "Round 2 — PenGame Academy Dropout",
+        bar: "You keep talking about PenGame, give me a minute, G / Cause on PenGame, bro, you didn't even make it past the first set of Academy!",
+        explanation:
+          "Attacks Anbu's PenGame Academy run directly.",
+      },
+      {
+        performer: "Afrodon",
+        theme: "Round 3 — Little Mac & Ultra Attack",
+        bar: "Punch-Out like I'm Little Mac / ... They really know that we rap for the attack, or 4-4-2 if we ultra attack!",
+        explanation:
+          "Opens Round 3 with Punch-Out!! and football formation imagery.",
+      },
+      {
+        performer: "Afrodon",
+        theme: "Round 3 — G-Zone vs G-Spot",
+        bar: "We've got G-Zone, but if you bring your girl right now, I've got a G-Spot!",
+        explanation:
+          "Flips the G-Zone battle platform name into an adult punchline.",
+      },
+      {
+        performer: "Afrodon",
+        theme: "Round 3 — Hole in One & Arteta",
+        bar: "You can die, get a hole in one, it's like Tiger / And they already know that I'm Arteta!",
+        explanation:
+          "Closes his third round with Tiger Woods golf and Arsenal manager Mikel Arteta references.",
+      },
     ],
     coolMoments: [
       "The historic occasion of this clash being the first-ever 140 BPM off-the-top freestyle battle in Talk Is Cheap history.",
@@ -4088,6 +4480,132 @@ export const talkIsCheapClashData: Record<string, TalkIsCheapClashRecord> = {
         explanation:
           "Deeno invokes northern battle royalty—Hunter, Zen, Dialect, and Spango—to argue that the scene's elite MCs secretly hold Ra'Siah in low regard.",
       },
+      {
+        performer: "Ra'Siah",
+        theme: "Round 1 — Grave-Digging Shovel Shock Scheme",
+        bar: "Look, let me keep it a buck / If your nan was alive then I'd ask her for a [EXPLETIVE] / But she's old, playing games, and she's stuck in the mud — grab a shovel and go dig her up / I'll dig up your dusty granddad too so I can turn the old man to a cuck and he can watch his old wife get [EXPLETIVE]!",
+        explanation:
+          "Ra'Siah crosses every boundary in Round 1 with a graphic shock-value scheme targeting Deeno's deceased grandparents.",
+      },
+      {
+        performer: "Ra'Siah",
+        theme: "Round 1 — JJB Sports & Roll Round",
+        bar: "I can't slow down, you still shop at JJB's even though they closed down / ... I've heard your girlfriend don't give you no head, but she's always making you go down / When you fall over, you roll round!",
+        explanation:
+          "Combines defunct UK sportswear retailer JJB Sports with physical comedy about Deeno's size.",
+      },
+      {
+        performer: "Ra'Siah",
+        theme: "Round 2 — Coronation Street & Foot Fetish Roast",
+        bar: "You walk through Coronation Street and your skin's flaky like an Asian sweet / Got a foot fetish, you love tasting feet / Not a cool guy, you're a blatant creep!",
+        explanation:
+          "Follows the Digga D parody with sharp British soap-opera and hygiene insults.",
+      },
+      {
+        performer: "Ra'Siah",
+        theme: "Round 2 — Winnie the Pooh & PenGame Pay Check",
+        bar: "The only person I respect from PenGame is Anbu, Trappy and Drizzy, you [EXPLETIVE] / I don't know who you've been listening to — stood there looking like Winnie the Pooh / ... The man got paid like 50 pounds for his clashes on PenGame!",
+        explanation:
+          "Mocks Deeno's appearance as Winnie the Pooh while dismissing his PenGame earnings.",
+      },
+      {
+        performer: "Ra'Siah",
+        theme: "Round 2 — Exposing the Tap Violation",
+        bar: "You let Tap violate your whole life / ... If that was me, I'm not having that — that's not allowed in my habitat!",
+        explanation:
+          "Brings up alleged behind-the-scenes scene politics involving Tap to challenge Deeno's street credibility.",
+      },
+      {
+        performer: "Ra'Siah",
+        theme: "Round 3 — PenGame Crybaby & G-Zone Migration",
+        bar: "I can't believe you was on PenGame, then you left PenGame crying about PenGame! / Bro, I never rated your PenGame... / And then you went running to G-Zone — now you're on G-Zone, all about G-Zone!",
+        explanation:
+          "Dismantles Deeno's league-hopping history from PenGame to G-Zone.",
+      },
+      {
+        performer: "Ra'Siah",
+        theme: "Round 3 — 'Time to Retire' & P45",
+        bar: "We'll just stop you from battling if you want, my dog / Time to retire and say goodbye, dog / How many platforms have you been on?",
+        explanation:
+          "Calls back to the pre-clash retirement wager ('P45 waiting') to close out his third round.",
+      },
+      {
+        performer: "Ra'Siah",
+        theme: "Round 3 — White Man's Bar & YouTube Dig",
+        bar: "It's funny, I went on your YouTube and saw / That he only performs in a white man's bar!",
+        explanation:
+          "Mocks Deeno's live music performances and YouTube catalog.",
+      },
+      {
+        performer: "Deeno",
+        theme: "Round 1 — Ryno Comparison & Hunter Threat",
+        bar: "Let me start off with a drip to the guys — everyone knows I feel like Ryno / But I'm not getting allegations on side... / I know you think you're tough, but I know the owner — I'll get Hunter to [EXPLETIVE] you up!",
+        explanation:
+          "Deeno opens by referencing Ryno and threatening to bring in northern heavyweight Hunter.",
+      },
+      {
+        performer: "Deeno",
+        theme: "Round 1 — PenGame vs G-Zone Champion",
+        bar: "That's what father said right now: got this PenGame champ / Battling G-Zone champion — a G-Zone you're never gonna be, bro!",
+        explanation:
+          "Frames the clash as a champion-versus-champion showdown between G-Zone and PenGame.",
+      },
+      {
+        performer: "Deeno",
+        theme: "Round 1 — Wet Like a Flannel & Frisbee",
+        bar: "My man thinks he's a bad man, but this guy is wet like a flannel / ... Thinking you could ever diss me, send my spirit to the sky — another coming back straight like a frisbee!",
+        explanation:
+          "Deeno closes Round 1 with rapid-fire grime threats and a frisbee rebound punch.",
+      },
+      {
+        performer: "Deeno",
+        theme: "Round 2 — Honey Bear & Spaghetti Twat",
+        bar: "This is my first grime clash, and I'm spinning a Ra'Siah — been doing this [EXPLETIVE] for years, I don't even care / ... I could never be scared of some spaghetti twat who used to call himself Honey Bear!",
+        explanation:
+          "Deeno mocks Ra'Siah's earlier alias 'Honey Bear' to open Round 2.",
+      },
+      {
+        performer: "Deeno",
+        theme: "Round 2 — Spectacles & Breaking Glass",
+        bar: "Your bars aren't respectable, you look like a character from Spectacles / You can't see me breaking these spectacles!",
+        explanation:
+          "Plays on 'Spectacles' and 'can't see me' before his Round 2 cadence stumbles.",
+      },
+      {
+        performer: "Deeno",
+        theme: "Round 2 — Marcus Freckleton & 'What Do You Mean?'",
+        bar: "I've got dialect you won't understand, and I'm ginger too — Marcus Freckleton / ... Look, I said: what do you mean? You ain't on [EXPLETIVE], bro!",
+        explanation:
+          "Owns his ginger hair with a Marcus Freckleton reference before getting caught in his 'What do you mean?' loop.",
+      },
+      {
+        performer: "Deeno",
+        theme: "Round 3 — G-Zone Default & 'Can't Smoke Deeno'",
+        bar: "If he came G-Zone, he would get deep-throated! / ... Can't smoke me, can't smoke Deeno — not one time, and you're gonna get reloaded!",
+        explanation:
+          "Defends his home platform G-Zone in Round 3.",
+      },
+      {
+        performer: "Deeno",
+        theme: "Round 3 — ASAP Rocky, Relli & YNW Melly",
+        bar: "You're my flag agent like ASAP Rocky / You're a snitch boy like ASAP Relli / ... Like YNW Melly, I'mma piss on his skin!",
+        explanation:
+          "Strings together US rap legal references (ASAP Rocky, ASAP Relli, YNW Melly) in his closing round.",
+      },
+      {
+        performer: "Deeno",
+        theme: "Round 3 — K-I-S-S-I-N-G Spelling & Dyslexic",
+        bar: "You a P-A-S-S-I-V-E / You a K-I-S-S-I-N-G / While I'm making her chew — yo, I don't think that he gets it, spelling her name in pussy sounds dyslexic!",
+        explanation:
+          "Uses playground spelling cadence to set up a punchline.",
+      },
+      {
+        performer: "Deeno",
+        theme: "Round 3 — 'The Real Ryno' Closer",
+        bar: "My man thinks that he was on beef — this is the real Rhino, not him!",
+        explanation:
+          "Closes his third round by claiming the heavyweight 'Rhino' mantle.",
+      },
     ],
     coolMoments: [
       "Ra'Siah's unforgettable Round 3 'size of a paddling pool' height-to-width roast that had the Savanna venue erupting in laughter.",
@@ -4110,68 +4628,73 @@ export const talkIsCheapClashData: Record<string, TalkIsCheapClashRecord> = {
     },
   },
   "tricky-vs-ryno": {
-    winner: "Tricky",
+    winner: "Ryno",
     resultSource: "lota",
-    statusNote: "Tricky won by decision",
+    statusNote: "Ryno wins (LOTA result)",
     archiveStatus: "complete",
     clashSummary:
-      "Tricky vs Ryno took place at Talk Is Cheap: Inception on 28 March 2026 at Savanna Restaurant & Cocktail Bar in Birmingham, hosted by Dialect. A fiercely hostile Northern derby pitting aggressive, high-tempo battle rap stalwart Tricky against Prizefighter Season 3 champion Ryno from Burnley, the clash was steeped in personal bad blood, long-standing scene tension, and genuine physical animosity that repeatedly threatened to spill over into violence.\n\nRound 1 began with Tricky launching straight into an incendiary, line-crossing offensive, weaponizing real-world criminal allegations against Ryno by attacking his dropped police charges ('Don't mean you ain't no rapist just cause you all got dropped on an NFA... when a girl says no it means no, not just go ahead anyway and penetrate!'). Ryno retaliated with crude shock-value insults targeting Tricky's partner Tiffany and his family. However, Tricky completely seized control of the room with what became the clash's funniest and most quoted comedic sequence—ruthlessly interrogating Ryno over his lisp and inability to pronounce the word 'the': 'How can this guy mark up a verse when you can't even say the letters T-H-E? Learn how to speak you freak before you jump on a beat then come against me! Question question, I have a question: How come you can't fucking say the word the? Like bruh, what are you duh? It's just three fucking letters, it's not that much effort my bro, just try it and learn!' Tricky followed up by alleging Ryno trapped a girl in his house until she fled to a police station, leaving Ryno scrambling to respond.\n\nRound 2 saw Ryno open with personal attacks targeting Tricky's family ('Your mom looks like Davy Jones and her face all sunk like a navy boat'), roasting Tricky's brother Blxtz for not showing up to the venue, and labeling Tricky a 'manky ganky nasty lanky trampy northern monkey'. He then delivered a repetitive, rhythmic chant mocking Tricky for never getting paid by battle leagues ('Shut your mouth cause you've never been paid! Prizefighter: never been paid! On the flop: never been paid!'). Tricky immediately called out Ryno for repeating his verse twice, took the mic, and unleashed an off-the-top freestyle rebuttal: declaring himself the 'grime scene warrior', accusing Ryno of sniffing glue, and roasting his partner's weight with a pole-dancing collapse jab.\n\nRound 3 developed into an absolute clinic of crowd control by Tricky. Weaponizing Ryno's Burnley origins, Tricky led the venue in a venomous, repetitive chorus that drowned out his opponent: 'Man can't hurt me, you're from Burnley, you heard me: FUCK OFF! That's right, you and your action: FUCK OFF! Put your mic down bro, yeah shut up, that's it! I thought Rhinos had a big nose, and I seen your brother's nose and I was like: FUCK OFF!' He followed up by reminding Ryno of getting battered by Relapse. Ryno attempted to respond with impetigo, Milo, and silo schemes, but as Tricky continued to taunt him, the battle boiled over into physical confrontation. An argument erupted over personal space and head-patting ('Don't pat me on the head!'), culminating in Ryno slapping Tricky with a plastic black drinking straw and swatting his red cup ('You look like a twat with juice in your red cup, I slap you in the face with a black straw!'). Host Dialect and security had to physically intervene to separate both MCs and restore order.\n\nTricky earned an emphatic 3-0 unanimous decision victory, propelled by his lethal Round 1 NFA allegations, his viral 'say the word the' breakdown, and his dominant Round 3 'FUCK OFF' Burnley anthem.",
+      "Tricky and Ryno clashed at Talk Is Cheap: Inception on 28 March 2026 at Savanna Restaurant & Cocktail Bar in Birmingham, hosted by Dialect with Mokka on the decks. Matching Burnley's Tricky—Dog Squad member, brother of Blxtz, and a veteran of Talk Is Cheap's 2019 Verbal Warning card and Prizefighter—against Leicester's aggressive off-the-dome specialist Ryno, the battle turned into one of the card's most volatile grudge matches, colliding heavy personal allegations with relentless freestyle showmanship and live physical friction.\n\nTricky took the opening round with the cleaner structured punches. He came straight out targeting Ryno's dropped NFA police case across an early reload, then landed his sharpest comedic angle in his second sixteen: chaining THC and B&B into T-H-E before pausing his flow to ask why Ryno could not pronounce the three-letter word 'the'. He closed with a second reloaded passage alleging a weekend incident that ended at a police station. Ryno fired back with rapid shock-value multis aimed at Tricky and his partner Tiffany, a Universal Credit, Jobseekers, Income Support and PIP benefit scheme resolving on 'I think I've been tricked', an immediate off-the-dome rebuttal denying the allegation and pivoting into a mother joke, and a closing 'no more' verse capped by a Street Fighter 'Hadouken' punch. At the bell, Dialect warned both MCs to keep physical contact to a minimum and told Tricky not to talk through Ryno's rounds.\n\nRound two swung the clash decisively toward Ryno. He opened with a maritime visual pairing Pirates of the Caribbean's Davy Jones with a sunken navy boat, an '80 blokes' paternity jab, the rapid 'manky, ganky, nasty, lanky, trampy northern monkey' chain, and a direct callout of Tricky's absent brother Blxtz. His second written block drilled a rhythmic 'never been paid' refrain across Prizefighter, Don't Flop, and PenGame—ending on a deliberate fake-out—before Ryno accidentally launched back into his Round 1 'no more' verse. When Tricky loudly mocked him for repeating the sixteen ('he said it twice!'), Ryno leaned fully into his 'best freestyler in the country' claim: spraying off the cuff over a beat he said wasn't his, hijacking Tricky's cadence for a 'sniffing on the glue' run after Tricky's 'grime scene warrior' verse, and goading Tricky into shouting 'I can freestyle too!'. After Tricky offered a loose Instagram double-click freestyle, Ryno countered immediately off the dome with a pole-dance gaff-collapse punchline aimed at Tiffany and a 'hold an L' closer to take the round.\n\nRyno took complete command of the room in the third. Abandoning his opening written setup mid-bar, he detonated a venue-wide refrain mocking Tricky's Lancashire roots and inflection—'That's right, you and your accent: FUCK OFF! Man can't hurt me, you're from Burnley, when you've heard me: FUCK OFF!'—reloading it from the top and landing the battle's biggest haymaker by contrasting his own moniker with Blxtz ('I thought Rhinos had a big nose — and I seen your brother's nose, and I was like: FUCK OFF!'). Tricky answered by bringing up Ryno's phone-assisted loss to Relapse, questioning his Words Are Weapons claim, and arguing in his final verse that chaotic antics like Ryno's would be 'the death of the grime', though he stumbled while trying to parody Ryno's earlier 'every time I see him' pattern. Ryno piled on with a dense '-o' rhyme run linking impetigo, a five-pound note, purple Tweenies character Milo, and 'nuking a silo', before accelerating into a rapid 'level up / venom' pocket.\n\nAs Tricky kept talking over Ryno's closing bars and patted him on the head, tensions boiled over. Telling Tricky not to touch him, Ryno wove the flashpoint straight into an on-beat freestyle—mocking the juice in Tricky's red cup and slapping him in the face with a black plastic drinking straw ('It's just a black straw, my bro, don't cry!') as Tricky put his mic down to confront him. Dialect and venue staff stepped between the pair while Dialect issued a firm reminder to keep the war strictly lyrical. Across the three rounds, Ryno takes a 2–1 LOTA decision on the strength of his Round 2 freestyle takeover and dominant Round 3 crowd control.",
     performanceAnalysis: [
       {
         performer: "Tricky",
         overview:
-          "Tricky delivered a relentless, hostile, and utterly dominant performance, proving why he is one of the most abrasive and effective clash MCs in the UK underground. Rather than sticking to generic battle bars, Tricky attacked Ryno's real-life vulnerabilities with surgical precision—from the shocking NFA rape allegation opener to his hilarious deconstruction of Ryno's lisp. His ability to lead the room in unified hostility with his Round 3 'FUCK OFF' Burnley chorus completely drowned out Ryno's counters and forced his opponent into a physical loss of composure.",
+          "Tricky came out with venomous personal intent and took Round 1 on the strength of his clearest written hooks. His ability to slow the grime pocket down for the conversational 'T-H-E / say the word the' breakdown gave him his biggest reload of the clash, and he spotted Ryno's repeated verse immediately in Round 2. However, persistent side-talking during Ryno's rounds, a shaky off-the-dome exchange once baited into freestyling, and losing composure during the final-round straw confrontation allowed Ryno to seize control of the room over the second half of the battle.",
         lyricalThemes:
-          "Real-world criminal allegations (NFA rape charges, police station reports); speech impediments and pronunciation mockery (unable to say the word 'the'); glue-sniffing accusations; brother Blxtz loyalty; the venomous 'FUCK OFF' Burnley crowd chant; Relapse battle defeat callback; pole dancing and partner Tiffany roasts; physical dominance and MMA threats.",
+          "Dropped NFA police-case allegations; speech and pronunciation mockery ('T-H-E' / unable to say 'the'); MMA ground-and-pound threats; calling out repeated material; 'keyboard warrior' vs 'grime scene warrior' framing; Instagram double-click freestyling; Ryno's phone-read loss to Relapse and Words Are Weapons resume check; defending traditional grime standards ('death of the grime').",
         keyTechnicalHighlights: [
           {
-            title: "The 'Say the Word The' Speech Impediment Breakdown",
+            title: "Round 1: THC Into the 'Say the Word The' Breakdown",
             description:
-              "In Round 1, Tricky executes one of the funniest, most devastating crowd-reaction sequences in Talk Is Cheap history, stopping the flow to interrogate Ryno over his lisp: 'How can this guy mark up a verse when you can't even say the letters T-H-E? ... Question question, I have a question: How come you can't fucking say the word the? Like bruh, what are you duh? It's just three fucking letters, it's not that much effort my bro, just try it and learn!'",
+              "Tricky bridges 'THC' and 'B&B' into spelling 'T-H-E', then drops into a conversational interrogation asking how Ryno struggles with a three-letter word—earning an instant Savanna reload.",
           },
           {
-            title: "The NFA Rape Allegation & Police Station Angle",
+            title: "Round 1: NFA Allegation Opener & Station Narrative",
             description:
-              "In Round 1, Tricky lands heavy psychological damage by exposing a real-world legal case that was dropped on NFA (No Further Action): 'Don't mean you ain't no rapist just cause you all got dropped on an NFA... when a girl says no it means no, not just go ahead anyway and penetrate!'",
+              "Tricky opens at maximum hostility by attacking Ryno's dropped NFA case and extends the angle in his second sixteen with a weekend house and police-station sequence.",
           },
           {
-            title: "The 'FUCK OFF / You're From Burnley' Crowd Refrain",
+            title: "Round 2: Live Repetition Callout & 'Grime Scene Warrior'",
             description:
-              "In Round 3, Tricky orchestrates a deafening venue-wide chant that completely buried Ryno: 'Man can't hurt me, you're from Burnley, you heard me: FUCK OFF! / That's right, you and your action: FUCK OFF! / I thought Rhinos had a big nose, and I seen your brother's nose and I was like: FUCK OFF!'",
+              "Tricky catches Ryno accidentally re-spitting his Round 1 'no more' verse in real time, then answers Ryno's online insults by reframing himself from 'keyboard warrior' to 'grime scene warrior'.",
           },
           {
-            title: "The Off-the-Dome Freestyle Glue-Sniffing Rebuttal",
+            title: "Round 3: Relapse Callback & 'Death of the Grime' Critique",
             description:
-              "In Round 2, Tricky disarms Ryno's written 'never been paid' scheme by switching to pure freestyle, mocking Ryno's repetition and accusing him of sniffing glue.",
+              "Tricky challenges Ryno's veteran talk by citing a phone-assisted defeat to Relapse and questioning his Words Are Weapons claim before closing on a traditionalist 'death of the grime' attack.",
           },
         ],
       },
       {
         performer: "Ryno",
         overview:
-          "Prizefighter Season 3 champion Ryno brought his trademark northern grit, aggressive vocal cadence, and raw shock-value insults to the clash, but struggled to keep pace with Tricky's overwhelming psychological pressure. While he landed sharp personal blows in Round 2—notably his Davy Jones visual roast, his 'never been paid' chant, and attacking Tricky's brother Blxtz—his momentum was repeatedly sabotaged by repeating his bars, getting flustered by Tricky's interruptions, and ultimately losing his cool at the end of Round 3 in a bizarre physical confrontation involving a black drinking straw and a red cup.",
+          "Ryno weathered Tricky's heavy Round 1 personal offensive through sheer persistence, crowd-baiting humour, and fearless off-the-dome adaptability. Even when he accidentally repeated a Round 1 verse in Round 2, he refused to fold—turning Tricky's heckling into an extended freestyle clinic, jacking Tricky's flow pocket on the spot, and out-punching him off the cuff. In Round 3, Ryno owned the venue outright, leading the Birmingham crowd in the 'you're from Burnley: FUCK OFF!' reload, chaining dense '-o' multis, and converting a physical head-pat altercation into the battle's viral red-cup and black-straw freestyle closer.",
         lyricalThemes:
-          "Crude shock-value family insults (eating out of Tiffany's pum, robbing a grandmother having a seizure); Davy Jones and sunken navy boat caricatures; Blxtz sibling insults; 'manky ganky nasty lanky trampy northern monkey' rhyme chain; the 'never been paid' financial breakdown (Prizefighter, PenGame); impetigo and Milo rhymes; black straw and red cup physical confrontation.",
+          "Self-proclaimed 'best freestyler in the country' bravado; Burnley accent and northern mockery ('you're from Burnley: FUCK OFF!'); Tricky's brother Blxtz and Dog Squad ('waste dogs', Rhino vs Blxtz nose punch); partner Tiffany roasts (pole-dance gaff collapse); UK benefits (UC, Jobseekers, Income Support, PIP); Davy Jones maritime visuals; 'never been paid' multi-league roll-call; '-o' multisyllabics (impetigo, Tweenies Milo, silo, nitro); live red-cup and black-straw improvisation.",
         keyTechnicalHighlights: [
           {
-            title: "The Davy Jones & 80 Blokes Paternity Scheme",
+            title: "Round 3: The Burnley 'FUCK OFF' Anthem & Blxtz Nose Haymaker",
             description:
-              "In Round 2, Ryno opens with his best personal jab: 'Your mom looks like Davy Jones and her face all sunk like a navy boat / Tricky don't know who his dad is, but the fact is in between about 80 blokes!'",
+              "Scrapping his written opener mid-bar, Ryno turns Tricky's Burnley origins and accent into a thunderous call-and-response refrain, capping the reload by comparing a rhino's horn/nose to Tricky's brother Blxtz.",
           },
           {
-            title: "The 'Never Been Paid' Platform Chant",
+            title: "Round 2: Davy Jones, Northern Monkey & 'Never Been Paid' Fake-Out",
             description:
-              "In Round 2, Ryno hits Tricky with a rhythmic, repetitive financial roast: 'Shut your mouth cause you've never been paid! From day one man you've never been paid! Prizefighter: never been paid! On the flop: never been paid!'",
+              "Ryno stacks visual punches—sunken navy boat, six rapid '-anky/-ampy' adjectives, calling out absent Blxtz—and subverts his 'never been paid' league chant with an intentional fake-out.",
           },
           {
-            title: "The Blxtz Sibling Attack",
+            title: "Round 2: Flow-Jacking 'Sniffing Glue' & Tiffany Pole-Dance Freestyles",
             description:
-              "In Round 2, Ryno attacks Tricky's brother and fellow roster MC Blxtz: 'And bro yeah where is Blitz? Oh your brother didn't come through / Guess what mate: he's an ugly motherfucking prick, and guess what mate: yeah so the fuck are you!'",
+              "After being called out for repeating a verse, Ryno rides Tricky's own flow off the dome for the 'sniffing on the glue' run, baits Tricky into freestyling, and tops him immediately with the Tiffany pole-dance counter.",
           },
           {
-            title: "The Black Straw Face Slap Closer",
+            title: "Round 3: Impetigo, Purple Tweenies Milo & Silo Chain",
             description:
-              "At the end of Round 3, in the heat of a physical altercation, Ryno incorporates his environment: 'You look like a twat with juice in your red cup, I slap you in the face with a black straw!'",
+              "Ryno locks into a high-speed '-o' rhyme pocket linking skin condition impetigo, a five-pound note, purple Tweenies character Milo, 'nuking a silo', and 'nitro'.",
+          },
+          {
+            title: "Round 3: Live Red Cup & Black Straw Altercation Freestyle",
+            description:
+              "When Tricky talks through his closing 'level up' run and pats his head, Ryno stays in rhythm to roast the juice in Tricky's red cup and tap him with a black drinking straw on the punchline.",
           },
         ],
       },
@@ -4179,94 +4702,233 @@ export const talkIsCheapClashData: Record<string, TalkIsCheapClashRecord> = {
     notableBars: [
       {
         performer: "Tricky",
-        theme: "Round 1 — 'How Come You Can't Say The Word The' Breakdown",
-        bar: "How can this guy mark up a verse when you can't even say the letters T-H-E? / Learn how to speak you freak before you jump on a beat then come against me! / Question question, I have a question: How come you can't fucking say the word 'the'? / Like bruh, what are you duh? It's just three fucking letters, it's not that much effort my bro, just try it and learn!",
+        theme: "Round 1 — NFA Opener & MMA Threat",
+        bar: "Plus you all better get away / Don't mean you ain't no rapist just cause you all got dropped on an NFA / One right hook and I make man levitate... / I'll beat man down to the ground like MMA!",
         explanation:
-          "The consensus defining comedic haymaker of the battle. Tricky stops his flow to ruthlessly interrogate Ryno over his lisp and inability to pronounce 'the', bringing down the Savanna venue in uproarious laughter.",
+          "Tricky opens the clash with immediate personal hostility, attacking Ryno's dropped No Further Action case and earning an early reload.",
       },
       {
         performer: "Tricky",
-        theme: "Round 1 — NFA Rape Allegations & Police Case Angle",
-        bar: "Plus you all better get away / Don't mean you ain't no rapist just cause you all got dropped on an NFA / One right hook and a make man levitate... When a girl says no it means no, not just go ahead anyway and penetrate!",
+        theme: "Round 1 — Relegation & Future Bookings",
+        bar: "All this clash I'm a delegate, it's a relegate / When a girl says no it means no, not just go ahead anyway and penetrate / After this clash you're gonna find out how to get another [EXPLETIVE] booking never made!",
         explanation:
-          "Tricky opens the battle with devastating personal hostility, weaponizing real-life dropped police charges (NFA - No Further Action) to destroy Ryno's credibility.",
+          "Closes his opening sixteen by tying the accusation directly to Ryno's standing with promoters.",
       },
       {
         performer: "Tricky",
-        theme: "Round 3 — The 'FUCK OFF / You're From Burnley' Crowd Anthem",
-        bar: "Man can't hurt me, you're from Burnley, you heard me: FUCK OFF! / That's right, you and your action: FUCK OFF! / Put your mic down bro, yeah shut up, that's it! / I thought Rhinos had a big nose, and I seen your brother's nose and I was like: FUCK OFF!",
+        theme: "Round 1 — THC Into Letters T-H-E",
+        bar: "He acting smoke like THC, you sit in a classic air B&B / How can this guy murk up a verse when you can't even say the letters T-H-E? / Learn how to speak, you freak, before you jump on a beat then come against me!",
         explanation:
-          "Tricky orchestrates a deafening venue-wide chorus weaponizing Ryno's hometown of Burnley, completely overwhelming his opponent.",
+          "Uses the three-letter acronyms THC and B&B to tee up spelling T-H-E, introducing his sharpest comedic angle of the battle.",
       },
       {
         performer: "Tricky",
-        theme: "Round 2 — Glue-Sniffing Freestyle Rebuttal",
-        bar: "Freaking better move when I'm stepping in the room, cause you don't move why? Cause you're sniffing on the glue! / You lose copies but shit you don't use, guess what mate? Guaranteed you get slew!",
+        theme: "Round 1 — 'How Come You Can't Say the Word The?' Breakdown",
+        bar: "Question, question, I have a question: How come you can't [EXPLETIVE] say the word 'the'? / Like bruh, what are you, duh? / It's just three [EXPLETIVE] letters — it's not that much effort, my bro, just try it and learn!",
         explanation:
-          "Tricky transitions into pure freestyle to mock Ryno's repetitiveness, accusing him of being impaired by sniffing glue.",
+          "Tricky's biggest room reaction of the clash, halting his grime cadence for a mocking spoken interrogation that triggered an immediate reload.",
       },
       {
         performer: "Tricky",
-        theme: "Round 3 — Relapse Battering Callback",
-        bar: "Still got merked by Relapse! You used your phone my bro and all those songs... Who is this Ryno guy? Don't ever earn money!",
+        theme: "Round 1 — Weekend House & Police Station Angle",
+        bar: "Yo, I was gonna go jokes on a wasteman ting, till I found out he was on a rapist ting / Left one girl in his house all weekend, she went off straight to the station ting!",
         explanation:
-          "Tricky reminds Ryno and the crowd of his previous lopsided defeat against mutual rival Relapse.",
+          "Extends his first-round personal line of attack in a reloaded second passage.",
+      },
+      {
+        performer: "Tricky",
+        theme: "Round 1 — Right Hook & Courtroom Threat",
+        bar: "Got one right hook that'll break his jaw, he won't be locking up girls no more / You can go court and get sent to the pen — don't wanna see you walking in the world no more!",
+        explanation:
+          "Connects physical knockout threats back to the legal angle to cap his opening round.",
+      },
+      {
+        performer: "Tricky",
+        theme: "Round 1 — Master Sword Closer",
+        bar: "I'm gonna trash this pussy boy, put a hole in his top like a master sword / Man's popped off thinking I'ma lose this war!",
+        explanation:
+          "Closes his second Round 1 sixteen with blade imagery and war framing before handing the mic back.",
+      },
+      {
+        performer: "Tricky",
+        theme: "Round 2 — Calling Out the Repeated Verse Live",
+        bar: "You've already repeated that, bro! ... He said it twice, it's crazy! Oh my god, he said it twice! Look, you've seen the state of this guy — oh my god, man, he said it twice!",
+        explanation:
+          "Sharp live gamesmanship catching Ryno accidentally re-spitting his Round 1 'no more' verse during Round 2.",
+      },
+      {
+        performer: "Tricky",
+        theme: "Round 2 — No Teeth & No Body for Police",
+        bar: "Get in my face, ride beefy — you'll be drinking in your mouth, there'll be no teeth when I'm finished / There'll be no body for the police when I'm finished!",
+        explanation:
+          "Aggressive physical threat opening Tricky's written Round 2 response.",
+      },
+      {
+        performer: "Tricky",
+        theme: "Round 2 — Keyboard Warrior Into Grime Scene Warrior",
+        bar: "Everything out of his mouth is a crock of [EXPLETIVE] / About keyboard warrior — [EXPLETIVE], I'm Tricky, I ain't scared of none of y'all / ... Don't give a [EXPLETIVE] what you say, cause I am the grime scene warrior!",
+        explanation:
+          "Reverses 'keyboard warrior' talk into a self-styled 'grime scene warrior' declaration.",
+      },
+      {
+        performer: "Tricky",
+        theme: "Round 2 — Instagram Double-Click Freestyle",
+        bar: "I can freestyle too! ... Try me, my G, you ain't my league, you get punched right in the face / ... Like Instagram when I come, like you get snapped to this status for all just like IG — yo, double-click like I like IG!",
+        explanation:
+          "Tricky's improvised counter after Ryno challenges him to match him off the dome.",
+      },
+      {
+        performer: "Tricky",
+        theme: "Round 3 — Relapse Phone Loss & Words Are Weapons Check",
+        bar: "Still got murked by Relapse! You used your phone, my bro, and all those songs... / Who is this Ryno guy? Don't ever earn no money... / What do you mean about Words Are Weapons?",
+        explanation:
+          "Counters Ryno's Round 2 resume boasts by citing his phone-read loss to Relapse and questioning his Words Are Weapons pedigree.",
+      },
+      {
+        performer: "Tricky",
+        theme: "Round 3 — 'Death of the Grime' & Get On Your Bike",
+        bar: "I'm talking to guys thinking that they're better than I, I'm talking to you — lies! / ... Guys like you are gonna be the death of the grime! You're way past it / ... Going to your jugular, something's fine — try, cause you ain't getting better, it's time you better get on your bike!",
+        explanation:
+          "Tricky's cleanest Round 3 pocket, framing Ryno's chaotic approach as a threat to grime clashing.",
+      },
+      {
+        performer: "Tricky",
+        theme: "Round 3 — Nobody in the Same League",
+        bar: "There ain't anybody livelier, there's nobody in the same league / Just a couple of [EXPLETIVE] boys don't wanna war with me... / Ryno, looking like a rhino!",
+        explanation:
+          "Tricky's closing written salvo before the post-round black-straw confrontation.",
       },
       {
         performer: "Ryno",
-        theme: "Round 2 — Davy Jones & 80 Blokes Paternity Scheme",
-        bar: "Your mom looks like Davy Jones and her face all sunk like a navy boat / Tricky don't know who his dad is, but the fact is in between about 80 blokes / Like bro, I'm just levels above G, I'm the best freestyler in the country: you're a manky ganky nasty lanky trampy northern monkey!",
+        theme: "Round 1 — Nitty, Jitty & Lizzie Sniffy Multis",
+        bar: "Listen here Tricky, you're a nitty and a jitty / You beg off committees for the Lizzie for the sniffy / And you eat your own cum out of Tiffany's pum, and that's why your breath smells fishy!",
         explanation:
-          "Ryno opens Round 2 with an outrageous string of visual insults comparing Tricky's mother to Pirates of the Caribbean villain Davy Jones before dropping a rhyming monkey insult.",
+          "Ryno answers Tricky's opener with rapid '-itty/-iffy/-ishy' internal rhymes using British slang ('Lizzie' banknotes) and crude shock humour aimed at Tricky's partner.",
       },
       {
         performer: "Ryno",
-        theme: "Round 2 — 'Never Been Paid' Platform Chant",
-        bar: "Shut your mouth cause you've never been paid! From day one man you've never been paid! / Prizefighter: never been paid! On the flop: never been paid! On PenGame I've never been played!",
+        theme: "Round 1 — Nan's Seizure & Lemur Flow Jab",
+        bar: "Not nice to meet you, you rob your nan, bro, when she had a seizure / ... Ryno, yeah, man versus a lemur — your skipping flows don't mean much either!",
         explanation:
-          "Ryno delivers a rhythmic chant questioning Tricky's finances across UK battle rap circuits, though repeating the scheme twice blunted its effectiveness.",
+          "Pairs extreme shock-value personals with an animal mismatch contrasting a rhino against a lemur to dismiss Tricky's skippy cadence.",
       },
       {
         performer: "Ryno",
-        theme: "Round 2 — Blxtz Sibling Attack",
-        bar: "And bro yeah where is Blitz? Oh your brother yeah didn't come through / Guess what mate: he's an ugly motherfucking prick / Guess what mate: yeah so the fuck are you!",
+        theme: "Round 1 — Dog Squad 'Waste Dogs' Dismissal",
+        bar: "Chat [EXPLETIVE], spinning man, they get spun like race cars / Beat MCs like you every week — roots will get checked with the rest of the waste dogs!",
         explanation:
-          "Ryno targets Tricky's brother Blxtz, claiming he was too afraid to show up to the Birmingham event.",
+          "Turns Tricky's Dog Squad crew affiliation into a 'waste dogs' dismissal.",
       },
       {
         performer: "Ryno",
-        theme: "Round 1 — Nan's Seizure & Tiffany Pum Roast",
-        bar: "Listen here Tricky you're a nitty and a jitty / You beg off committees for the Lizzie for the sniffy... Not nice to meet you, you rob your nan bro when she had a seizure!",
+        theme: "Round 1 — UC, Jobseekers, PIP & 'Tricked' Name Flip",
+        bar: "Every time I see him I just dip / Every time I see him, bro, I just think: / UC — Jobseekers, Income Support and PIP! / Every time I see him, man, yeah you think quick — you must be on crack, I think I've been tricked!",
         explanation:
-          "Ryno drops crude shock-value rhymes targeting Tricky's partner and accusing him of robbing his own grandmother during a medical emergency.",
+          "Lists four UK welfare benefits in rhythm before landing a 'tricked' pun on Tricky's moniker.",
       },
       {
         performer: "Ryno",
-        theme: "Round 3 — Black Straw & Red Cup Altercation",
-        bar: "Stop talking bro, stop fucking talking bro! Don't pat me on the head! / ... You look like a twat with juice in your red cup, I slap you in the face with a black straw!",
+        theme: "Round 1 — Off-the-Dome NFA Rebuttal",
+        bar: "I got this [EXPLETIVE] locked down like an anchor, I'll freestyle again to this [EXPLETIVE] / ... I could do this [EXPLETIVE] straight from the brain: / No mate, nah I ain't never done rape, but I'll tell you straight, man, about that day — it was your mum that I took for a date!",
         explanation:
-          "In the climax of the physical confrontation at the end of Round 3, Ryno reacts to Tricky patting his head by swatting his drink and threatening him with a plastic straw.",
+          "Improvises a direct rebuttal to Tricky's Round 1 allegation before flipping the setup into a mother joke.",
+      },
+      {
+        performer: "Ryno",
+        theme: "Round 1 — Gym, Beer & Hadouken Closer",
+        bar: "Look like you should go gym more, and eat right, don't drink beer no more / Scene don't care about you no more... / I still come up — Hadouken, Hadouken!",
+        explanation:
+          "Caps his first-round closer with lifestyle jabs and a Street Fighter Hadouken reference.",
+      },
+      {
+        performer: "Ryno",
+        theme: "Round 2 — Davy Jones, Sunken Navy Boat & 80 Blokes",
+        bar: "Your mum looks like Davy Jones, and her face all sunk like a navy boat / Tricky don't know who his dad is — put the facts in between about 80 blokes!",
+        explanation:
+          "Opens Round 2 with a sharp maritime visual pairing Pirates of the Caribbean villain Davy Jones with a sunken navy vessel.",
+      },
+      {
+        performer: "Ryno",
+        theme: "Round 2 — Best Freestyler & Northern Monkey Chain",
+        bar: "Like bro, I'm just levels above, G — I'm the best freestyler in the country! / You're a manky, ganky, nasty, lanky, trampy northern monkey!",
+        explanation:
+          "Stacks rapid percussive '-anky/-ampy' adjectives to mock Tricky's build and Lancashire origins.",
+      },
+      {
+        performer: "Ryno",
+        theme: "Round 2 — Where Is Blxtz? Sibling Callout",
+        bar: "And bro, yeah, where is Blxtz? Oh, your brother yeah didn't come through / Guess what mate: he's an ugly [EXPLETIVE] — guess what mate: yeah, so the [EXPLETIVE] are you!",
+        explanation:
+          "Calls out Tricky's brother and Dog Squad partner Blxtz for not attending the Birmingham clash.",
+      },
+      {
+        performer: "Ryno",
+        theme: "Round 2 — Crack Binge & 85% Fake-Tan Roast",
+        bar: "Look like you came to the clash, no shower or bath, straight after a crack binge / ... Your girl looks like an actual minger — literally 85% fake tan!",
+        explanation:
+          "Blunt British visual comedy attacking Tricky's appearance and his partner's fake tan.",
+      },
+      {
+        performer: "Ryno",
+        theme: "Round 2 — 'Never Been Paid' League Chant & Fake-Out",
+        bar: "Shut your mouth Tricky, you've never been paid! From day one you've never been paid! / Prizefighter: never been paid! Don't Flop: never been paid! / On PenGame I've never been played — and guess what, [EXPLETIVE] your face, bet you thought I was gonna say 'never been paid'!",
+        explanation:
+          "Drills a multi-platform financial chant across Prizefighter, Don't Flop, and PenGame before breaking the pattern on purpose.",
+      },
+      {
+        performer: "Ryno",
+        theme: "Round 2 — Flow-Jacking 'Sniffing on the Glue' Freestyle",
+        bar: "Guess what mate, it's your flow — let me just ride it too! / ... Freaking better move when I'm stepping in the room, cause you don't move — why? Cause you're sniffing on the glue! / You lose clashes with [EXPLETIVE] you don't use — guess what mate? Guaranteed you get slew!",
+        explanation:
+          "Shrugs off repeating his earlier verse by going off the dome in Tricky's own flow pocket.",
+      },
+      {
+        performer: "Ryno",
+        theme: "Round 2 — Tiffany Pole-Dance Gaff Collapse Freestyle",
+        bar: "I know that every clash you've had, lad, it's wack / Your girl Tiffany is so fat, she [EXPLETIVE] up the whole gaff from a pole dance! / ... So kill it with the flow — Trick, you can hold that! / L — you're gonna go hold an L!",
+        explanation:
+          "Immediate freestyle counter right after Tricky's Instagram verse, winning the off-the-dome exchange cleanly.",
+      },
+      {
+        performer: "Ryno",
+        theme: "Round 3 — The Burnley 'FUCK OFF' Anthem & Blxtz Nose Haymaker",
+        bar: "FUCK OFF! That's right, you and your accent: FUCK OFF! / Man can't hurt me, you're from Burnley, when you've heard me: FUCK OFF! / Put your mic down bro, yeah shut up, that's it... / I thought Rhinos had a big nose — and I seen your brother's nose, and I was like: FUCK OFF!",
+        explanation:
+          "The defining haymaker of the clash. Ryno rallies the room against Tricky's Burnley accent, reloads it, and contrasts a rhino's horn/nose with Tricky's brother Blxtz.",
+      },
+      {
+        performer: "Ryno",
+        theme: "Round 3 — Impetigo, Purple Tweenies Milo & Silo Scheme",
+        bar: "You wanna try rhyming with Ryno? My go: your mum, yeah, has impetigo / ... Your girlfriend blew me like a five note / And your man don't wanna beef me, I'll burn man's tweenie — beat a man purple: Milo! / Bars blow, nuking a silo... / Fast on the mic like nitro!",
+        explanation:
+          "Dense '-o' multisyllabic sequence linking skin infection impetigo, a £5 note, purple British children's TV character Milo from The Tweenies, a missile silo, and nitro.",
+      },
+      {
+        performer: "Ryno",
+        theme: "Round 3 — Red Cup & Black Straw Altercation Freestyle",
+        bar: "Stop talking bro, stop [EXPLETIVE] talking bro! Don't pat me on the head! / ... And yeah, you look like a twat right now, because you've got [EXPLETIVE] juice in your red cup / And yeah, when you're thinking you're damn raw — I slap you in the face with a black straw!",
+        explanation:
+          "When Tricky interrupts his closing run and pats him on the head, Ryno weaves the confrontation straight onto the beat while tapping Tricky with a black drinking straw.",
       },
     ],
     coolMoments: [
-      "Tricky's hilarious, venue-detonating Round 1 breakdown interrogating Ryno on why he cannot say the word 'the'.",
-      "Tricky's deafening Round 3 'Man can't hurt me, you're from Burnley: FUCK OFF!' crowd-anthem.",
-      "Ryno's sharp Davy Jones and 80 blokes paternity scheme opening Round 2.",
-      "The chaotic, near-brawl finale with the red cup and black straw altercation that had host Dialect rushing in to intervene.",
-      "Tricky's spontaneous off-the-dome freestyle flow switches in Round 2.",
+      "Ryno scrapping his written Round 3 opener mid-bar to unleash the 'you're from Burnley: FUCK OFF!' crowd chant, reloading it and landing the Rhino-vs-Blxtz nose haymaker.",
+      "Tricky halting his Round 1 cadence to interrogate Ryno over pronouncing the three-letter word 'the', sparking an immediate Savanna reload.",
+      "The spontaneous Round 2 off-the-dome shootout where Ryno hijacked Tricky's flow ('sniffing on the glue'), baited Tricky into shouting 'I can freestyle too!', and countered with the Tiffany pole-dance punchline.",
+      "Ryno's Round 3 '-o' rhyme run connecting impetigo, a five-pound note, purple Tweenies character Milo, and nuking a silo.",
+      "Ryno staying on beat during the final-round flare-up to improvise the red-cup and black-straw slap line before calming the room with 'It's just a black straw, my bro, don't cry!'.",
     ],
     oddMoments: [
-      "The near-physical fight at the conclusion of Round 3 involving head-patting, a spilled red drink, and Ryno swatting Tricky with a plastic black drinking straw ('It's just a black straw my bro, it's alright my bro').",
-      "Host Dialect taking the mic to issue a stern live warning about physical contact and keeping the clash lyrical ('When man are putting hands on each other, it can be taken seriously! Keep it lyrical!').",
-      "Ryno repeating his entire 'never been paid' verse twice in Round 2 after losing his place.",
-      "Tricky's shocking, graphic NFA rape allegation bars in Round 1.",
+      "Host Dialect stepping in at the end of Round 1 to warn both MCs to keep physical contact to a minimum and telling Tricky to stop talking while Ryno was rapping.",
+      "Ryno accidentally re-spitting his Round 1 'no more' verse midway through Round 2, prompting Tricky to shout 'Oh my god, he said it twice!' before Ryno pivoted to pure freestyle.",
+      "The physical flashpoint at the end of Round 3 after Tricky patted Ryno on the head and Ryno tapped him back with a black plastic drinking straw, forcing Dialect and staff to separate them ('It's lyrical war... keep it lyrical!').",
     ],
     postBattleContext:
-      "Tricky vs Ryno stands as one of the most volatile and genuinely dangerous clashes in Talk Is Cheap history. Pitting two combative northern MCs against each other at Inception in Birmingham, the battle quickly spiraled beyond standard lyrical sparring into heavy legal allegations, physical intimidation, and venue-wide profanity chants. Tricky's performance—anchored by his viral 'say the word the' speech roast and his iconic 'FUCK OFF' Burnley anthem—secured his reputation as one of the most ruthless psychological warfare operators in UK grime clashing. The chaotic conclusion, featuring a heated physical altercation over a red drink and a plastic straw, forced promoter Dialect to publicly reset ground rules on physical contact, cementing the clash as an unforgettable underground spectacle.",
+      "Dialect closed the clash after defusing the black-straw altercation without calling for an on-camera crowd vote, issuing a pointed reminder that Talk Is Cheap clashes must stay strictly lyrical.",
     judgementSummary: {
-      verdict: "Unanimous Decision Victory for Tricky (3-0)",
+      verdict: "Ryno wins 2–1 (LOTA result)",
       summary:
-        "Tricky secured an emphatic 3-0 unanimous decision victory in a fiercely personal grudge match. In Round 1, Tricky took total command with his lethal NFA allegation angle and his viral, venue-shaking roast of Ryno's inability to pronounce the word 'the'. In Round 2, Tricky disarmed Ryno's repetitive 'never been paid' scheme with a blistering off-the-dome freestyle rebuttal. Round 3 became an undisputed blowout as Tricky led the venue in his deafening 'FUCK OFF' Burnley chorus, completely rattling Ryno and provoking a bizarre physical confrontation involving a black drinking straw and red cup as the clock expired.",
+        "Tricky takes Round 1 on the strength of his 'T-H-E / say the word the' reload and cleaner structured opening offensive. Ryno takes Round 2 by stacking the Davy Jones, northern monkey, Blxtz, and 'never been paid' punches before comprehensively winning the extended off-the-dome exchange that followed his repeated-verse slip. Round 3 belongs decisively to Ryno: the reloaded 'you're from Burnley: FUCK OFF!' chant and Blxtz nose punch, the Tweenies Milo '-o' scheme, and the improvised red-cup and black-straw closer gave him complete command of the room.",
     },
   },
   "afrodon-vs-ricko": {

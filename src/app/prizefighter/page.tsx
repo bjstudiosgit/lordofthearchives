@@ -1,4 +1,5 @@
 import { formatBattleDate } from "../../data/battleDates";
+import { formatViewCount } from "../../data/viewCounts";
 import Link from "next/link";
 import Image from "next/image";
 import BattleRow from "../talk-is-cheap/BattleRow";
@@ -139,7 +140,7 @@ export default function PrizefighterPage() {
                                 </div>
                               </td>
                               <td className="whitespace-nowrap px-4 py-5 text-xs text-zinc-400 md:px-6" title={battle.releaseDate ? "YouTube publication date" : "Event year"}>{battle.releaseDate ? formatBattleDate(battle.releaseDate) : edition.year || "—"}</td>
-                              <td className="px-4 py-5 font-mono text-xs text-zinc-400 md:px-6" aria-label="Views unavailable">—</td>
+                              <td className="px-4 py-5 font-mono text-xs text-zinc-400 md:px-6">{battle.views ? formatViewCount(battle.views) : "—"}</td>
                               <td className="px-4 py-5 md:px-6">
                                 <span className={`text-xs md:text-sm font-semibold ${isArchived ? "text-emerald-300" : "text-brand"}`}>{isArchived ? "Archived" : "Catalogued"}</span>
                               </td>

@@ -4,7 +4,7 @@ import { Fragment } from "react";
 import { getArchiveMcHref } from "../../data/archiveMcProfiles";
 import { formatBattleDate } from "../../data/battleDates";
 import { formatViewCount } from "../../data/viewCounts";
-import { urbanRoostersBattles, urbanRoostersName, urbanRoostersSource } from "../../data/urbanRoosters";
+import { urbanRoostersBattles, urbanRoostersName } from "../../data/urbanRoosters";
 
 export const metadata = {
   title: "Urban Roosters UK Rap Battles | Lord of the Archives",
@@ -58,9 +58,6 @@ export default function UrbanRoostersPage() {
           </tbody>
         </table>
       </div>
-      <p className="mt-4 text-sm text-zinc-400">
-        View counts are a snapshot from <a href={urbanRoostersSource} className="text-brand hover:underline">Rap Verdict</a>.
-      </p>
     </main>
   );
 }
