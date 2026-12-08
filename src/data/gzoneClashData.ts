@@ -14,6 +14,516 @@ type GzoneClashRecord = Partial<Pick<
 
 // Rebuilt from the Gzone app's battle records and battle-detail archive copy.
 export const gzoneClashData = {
+  "deeno-vs-kime": {
+    "clashSummary": "Deeno vs Kime was Episode 1x33 and the main event of the Gzone show on 14 November 2026, the second-to-last show of Season 1. Ginga Jay hosted with Darren \"The Dentist\" Stewart. Kime (Manchester, 0161) and Deeno (billed as the Viking and Gzone's champion) both rapped three rounds, with Kime opening every round. The battle is heavy on family, appearance and health material; all of it is claimed in performance, not verified. The transcript is auto-generated and noisy, so the quotes below are cleaned to the lines that are clearly audible.\n\nRound 1 started with technical resets for the mic level and a repeat of Kime's opening, \"What's a great white shark to a Nemo? That's like putting me against Deeno\". Kime followed with a kitchen-heat line, a claim that Deeno only made his name on Gzone, a \"human sperm\" run with a gluten punchline and a long section aimed at Deeno's mother and family. Deeno opened with \"I don't know why I'm battling Kime\", asked for a Manchester opponent more like P1 Caps, mocked Kime's tiredness and age, then moved into Red Bull wings, a Darren Till line and a roll call of Gzone names he said he had beaten. A short argument about Deeno's loss to Tymeless produced a \"cheat codes\" exchange.\n\nRound 2 was the loudest. Kime attacked Deeno's body and his partner, called Deeno \"no Viking, more like an ogre\" with a Shrek and Fiona pairing, and compared him to a Boris Johnson son. Deeno answered with a shootout concept (Colonel Custer and Geronimo), a basketball line, \"warlord veteran\" and walking-dead threats, a shotgun-nose joke, and a closing run of dark family lines. Between rounds, Deeno and Kime reacted to each other's last lines.\n\nRound 3 turned on a running joke. Kime opened with a series of \"ginger\" lines, then moved to \"the only skipping you do is skip rent\", a deep-end drowning image, a \"fetish for tickling\" couplet and a sequence of family lines. Deeno stopped him afterwards, saying he had asked for no more ginger bars. Deeno's last round answered with a \"different league\" opening, a gorilla-in-the-trees right hook, the nickname P1 Caps, a joke about sharing a flyer and a closing \"new gen but old school, vintage like Dom Perignon\" line.\n\nAt the end Darren asked the room for noise for each side. The transcript does not make the roar clear; the hosts' follow-up, \"Dino, well done\", points to a win for Deeno, and the archive records Deeno as the winner. Deeno's clearer concepts (the shootout, the Viking-champion framing, the flyer and the vintage closer) gave him the more memorable rounds, while Kime's strongest section was the second-round Shrek and Boris Johnson run.",
+    "performanceAnalysis": [
+      {
+        "performer": "Deeno",
+        "overview": "Deeno wins as Gzone's champion by giving each round a clear identity: round one is a roll call of names he has beaten, round two is a shootout concept built on Custer and Geronimo, and round three is a flyer-and-vintage closer. He keeps his flow steady over the beat and responds to Kime's ginger material with a request to stop, which the crowd enjoyed.\n\nThe weaknesses are the dark family lines near the end of round two and an awkward early stretch in round one while the mic was being adjusted. His strongest lines are the structured ones: the Red Bull wings pairing, the shotgun nose and the vintage punchline.",
+        "lyricalThemes": "Gzone champion status, P1 Caps, Red Bull wings, Darren Till, names beaten, shootout, warlord veteran, shotgun nose, flyer, vintage.",
+        "keyTechnicalHighlights": [
+          {
+            "title": "Shootout concept",
+            "description": "Round two sets the battle in a shootout with Colonel Custer and Geronimo, and weaves a basketball line through it."
+          },
+          {
+            "title": "Red Bull wings",
+            "description": "Round one turns Kime's Red Bull reference into a \"this right hook will give a man wings\" threat."
+          },
+          {
+            "title": "Vintage closer",
+            "description": "\"New gen but old school, vintage like Dom Perignon\" finishes the battle on a confident writing boast."
+          }
+        ]
+      },
+      {
+        "performer": "Kime",
+        "overview": "Kime opens strongly and pressures Deeno with a steady stream of body, appearance and family material. His best round is round two, where Shrek and Fiona and the Boris Johnson son line gave him a clear image. His third round leans on repeated ginger lines, which led to the on-stage argument and left less time for new ideas.\n\nThe weakness is that his sections run as lists and several of his sharpest lines are in the second round, so the final round could not build on them. His delivery is quick and physical, with the Manchester accent adding to the rhythm.",
+        "lyricalThemes": "Nemo and great white shark, kitchen heat, gluten, Shrek and Fiona, Boris Johnson, ginger lines, skipping rent, deep-end drowning, tickling.",
+        "keyTechnicalHighlights": [
+          {
+            "title": "Great white shark opener",
+            "description": "Kime opens with a shark-to-Nemo metaphor that frames Deeno as the small fish."
+          },
+          {
+            "title": "Shrek and Fiona",
+            "description": "\"You ain't no Viking, more like an ogre\" attacks Deeno's billing and pairs him with Fiona."
+          },
+          {
+            "title": "Ginger run",
+            "description": "Round three leans on repeated ginger jokes, which draw reactions but also an on-stage argument."
+          }
+        ]
+      }
+    ],
+    "notableBars": [
+      {
+        "performer": "Kime",
+        "theme": "Round 1 — Great white shark",
+        "bar": "What's a great white shark to a Nemo? That's like putting me against Deeno.",
+        "explanation": "Kime opens with a size metaphor that turns the match into a shark against a clownfish."
+      },
+      {
+        "performer": "Kime",
+        "theme": "Round 1 — Kitchen heat",
+        "bar": "Can't handle the heat in the kitchen, when the oven's open you get heatstroke.",
+        "explanation": "A classic idiom extended into an oven image to say Deeno cannot cope with pressure."
+      },
+      {
+        "performer": "Kime",
+        "theme": "Round 1 — Gzone name",
+        "bar": "You only made your name on Gzone.",
+        "explanation": "Kime frames Deeno's reputation as something the league handed him."
+      },
+      {
+        "performer": "Kime",
+        "theme": "Round 2 — Shrek and Fiona",
+        "bar": "You ain't no Viking, more like an ogre. Him and his girlfriend, Shrek and Fiona.",
+        "explanation": "A character-swap that hits Deeno's Viking billing and his partner in the same couplet."
+      },
+      {
+        "performer": "Kime",
+        "theme": "Round 2 — Boris Johnson",
+        "bar": "If Boris Johnson had a son, you're everything I think he would become.",
+        "explanation": "A public-figure comparison that gets a laugh and lands with the room."
+      },
+      {
+        "performer": "Kime",
+        "theme": "Round 3 — Skipping rent",
+        "bar": "The only skipping that you do is skip rent.",
+        "explanation": "A quick wordplay on skipping that closes a run of Kime's third round."
+      },
+      {
+        "performer": "Kime",
+        "theme": "Round 3 — Deep end",
+        "bar": "Take all the air in the room with a deep breath, and you'll drown if you got in the deep end.",
+        "explanation": "An extended swimming image aimed at Deeno's size and stamina."
+      },
+      {
+        "performer": "Kime",
+        "theme": "Round 3 — Tickling",
+        "bar": "You've got a fetish for tickling, knock your lights out and make the room start flickering.",
+        "explanation": "A rhyming couplet that turns a joke into a threat."
+      },
+      {
+        "performer": "Deeno",
+        "theme": "Round 1 — Opener",
+        "bar": "I don't know why I'm battling Kime, this guy always sounds shit in his raps.",
+        "explanation": "Deeno opens as the champion who is unimpressed, setting the tone for the round."
+      },
+      {
+        "performer": "Deeno",
+        "theme": "Round 1 — P1 Caps",
+        "bar": "Next time that I'm battling a youth from Manny, it better be P1 Caps.",
+        "explanation": "A reference to the rapper P1 Caps that questions Kime's credibility from his own city."
+      },
+      {
+        "performer": "Deeno",
+        "theme": "Round 1 — Red Bull wings",
+        "bar": "You think Red Bull gives you wings? This right hook will give a man wings.",
+        "explanation": "Turns Kime's drink reference into a threat in the same line."
+      },
+      {
+        "performer": "Deeno",
+        "theme": "Round 1 — Darren Till",
+        "bar": "I'm not scared of anyone, just like I'm Darren Till.",
+        "explanation": "A fighter reference that doubles as a Gzone-ring callback."
+      },
+      {
+        "performer": "Deeno",
+        "theme": "Round 1 — Names on a shirt",
+        "bar": "Rams got smoked, Tap got bullied, they're all the names that I put on a shirt.",
+        "explanation": "A record roll call: each opponent Deeno has beaten becomes a shirt name."
+      },
+      {
+        "performer": "Deeno",
+        "theme": "Round 2 — Shootout",
+        "bar": "I come here for a proper shootout, with some proper men, like Colonel Custer, Geronimo.",
+        "explanation": "Deeno sets the round up as a western shootout, which he returns to for the whole verse."
+      },
+      {
+        "performer": "Deeno",
+        "theme": "Round 2 — Warlord",
+        "bar": "You're in a battle with a warlord veteran. I'll turn Kime to the walking dead.",
+        "explanation": "A confident line that reasserts Deeno's veteran status and sets a zombie image."
+      },
+      {
+        "performer": "Deeno",
+        "theme": "Round 2 — Shotgun nose",
+        "bar": "His nose really looks like a shotgun, when you sneeze, sawn-off.",
+        "explanation": "A visual joke that fits the shootout theme."
+      },
+      {
+        "performer": "Deeno",
+        "theme": "Round 3 — Gorilla",
+        "bar": "Right hook swings like a gorilla in trees. If it hit three, guarantee I'm spinning all three.",
+        "explanation": "A physical, rhythmic image that closes the first half of his last round."
+      },
+      {
+        "performer": "Deeno",
+        "theme": "Round 3 — Flyer",
+        "bar": "When I saw we were sharing a flyer, I knew I had to rip Kime apart, so I've literally brought a leaflet to Gzone.",
+        "explanation": "A prop-style line that turns a shared poster into a punchline."
+      },
+      {
+        "performer": "Deeno",
+        "theme": "Round 3 — Vintage",
+        "bar": "Man know I'm new gen but I'm old school, when I write I'm vintage like Dom Perignon.",
+        "explanation": "A confident writing boast to close the battle."
+      }
+    ],
+    "coolMoments": [
+      "The main-event introduction: Kime from 0161 and Deeno from Reading, with the hosts sharing a quick emotional note about the end of the season.",
+      "Deeno's shootout concept in round two with Colonel Custer and Geronimo.",
+      "The \"cheat codes\" exchange over Deeno's loss to Tymeless."
+    ],
+    "oddMoments": [
+      "The mic level was reset and the first round started several times because of echo and feedback.",
+      "Deeno asked Kime to stop making ginger jokes after round three, and the hosts teased both about it.",
+      "Between rounds, the hosts asked Deeno to remove his hat for the next round."
+    ],
+    "postBattleContext": "Gzone's 14 November show was the second to last of the season. Deeno added the win to his record as Season 1's champion, and the hosts said the season would close with one more show.",
+    "judgementSummary": {
+      "verdict": "Deeno wins",
+      "summary": "Archive result: Deeno wins. At the end Darren asked the room for noise for each side, and the hosts' follow-up (\"Dino, well done\") points to Deeno. Archive consensus: Deeno takes it through his shootout concept, roll call of beaten opponents and vintage closer, while Kime's best material was his round-two Shrek and Boris Johnson run."
+    }
+  },
+  "pr1nc3-vs-deluxx": {
+    "clashSummary": "PR1NC3 vs Deluxx was Episode 1x32 of Gzone Season 1, hosted by Ginga Jay with Darren \"The Dentist\" Stewart. Both battlers were among the original Gzone names who had left the platform, and the hosts introduced the match as the return of both. Deluxx rapped first in each round. The language is graphic and the allegations about families, health and sexuality are claims made in performance, not verified facts. The transcript is auto-generated and noisy in places, so the quotes below are cleaned to the lines that are clearly audible.\n\nRound 1 opened with Deluxx predicting what Prince would say, shouting out his clothing sponsor and accusing Prince of stealing flows to get into Gzone. His centrepiece was an acrostic on the name P-R-1-N-C, with each letter attached to an insult, followed by a \"you went half as hard, that's karma\" section and a \"local jester\" line. Prince answered by shouting that he was back and spelling his name out, then built a violent, boast-heavy section of his own: Deluxx was \"retiring\" after the clash, had \"lost every clash\" and was \"losing the game\", before a dark closing section about what would happen once Deluxx lost.\n\nIn round 2, Deluxx explained that he had lost his previous battles 2-0 and was now on a comeback season, then moved through family and personal insults, a \"Charlie Kirk all over again\" reference and a \"G-Zone is my house, this is my saga\" statement. Prince opened with the \"fake Jamaican eating bacon\" line, followed with \"why so serious\", a flow-and-substance couplet (\"flow like structure, your bars like substance\"), a \"get on the train, get out of London\" warning, and a closing pen-and-family section. The crowd reaction around his \"little Roman flow\" and \"back with a bang\" lines was louder than anything in the earlier rounds.\n\nRound 3 started with Deluxx asking how he had been matched with Prince, a flip-the-script run, a \"you ain't even posted one real song\" attack and a YouTube-rap placebo line. Prince closed with \"mantles pop but the bars ain't matching\", a \"punchline's missed, you're punching the air\" section, a \"this ain't built for the smoke\" line and a long story section about Prince's opponent's family and a bag of Quavers. A heated stoppage with Ginga Jay interrupted the third round before it resumed.\n\nThe official result is a win for PR1NC3. At the end Darren asked the room to make noise for each side, and the crowd went for Prince, with the host saying \"Make some noise for Prince\". Prince's repeated name-and-return structure, clean boast lines in round two and the stronger, more continuous round three gave him the better case; Deluxx's best idea was his round-one acrostic, which he could not follow up with the same structure later.",
+    "performanceAnalysis": [
+      {
+        "performer": "PR1NC3",
+        "overview": "Prince wins by turning his return into a boast and then keeping control of the room. Round one is built on the return announcement and the name spelled out, round two on the \"fake Jamaican\" and \"why so serious\" lines, and round three on a long stretch that flows between the Quavers story and the \"nobody's there\" punchline.\n\nThe weaknesses are the noisy stretches where the wordplay thins out and the amount of personal and family material he leans on in the final story. His strengths are volume, rhythm and crowd timing: the room reacted most when he restated his name and when he reeled off the flow-and-substance couplet.",
+        "lyricalThemes": "Return to Gzone, retirement and losing record, fake Jamaican, Roman flow, London exit, team and crowd attacks, family stories.",
+        "keyTechnicalHighlights": [
+          {
+            "title": "Name and return framing",
+            "description": "Prince spells out P-R-1-N-C and says he is back like he never left, which makes the comeback the through-line of the battle."
+          },
+          {
+            "title": "Flow and substance couplet",
+            "description": "\"Flow like structure, your bars like substance\" is the cleanest conceptual line of round two and carries the crowd reaction."
+          },
+          {
+            "title": "Round-three team attack",
+            "description": "\"Look for your team but nobody's there\" turns the empty-crowd idea into the round's closing image."
+          }
+        ]
+      },
+      {
+        "performer": "Deluxx",
+        "overview": "Deluxx opens with his best idea: an acrostic on Prince's name, with a letter and insult for each of P, R, 1, N and C. He keeps the aggressive, shouted delivery in round two with the comeback-season line, then switches to a direct, defensive style in round three, asking why he was matched with Prince.\n\nThe weakness is that he does not repeat the scheme that worked in round one, so rounds two and three read as lists of insults. The comeback-season admission about his 2-0 record is honest but gives Prince a target.",
+        "lyricalThemes": "Prince's flow-stealing, the P-R-1-N-C acrostic, a 2-0 comeback season, Gzone as his house, Prince's lack of songs, YouTube raps.",
+        "keyTechnicalHighlights": [
+          {
+            "title": "P-R-1-N-C acrostic",
+            "description": "Round one attaches an insult to each letter of Prince's name, ending on \"N stands for you're not winning this thing\"."
+          },
+          {
+            "title": "Comeback-season framing",
+            "description": "In round two he acknowledges his 2-0 record and presents the match as the start of his comeback."
+          },
+          {
+            "title": "No-real-song attack",
+            "description": "In round three he questions Prince's catalogue with \"you ain't even posted one real song\"."
+          }
+        ]
+      }
+    ],
+    "notableBars": [
+      {
+        "performer": "Deluxx",
+        "theme": "Round 1 — Acrostic",
+        "bar": "R stands for that his bars aren't rinsed... And N stands for you're not winning this thing.",
+        "explanation": "Deluxx spells P-R-1-N-C out letter by letter, giving every letter its own insult and tying the end of the acrostic to the result."
+      },
+      {
+        "performer": "Deluxx",
+        "theme": "Round 1 — Karma",
+        "bar": "You went half as hard and that's karma.",
+        "explanation": "A short, repeated line that frames Prince's earlier Gzone run as a drop-off now coming back on him."
+      },
+      {
+        "performer": "Deluxx",
+        "theme": "Round 1 — Local jester",
+        "bar": "Prince is known as a local jester.",
+        "explanation": "Deluxx reduces Prince's persona to a joke character, setting up the dismissals that follow."
+      },
+      {
+        "performer": "Deluxx",
+        "theme": "Round 2 — Comeback season",
+        "bar": "The last time I was on this platform I lost 2-0 with the battles I've had, but I'm on my comeback season.",
+        "explanation": "An honest, self-aware reframing of his record that turns the losses into the setup for a return."
+      },
+      {
+        "performer": "Deluxx",
+        "theme": "Round 2 — My house",
+        "bar": "G-Zone is my house and this is my saga.",
+        "explanation": "Deluxx claims ownership of the league as one of its original names."
+      },
+      {
+        "performer": "Deluxx",
+        "theme": "Round 3 — No real song",
+        "bar": "You ain't even posted one real song.",
+        "explanation": "A direct challenge to Prince's credibility as an artist, in the round where Deluxx loses his early structure."
+      },
+      {
+        "performer": "Deluxx",
+        "theme": "Round 3 — YouTube raps",
+        "bar": "I've heard of your raps on YouTube, claim real rap, give up the placebo.",
+        "explanation": "Deluxx calls Prince's online music a placebo, rhyming real rap and placebo for the room."
+      },
+      {
+        "performer": "PR1NC3",
+        "theme": "Round 1 — Back now",
+        "bar": "I'm back now, so remember my name: P-R-1-N-C.",
+        "explanation": "Prince answers the acrostic by spelling out his own name, making his return the statement of the round."
+      },
+      {
+        "performer": "PR1NC3",
+        "theme": "Round 1 — Record",
+        "bar": "You lost every clash and you're losing the game.",
+        "explanation": "A blunt record-based attack that hits Deluxx's weakest point directly."
+      },
+      {
+        "performer": "PR1NC3",
+        "theme": "Round 1 — Retirement",
+        "bar": "After this clash, you won't see him again.",
+        "explanation": "Prince frames the match as Deluxx's last, which raises the stakes of the exchange."
+      },
+      {
+        "performer": "PR1NC3",
+        "theme": "Round 2 — Fake Jamaican",
+        "bar": "Who's this fake Jamaican eating bacon? Now that he's here, let me kill this pagan.",
+        "explanation": "A fast, bouncing opener that turns Deluxx's background into a punchline and sets up the round's aggressive tone."
+      },
+      {
+        "performer": "PR1NC3",
+        "theme": "Round 2 — Why so serious",
+        "bar": "I said why so serious? I can see all the fear in him.",
+        "explanation": "A Joker reference that lets Prince mock Deluxx's tension while keeping control of the beat."
+      },
+      {
+        "performer": "PR1NC3",
+        "theme": "Round 2 — Flow and substance",
+        "bar": "Flow like structure, your bars like substance.",
+        "explanation": "The cleanest conceptual couplet of round two: Prince sets his own flow against Deluxx's content."
+      },
+      {
+        "performer": "PR1NC3",
+        "theme": "Round 2 — London exit",
+        "bar": "Get on a train, get out of London, I won't tell you again.",
+        "explanation": "A clipped, repeated warning that lands as a direct order to the room."
+      },
+      {
+        "performer": "PR1NC3",
+        "theme": "Round 3 — Mantles",
+        "bar": "Mantles pop but the bars ain't matching. Big man pose but the whole team's acting.",
+        "explanation": "A rhyming pair that criticises Deluxx's posture and his team in one breath."
+      },
+      {
+        "performer": "PR1NC3",
+        "theme": "Round 3 — Punching the air",
+        "bar": "Punchline's missed, you're punching the air. Look for your team but nobody's there.",
+        "explanation": "The round's best image: a missed punch combined with an empty corner."
+      },
+      {
+        "performer": "PR1NC3",
+        "theme": "Round 3 — Smoke",
+        "bar": "Claim that you win, but I know that you won't. This ain't built for the smoke.",
+        "explanation": "A confident closer that restates the match result Prince was predicting."
+      }
+    ],
+    "coolMoments": [
+      "The hosts introducing both battlers as founding Gzone names and welcoming them back together.",
+      "Deluxx's round-one P-R-1-N-C acrostic, the best structured idea of his battle.",
+      "Prince's \"flow like structure, your bars like substance\" couplet getting a crowd reaction in round two."
+    ],
+    "oddMoments": [
+      "A heated stoppage with Ginga Jay interrupted round three before the round resumed.",
+      "After the verdict one battler challenged the other to repeat everything he had said the following month, a short shouting match followed, and Ginga Jay asked security to look out for both sides.",
+      "The transcript is auto-generated and very noisy, so some lines were reconstructed from repeated takes."
+    ],
+    "postBattleContext": "The hosts framed the battle as the return of both Prince and Deluxx to Gzone. The shouting match after the verdict, with a next-month challenge from one side, left the rivalry open.",
+    "judgementSummary": {
+      "verdict": "PR1NC3 wins",
+      "summary": "Official result: PR1NC3 wins. At the end Darren asked the room to make noise for each battler, and the crowd chose Prince. Archive consensus: Prince takes it through his return framing, the flow-and-substance couplet in round two and a stronger, more continuous round three, while Deluxx's round-one acrostic was his best idea and was not repeated."
+    }
+  },
+  "mello-vs-ryno": {
+    "clashSummary": "Mello vs Ryno was Episode 1x31 of Gzone Season 1, recorded at Peacock Gym in Canning Town with Ginga Jay and Darren \"The Dentist\" Stewart on hosting duty. Ryno, introduced as back and in the hoodie, rapped first in every round over Muzzy's beats; Mello's beats came from Passive. Both battlers used the harshest personal material available: family deaths, children, addiction, race and criminal allegations. All of it is claimed in performance rather than independently verified.\n\nRound 1 opened with Ryno's statement on the league: he said the recent Gzone battlers were poor, then turned on Mello with a stack of \"shitey, tiny, slimy, grimy, whiny\" adjectives, a Taps clash complaint, Mello's late sibling and his mother's children. His \"Yeah, cause of me\" refrain claimed the league went viral because of him, and closed on the hairline, the dreads and a marshmallow image. Mello answered with a Wakanda and Black Panther frame, called Ryno a racist and a David Duke type, mocked a Tommy Robinson fanboy, used a Draco and Malfoy rhyme, then ended on a \"sadist, racist, rapist\" run.\n\nRound 2 was the technical round. Ryno spelled the name out letter by letter, M-E-L-L-O: melody, malicious, murder, lacking, losing, limited. He followed it with a head-size and Star Wars sequence (Yoda, Anakin, Chewbacca, Han Solo), a sister's grave line and a coming-out story. Mello's reply was the most aggressive of the night: family, drugs and care-system attacks on Ryno, and the claim that Ryno's father is a rapist. His \"Rhyno's about to collapse\" refrain tied overdose and addiction jokes together, and he closed with an Ian Watkins prison scenario.\n\nRound 3 started with Ryno's forehead round. \"What's that? It's your forehead\" produced four-by-four head, four beds, nuclear-launch and alien-cranium lines, before a Why-chain (gong, bong, John, monk). Mello opened the last round with the \"sick old twat, racist traveller, top defender of crack\" run, then stopped to say a racist and a rapist should not hold a platform and gave a sex-offender question list: moving house, appointments, school pick-ups. A reload interrupted him in the middle of the round before he finished on the M-E-L-L-O spelling.\n\nThe official Gzone result is a win for Ryno. At the end the hosts asked the room for noise for each side, with Darren saying he could not choose. Ryno's repeated structures (the \"cause of me\" refrain, the name-spelling round, the forehead round) gave him a clearer shape across three rounds, while Mello's most damaging material came late and in blocks.",
+    "performanceAnalysis": [
+      {
+        "performer": "Ryno",
+        "overview": "Ryno wins by building each round around a single, repeatable device. Round one is a refrain, \"Yeah, cause of me\", which turns the league's growth into a personal boast and ties every insult back to Mello. Round two is a literal name-spelling scheme: Mello's name is broken into letters with an alliterative word attached to each. Round three is a single-topic round about a forehead, which makes the whole stretch easy to follow and easy for the room to react to.\n\nThe weaknesses are his reliance on heavy family and sexuality material, and a stop-start opening. His strongest ideas are structure and consistency; the delivery is loud and rhythmic, and he stays on beat through the Star Wars section and the forehead why-chain.",
+        "lyricalThemes": "League statements, Mello's late sibling and family, Bob Marley and Megamind, hairline and dreads, name-spelling, Star Wars, forehead and head size, gong and bong rhymes.",
+        "keyTechnicalHighlights": [
+          {
+            "title": "\"Yeah, cause of me\" refrain",
+            "description": "A repeated hook that makes the league's success, Mello's therapy and the crowd's reaction all depend on Ryno."
+          },
+          {
+            "title": "M-E-L-L-O name scheme",
+            "description": "Round two spells the name out letter by letter with an alliterative word for each letter, ending on \"losing lion, limited learner\"."
+          },
+          {
+            "title": "Forehead round",
+            "description": "Round three keeps one subject, from four beds and a nuclear-launch image through a gong, bong and monk rhyme chain."
+          }
+        ]
+      },
+      {
+        "performer": "Mello",
+        "overview": "Mello fights on the same personal level but with fewer repeated hooks. His round-one opening uses the Wakanda and Black Panther frame, and his accusations about racism and the Tommy Robinson comparison are the loudest crowd-facing material of the opener. Round two has the strongest block of the battle for him: the \"Rhyno's about to collapse\" refrain and the long prison and Ian Watkins close.\n\nRound three is the most serious and the most dependent on allegations. The sex-offender question list and \"a racist shouldn't hold a platform\" message are delivered directly to the room, but they land as a statement rather than a scheme. The reload near the end broke his momentum.",
+        "lyricalThemes": "Wakanda and David Duke, Tommy Robinson, Draco and Malfoy, \"sadist, racist, rapist\", addiction and care-system jokes, \"Rhyno's about to collapse\", Ian Watkins, sex-offender questions.",
+        "keyTechnicalHighlights": [
+          {
+            "title": "Black Panther and Wakanda opener",
+            "description": "Mello opens round one by framing Ryno as a rhino against a black panther, then connects it to David Duke and supremacist politics."
+          },
+          {
+            "title": "\"Rhyno's about to collapse\" refrain",
+            "description": "A repeated line that links overdose, addiction and family collapse into one round-two image."
+          },
+          {
+            "title": "Direct-to-room round three",
+            "description": "Mello drops the scheme and addresses the platform and the crowd, with a list of practical questions about being a registered offender."
+          }
+        ]
+      }
+    ],
+    "notableBars": [
+      {
+        "performer": "Ryno",
+        "theme": "Round 1 — League opener",
+        "bar": "Jay brought in a load of shit MCs. All the recent battles, I didn't press what I seen.",
+        "explanation": "Ryno takes aim at the whole league before his opponent, framing his return as a correction to the standard of the season."
+      },
+      {
+        "performer": "Ryno",
+        "theme": "Round 1 — Family-tree wordplay",
+        "bar": "You're a shitey, shiny, tiny, slimy, grimy, whiny, won't cross your family tree.",
+        "explanation": "A rapid stack of adjectives that ends on the family tree, so the insult leads straight into the family material that follows."
+      },
+      {
+        "performer": "Ryno",
+        "theme": "Round 1 — Taps callback",
+        "bar": "This twat had a clash with Taps and then complained that his bars weren't very nice.",
+        "explanation": "References Mello's earlier clash with Tapped24 to call him a battler who dishes it out and cannot take it."
+      },
+      {
+        "performer": "Ryno",
+        "theme": "Round 1 — Cause of me refrain",
+        "bar": "The league went viral, yeah, cause of me. You look 17, but your hairline's like 70.",
+        "explanation": "The hook line: Ryno takes credit for the league's success and follows it with the hairline contrast that closes the section."
+      },
+      {
+        "performer": "Ryno",
+        "theme": "Round 1 — Marshmallow image",
+        "bar": "Your chick's so big, if you lift up a tit you'll see an old man roasting marshmallows.",
+        "explanation": "An exaggerated visual that becomes the round's closing joke, paired with the \"Nick Melo\" name play."
+      },
+      {
+        "performer": "Ryno",
+        "theme": "Round 2 — Name spelling",
+        "bar": "Melody, me on the melody, I'm moving maliciously, to mock man and murder, eradicate enemy efforts.",
+        "explanation": "Opens the letter-by-letter scheme: every M, E and L word is attached to a single attacking idea."
+      },
+      {
+        "performer": "Ryno",
+        "theme": "Round 2 — Name spelling close",
+        "bar": "Lyrically lacking, left looking like a losing lion, limited learner.",
+        "explanation": "The L section of the name scheme pushes the alliteration hard, finishing on a lion image that matches the rhythm of the letters."
+      },
+      {
+        "performer": "Ryno",
+        "theme": "Round 2 — Star Wars run",
+        "bar": "Your forehead looks like a boulder, basically part of your shoulder... Solo, Han in him, step back, laugh at him.",
+        "explanation": "Ryno moves from the head-size theme into a quick Star Wars run, using the characters' names as rhyme anchors."
+      },
+      {
+        "performer": "Ryno",
+        "theme": "Round 3 — Forehead setup",
+        "bar": "Who the fuck thinks this guy's a war vet? You ain't got a forehead, you got a four by four head.",
+        "explanation": "The round's thesis line: one head-size comparison that every following bar returns to."
+      },
+      {
+        "performer": "Ryno",
+        "theme": "Round 3 — Four beds",
+        "bar": "To sleep I think he needs four beds. He got in a whip and crashed and only survived to the size of his forehead.",
+        "explanation": "Turns the forehead into a safety-feature joke, extending the idea beyond simple size comparison."
+      },
+      {
+        "performer": "Ryno",
+        "theme": "Round 3 — Why chain",
+        "bar": "Why's your head top shaped like a gong? Why's that girl that you date called John? Why's your nose looking like a bong?",
+        "explanation": "A repeated question structure with end-rhymes on gong, John and bong, which lets the crowd follow the rhythm."
+      },
+      {
+        "performer": "Mello",
+        "theme": "Round 1 — Wakanda",
+        "bar": "What's a rhino to a black panther? I heard you're a racist, come out I'll spit at your feet and then scream out Wakanda.",
+        "explanation": "Mello opens with a matchup image, rhino against panther, and uses Wakanda as a rallying shout to make Ryno's alleged views the first target."
+      },
+      {
+        "performer": "Mello",
+        "theme": "Round 1 — David Duke",
+        "bar": "You remind me of David Duke, I don't really fuck with supremacist leaders.",
+        "explanation": "Mello's cleanest political line: a named comparison that frames the entire round."
+      },
+      {
+        "performer": "Mello",
+        "theme": "Round 1 — Draco and Malfoy",
+        "bar": "While I was loading the clip for the Draco, you was outside sweeping parks with Malfoy.",
+        "explanation": "A Harry Potter-flavoured rhyme used to contrast Mello's street credentials with Ryno's."
+      },
+      {
+        "performer": "Mello",
+        "theme": "Round 2 — Collapse refrain",
+        "bar": "Watch out, Rhyno's about to collapse. Don't worry, it seems to run in his family.",
+        "explanation": "The refrain at the centre of round two: collapse and overdose jokes tied to Ryno's family."
+      },
+      {
+        "performer": "Mello",
+        "theme": "Round 2 — Prison scenario",
+        "bar": "If I was in cells with you, you would've lived life like Ian Watkins.",
+        "explanation": "A prison hypothetical that closes round two with a named reference to the convicted musician."
+      },
+      {
+        "performer": "Mello",
+        "theme": "Round 3 — Crack run",
+        "bar": "Sick old twat, racist traveller, top defender of crack. You sniff arse crack, cracks in the wall.",
+        "explanation": "Mello's round-three opening: a fast stack of insults around the word crack, which gives the section a repeated sound."
+      },
+      {
+        "performer": "Mello",
+        "theme": "Round 3 — Platform statement",
+        "bar": "A racist shouldn't hold a platform, and a rapist never shouldn't either.",
+        "explanation": "A direct statement to the room instead of a punchline, which sets the tone for his final section."
+      },
+      {
+        "performer": "Mello",
+        "theme": "Round 3 — Question list",
+        "bar": "When you move homes, do you gotta let the neighbours know you're a sex offender?",
+        "explanation": "Mello turns the final round into a list of practical questions about the allegation, repeating \"sex offender\" for the crowd."
+      }
+    ],
+    "coolMoments": [
+      "Ryno's letter-by-letter M-E-L-L-O scheme in round two, the most structured writing of the battle.",
+      "The \"Yeah, cause of me\" refrain building through round one.",
+      "Ginga Jay and Darren calling for crowd noise for each side at the end."
+    ],
+    "oddMoments": [
+      "Ryno's opening round was restarted, with Ginga Jay stopping to check the beat sound.",
+      "A reload interrupted Mello's round three in the middle of the verse.",
+      "Darren said he could not choose a winner on the night, and a host remark claimed the battle had been fought without racial bars, despite the race-focused material in rounds one and three."
+    ],
+    "postBattleContext": "Ryno's win adds to his Season 1 record, which already includes wins over 2MWAD and Roman. Mello's accusations about Ryno's past and family became the main talking point of the episode.",
+    "judgementSummary": {
+      "verdict": "Ryno wins",
+      "summary": "Official result: Ryno wins. At the end the hosts asked the room for noise for each side, with Darren saying he could not choose. Archive consensus: Ryno edges the battle through his repeated structures (the \"cause of me\" refrain, the letter-by-letter name round and the single-theme forehead round), while Mello's strongest material came in blocks in rounds two and three."
+    }
+  },
   "deeno-vs-tapped24": {
     "clashSummary": "Episode 1 opened the official Season 1 record with a main event between former friends. Tapped24 and Deeno did not treat the booking as a neutral introduction: shared homes, partners, children, private disputes, other scene names and messages were all used as battle material. That history gives the clash a narrative spine, but the serious allegations throughout remain claims made in performance rather than independently verified facts.\n\nTapped's first needed several starts because of microphone handling, a technical reset and a commentary reload. The repeated version established his method: medical and appearance shock, family attacks, “who ate all the pies,” racist-past and Skamz allegations, California cannabis language, boxing references and the name flip “No D—no, I'm your dad.” It was hostile and recognisable, but its strongest ideas competed with the length and disorder.\n\nDeeno answered by explaining why the friendship had ended: Tapped had allegedly spoken about his children and crossed a boundary. Paternity and parenting attacks, a claim that Tapped's son preferred Deeno, former visits to the flat and messages from Tapped's partner all supported that retaliation frame. When Deeno said “check the screenshots” and physically presented the messages, the argument changed from spoken accusation into alleged visual evidence and produced the round's defining reaction.\n\nTapped's second repeated “Deeno's friend is dead” and used the former friendship to attack family, health, partner and credibility. Deeno's reply returned to authorship, alleged bad-man behaviour, apologies to other figures and the fact that Tapped had slept on his sofa. “Cap 24,” “shit dad 24,” “act 24” and “bad 24” then converted the stage name into a reusable accusation structure. The room's “this is my house” reaction begins language Deeno later makes central to his GZone authority.\n\nTapped's third moved quickly through Crohn's and food, alleged debts, Pen Game, family, postcode and appearance references. Deeno closed by returning to the strongest case: alleged ghostwriting, time spent with other people's children, “do you know what's tapped?” repetitions, a list of people said to have pressured Tapped, child support, council tax and the claim that Deeno was the better father. GOAT and sheep, ship and plank, then Rob Van Dam gave the final a technical exit.\n\nThe video checks the blue corner for Tapped24 and then the red corner, but transcript text cannot encode the comparative volume and the red battler's name is not spoken in the surviving close. The official GZone archive awards Deeno the win. His clearer betrayal narrative, screenshot prop and returning fatherhood case created the larger complete story; Tapped established the relentless pressure style that remains active across his later season.\n\nScreenshots of text messages\n\nUsed by Deeno to expose Tapped24",
     "props": [
