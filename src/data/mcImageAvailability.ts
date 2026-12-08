@@ -12,6 +12,7 @@ export const availableMcImageSlugs = new Set([
   "crazy-titch",
   "cucha",
   "dandannah",
+  "deeno",
   "drizzgb",
   "fdon",
   "frizzprice",

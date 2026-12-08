@@ -1093,7 +1093,7 @@ export const mcs: MC[] = [
     "wins": 7,
     "losses": 6,
     "style": "Lyrical",
-    "image": "/deeno.png",
+    "image": "/deeno.jpg",
     "bio": "The Viking of the Gzone. Deeno brings raw power and commanding presence to every clash. Known for heavy disrespect, layered multi-syllabic writing and smooth flow switches, he combines versatility with aggression. Crowned with the unmistakable ginger beard, he steps into battles like a raider ready for war.",
     "weightClass": "Light Heavyweight",
     "height": "5'11\" (And a smidge)",
@@ -1770,7 +1770,6 @@ const academyMcProfiles = [
   ["shelton", "SHELTON"],
   ["essmack", "ESSMACK"],
   ["grhymz", "GRHYMZ"],
-  ["afrodon", "AFRODON"],
   ["h-star", "H STAR"],
   ["khaos-kayy", "KHAOS KAYY"],
   ["leo-mg", "LEO MG"],
@@ -1868,6 +1867,64 @@ for (const mc of mcs) {
     mc.image = mc.image.replace(/\.png$/i, ".webp");
   }
 }
+
+mcs.push({
+  id: "afrodon",
+  slug: "afrodon",
+  name: "AFRODON",
+  battles: 0,
+  wins: 0,
+  losses: 0,
+  style: "Versatile",
+  location: "Midlands",
+  image: "/afrodon.webp",
+  bio: "Midlands grime and freestyle battle MC competing across PenGame Academy, Ozone Prizefighter, Gzone, and Urban Roosters UK, known for rapid-fire delivery, opponent research, and self-referential branding.",
+  profile: {
+    introduction: "Afrodon is an energetic, multi-platform Midlands battler whose competitive run spans PenGame Academy, Ozone Prizefighter, Gzone, and Urban Roosters UK. Pairing heavy opponent research, football and pop-culture wordplay, and unmistakable self-referential branding with fearless adaptability across grime, freestyle, object rounds, and multi-MC clashes, he has carved out an ambitious underdog identity—balancing high creative ceiling with an ongoing quest for sharper pacing and articulation under pressure.",
+    sections: [
+      {
+        title: "Structure and transitions",
+        body: "Afrodon constructs rounds around compact four-bar sequences, extended phonetic patterns and recurring declarations of lyrical superiority. Performances frequently begin with his signature introduction before transitioning into prepared personal attacks, observations about opponents and cultural comparisons. His writing is episodic rather than narrative, moving rapidly between appearance-based ridicule, competitive history, musical credibility and personal allegations. Transitions are commonly supported by conversational resets, rhetorical questions and repeated phrases that provide space to establish the next rhyme pattern. His experience across traditional grime clashes, freestyle competitions and multi-MC formats demonstrates structural adaptability, although individual rounds can become fragmented when successive punchlines lack a connecting argument.",
+      },
+      {
+        title: "Delivery and cadence",
+        body: "Afrodon's delivery is characterised by energetic projection, accelerated lyrical sequences and an aggressive rhythmic approach. He frequently attempts to fit considerable syllabic detail into compact passages, prioritising momentum and lyrical output. This produces an animated performance identity but introduces difficulties with articulation and intelligibility. During his 2024 Prizefighter clash against Rygwan, multiple judges specifically identified the relationship between increasing energy and declining clarity, with important material becoming difficult to understand. His enthusiasm is rarely in question; controlling that enthusiasm remains a more significant technical challenge. Afrodon appears most effective when balancing his natural intensity with measured phrasing, allowing punchlines sufficient space to register rather than overwhelming them with successive syllables.",
+      },
+      {
+        title: "Rhyme construction",
+        body: "Afrodon's rhyme architecture combines accessible couplets, extended vowel families, internal rhymes and occasional multisyllabic sequences. He demonstrates a particular preference for constructing several consecutive lines around a shared phonetic ending before transitioning into another sound pattern. His strongest writing connects these rhyme sequences to a central concept, as demonstrated through biblical and generational wordplay against Genes1s. His freestyle material reveals an ability to identify phonetic opportunities quickly, although improvised passages sometimes rely on predictable endings, repetitive sentence structures and transitional filler. His technical ceiling is considerably higher than his simplest insults suggest, but the consistency of execution varies between carefully constructed schemes and functional rhymes designed primarily to maintain momentum.",
+      },
+      {
+        title: "Repetition and hooks",
+        body: "Afrodon's signature introduction is one of the most recognisable components of his competitive identity. His recurring wordplay connecting his name with the presence or absence of his afro establishes familiarity across multiple platforms and performances. This self-referential branding also allows him to acknowledge and partially neutralise one of the most predictable angles opponents use against him. Within individual rounds, repetition reinforces punchlines, maintains rhythmic continuity and provides opportunities for recovery. During freestyle exchanges, repeated questions and familiar phrases can create thinking space while the next lyrical sequence develops. Although these devices support adaptability, excessive repetition occasionally exposes uncertainty and prevents rounds from progressing with sufficient variety.",
+      },
+      {
+        title: "Vocabulary and diction",
+        body: "Afrodon's vocabulary combines contemporary Midlands street vernacular with references drawn from football, gaming, anime, television, social media and underground music culture. His lexical range is broader than his predominantly confrontational subject matter initially suggests, allowing him to construct comparisons across multiple cultural environments. He frequently uses rhetorical questions and direct conversational language to challenge an opponent before developing a punchline. However, repeated vulgarities, familiar accusations and interchangeable insults can dilute the originality of his writing. His diction presents a distinction between vocabulary and articulation: the range of language available to him is considerable, but accelerated delivery occasionally compromises the audience's ability to appreciate its complexity.",
+      },
+      {
+        title: "Angles and opponent focus",
+        body: "Afrodon demonstrates considerable investment in opponent research, frequently referencing previous battles, musical releases, streaming figures, social media activity, crew affiliations and competitive setbacks. Against Genes1s, he develops opponent-specific material through biblical chronology, generational comparisons and name manipulation. Against DineroX20, he incorporates cinematic associations with Robert De Niro alongside criticisms of musical recognition. His PenGame Academy appearances similarly target identifiable elements of his opponents' competitive and musical histories. However, these personalised approaches regularly sit beside generic family insults, appearance-based ridicule and provocative personal allegations. His writing becomes significantly more effective when research is transformed into an original conceptual argument rather than simply presented as ammunition for shock value.",
+      },
+      {
+        title: "References and imagery",
+        body: "Afrodon's imagery draws heavily from football, video games, animation, popular entertainment and internet culture. Biblical references, football management, cinematic characters and everyday objects provide frameworks for extended wordplay. His ability to connect seemingly unrelated subjects demonstrates an imaginative approach to punchline construction. Football references are particularly prominent, frequently connecting competitive status with league positions, managers, transfers and sporting achievement. His engagement with contemporary digital culture also gives his material relevance to younger grime audiences. However, references occasionally function as interchangeable comparisons rather than fully developed concepts. His strongest imagery emerges when several references contribute to a coherent scheme instead of operating as isolated demonstrations of cultural knowledge.",
+      },
+      {
+        title: "Themes and persona",
+        body: "Afrodon presents himself as an ambitious, competitive underdog determined to establish recognition across multiple battle rap platforms. His persona combines youthful arrogance, regional pride, entrepreneurial ambition and frustration with perceived underestimation. Musical credibility, competitive progression, audience recognition and the legitimacy of rival MCs recur throughout his writing. Social media visibility and streaming performance frequently become measurements of superiority, reflecting a generation of underground artists whose reputations develop as much online as through traditional radio and live events. His willingness to acknowledge his appearance through self-referential branding demonstrates an element of self-awareness. However, his confrontational identity can become heavily dependent on provocative material, occasionally obscuring the technical ambition beneath it.",
+      },
+      {
+        title: "Performance under pressure",
+        body: "Afrodon's experience across multiple competitive formats demonstrates a willingness to operate outside the security of entirely prepared material. His participation in freestyle clashes, object rounds, word-prompt challenges, back-to-back exchanges and multi-MC competitions provides evidence of adaptability under restrictive conditions. Against Genes1s, he responds directly to his opponent's repetitive questioning format and incorporates an apparent charger-related interruption into the exchange. His freestyle encounter with Anbu Sensei further demonstrates his willingness to sustain lengthy improvised competition at grime tempo. Nevertheless, composure and clarity remain developmental challenges. Technical interruptions, repeated resets and escalating intensity can expose weaknesses in his pacing. His competitive instinct is strong, but greater control would allow his writing to remain effective when performance conditions become unpredictable.",
+      },
+      {
+        title: "Limitations",
+        body: "Afrodon's principal limitations lie in inconsistent articulation, structural looseness, repetitive insult categories and an occasional dependence on shock value. His desire to deliver large quantities of material can undermine punchline placement, making technically impressive writing difficult to absorb in real time. Repeated family attacks, sexual insults and provocative personal allegations frequently occupy space that could otherwise be used for more inventive opponent-specific concepts. His freestyle recovery phrases can become predictable, while extended rounds sometimes lack a clear progression towards a decisive closing argument. The challenge is not necessarily producing more material, but refining selection, pacing and presentation. Greater editorial discipline within his writing would improve the impact of his strongest ideas.",
+      },
+    ],
+  },
+});
 
 mcs.push({
   id: "bruza",
