@@ -1869,6 +1869,138 @@ for (const mc of mcs) {
   }
 }
 
+mcs.push({
+  id: "bruza",
+  slug: "bruza",
+  name: "Bruza",
+  battles: 0,
+  wins: 0,
+  losses: 0,
+  style: "Grime / Pioneer",
+  location: "East London",
+  image: "/bruza.jpg",
+  bio: "East London grime pioneer whose distinctive pronunciation, sustained phonetic rhyme schemes, and signature 'bruising' wordplay bridged jungle, pirate radio, and early Lord of the Mics clash culture.",
+  profile: {
+    introduction: "Bruza's trajectory from jungle and drum and bass MC to foundational East London grime artist reflects the early 2000s transition that shaped the genre. Emerging through pirate radio, Reckless Crew, and Terror Danjah's Aftershock imprint, he brought an unmistakable vocal character and sustained, name-driven rhyme construction into both competitive clashing—most notably his Boxing Day 2003 clash with Crazy Titch on Lord of the Mics 1—and enduring underground releases including Get Me, Doin Me, Ave Some of Dat, and Deal Wiv It.",
+    sections: [
+      {
+        title: "Structure and transitions",
+        body: "Bruza constructs his performances around extended rhyme sequences, signature introductions and recurring declarations of lyrical superiority. His structural approach reflects the early pirate radio era of grime, where MCs were expected to maintain momentum across changing instrumentals rather than deliver tightly regimented battle rounds. Transitions are frequently established through crew acknowledgements, direct challenges and conversational exchanges with the DJ. His writing moves between physical intimidation, technical demonstrations and personal ridicule, with recurring phonetic patterns providing continuity. Although individual passages demonstrate considerable structure, the wider performance is occasionally fragmented by instrumental changes, interruptions and spontaneous confrontations.",
+      },
+      {
+        title: "Delivery and cadence",
+        body: "Bruza's vocal identity is characterised by his distinctive East London pronunciation, emphatic articulation and forceful rhythmic approach. His background in jungle and drum and bass provides an important foundation for his development as a grime MC. He constructs passages around repeated phonetic sounds, allowing individual rhyme families to carry momentum across extended sequences. His delivery prioritises authority and recognisability, with the pronunciation of individual words becoming an important component of his artistic identity. The limitations of surviving clash recordings prevent a comprehensive assessment of breath control, precise timing and rhythmic consistency across entire performances.",
+      },
+      {
+        title: "Rhyme construction",
+        body: "Bruza demonstrates a strong preference for sustained phonetic families, internal rhyme sequences and multisyllabic combinations. Rather than abandoning a rhyme pattern after two or four bars, he frequently extends the same vowel sounds across several consecutive lines. His writing incorporates combinations of physical imagery, verbal threats and self-referential wordplay, often maintaining rhythmic consistency through overlapping sound patterns. His signature bruising schemes demonstrate an ability to construct extended sequences around a central linguistic concept. Although some end-rhymes remain predictable, the density and continuity of his rhyme construction provide greater technical substance than isolated punchline writing.",
+      },
+      {
+        title: "Repetition and hooks",
+        body: "Repetition is central to Bruza's artistic identity. His recurring references to bruising, physical impact and lyrical dominance function as recognisable signatures rather than simple lyrical filler. These recurring patterns reinforce his name while establishing continuity between separate performances. His writing frequently resembles the relationship between a grime single and a pirate radio set, where memorable refrains become identifiable markers within longer sequences of bars. However, reliance on established signature material can reduce unpredictability, particularly when repeated concepts appear without significant variation or opponent-specific adaptation.",
+      },
+      {
+        title: "Vocabulary and diction",
+        body: "Bruza's vocabulary combines colloquial East London vernacular with more elaborate descriptions of physical destruction, confrontation and lyrical superiority. His language moves between accessible street expressions and extended descriptive passages, demonstrating an interest in phonetic compatibility and verbal construction. Distinctive pronunciation forms an important part of his identity, helping differentiate him from contemporaries working within similar lyrical territory. Although his subject matter frequently returns to conventional grime themes, his manipulation of language gives otherwise familiar threats a more recognisable character. His diction is assertive, confrontational and deliberately uncompromising.",
+      },
+      {
+        title: "Angles and opponent focus",
+        body: "Bruza combines direct opponent criticism with interchangeable demonstrations of lyrical dominance. Against Crazy Titch, he questions his opponent's credibility, writing ability and aggressive persona, using ridicule to undermine claims of superiority. His contrast between a dominant figure and a cowardly cartoon character demonstrates an ability to transform familiar cultural imagery into targeted humiliation. However, substantial portions of his material are built around established signature bars, generic threats and declarations of technical superiority. These passages demonstrate his individual ability but occasionally sacrifice the specificity required to dismantle an opponent through a sustained personal argument.",
+      },
+      {
+        title: "References and imagery",
+        body: "Bruza's imagery is predominantly physical, drawing upon bruising, bodily damage, fire, darkness and destructive force. These concepts are frequently extended across multiple bars, allowing individual metaphors to develop into longer thematic sequences. His artistic name provides a natural foundation for recurring anatomical imagery, connecting lyrical impact with the physical consequences of confrontation. Popular culture references occasionally introduce humour into otherwise aggressive performances, creating contrast between intimidation and ridicule. While his imagery is not consistently diverse, its relationship with his established persona gives his writing a strong sense of continuity.",
+      },
+      {
+        title: "Themes and persona",
+        body: "Bruza presents himself as an uncompromising mic man whose authority is established through lyrical ability, vocal identity and competitive confidence. His persona revolves around the concept of delivering verbal punishment, transforming his name into an extended metaphor for the damage inflicted upon rival MCs. Authenticity, reputation, crew affiliation and technical superiority recur throughout his clash material. Rather than constructing an entirely separate theatrical character for competition, Bruza brings an established musical identity into the clash environment. This continuity between recording artist and competitive MC makes his performances particularly representative of early grime culture.",
+      },
+      {
+        title: "Performance under pressure",
+        body: "Bruza demonstrates a willingness to confront technical difficulties directly rather than allowing them to pass unnoticed. During his Boxing Day clash with Crazy Titch, interruptions involving the DJ and instrumental become part of the competitive exchange. Surviving transcripts indicate that Bruza continued performing during at least one instrumental disruption before challenging the handling of the reload. This suggests adaptability within the unpredictable pirate radio environment, although frustration occasionally interrupts lyrical continuity. His response to adversity reflects an MC accustomed to performing under imperfect conditions, where technical problems must be managed without the protections of a controlled stage production.",
+      },
+      {
+        title: "Limitations",
+        body: "Bruza's principal limitations lie in thematic repetition, reliance on established signature material and inconsistent opponent specificity. Extended threats and physical imagery can become predictable when repeated across multiple sequences without introducing new concepts. His writing occasionally prioritises phonetic density over conceptual development, resulting in technically competent passages that do not necessarily advance the competitive argument. Generic assertions of superiority can also dilute the impact of more personalised attacks. The fragmented nature of surviving historical recordings makes it difficult to determine how consistently these limitations affected his wider clash career.",
+      },
+      {
+        title: "Strengths",
+        body: "Bruza's effectiveness comes from his distinctive artistic identity, sustained rhyme construction and ability to transform his name into a recurring lyrical concept. His writing demonstrates strong phonetic awareness, extended internal rhyme patterns and memorable declarations of superiority. His combination of aggressive imagery and recognisable vocal character establishes an identity that remains distinguishable within a crowded generation of early grime MCs. Rather than relying exclusively on isolated punchlines, Bruza builds momentum through sequences of connected rhymes. His ability to carry an established musical persona into competitive environments represents one of his most significant artistic strengths.",
+      },
+      {
+        title: "Development and legacy",
+        body: "Bruza's development from jungle and drum and bass MC to established grime recording artist reflects the transition that helped shape the genre during the early 2000s. His pirate radio background, association with Reckless Crew and subsequent involvement with Terror Danjah's Aftershock imprint placed him within an important period of grime's independent development. His Boxing Day 2003 clash with Crazy Titch, later preserved through the inaugural Lord of the Mics release, remains a significant example of competitive grime before the emergence of modern structured battle leagues. Subsequent releases including Get Me, Doin Me and Ave Some of Dat established his recognisable musical identity beyond the clash environment. His later return with Deal Wiv It and appearance on Grime Scene Saviours demonstrate his continued connection to the culture across multiple generations. Bruza's legacy is that of an early grime pioneer whose distinctive pronunciation, signature rhyme schemes and uncompromising artistic identity helped demonstrate that individuality could be as important as technical complexity in establishing an enduring presence within UK underground music.",
+      },
+    ],
+  },
+});
+
+mcs.push({
+  id: "crazy-titch",
+  slug: "crazy-titch",
+  name: "Crazy Titch",
+  battles: 0,
+  wins: 0,
+  losses: 0,
+  style: "Grime / Pioneer",
+  location: "East London",
+  image: "/crazy-titch.jpg",
+  bio: "First-generation East London grime pioneer from Boyz in da Hood known for confrontational pirate-radio clashes, distinctive projection, and underground anthems including I Can C U and Sing Along.",
+  profile: {
+    introduction: "Crazy Titch emerged from East London's early underground grime circuit through pirate radio and Boyz in da Hood alongside Durrty Goodz, building a reputation around confrontational clash performances against Dizzee Rascal and Bruza as well as standout releases including I Can C U, Sing Along, and Crazy Times Vol. 1. Though his career was curtailed in November 2006 following his conviction and life sentence for the murder of Richard Holmes, his surviving recordings remain an influential, deeply controversial document of grime's formative era.",
+    sections: [
+      {
+        title: "Structure and transitions",
+        body: "Crazy Titch constructs his performances around aggressive lyrical sequences, direct challenges and confrontational exchanges. His approach reflects the spontaneous environment of early grime pirate radio, where rigid round structures were secondary to maintaining authority over the microphone. Conversational openings frequently develop into rapid insult sequences, personal accusations and declarations of superiority. Transitions are established through repeated phrases, direct references to opponents and spontaneous interventions involving the DJ. Although individual sequences demonstrate deliberate rhyme construction, his wider performances can become fragmented by interruptions and confrontational exchanges. This structural unpredictability reinforces his competitive identity but occasionally undermines lyrical continuity.",
+      },
+      {
+        title: "Delivery and cadence",
+        body: "Crazy Titch's delivery is characterised by aggressive projection, emphatic pronunciation and a confrontational vocal presence. His performances prioritise urgency, intensity and rhythmic attack, creating the impression that every exchange carries immediate competitive significance. He uses repetition and short verbal bursts to establish momentum before developing longer rhyme sequences. His vocal identity is particularly effective within the abrasive instrumental landscape of early grime, where distinctive articulation helps an MC remain recognisable against heavily synthesised production. Contemporary recordings and accounts establish the forcefulness of his delivery, although surviving clash transcripts cannot reliably support detailed conclusions about breath management or precise rhythmic consistency.",
+      },
+      {
+        title: "Rhyme construction",
+        body: "Titch combines accessible end-rhyme patterns with extended internal rhyme sequences and occasional multisyllabic construction. His writing frequently develops around a repeated phonetic ending, allowing successive threats and insults to accumulate momentum. He demonstrates an ability to connect apparently simple rhymes with more elaborate vocabulary, particularly when constructing passages around intelligence, lyrical education and physical consequences. His technical ability is sometimes overshadowed by his aggressive presentation, but the surviving material reveals a more deliberate writer than his reputation alone might suggest. The effectiveness of his rhyme construction varies between sustained technical sequences and comparatively predictable insult patterns.",
+      },
+      {
+        title: "Repetition and hooks",
+        body: "Repetition functions as both a musical device and a competitive weapon within Crazy Titch's performances. Signature declarations, repeated challenges and emphatic accusations reinforce his authority while establishing memorable rhythmic patterns. His recording catalogue demonstrates an understanding of accessible hooks capable of translating underground grime energy into recognisable singles. Within clashes, repetition can intensify an insult or provide continuity across instrumental interruptions. However, repeated opening lines and conversational resets occasionally interrupt progression, making it difficult to distinguish deliberate emphasis from technical disruption or recovery. At its strongest, his repetition creates an immediately identifiable performance identity.",
+      },
+      {
+        title: "Vocabulary and diction",
+        body: "Crazy Titch's vocabulary is rooted in East London street vernacular, combining blunt insults, confrontational slang and declarations of authenticity with occasional intellectual and anatomical imagery. His writing frequently moves between direct conversational language and more elaborate descriptions of lyrical or physical destruction. This contrast provides greater lexical variety than his aggressive public persona might initially suggest. He demonstrates an interest in using complex terminology to establish intellectual superiority over opponents, particularly within passages structured around teaching and technical development. Nevertheless, repeated vulgarities, familiar threats and conventional street expressions can restrict the conceptual range of individual performances.",
+      },
+      {
+        title: "Angles and opponent focus",
+        body: "Crazy Titch's competitive approach is built heavily around attacking an opponent's credibility, reputation, courage and entitlement to occupy the microphone. Against Bruza, he challenges the authenticity of his opponent's material, suggesting that sharing the clash platform would elevate Bruza's status rather than his own. His response to Bruza's dominant-dog imagery demonstrates an ability to recognise and reverse an opponent's argument within the same encounter. Titch frequently attempts to establish psychological superiority before technical superiority, positioning opponents as dishonest, inexperienced or undeserving of recognition. Generic threats and interchangeable family insults occasionally weaken this approach, but his directness ensures that the competitive target remains clear.",
+      },
+      {
+        title: "References and imagery",
+        body: "Titch's imagery draws predominantly from street confrontation, physical intimidation, competitive hierarchy and personal humiliation. Boxing references, measurements, education and anatomical descriptions provide frameworks for extended lyrical sequences. His Boxing Day opening demonstrates an ability to transform the immediate circumstances of a clash into relevant wordplay. Elsewhere, he develops imagery through descriptions of bodily damage and the consequences of challenging his authority. His references are generally designed to reinforce aggression rather than construct elaborate cultural comparisons. Although this creates thematic consistency, the recurring emphasis on violence occasionally limits the diversity and originality of his conceptual writing.",
+      },
+      {
+        title: "Themes and persona",
+        body: "Crazy Titch presents a highly confrontational persona built around authenticity, dominance and resistance to perceived disrespect. His competitive identity depends on establishing himself as an MC whose reputation cannot be challenged without consequence. Unlike performers who primarily use theatrical comedy or technical exhibition, Titch frequently frames the clash as a direct contest of credibility and authority. Status, loyalty, courage and lyrical legitimacy recur throughout his material. His aggressive presentation became closely associated with the uncompromising atmosphere of early grime, although his musical catalogue also demonstrates an ability to create memorable and commercially accessible material beyond confrontation. His artistic persona should be assessed independently of unverified claims made within performances.",
+      },
+      {
+        title: "Performance under pressure",
+        body: "Crazy Titch responds to adversity through confrontation, verbal intervention and attempts to regain control of the performance environment. Instrumental problems, disputed microphone access and interruptions frequently become part of the competitive exchange rather than remaining separate technical issues. His willingness to challenge opponents and DJs can prevent momentum from disappearing entirely, but it can also prolong disruption and weaken structural discipline. Against Bruza, the surviving material demonstrates direct lyrical responses alongside repeated restarts and frustration with technical conditions. His ability to maintain a confrontational presence is a significant competitive attribute, although the distinction between effective pressure and counterproductive escalation is not always clear.",
+      },
+      {
+        title: "Limitations",
+        body: "Crazy Titch's principal limitations lie in structural instability, thematic repetition and an occasional dependence on confrontation over sustained lyrical development. His aggression can dominate performances to the point where technical writing becomes secondary. Generic threats, repetitive accusations of dishonesty and familiar street credibility arguments can reduce conceptual originality. Interruptions and disputes occasionally compromise the continuity of his material, preventing individual sequences from developing naturally. Although he demonstrates considerable technical potential, his surviving clash performances do not consistently establish the balance between controlled aggression, lyrical complexity and sustained opponent-specific writing. Limited historical evidence also prevents definitive conclusions about his consistency across a broader competitive career.",
+      },
+      {
+        title: "Strengths",
+        body: "Crazy Titch's effectiveness comes from his distinctive vocal identity, uncompromising competitive approach and ability to impose psychological pressure through direct lyrical challenges. His writing combines accessible rhythmic patterns with moments of extended rhyme construction, conceptual wordplay and immediate rebuttal. He is particularly effective when attacking an opponent's credibility or reversing an argument introduced earlier in the clash. His confrontational presence gives even straightforward material additional competitive weight. Beyond aggression, his ability to construct memorable hooks and recognisable musical releases demonstrates a broader understanding of grime performance. Titch represents an MC whose technical ability, individuality and intensity made him a distinctive figure within the genre's formative years.",
+      },
+      {
+        title: "Development and legacy",
+        body: "Crazy Titch emerged from East London's early underground grime environment through pirate radio appearances and his involvement with Boyz in da Hood alongside Durrty Goodz. His confrontations with Dizzee Rascal and Bruza became enduring records of the competitive culture surrounding grime during its formative period. His releases I Can C U, Sing Along and Crazy Times Vol. 1 demonstrated that his distinctive performance identity could extend beyond pirate radio and into commercially accessible music, supported by exposure through Channel U and BBC Radio 1Xtra. His musical career was severely interrupted in November 2006, when he received a life sentence following his conviction for the murder of Richard Holmes. This prevented his artistic development from following the trajectory experienced by many of his contemporaries as grime expanded into mainstream British music. Crazy Titch's legacy remains that of an influential but deeply controversial figure from grime's first generation. His surviving recordings document an era when competitive MCing, pirate radio, independent releases and underground music television operated as interconnected platforms. His artistic significance rests on his distinctive delivery, memorable musical catalogue and confrontational clash performances, rather than the real-world violence that ultimately curtailed his career.",
+      },
+    ],
+  },
+});
+
 type McRecord = {
   battles: number;
   wins: number;

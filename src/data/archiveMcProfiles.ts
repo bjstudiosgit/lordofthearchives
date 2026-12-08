@@ -71,24 +71,41 @@ interface ArchiveBattle {
   views?: number;
   note?: string;
   winner?: string;
+  winners?: string[];
   communityVerdict?: boolean;
   upcoming?: boolean;
 }
 
 const catalogueBattles: ArchiveBattle[] = [
-  ...urbanRoostersBattles.map((battle): ArchiveBattle => ({
-    id: "uruk-" + battle.id,
-    names: battle.sides.flat(),
-    sides: battle.sides.map((side) => side.map(getArchiveMcId)),
-    event: urbanRoostersName,
-    date: battle.releaseDate,
-    dateLabel: battle.releaseDate ? formatBattleDate(battle.releaseDate) + " (release)" : "Release date not verified",
-    yearOnly: false,
-    archiveHref: urbanRoostersPath,
-    battleHref: battle.href,
-    videoUrl: battle.videoUrl,
-    views: battle.views,
-  })),
+  ...urbanRoostersBattles.map((battle): ArchiveBattle => {
+    const validWinner =
+      battle.winner && battle.winner !== "unknown" && battle.winner.toLowerCase() !== "draw"
+        ? battle.winner
+        : undefined;
+    const winningSide = validWinner
+      ? battle.sides.find(
+          (side) =>
+            side.join(" & ").toLowerCase() === validWinner.toLowerCase() ||
+            (side.length === 1 && getArchiveMcId(side[0]) === getArchiveMcId(validWinner)),
+        )
+      : undefined;
+
+    return {
+      id: "uruk-" + battle.id,
+      names: battle.sides.flat(),
+      sides: battle.sides.map((side) => side.map(getArchiveMcId)),
+      event: urbanRoostersName,
+      date: battle.releaseDate,
+      dateLabel: battle.releaseDate ? formatBattleDate(battle.releaseDate) + " (release)" : "Release date not verified",
+      yearOnly: false,
+      archiveHref: urbanRoostersPath,
+      battleHref: battle.href,
+      videoUrl: battle.videoUrl,
+      views: battle.views,
+      winner: winningSide && winningSide.length === 1 ? winningSide[0] : undefined,
+      winners: winningSide,
+    };
+  }),
   {
     id: "tic-trappy-vs-zen",
     names: ["Trappy", "Zen"],
@@ -224,13 +241,14 @@ for (const battle of archiveMcBattles) {
         id, slug: getMcProfileSlug(id), name: base?.name ?? canonicalName(name),
         battles: 0, wins: 0, losses: 0, scoredBattles: 0,
         style: base?.style ?? "Unknown", image: base?.image ?? `/${id}.webp`,
-        bio: `Catalogue profile for ${canonicalName(name)}. The appearances below document the matchups currently held in this archive. Battle results are shown where available.`,
+        bio: base?.bio ?? `Catalogue profile for ${canonicalName(name)}. The appearances below document the matchups currently held in this archive. Battle results are shown where available.`,
       });
     }
     profiles.get(id)!.battles += 1;
-    if ("winner" in battle && typeof battle.winner === "string" && battle.winner) {
-      const winnerId = getArchiveMcId(battle.winner);
-      if (id === winnerId) {
+    const winnerIds = battle.winners && battle.winners.length > 0 ? battle.winners.map(getArchiveMcId) : "winner" in battle && typeof battle.winner === "string" && battle.winner ? [getArchiveMcId(battle.winner)] : [];
+    if (winnerIds.length > 0) {
+
+      if (winnerIds.includes(id)) {
         profiles.get(id)!.wins += 1;
         profiles.get(id)!.scoredBattles += 1;
       } else {

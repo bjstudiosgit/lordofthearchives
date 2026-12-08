@@ -133,9 +133,14 @@ export default function McDetailClient({ slug }: { slug: string }) {
     const catalogueEntry = catalogueById.get(battle.id);
     if (catalogueEntry) {
       if (catalogueEntry.upcoming) return "UPCOMING";
-      const winner = "winner" in catalogueEntry ? catalogueEntry.winner : undefined;
-      if (typeof winner !== "string" || !winner) return "UNREVIEWED";
-      return getArchiveMcId(winner) === mc.id ? "WIN" : "LOSS";
+      const winnerIds =
+        catalogueEntry.winners && catalogueEntry.winners.length > 0
+          ? catalogueEntry.winners.map(getArchiveMcId)
+          : "winner" in catalogueEntry && typeof catalogueEntry.winner === "string" && catalogueEntry.winner
+            ? [getArchiveMcId(catalogueEntry.winner)]
+            : [];
+      if (winnerIds.length === 0) return "UNREVIEWED";
+      return winnerIds.includes(mc.id) ? "WIN" : "LOSS";
     }
     if (!isLeagueEligibleBattle(battle)) return "UPCOMING";
     if (!hasOfficialBattleResult(battle)) return "NO RESULT";

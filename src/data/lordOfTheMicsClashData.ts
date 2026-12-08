@@ -150,6 +150,217 @@ export const lordOfTheMicsClashData: Record<string, LordOfTheMicsClashRecord> = 
     ],
     postBattleContext: "Recorded in 2004 in Jammer's Leytonstone basement for the inaugural Lord of the Mics DVD, Kano vs Wiley became the seminal cultural milestone that propelled Grime into mainstream consciousness. The clash helped launch Kano's groundbreaking debut album 'Home Sweet Home' (2005) and cemented Wiley's status as the Godfather of Grime. Decades later, it remains universally acknowledged as the greatest and most influential battle in UK grime history.",
   },
+  "bruza-vs-crazy-titch": {
+    winner: "Bruza",
+    resultSource: "lota",
+    battlePageEnabled: true,
+    views: archiveVideoViews.FEGclkdHaTY,
+    clashSummary: "Bruza and Crazy Titch met in a raw, combative Boxing Day clash tied to Raw Mission 90.00 and featured on Lord of the Mics 1 (2004). Drawing on automated transcripts of both the fuller Raw Mission recording and the shorter opening-round upload (neither of which includes timestamps or formal speaker labels), the surviving record captures a volatile multi-round grime war packed with signature nameplay, direct rebuttals, and live DJ friction.\n\nRound one opens with a 'round one, fight' cue before Crazy Titch steps in with his Boxing Day pun ('it's Boxing Day, means it's made to swing') and immediately halts in frustration ('yo listen, what the fuck is this, okay no fuck this') before restarting. Once locked in, he fires off a status dismissal anchored by a tight single-syllable '-ig' rhyme run ('I won't clash you and make you big / split your wig / snap just like a twig / look like some little black pig'), repeating 'make you big' for emphasis. He follows with 'looks of a G / right hooks of a G / shook of a G', challenges Bruza's gun talk, rejects his bars down to 'not one inch, not even a millimeter', and mocks his delivery as 'a silly speaker with silly features'. Bruza answers with Raw Mission, Frontline, Lord of the Mics, and Terror Danjah shout-outs alongside his trademark 'Bruza's in the house / bruising' opener, unloading aggressive internal rhymes ('deep shit / heat spits / knees split'), a Blazing Blitz crew warning, and a 'bullshit bars / lyrics / rhymes' dismissal. His sharpest Round 1 taunt addresses Titch directly ('oh dear, oh dear, look what you've got yourself into, Titch') and pictures him 'folding a chair at a table in the middle of nowhere trying to think of lyrics'.\n\nRound two begins with Bruza ringing the bell himself ('Boxing Day, round two, ding ding') and locking into a dense '-oo' internal rhyme chain ('tool / dudes / fools / choose / stupid move / I win, you lose'). He lands one of the clash's cleanest comic punches by contrasting Titch's tough posture with a cartoon dog ('going like a top dog, so why you acting like Scooby-Doo?'), then dismisses claims of invincibility ('only a fool will believe a fool'). Mid-round, a botched reload cuts the instrumental out entirely, prompting Bruza to snap at the selector on mic ('what was that reload, why did it stop for so long... lucky I kept spitting, DJ fix up on the deck'). Unfazed, he launches back into an extended 'Bruza / bruise brutally' name-flip sequence, chaining 'losing streak / loose, quick and elusive / cruising the streets with two chicks with two sticks' and warning of bruises 'externally and internal' that will 'turn you purple'.\n\nLater rounds—where several speaker hand-offs are unlabelled in the raw transcript and attributed cautiously by context—keep the intensity high. Bruza boasts of being 'the biggest Bru' forcing major players to say his name, contrasts 'bruising' against 'crazy losing', pairs with Trips for a 'fire storm / Fireballs / roasting' elemental run, and heckles his rival mid-clash ('have you finished yet? I'm bored, this is getting boring'). Crazy Titch counters with a 'preschool rhymers' schooling motif, a family-insult parallel ('that day / that time'), and a structured classroom breakdown ('first lesson: always flow with a difference; second lesson: don't use your voice as your only weapon'). He also delivers a graphic ballistic-and-anatomical gunshot scheme, '9 plus 1 = 10' math/gun wordplay, and the clash's clearest direct callback, flipping Bruza's Round 2 line back on him ('claimed that you're a top dog and an underdog came at you').\n\nNo official winner is recorded in the surviving transcripts, so Lord of the Archives records an independent editorial decision. On the readable lyrical text alone, Bruza takes a narrow edge—backed by more clearly attributed material (his extended 'bruise' nameplay, the 'folding a chair' simile, and the 'Scooby-Doo' punchline), live composure spitting a cappella through a botched DJ reload, and active room control. Crazy Titch keeps it razor-close with sharper direct critiques and rebuttals ('Boxing Day / made to swing', 'don't use your voice as your only weapon', and the 'top dog / underdog' callback), leaving a narrow margin in a raw early grime war.",
+    performanceAnalysis: [
+      {
+        performer: "Bruza",
+        overview: "Bruza approaches the clash with relentless nameplay, heavy crowd-commanding cadences, and sharp comic visuals. Across Round 1, Round 2, and the later exchanges, he repeatedly weaponises his own moniker ('bruising', 'bruised brutally', 'external and internal bruises') while staying composed enough to spit a cappella through a botched DJ reload. His 'folding a chair in the middle of nowhere' simile and 'Scooby-Doo' top-dog flip give him some of the battle's most vivid imagery, backed by dense '-oo' internal rhyme pockets and confrontational live heckles.",
+        lyricalThemes: "Signature 'Bruza / bruising' name flips; Raw Mission, Frontline, and Blazing Blitz crew pride; violent anatomical threats; mocking Crazy Titch's writing process ('folding a chair'); Boxing Day bell imagery; Scooby-Doo cowardice flip; DJ/deck accountability; 'biggest Bru' industry stature; Fireballs elemental scheme; feigning boredom mid-clash.",
+        keyTechnicalHighlights: [
+          {
+            title: "Extended 'Bruza / Bruise' Nameplay",
+            description: "Sustains his moniker across multiple rounds—from his 'Bruza's in the house' opener to 'bruise fools who choose to be / bruised brutally' and turning opponents purple externally and internally."
+          },
+          {
+            title: "Dense '-oo' & '-ick' Internal Rhyme Chains",
+            description: "Locks into tight multisyllabic pockets in Round 2 ('tool / dudes / fools / choose / stupid move / lose' and 'losing / loose / elusive / cruising / quick / chicks / sticks')."
+          },
+          {
+            title: "Comic Similes & Live Composure",
+            description: "Pairs sharp visual humour ('folding a chair at a table in the middle of nowhere' and 'acting like Scooby-Doo') with live pirate-radio resilience after a botched reload kills the beat."
+          }
+        ]
+      },
+      {
+        performer: "Crazy Titch",
+        overview: "Crazy Titch brings immediate combative energy, status-driven dismissals, and pointed delivery critiques. Despite an early Round 1 halt and restart, he establishes the Boxing Day theme immediately, runs off a punchy '-ig' rhyme sequence dismissing Bruza's clout, and attacks his opponent's vocal style as childish and over-reliant on volume. In the later exchanges attributed to him, he widens his toolkit with a numbered 'lesson' scheme, clinical ballistic imagery, and a sharp direct rebuttal turning Bruza's 'top dog' bar into an 'underdog' flip.",
+        lyricalThemes: "Boxing Day / throwing punches; refusing to give opponents clout ('make you big'); physical intimidation and gun-talk scepticism; mocking vocal tone ('silly speaker'); 'preschool rhymers' and classroom lessons; delivery critique ('voice as your only weapon'); anatomical gunshot mechanics; '9 plus 1' math/gun wordplay; 'top dog vs underdog' rebuttal.",
+        keyTechnicalHighlights: [
+          {
+            title: "Boxing Day Pun & '-ig' Rhyme Run",
+            description: "Opens Round 1 by turning 'Boxing Day' into a fighting double meaning before chaining 'big / wig / twig / pig' with anaphoric repetition on 'make you big'."
+          },
+          {
+            title: "Numbered 'Lesson' Delivery Breakdown",
+            description: "Uses a mock classroom structure ('first lesson / second lesson') to critique his opponent's reliance on loud vocal projection ('don't use your voice as your only weapon')."
+          },
+          {
+            title: "'Top Dog / Underdog' Direct Rebuttal",
+            description: "Directly flips Bruza's Round 2 'top dog' line later in the clash, mocking the idea that a self-proclaimed top dog got stepped to by an underdog."
+          }
+        ]
+      }
+    ],
+    notableBars: [
+      {
+        performer: "Crazy Titch",
+        theme: "Round 1 — Boxing Day Double Meaning",
+        bar: "It's Boxing Day, watch this, I am me Crazy innit—and again, it's Boxing Day, means it's made to swing!",
+        explanation: "Crazy Titch opens by punning on Boxing Day and boxing itself, framing the clash immediately as a physical fight."
+      },
+      {
+        performer: "Crazy Titch",
+        theme: "Round 1 — '-ig' Status Dismissal",
+        bar: "Listen, I won't clash you and make you big / my name, I split your wig / I snap just like a twig / you look like some little black pig.",
+        explanation: "Combines a clout dismissal—claiming clashing Bruza would only elevate him—with a rapid single-syllable '-ig' rhyme run, followed by triple repetition of 'make you big'."
+      },
+      {
+        performer: "Crazy Titch",
+        theme: "Round 1 — Intimidation & Internal Rhyme",
+        bar: "When you see Ti, looks of a G / you get right hooks of a G / we know that you're shook of a G.",
+        explanation: "Drops his shortened name ('Ti') while pairing 'looks', 'hooks', and 'shook' against the repeated 'of a G' refrain."
+      },
+      {
+        performer: "Crazy Titch",
+        theme: "Round 1 — Measurement Dismissal",
+        bar: "Wish that you was never born, Bruza, I'm not convinced—and since you've been spitting I haven't believed one word, not one inch, not even a millimeter.",
+        explanation: "Directly names Bruza and scales down his disbelief from 'one word' to 'one inch' to 'a millimeter'."
+      },
+      {
+        performer: "Crazy Titch",
+        theme: "Round 1 — Delivery Critique",
+        bar: "To me you sound like a silly speaker with silly features in your style, 'cause you spit silly and you spit like a kids' people.",
+        explanation: "Uses heavy sibilance and repetition of 'silly' to attack Bruza's vocal tone and mic presence as childish."
+      },
+      {
+        performer: "Bruza",
+        theme: "Round 1 & 2 — Signature Name Opener",
+        bar: "And I'm bruising, coming hits your lips, you losing / dominate shit when I spit and I'm moving crowds, yeah, Bruza's in the house!",
+        explanation: "Bruza's signature hook across both opening rounds, flipping his name into physical impact while claiming crowd dominance."
+      },
+      {
+        performer: "Bruza",
+        theme: "Round 1 — Multisyllabic Threat",
+        bar: "Made the wrong move and you'll be in deep shit... when the heat spits, might make your knees split from your shin, separate your joints.",
+        explanation: "Stacks tight internal rhymes ('deep shit / heat spits / knees split') around graphic grime threat imagery."
+      },
+      {
+        performer: "Bruza",
+        theme: "Round 1 — 'Folding a Chair' Simile",
+        bar: "Oh dear, oh dear, look what you've got yourself into, Titch... you'll be like folding a chair at a table in the middle of nowhere trying to think of lyrics.",
+        explanation: "Addresses Crazy Titch with mock sympathy before painting an absurd visual of him isolated and struggling to write a response."
+      },
+      {
+        performer: "Bruza",
+        theme: "Round 1 — Repetition Dismissal",
+        bar: "You can't murk me with them bullshit bars, you can't hurt me with them bullshit lyrics, bullshit rhymes.",
+        explanation: "Cycles through 'bullshit bars', 'bullshit lyrics', and 'bullshit rhymes' to dismiss Crazy Titch's catalogue rhythmically."
+      },
+      {
+        performer: "Bruza",
+        theme: "Round 2 — Bell Opener & '-oo' Chain",
+        bar: "Boxing Day, round two, ding ding... I use tools to bruise dudes and fools who choose to come against this—it's a stupid move, it can only end one way: I win, you lose.",
+        explanation: "Extends the Boxing Day motif with a ring bell before locking into a rapid '-oo' internal rhyme chain."
+      },
+      {
+        performer: "Bruza",
+        theme: "Round 2 — Scooby-Doo Punchline",
+        bar: "You're going like a top dog, so why you acting like Scooby-Doo?",
+        explanation: "Contrasts Crazy Titch's tough-guy 'top dog' posture with a cowardly cartoon dog while keeping the Round 2 '-oo' rhyme scheme intact."
+      },
+      {
+        performer: "Bruza",
+        theme: "Round 2 — Chiasmus Dismissal",
+        bar: "They trying to go like incapable of dying—only a fool will believe that, and only a fool will believe a fool.",
+        explanation: "Uses mirrored wordplay to mock MCs who exaggerate invincibility and anyone who buys into their hype."
+      },
+      {
+        performer: "Bruza",
+        theme: "Round 2 — Extended 'Bruise' Wordplay",
+        bar: "It's time for you to meet the Bruza, watch me bruise fools who choose to be, 'cause this kind of beef amuses me... you'll get bruised brutally.",
+        explanation: "A sustained name-flip sequence chaining 'Bruza', 'bruise', 'choose', 'amuses me', and 'bruised brutally'."
+      },
+      {
+        performer: "Bruza",
+        theme: "Round 2 — Elusive Sprint",
+        bar: "For the rest of your life you'll be on a losing streak, stupid—I'm loose, quick and elusive, catch me cruising the streets with two chicks with two sticks.",
+        explanation: "Interlocks '-oo' and '-ick' internal rhymes ('losing / loose / elusive / cruising' with 'quick / chicks / sticks') to blend swagger and street threat."
+      },
+      {
+        performer: "Bruza",
+        theme: "Round 2 — Anatomical Nameplay",
+        bar: "Covered in bruises externally and internal—the Bruza will burn you and turn you purple.",
+        explanation: "Extends the 'bruise' motif with internal rhyming ('internal / burn you / turn you purple')."
+      },
+      {
+        performer: "Crazy Titch",
+        theme: "Mid-Battle — Schooling Motif (Attribution Inferred)",
+        bar: "It's time to teach fools, we keep tools, preschool rhymers should keep peaceful.",
+        explanation: "Multisyllabic internal rhyme ('teach fools / keep tools / preschool / peaceful') framing rivals as amateurs who should stay quiet."
+      },
+      {
+        performer: "Crazy Titch",
+        theme: "Later Round — Classroom 'Lesson' Scheme (Attribution Inferred)",
+        bar: "Here's number one, here's the first lesson, put this one in your notes of remembrance: always flow with a difference—and the second lesson, don't use your voice as your only weapon.",
+        explanation: "Delivers a structured, numbered critique targeting loud-voiced grime delivery, rhyming 'remembrance / difference / weapon'."
+      },
+      {
+        performer: "Crazy Titch",
+        theme: "Later Round — Lyrical Complexity Boast (Attribution Inferred)",
+        bar: "Against me you need illustrations, I'm too complex, you have to make accommodations to your style.",
+        explanation: "Pairs 'illustrations' with 'accommodations' to claim his writing is too layered for his opponent to follow."
+      },
+      {
+        performer: "Crazy Titch",
+        theme: "Later Round — Ballistic & Anatomical Scheme (Attribution Inferred)",
+        bar: "When it goes off, it will shake your bones... cracks the skin, the penetration rips in, blood vessel, main veins, make your blood unable to circulate.",
+        explanation: "Breaks down a gunshot's physical impact in clinical, anatomical detail across 'penetration / momentum / circulation'."
+      },
+      {
+        performer: "Crazy Titch",
+        theme: "Later Round — Math & Gun Wordplay (Attribution Inferred)",
+        bar: "Your 9 plus 1 is 10, I'm the most organized landed on the planet... numerous amount of MCs become diseased due to the warring tongue which is furious.",
+        explanation: "Blends numerical firearm wordplay (9mm + 1 = Mac-10) with multisyllabic rhymes on 'curious / furious'."
+      },
+      {
+        performer: "Crazy Titch",
+        theme: "Later Round — Top Dog / Underdog Rebuttal",
+        bar: "Attacking your brain tissue, 'cause he claimed that you're a top dog and an underdog came at you.",
+        explanation: "Direct callback to Bruza's Round 2 'top dog / Scooby-Doo' bar, flipping the hierarchy to mock Bruza for getting challenged by an 'underdog'."
+      },
+      {
+        performer: "Bruza",
+        theme: "Later Round — Fireballs Elemental Scheme",
+        bar: "Me and Trips come around like a fire storm... you're fully open to the fireballs, you could get roasting from the fireballs.",
+        explanation: "Links up with associate Trips for a sustained heat/fire sequence ('fire storm', 'fireballs', 'roasting')."
+      },
+      {
+        performer: "Bruza",
+        theme: "Later Round — Name Contrast & Crew",
+        bar: "Bruising, anti-Crazy losing—yo, and I'm on MCs' minds when they're writing their rhymes.",
+        explanation: "Sets 'Bruza' winning directly against 'Crazy' losing while claiming rival MCs are preoccupied with him when writing."
+      },
+      {
+        performer: "Bruza",
+        theme: "Later Round — Live Heckle",
+        bar: "Have you finished yet? I'm bored—have you finished yet? This is getting boring.",
+        explanation: "Classic live clash tactic of feigning boredom to undercut his opponent's momentum mid-verse."
+      }
+    ],
+    coolMoments: [
+      "Crazy Titch opening Round 1 with the 'Boxing Day — made to swing' pun and immediately locking into his tight 'big / wig / twig / pig' sequence.",
+      "Bruza keeping his flow alive a cappella after a botched DJ reload cut the beat mid-Round 2, then calling out the selector on mic before resuming his 'Bruza / bruise' barrage.",
+      "Bruza's vivid Round 1 visual picturing Crazy Titch 'folding a chair at a table in the middle of nowhere trying to think of lyrics'.",
+      "The direct cross-round callback: Bruza's Round 2 'top dog / acting like Scooby-Doo' punchline answered later by Crazy Titch's 'claimed you're a top dog and an underdog came at you' rebuttal.",
+      "Crazy Titch's structured classroom breakdown ('first lesson: always flow with a difference; second lesson: don't use your voice as your only weapon')."
+    ],
+    oddMoments: [
+      "Crazy Titch abruptly halted right after his opening Boxing Day line ('yo listen, what the fuck is this, okay no fuck this') before restarting his Round 1 verse.",
+      "A botched reload in Round 2 left Bruza spitting over dead air, sparking an on-mic tirade at the DJ ('what was that reload, why did it stop for so long... man fix up on the deck').",
+      "Crazy Titch also vented frustration at the DJing later in the session, threatening to slap DJs over deck errors.",
+      "A chaotic mid-battle mic argument ('he's wonky', 'I wasn't even finished') interrupts the flow right before the hand-off 'it's back to Crazy', and several surviving automated transcript segments remain heavily garbled."
+    ],
+    postBattleContext: "Tied to Raw Mission 90.00's Boxing Day session and featured on the inaugural Lord of the Mics 1 DVD (2004), Bruza vs Crazy Titch captures the unfiltered pirate-radio roots of early East London grime clashing. Because the surviving publicly archived text records come from unlabelled, partially distorted automated transcripts without timestamps, this archive entry preserves the verifiable exchanges while flagging inferred speaker attributions transparently.",
+    judgementSummary: {
+      verdict: "BRUZA (LOTA Result)",
+      summary: "No official winner is recorded in the surviving transcripts, so LOTA awards a narrow editorial edge to Bruza based on the readable lyrical record. Bruza edges it through more clearly attributed material—his extended 'bruise' name-flip schemes, the 'folding a chair at a table in the middle of nowhere' simile, and the 'top dog / Scooby-Doo' punchline—alongside his composure spitting a cappella through a botched DJ reload and active crowd control ('have you finished yet, this is getting boring'). Crazy Titch keeps it very close with sharper direct critiques and rebuttals—the 'Boxing Day / made to swing' opener, calling out Bruza for relying on volume ('don't use your voice as your only weapon'), and flipping Bruza's own line back on him ('claimed you're a top dog and an underdog came at you')—with the caveat that unlabelled mid-battle transcript passages and audio delivery could easily sway the margin."
+    }
+  },
   "footsie-vs-scratchy": {
     winner: "draw",
     resultSource: "lota",

@@ -1,11 +1,14 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import { notFound } from "next/navigation";
-import { ArrowLeft, ArrowRight, Film, Trophy } from "lucide-react";
+import { ArrowLeft, ArrowRight, Clock, Play, Trophy } from "lucide-react";
 import YouTubeFacade from "../../../components/YouTubeFacade";
+import ShareBattleButton from "../../../components/ShareBattleButton";
 import { lordOfTheMicsBattles } from "../../../data/lordOfTheMics";
-import { getArchiveMcHref } from "../../../data/archiveMcProfiles";
+import { getArchiveMcHref, getArchiveMcId } from "../../../data/archiveMcProfiles";
 import { formatBattleDate } from "../../../data/battleDates";
+import { getCreditPersonByName } from "../../../data/credits";
+import { formatViewCount } from "../../../data/viewCounts";
 
 const SITE_URL = "https://www.lordofthearchives.co.uk";
 
@@ -26,7 +29,9 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
   const battleUrl = `${SITE_URL}/lord-of-the-mics/${slug}`;
   const videoId = battle.videoUrl ? new URL(battle.videoUrl).searchParams.get("v") : null;
   const title = `${battle.title} | ${battle.customEp} | Lord of the Mics`;
-  const description = `${battle.title} from ${battle.customEp}. Battle recording, MC profiles and archive details.`;
+  const description = battle.clashSummary
+    ? `Clash summary, performance analysis, technical highlights and archived bars for ${battle.title} from ${battle.customEp} of Lord of the Mics.`
+    : `${battle.title} from ${battle.customEp}. Battle recording, MC profiles and archive details.`;
   const thumbnailUrl = videoId
     ? `https://img.youtube.com/vi/${videoId}/maxresdefault.jpg`
     : `${SITE_URL}/hero-archives-emblem.png`;
@@ -63,29 +68,92 @@ export default async function LordOfTheMicsBattlePage({ params }: Props) {
   const { slug } = await params;
   const battle = lordOfTheMicsBattles.find((item) => item.slug === slug);
   if (!battle) notFound();
+
   const videoId = battle.videoUrl ? new URL(battle.videoUrl).searchParams.get("v") : null;
-  const date = battle.date?.endsWith("-01-01") ? battle.date.slice(0, 4) : battle.date ? formatBattleDate(battle.date) : "Not recorded";
+  const date = battle.date?.endsWith("-01-01")
+    ? battle.date.slice(0, 4)
+    : battle.date
+      ? formatBattleDate(battle.date)
+      : "Not recorded";
   const seriesBattles = lordOfTheMicsBattles.filter((item) => item.season === battle.season);
   const index = seriesBattles.findIndex((item) => item.slug === slug);
   const previous = seriesBattles[index - 1];
   const next = seriesBattles[index + 1];
 
+  const hasArchiveData = Boolean(battle.clashSummary?.trim());
+  const mc1Id = getArchiveMcId(battle.mc1);
+  const mc2Id = getArchiveMcId(battle.mc2);
+  const effectiveWinner = battle.communityVerdict?.winner ?? battle.winner;
+  const isDraw = effectiveWinner?.toLowerCase() === "draw";
+  const winnerId =
+    effectiveWinner && effectiveWinner !== "unknown" && !isDraw
+      ? getArchiveMcId(effectiveWinner)
+      : null;
+  const mc1Won = Boolean(winnerId && winnerId === mc1Id);
+  const mc2Won = Boolean(winnerId && winnerId === mc2Id);
+
+  const resultSubtitle = battle.communityVerdict
+    ? "Community Verdict"
+    : isDraw
+      ? battle.resultSource === "lota"
+        ? "LOTA Editorial Draw"
+        : "Draw"
+      : winnerId
+        ? battle.resultSource === "lota"
+          ? "LOTA Editorial Verdict"
+          : "Official Decision"
+        : "Result Not Recorded";
+
+  const performerOrderIndex = (name: string) => {
+    const id = getArchiveMcId(name);
+    if (id === mc1Id) return 0;
+    if (id === mc2Id) return 1;
+    return 2;
+  };
+
+  const orderedPerformanceAnalysis = battle.performanceAnalysis
+    ? [...battle.performanceAnalysis].sort(
+        (a, b) => performerOrderIndex(a.performer) - performerOrderIndex(b.performer),
+      )
+    : undefined;
+
+  const barsByPerformer = battle.notableBars?.reduce<
+    Record<string, NonNullable<typeof battle.notableBars>>
+  >((acc, bar) => {
+    const key = bar.performer || "General";
+    if (!acc[key]) acc[key] = [];
+    acc[key].push(bar);
+    return acc;
+  }, {});
+
+  const orderedBarEntries = barsByPerformer
+    ? Object.entries(barsByPerformer).sort(
+        ([a], [b]) => performerOrderIndex(a) - performerOrderIndex(b),
+      )
+    : undefined;
+
+  const hostCredit = battle.host ? getCreditPersonByName(battle.host) : undefined;
+
   const battleUrl = `${SITE_URL}/lord-of-the-mics/${slug}`;
   const recordingDate = battle.videoUploadDate ?? battle.date;
   const uploadDate = recordingDate ? `${recordingDate}T12:00:00Z` : undefined;
   const videoUploadDate = battle.videoUploadDate
-    ? new Intl.DateTimeFormat("en-GB", { dateStyle: "medium", timeZone: "UTC" }).format(new Date(battle.videoUploadDate))
+    ? formatBattleDate(battle.videoUploadDate)
     : undefined;
-  const videoStructuredData = videoId && uploadDate ? {
-    "@context": "https://schema.org",
-    "@type": "VideoObject",
-    name: `${battle.title} Rap Battle`,
-    description: `${battle.title} from ${battle.customEp}. Battle recording, MC profiles and archive details.`,
-    thumbnailUrl: `https://img.youtube.com/vi/${videoId}/maxresdefault.jpg`,
-    uploadDate,
-    contentUrl: `https://www.youtube.com/watch?v=${videoId}`,
-    embedUrl: `https://www.youtube.com/embed/${videoId}`,
-  } : null;
+
+  const videoStructuredData =
+    videoId && uploadDate
+      ? {
+          "@context": "https://schema.org",
+          "@type": "VideoObject",
+          name: `${battle.title} Rap Battle`,
+          description: `${battle.title} from ${battle.customEp}. Battle recording, MC profiles and archive details.`,
+          thumbnailUrl: `https://img.youtube.com/vi/${videoId}/maxresdefault.jpg`,
+          uploadDate,
+          contentUrl: `https://www.youtube.com/watch?v=${videoId}`,
+          embedUrl: `https://www.youtube.com/embed/${videoId}`,
+        }
+      : null;
 
   const breadcrumbStructuredData = {
     "@context": "https://schema.org",
@@ -129,197 +197,416 @@ export default async function LordOfTheMicsBattlePage({ params }: Props) {
         }}
       />
       <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
-        <Link href="/lord-of-the-mics" className="mb-10 inline-flex items-center gap-2 text-sm text-zinc-400 hover:text-brand">
+        <Link
+          href="/lord-of-the-mics"
+          aria-label="Back to Lord of the Mics"
+          className="mb-12 inline-flex items-center gap-2 text-xs font-bold uppercase tracking-widest text-zinc-400 transition-colors hover:text-brand"
+        >
           <ArrowLeft size={16} /> Back to Lord of the Mics
         </Link>
+
         <div className="grid gap-12 lg:grid-cols-3">
+          {/* Main Content */}
           <div className="space-y-12 lg:col-span-2">
-            <div>
-              <p className="mb-4 text-center text-xs font-bold uppercase tracking-[0.2em] text-brand">Lord of the Mics · {battle.customEp}</p>
-              <h1 className="text-center font-display text-5xl italic uppercase leading-tight md:text-7xl">
-                {battle.mc1} <span className="text-brand">vs</span> {battle.mc2}
+            {/* Battle Header */}
+            <div className="text-center">
+              <h1 className="mb-8 font-display text-5xl uppercase italic leading-tight md:text-7xl">
+                {battle.mc1} <span className="text-brand">VS</span> {battle.mc2}
               </h1>
-              <p className="mt-5 text-center text-sm text-zinc-400 md:text-base">{battle.customEp} · {date}</p>
-              <section aria-label="Battle recording" className="relative mt-8 aspect-video overflow-hidden rounded-3xl border border-white/10 bg-zinc-900 shadow-2xl">
-                {videoId ? <YouTubeFacade videoId={videoId} title={`${battle.title} — ${battle.customEp}`} useStandardEmbed /> : (
-                  <div className="flex h-full flex-col items-center justify-center p-6 text-center">
-                    <Film size={36} className="mb-5 text-brand" />
-                    <h2 className="font-display text-2xl uppercase italic">Recording not available</h2>
-                    <p className="mt-3 text-sm text-zinc-400">{battle.statusNote}</p>
+
+              <div className="group relative aspect-video overflow-hidden rounded-3xl border border-white/10 bg-zinc-900">
+                {videoId ? (
+                  <YouTubeFacade
+                    videoId={videoId}
+                    title={`${battle.title} — ${battle.customEp}`}
+                    useStandardEmbed
+                  />
+                ) : (
+                  <div className="relative flex h-full w-full flex-col items-center justify-center bg-zinc-900">
+                    <img
+                      src="/hero-archives-emblem.png"
+                      alt=""
+                      aria-hidden="true"
+                      className="absolute inset-0 h-full w-full object-cover opacity-15 grayscale"
+                    />
+                    <div className="relative z-10 p-8 text-center">
+                      <div className="mx-auto mb-6 flex h-20 w-20 items-center justify-center rounded-full border border-brand/20 bg-brand/10 text-brand">
+                        <Play size={32} className="ml-1" />
+                      </div>
+                      <h2 className="mb-2 font-display text-3xl uppercase italic text-white">
+                        Video Currently Unavailable
+                      </h2>
+                      <p className="text-sm uppercase tracking-[0.2em] text-zinc-400">
+                        {battle.statusNote}
+                      </p>
+                    </div>
                   </div>
                 )}
-              </section>
-              {battle.videoUrl && (
-                <a href={battle.videoUrl} target="_blank" rel="noopener noreferrer" className="mt-3 inline-flex text-sm font-medium text-brand hover:underline">
-                  Watch on YouTube
-                </a>
-              )}
-              {battle.statusNote === "Full DVD upload" && <p className="mt-3 text-sm text-zinc-400">This recording contains the full DVD, including this clash.</p>}
-            </div>
-            <section className="rounded-3xl border border-white/5 bg-zinc-900/50 p-6 md:p-8">
-              {!battle.communityVerdict && (
-                <div className="mb-8 text-center">
-                  <h2 className="font-display text-2xl uppercase italic">Battle Result</h2>
-                  <p className="mt-2 text-sm uppercase tracking-widest text-brand">
-                    {battle.judgementSummary?.verdict ?? (battle.winner && battle.winner !== "unknown" ? `${battle.winner.toUpperCase()} wins` : "Result not yet recorded")}
-                  </p>
-                  {battle.judgementSummary?.summary && (
-                    <p className="mx-auto mt-3 max-w-xl text-sm font-light text-zinc-300">
-                      {battle.judgementSummary.summary}
-                    </p>
-                  )}
-                </div>
-              )}
-              <div className="grid grid-cols-2 gap-4 md:gap-8">
-                {[battle.mc1, battle.mc2].map((name) => {
-                  const isWinner = (battle.communityVerdict?.winner ?? battle.winner)?.toLowerCase() === name.toLowerCase();
-                  return (
-                    <Link key={name} href={getArchiveMcHref(name)} className={`min-w-0 rounded-2xl border p-5 text-center font-display text-2xl uppercase italic hover:text-brand md:p-8 md:text-3xl ${isWinner ? "border-brand/40 bg-brand/5 text-brand" : "border-white/5 bg-zinc-900/30"}`}>
-                      <span className="inline-flex items-center gap-2">
-                        {isWinner && (
-                          <>
-                            <Trophy size={18} className="shrink-0" aria-hidden="true" />
-                            <span className="sr-only">{battle.communityVerdict ? "Community winner: " : battle.resultSource === "lota" ? "LOTA winner: " : "Winner: "}</span>
-                          </>
-                        )}
-                        {name}
-                      </span>
-                    </Link>
-                  );
-                })}
               </div>
+
+              {battle.statusNote === "Full DVD upload" && (
+                <p className="mt-4 text-sm text-zinc-400">
+                  This recording contains the full DVD, including this clash.
+                </p>
+              )}
+            </div>
+
+            {!hasArchiveData && (
+              <section className="rounded-3xl border border-brand/20 bg-brand/5 p-8 text-center">
+                <Clock size={28} className="mx-auto mb-4 text-brand" />
+                <h2 className="font-display text-2xl uppercase italic text-white">
+                  Archive in progress
+                </h2>
+                <p className="mt-2 text-sm uppercase tracking-widest text-zinc-400">
+                  Battle summary and analysis are not available yet.
+                </p>
+              </section>
+            )}
+
+            {/* Battle Result */}
+            <section className="rounded-3xl border border-white/5 bg-zinc-900/50 p-8">
+              <div className="mb-8 text-center">
+                <h2 className="font-display text-2xl uppercase italic text-white">Battle Result</h2>
+                <p className="mt-2 text-sm uppercase tracking-widest text-zinc-400">
+                  {resultSubtitle}
+                </p>
+              </div>
+
+              <div className="relative grid grid-cols-2 gap-4 md:gap-8">
+                <div className="absolute left-1/2 top-1/2 z-10 flex h-12 w-12 -translate-x-1/2 -translate-y-1/2 items-center justify-center rounded-full border border-white/10 bg-zinc-950 font-display italic text-zinc-400">
+                  VS
+                </div>
+
+                {/* MC1 Result */}
+                <div
+                  className={`relative overflow-hidden rounded-2xl border p-6 text-center md:p-8 ${
+                    mc1Won
+                      ? "border-brand bg-brand/5 ring-2 ring-brand ring-offset-4 ring-offset-zinc-950"
+                      : "border-white/5 bg-zinc-900/30"
+                  }`}
+                >
+                  <div className="relative z-10 flex items-center justify-center gap-3">
+                    {mc1Won && (
+                      <>
+                        <Trophy size={22} className="shrink-0 text-brand" aria-hidden="true" />
+                        <span className="sr-only">
+                          {battle.communityVerdict
+                            ? "Community winner: "
+                            : battle.resultSource === "lota"
+                              ? "LOTA winner: "
+                              : "Winner: "}
+                        </span>
+                      </>
+                    )}
+                    <Link
+                      href={getArchiveMcHref(battle.mc1)}
+                      className="inline-block font-display text-2xl uppercase italic transition-colors hover:text-brand md:text-3xl"
+                    >
+                      {battle.mc1}
+                    </Link>
+                  </div>
+                </div>
+
+                {/* MC2 Result */}
+                <div
+                  className={`relative overflow-hidden rounded-2xl border p-6 text-center md:p-8 ${
+                    mc2Won
+                      ? "border-brand bg-brand/5 ring-2 ring-brand ring-offset-4 ring-offset-zinc-950"
+                      : "border-white/5 bg-zinc-900/30"
+                  }`}
+                >
+                  <div className="relative z-10 flex items-center justify-center gap-3">
+                    {mc2Won && (
+                      <>
+                        <Trophy size={22} className="shrink-0 text-brand" aria-hidden="true" />
+                        <span className="sr-only">
+                          {battle.communityVerdict
+                            ? "Community winner: "
+                            : battle.resultSource === "lota"
+                              ? "LOTA winner: "
+                              : "Winner: "}
+                        </span>
+                      </>
+                    )}
+                    <Link
+                      href={getArchiveMcHref(battle.mc2)}
+                      className="inline-block font-display text-2xl uppercase italic transition-colors hover:text-brand md:text-3xl"
+                    >
+                      {battle.mc2}
+                    </Link>
+                  </div>
+                </div>
+              </div>
+
               {battle.communityVerdict?.summary && (
-                <p className="mt-5 text-left text-sm leading-relaxed text-zinc-300">
+                <p className="mt-6 text-left text-sm font-light leading-relaxed text-zinc-300">
                   {battle.communityVerdict.summary}
                 </p>
               )}
-              <div className="mt-10 border-t border-white/10 pt-8">
-                <h3 className="mb-4 font-display text-xl uppercase italic text-brand">Clash Summary</h3>
-                {battle.clashSummary ? (
-                  <div className="space-y-4 font-light leading-relaxed text-zinc-300">
-                    {battle.clashSummary.split("\n\n").map((para, i) => (
-                      <p key={i}>{para}</p>
+
+              {hasArchiveData && battle.clashSummary && (
+                <div className="mt-10 border-t border-white/10 pt-8 text-left">
+                  <h3 className="mb-4 font-display text-xl uppercase italic text-white">
+                    Clash Summary
+                  </h3>
+                  <div className="space-y-4">
+                    {battle.clashSummary.split(/\n\n+/).map((paragraph, i) => (
+                      <p key={i} className="font-light leading-relaxed text-zinc-300">
+                        {paragraph}
+                      </p>
                     ))}
                   </div>
-                ) : (
-                  <p className="font-light leading-relaxed text-zinc-300">{battle.title} features in {battle.customEp} of Lord of the Mics. Detailed clash analysis has not yet been added.</p>
-                )}
-              </div>
+                </div>
+              )}
 
-              {battle.performanceAnalysis && battle.performanceAnalysis.length > 0 && (
-                <div className="mt-10 border-t border-white/10 pt-8">
-                  <h3 className="mb-6 font-display text-xl uppercase italic text-brand">Performance Analysis</h3>
-                  <div className="grid gap-6 md:grid-cols-2">
-                    {battle.performanceAnalysis.map((perf) => (
-                      <div key={perf.performer} className="rounded-2xl border border-white/5 bg-zinc-900/30 p-6">
-                        <h4 className="font-display text-xl uppercase italic text-zinc-100">{perf.performer}</h4>
-                        <p className="mt-3 text-sm font-light leading-relaxed text-zinc-300">{perf.overview}</p>
-                        {perf.keyTechnicalHighlights && perf.keyTechnicalHighlights.length > 0 && (
-                          <div className="mt-4 space-y-3 border-t border-white/5 pt-4">
-                            <h5 className="text-xs font-bold uppercase tracking-wider text-brand">Key Technical Highlights</h5>
-                            {perf.keyTechnicalHighlights.map((tech) => (
-                              <div key={tech.title} className="text-sm">
-                                <span className="font-medium text-zinc-200">{tech.title}: </span>
-                                <span className="font-light text-zinc-400">{tech.description}</span>
+              {hasArchiveData &&
+                orderedPerformanceAnalysis &&
+                orderedPerformanceAnalysis.length > 0 && (
+                  <div className="mt-10 border-t border-white/10 pt-8 text-left">
+                    <h3 className="mb-6 font-display text-xl uppercase italic text-white">
+                      Performance Analysis
+                    </h3>
+                    <div className="grid gap-6 md:grid-cols-2">
+                      {orderedPerformanceAnalysis.map((analysis) => (
+                        <article
+                          key={analysis.performer}
+                          className="rounded-2xl border border-white/5 bg-zinc-950/50 p-6"
+                        >
+                          <h4 className="mb-4 font-display text-lg uppercase italic text-brand">
+                            {analysis.performer}
+                          </h4>
+                          {analysis.overview.split(/\n\n+/).map((paragraph, i) => (
+                            <p key={i} className="mb-4 font-light leading-relaxed text-zinc-300">
+                              {paragraph}
+                            </p>
+                          ))}
+                          {analysis.lyricalThemes && (
+                            <p className="font-light leading-relaxed text-zinc-300">
+                              <span className="font-bold text-white">Lyrical Themes: </span>
+                              {analysis.lyricalThemes}
+                            </p>
+                          )}
+                        </article>
+                      ))}
+                    </div>
+                  </div>
+                )}
+
+              {hasArchiveData &&
+                orderedPerformanceAnalysis &&
+                orderedPerformanceAnalysis.some(
+                  (a) => a.keyTechnicalHighlights && a.keyTechnicalHighlights.length > 0,
+                ) && (
+                  <div className="mt-10 border-t border-white/10 pt-8 text-left">
+                    <h3 className="mb-6 font-display text-xl uppercase italic text-white">
+                      Key Technical Highlights
+                    </h3>
+                    <div className="grid gap-6 md:grid-cols-2">
+                      {orderedPerformanceAnalysis.map((analysis) => (
+                        <div
+                          key={analysis.performer}
+                          className="rounded-2xl border border-white/5 bg-zinc-950/50 p-6"
+                        >
+                          <h4 className="mb-4 font-display text-lg uppercase italic text-brand">
+                            {analysis.performer}
+                          </h4>
+                          <div className="space-y-4">
+                            {(analysis.keyTechnicalHighlights ?? []).map((highlight) => (
+                              <div key={highlight.title} className="border-l-2 border-brand/60 pl-4">
+                                <p className="mb-1 font-bold text-white">{highlight.title}</p>
+                                <p className="font-light leading-relaxed text-zinc-300">
+                                  {highlight.description}
+                                </p>
                               </div>
                             ))}
                           </div>
-                        )}
-                      </div>
-                    ))}
-                  </div>
-                </div>
-              )}
-
-              {battle.notableBars && battle.notableBars.length > 0 && (
-                <div className="mt-10 border-t border-white/10 pt-8">
-                  <h3 className="mb-6 font-display text-xl uppercase italic text-brand">Notable Bars</h3>
-                  <div className="grid gap-4 md:grid-cols-2">
-                    {battle.notableBars.map((bar, i) => (
-                      <div key={i} className="rounded-2xl border border-white/5 bg-zinc-900/30 p-5">
-                        <div className="flex items-center justify-between text-xs font-medium text-brand">
-                          <span>{bar.performer}</span>
-                          <span>{bar.theme}</span>
                         </div>
-                        <blockquote className="mt-3 font-serif text-base italic text-zinc-100">
-                          &ldquo;{bar.bar}&rdquo;
-                        </blockquote>
-                        {bar.explanation && (
-                          <p className="mt-2 text-xs font-light text-zinc-400">{bar.explanation}</p>
-                        )}
-                      </div>
+                      ))}
+                    </div>
+                  </div>
+                )}
+
+              {hasArchiveData && orderedBarEntries && orderedBarEntries.length > 0 && (
+                <div className="mt-10 border-t border-white/10 pt-8 text-left">
+                  <h3 className="mb-6 font-display text-xl uppercase italic text-white">
+                    Archived Bars &amp; Breakdown
+                  </h3>
+                  <div className="grid gap-6 md:grid-cols-2">
+                    {orderedBarEntries.map(([performer, bars]) => (
+                      <article
+                        key={performer}
+                        className="rounded-2xl border border-white/5 bg-zinc-950/50 p-6"
+                      >
+                        <h4 className="mb-5 font-display text-lg uppercase italic text-brand">
+                          {performer}
+                        </h4>
+                        <div className="space-y-5">
+                          {bars.map((item, idx) => (
+                            <div key={`${performer}-${idx}`} className="border-l-2 border-brand/60 pl-4">
+                              {item.theme && (
+                                <p className="mb-2 text-[10px] font-bold uppercase tracking-[0.18em] text-brand/80">
+                                  {item.theme}
+                                </p>
+                              )}
+                              <p className="italic leading-relaxed text-white">
+                                &ldquo;{item.bar}&rdquo;
+                              </p>
+                              {item.explanation && (
+                                <p className="mt-2 text-sm leading-relaxed text-zinc-400">
+                                  {item.explanation}
+                                </p>
+                              )}
+                            </div>
+                          ))}
+                        </div>
+                      </article>
                     ))}
                   </div>
                 </div>
               )}
 
-              {((battle.coolMoments && battle.coolMoments.length > 0) || (battle.oddMoments && battle.oddMoments.length > 0)) && (
-                <div className="mt-10 grid gap-6 border-t border-white/10 pt-8 md:grid-cols-2">
-                  {battle.coolMoments && battle.coolMoments.length > 0 && (
-                    <div>
-                      <h4 className="mb-4 font-display text-lg uppercase italic text-brand">Key Moments</h4>
-                      <ul className="list-inside list-disc space-y-2 text-sm font-light text-zinc-300">
-                        {battle.coolMoments.map((moment, i) => (
-                          <li key={i}>{moment}</li>
-                        ))}
+              {hasArchiveData &&
+                ((battle.coolMoments && battle.coolMoments.length > 0) ||
+                  (battle.oddMoments && battle.oddMoments.length > 0)) && (
+                  <div className="mt-10 border-t border-white/10 pt-8 text-left">
+                    <h3 className="mb-6 font-display text-xl uppercase italic text-white">
+                      Clash Highlights
+                    </h3>
+                    <div className="rounded-2xl border border-white/5 bg-zinc-950/50 p-6">
+                      <ul className="list-inside list-disc space-y-3 font-light leading-relaxed text-zinc-300">
+                        {[...(battle.coolMoments ?? []), ...(battle.oddMoments ?? [])].map(
+                          (moment, idx) => (
+                            <li key={idx} className="pl-2 marker:text-brand">
+                              {moment}
+                            </li>
+                          ),
+                        )}
                       </ul>
                     </div>
-                  )}
-                  {battle.oddMoments && battle.oddMoments.length > 0 && (
-                    <div>
-                      <h4 className="mb-4 font-display text-lg uppercase italic text-brand">Notable Incidents</h4>
-                      <ul className="list-inside list-disc space-y-2 text-sm font-light text-zinc-300">
-                        {battle.oddMoments.map((moment, i) => (
-                          <li key={i}>{moment}</li>
-                        ))}
-                      </ul>
-                    </div>
-                  )}
+                  </div>
+                )}
+
+              {hasArchiveData && battle.postBattleContext && (
+                <div className="mt-10 border-t border-white/10 pt-8 text-left">
+                  <h3 className="mb-6 font-display text-xl uppercase italic text-white">
+                    Post-Battle Context
+                  </h3>
+                  <div className="rounded-2xl border border-white/5 bg-zinc-950/50 p-6">
+                    <p className="whitespace-pre-wrap font-light leading-relaxed text-zinc-300">
+                      {battle.postBattleContext}
+                    </p>
+                  </div>
                 </div>
               )}
 
-              {battle.postBattleContext && (
-                <div className="mt-10 border-t border-white/10 pt-8">
-                  <h4 className="mb-3 font-display text-lg uppercase italic text-brand">Post-Battle Legacy & Impact</h4>
-                  <p className="text-sm font-light leading-relaxed text-zinc-300">{battle.postBattleContext}</p>
+              {hasArchiveData && battle.judgementSummary && (
+                <div className="mt-10 border-t border-white/10 pt-8 text-left">
+                  <h3 className="mb-6 font-display text-xl uppercase italic text-white">
+                    Judgement Summary
+                  </h3>
+                  <div className="rounded-2xl border border-white/5 bg-zinc-950/50 p-6">
+                    <p className="mb-3 font-bold text-brand">{battle.judgementSummary.verdict}</p>
+                    <p className="font-light leading-relaxed text-zinc-300">
+                      {battle.judgementSummary.summary}
+                    </p>
+                  </div>
                 </div>
               )}
             </section>
           </div>
-          <aside className="space-y-6">
-            <section className="rounded-3xl border border-white/10 bg-zinc-900/30 p-6 md:p-8">
-              <h2 className="mb-5 font-display text-2xl uppercase italic">Battle details</h2>
-              <dl className="space-y-4 text-sm">
-                {[
-                  ["League", "Lord of the Mics"],
-                  ["Series", battle.customEp],
-                  ["Archive date", date],
-                  ...(battle.host ? [["Host", battle.host]] : []),
-                  ...(battle.views ? [["Views", battle.views.toLocaleString("en-GB")]] : []),
-                  ...(videoUploadDate ? [["YouTube upload", videoUploadDate]] : []),
-                  ["Recording", battle.statusNote],
-                  battle.communityVerdict
-                    ? ["Community verdict", `${battle.communityVerdict.winner} wins`]
-                    : ["Result", battle.judgementSummary?.verdict ?? (battle.winner && battle.winner !== "unknown" ? `${battle.winner.toUpperCase()} wins` : "Not recorded")],
-                ].map(([label, value]) => (
-                  <div key={label} className="flex justify-between gap-6 border-b border-white/5 pb-3 last:border-0">
-                    <dt className="text-zinc-500">{label}</dt><dd className="text-right text-zinc-200">{value}</dd>
+
+          {/* Sidebar */}
+          <div className="space-y-8">
+            <div className="rounded-3xl border border-white/5 bg-zinc-900/50 p-8">
+              <h3 className="mb-6 font-display text-xl uppercase italic text-white">Battle Stats</h3>
+              <div className="space-y-4">
+                <div className="flex items-center justify-between border-b border-white/5 py-3">
+                  <span className="text-xs uppercase tracking-widest text-zinc-400">Date</span>
+                  <span className="text-right font-bold text-zinc-100">{date}</span>
+                </div>
+                {videoUploadDate && (
+                  <div className="flex items-center justify-between border-b border-white/5 py-3">
+                    <span className="text-xs uppercase tracking-widest text-zinc-400">
+                      YouTube Upload
+                    </span>
+                    <span className="text-right font-bold text-zinc-100">{videoUploadDate}</span>
                   </div>
-                ))}
-              </dl>
-            </section>
-          </aside>
+                )}
+                <div className="flex items-center justify-between border-b border-white/5 py-3">
+                  <span className="text-xs uppercase tracking-widest text-zinc-400">Views</span>
+                  <span className="font-bold text-zinc-100">
+                    {battle.views ? formatViewCount(battle.views) : "—"}
+                  </span>
+                </div>
+                <div className="flex items-center justify-between border-b border-white/5 py-3">
+                  <span className="text-xs uppercase tracking-widest text-zinc-400">League</span>
+                  <span className="text-right font-bold text-brand">
+                    Lord of the Mics · {battle.customEp}
+                  </span>
+                </div>
+                {battle.statusNote && (
+                  <div className="flex items-center justify-between border-b border-white/5 py-3">
+                    <span className="text-xs uppercase tracking-widest text-zinc-400">
+                      Recording
+                    </span>
+                    <span className="text-right font-bold text-zinc-100">{battle.statusNote}</span>
+                  </div>
+                )}
+                {battle.host && (
+                  <div className="border-b border-white/5 py-3">
+                    <span className="mb-2 block text-xs uppercase tracking-widest text-zinc-400">
+                      Host
+                    </span>
+                    {hostCredit ? (
+                      <Link
+                        href={`/hosts-judges#${hostCredit.slug}`}
+                        className="font-bold text-zinc-100 transition-colors hover:text-brand"
+                      >
+                        {battle.host}
+                      </Link>
+                    ) : (
+                      <span className="font-bold text-zinc-100">{battle.host}</span>
+                    )}
+                  </div>
+                )}
+              </div>
+              <ShareBattleButton title={`${battle.title} | ${battle.customEp} | Lord of the Mics`} />
+            </div>
+          </div>
         </div>
-        <nav aria-label="Other battles in this series" className="mt-10 grid gap-4 sm:grid-cols-2">
-          {previous ? <Link href={`/lord-of-the-mics/${previous.slug}`} className="rounded-2xl border border-white/10 p-5 hover:border-brand/40">
-            <span className="mb-2 flex items-center gap-2 text-xs text-zinc-500"><ArrowLeft size={14} /> Previous battle</span>
-            <span className="text-sm text-zinc-200">{previous.title}</span>
-          </Link> : <div />}
-          {next && <Link href={`/lord-of-the-mics/${next.slug}`} className="rounded-2xl border border-white/10 p-5 hover:border-brand/40">
-            <span className="mb-2 flex items-center gap-2 text-xs text-zinc-500">Next battle <ArrowRight size={14} /></span>
-            <span className="text-sm text-zinc-200">{next.title}</span>
-          </Link>}
-        </nav>
+
+        {seriesBattles.length > 1 && (
+          <nav aria-label="Other battles in this series" className="mt-12 grid gap-4 sm:grid-cols-2">
+            {previous ? (
+              <Link
+                href={`/lord-of-the-mics/${previous.slug}`}
+                className="rounded-2xl border border-white/10 p-5 transition-colors hover:border-brand/40"
+              >
+                <span className="mb-2 flex items-center gap-2 text-xs uppercase tracking-widest text-zinc-500">
+                  <ArrowLeft size={14} /> Previous battle
+                </span>
+                <span className="font-display text-lg uppercase italic text-zinc-200">
+                  {previous.title}
+                </span>
+              </Link>
+            ) : (
+              <div />
+            )}
+            {next && (
+              <Link
+                href={`/lord-of-the-mics/${next.slug}`}
+                className="rounded-2xl border border-white/10 p-5 text-right transition-colors hover:border-brand/40"
+              >
+                <span className="mb-2 flex items-center justify-end gap-2 text-xs uppercase tracking-widest text-zinc-500">
+                  Next battle <ArrowRight size={14} />
+                </span>
+                <span className="font-display text-lg uppercase italic text-zinc-200">
+                  {next.title}
+                </span>
+              </Link>
+            )}
+          </nav>
+        )}
       </div>
     </main>
   );
