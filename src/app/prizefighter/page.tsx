@@ -101,12 +101,20 @@ export default function PrizefighterPage() {
           <section key={era} id={era.toLowerCase()} className="mt-14 scroll-mt-32">
             <h2 className="mb-8 font-display text-3xl uppercase italic text-brand">{era} era</h2>
             <div className="space-y-10">
-              {prizefighterEditions.filter((edition) => edition.era === era).sort((a, b) =>
-                b.year.localeCompare(a.year) || Number(b.edition.match(/\d+/)?.[0] ?? 0) - Number(a.edition.match(/\d+/)?.[0] ?? 0)
-              ).map((edition) => (
+              {prizefighterEditions.filter((edition) => edition.era === era).sort((a, b) => {
+                const seasonNum = (name: string) => Number(name.match(/^Season\s+(\d+)/i)?.[1] ?? -1);
+                return (
+                  seasonNum(b.edition) - seasonNum(a.edition) ||
+                  b.year.localeCompare(a.year) ||
+                  Number(b.edition.match(/\d+/)?.[0] ?? 0) - Number(a.edition.match(/\d+/)?.[0] ?? 0)
+                );
+              }).map((edition) => (
                 <section key={`${edition.edition}-${edition.year}`} id={edition.edition.toLowerCase().replace(/[^a-z0-9]+/g, "-")} className="scroll-mt-32">
                   <h3 className="text-xl font-semibold text-zinc-200 md:text-2xl">{edition.edition}</h3>
-                  <p className="mb-5 mt-2 text-sm text-zinc-400">{edition.year || "Year not recorded"} · {edition.battles.length} battles</p>
+                  <p className="mb-5 mt-2 text-sm text-zinc-400">
+                    {edition.year || "Year not recorded"} · {edition.battles.length} battles
+                    {edition.edition === "Season 5 (DJ Edition)" && " · Streamed live on DJ Big Mikee / BSR between MC Seasons 4 and 6"}
+                  </p>
                   <div className="overflow-hidden rounded-3xl border border-white/5 bg-zinc-900/20">
                     <div className="overflow-x-auto">
                       <table className="w-full border-collapse text-left">

@@ -110,17 +110,30 @@ export const prizefighterEditions: PrizefighterEdition[] = [
   edition("Ozone", "Season 3", "2024", "YouTube video", [
     ["Rygwan", "Afrodon", "Opening round"],
     ["Relapse", "Jdot", "Opening round"],
+    ["Jlmz", "Dez", "Opening round", "1v1", "S40TV / BSR Live stream"],
     ["Jlmz", "Rygwan", "Semi-final"],
     ["Relapse", "Trickyy", "Semi-final"],
+    ["Trickyy", "Jlmz", "Final", "1v1", "DJ Big Mikee live stream"],
     ["Relapse / Afrodon", "Trickyy / Jlmz", "Rumble", "Multi-MC"],
   ]),
   edition("Ozone", "Season 4", "2025", "Original video or playlist", [
     ["Korrupt Citizen", "7wxve", "Opening round"],
+    ["Arkay", "Zflop", "Opening round"],
     ["Jynx", "Ricko", "Opening round"],
     ["TheRealRP", "Ritchie Rich", "Opening round"],
     ["Arkay", "7wxve", "Semi-final"],
     ["TheRealRP", "Arkay", "Final"],
     ["Arkay / TheRealRP / 7wxve", "Jynx / Korrupt", "Rumble", "Multi-MC"],
+  ]),
+  edition("Ozone", "Season 5 (DJ Edition)", "2025", "DJ Big Mikee / BSR Live stream", [
+    ["Wisa", "Lukie Genna", "Opening round"],
+    ["Blakey Boy", "Yuri Stevens", "Opening round"],
+    ["Writz", "DJ Hadz", "Opening round"],
+    ["H:Breaks", "DJ Hump", "Opening round"],
+    ["Wisa", "Blakey Boy", "Semi-final"],
+    ["DJ Hadz", "H:Breaks", "Semi-final"],
+    ["Blakey Boy", "H:Breaks", "Final"],
+    ["Blakey Boy / H:Breaks / Wisa / Lukie Genna", "Yuri Stevens / Writz / DJ Hadz / DJ Hump", "8-DJ Rumble", "Multi-MC"],
   ]),
   edition("Ozone", "Season 6", "2025–26", "Official playlist", [
     ["AJ.L", "Myrikal", "Opening round"],
@@ -131,6 +144,11 @@ export const prizefighterEditions: PrizefighterEdition[] = [
     ["7wxve", "AJ.L", "Semi-final"],
     ["7wxve", "Flowen", "Final"],
     ["Kaizen / Akzzey", "7wxve / Flowen", "Rumble", "Multi-MC"],
+  ]),
+  edition("Ozone", "Grudge Matches & Specials", "2024–25", "Ozone Media / DJ Big Mikee", [
+    ["Big Smokez", "Grhymz", "Grudge match", "1v1", "DJ Big Mikee live stream"],
+    ["T5", "Formi", "Grudge match", "1v1", "DJ Big Mikee live stream"],
+    ["Flowen", "7wxve", "Warzone", "1v1", "Ozone Media YouTube"],
   ]),
 ];
 

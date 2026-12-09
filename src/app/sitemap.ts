@@ -7,11 +7,11 @@ import { hasIndexableMcProfile } from "../data/mcs";
 import { hasBattlePage, hasCompletedBattleAnalysis } from "../data/battleTypes";
 import { getTalkIsCheapBattleSlug, getTalkIsCheapClashData, talkIsCheapSeries } from "../data/talkIsCheap";
 import { prizefighterBattles } from "../data/prizefighter";
-import { allProfileMcs } from "../data/archiveMcProfiles";
-
+import { allProfileMcs, archiveMcBattles } from "../data/archiveMcProfiles";
 import { dontFlopBattles } from "../data/dontFlop";
 
 const SITE_URL = "https://www.lordofthearchives.co.uk";
+const LAST_REFRESH_DATE = new Date("2026-12-09");
 
 export const dynamic = "force-static";
 
@@ -29,35 +29,34 @@ export default function sitemap(): MetadataRoute.Sitemap {
   };
 
   const staticPages: MetadataRoute.Sitemap = [
-    { url: SITE_URL + urbanRoostersPath, changeFrequency: "weekly", priority: 0.8 },
-    ...urbanRoostersBattles.map((battle) => ({
-      url: SITE_URL + battle.href,
-      lastModified: getLastModified(battle.releaseDate),
+    { url: `${SITE_URL}/`, lastModified: LAST_REFRESH_DATE, changeFrequency: "daily", priority: 1 },
+    { url: `${SITE_URL}/pengame`, lastModified: LAST_REFRESH_DATE, changeFrequency: "daily", priority: 0.9 },
+    { url: `${SITE_URL}/league`, lastModified: LAST_REFRESH_DATE, changeFrequency: "daily", priority: 0.9 },
+    { url: `${SITE_URL}/gzone`, lastModified: LAST_REFRESH_DATE, changeFrequency: "daily", priority: 0.9 },
+    { url: `${SITE_URL}/gzone/league`, lastModified: LAST_REFRESH_DATE, changeFrequency: "daily", priority: 0.9 },
+    { url: `${SITE_URL}${urbanRoostersPath}`, lastModified: LAST_REFRESH_DATE, changeFrequency: "weekly", priority: 0.9 },
+    { url: `${SITE_URL}/dont-flop`, lastModified: new Date("2026-11-16"), changeFrequency: "weekly", priority: 0.9 },
+    ...dontFlopBattles.map((b) => ({
+      url: `${SITE_URL}/dont-flop/${b.slug}`,
+      lastModified: getLastModified(b.date) ?? new Date("2026-11-16"),
       changeFrequency: "monthly" as const,
       priority: 0.7,
     })),
-    { url: `${SITE_URL}/dont-flop`, lastModified: new Date("2026-11-16"), changeFrequency: "weekly", priority: 0.9 },
-    ...dontFlopBattles.map(b => ({ url: `${SITE_URL}/dont-flop/${b.slug}`, lastModified: new Date("2026-11-16"), changeFrequency: "monthly" as const, priority: 0.7 })),
-    { url: `${SITE_URL}/`, lastModified: new Date("2026-11-02"), changeFrequency: "daily", priority: 1 },
-    { url: `${SITE_URL}/pengame`, lastModified: new Date("2026-11-02"), changeFrequency: "daily", priority: 0.9 },
-    { url: `${SITE_URL}/league`, lastModified: new Date("2026-11-02"), changeFrequency: "daily", priority: 0.9 },
-    { url: `${SITE_URL}/gzone`, lastModified: new Date("2026-11-02"), changeFrequency: "daily", priority: 0.9 },
-    { url: `${SITE_URL}/gzone/league`, lastModified: new Date("2026-11-02"), changeFrequency: "daily", priority: 0.9 },
-    { url: `${SITE_URL}/lord-of-the-mics`, lastModified: new Date("2026-08-01"), changeFrequency: "weekly", priority: 0.8 },
+    { url: `${SITE_URL}/lord-of-the-mics`, lastModified: LAST_REFRESH_DATE, changeFrequency: "weekly", priority: 0.8 },
     { url: `${SITE_URL}/talk-is-cheap`, lastModified: new Date("2026-10-25"), changeFrequency: "weekly", priority: 0.8 },
-    { url: `${SITE_URL}/prizefighter`, lastModified: new Date("2026-10-25"), changeFrequency: "weekly", priority: 0.8 },
-    { url: `${SITE_URL}/prizefighter/league`, lastModified: new Date("2026-10-25"), changeFrequency: "weekly", priority: 0.8 },
+    { url: `${SITE_URL}/prizefighter`, lastModified: LAST_REFRESH_DATE, changeFrequency: "weekly", priority: 0.9 },
+    { url: `${SITE_URL}/prizefighter/league`, lastModified: LAST_REFRESH_DATE, changeFrequency: "weekly", priority: 0.8 },
     { url: `${SITE_URL}/clash-money`, lastModified: new Date("2026-11-02"), changeFrequency: "weekly", priority: 0.8 },
     { url: `${SITE_URL}/king-of-the-ronalds`, lastModified: new Date("2026-11-02"), changeFrequency: "weekly", priority: 0.8 },
-    { url: `${SITE_URL}/lota-league`, lastModified: new Date("2026-11-02"), changeFrequency: "daily", priority: 0.9 },
-    { url: `${SITE_URL}/peoples-vote`, lastModified: new Date("2026-11-02"), changeFrequency: "daily", priority: 0.9 },
-    { url: `${SITE_URL}/mcs`, lastModified: new Date("2026-11-02"), changeFrequency: "daily", priority: 0.9 },
+    { url: `${SITE_URL}/lota-league`, lastModified: LAST_REFRESH_DATE, changeFrequency: "daily", priority: 0.9 },
+    { url: `${SITE_URL}/peoples-vote`, lastModified: LAST_REFRESH_DATE, changeFrequency: "daily", priority: 0.9 },
+    { url: `${SITE_URL}/mcs`, lastModified: LAST_REFRESH_DATE, changeFrequency: "daily", priority: 0.9 },
     { url: `${SITE_URL}/hosts-judges`, lastModified: new Date("2026-08-20"), changeFrequency: "weekly", priority: 0.8 },
     { url: `${SITE_URL}/life-of-pen`, lastModified: new Date("2026-11-06"), changeFrequency: "weekly", priority: 0.8 },
-    { url: `${SITE_URL}/news`, lastModified: new Date("2026-11-02"), changeFrequency: "daily", priority: 0.8 },
+    { url: `${SITE_URL}/news`, lastModified: LAST_REFRESH_DATE, changeFrequency: "daily", priority: 0.8 },
     { url: `${SITE_URL}/news/top-10-most-viewed-uk-rap-battles`, lastModified: new Date("2026-11-02"), changeFrequency: "weekly", priority: 0.8 },
     { url: `${SITE_URL}/news/history-of-king-of-the-ronalds`, lastModified: new Date("2026-11-02"), changeFrequency: "weekly", priority: 0.8 },
-    { url: `${SITE_URL}/news/prizefighter-tournament-format-breakdown`, lastModified: new Date("2026-11-02"), changeFrequency: "weekly", priority: 0.8 },
+    { url: `${SITE_URL}/news/prizefighter-tournament-format-breakdown`, lastModified: LAST_REFRESH_DATE, changeFrequency: "weekly", priority: 0.8 },
     { url: `${SITE_URL}/news/did-pengame-fall-off`, lastModified: new Date("2026-08-21"), changeFrequency: "monthly", priority: 0.8 },
     ...["about", "methodology", "sources", "corrections", "contact", "privacy", "terms"].map((slug) => ({
       url: `${SITE_URL}/${slug}`,
@@ -71,12 +70,16 @@ export default function sitemap(): MetadataRoute.Sitemap {
     .filter((battle) => hasBattlePage(battle) && hasCompletedBattleAnalysis(battle))
     .map((battle) => ({
       url: `${SITE_URL}${getBattleHref(battle)}`,
-      lastModified: getLastModified(battle.date),
+      lastModified: getLastModified(battle.date) ?? LAST_REFRESH_DATE,
       changeFrequency: "weekly",
       priority: 0.8,
     }));
 
   const archiveBattlePages: MetadataRoute.Sitemap = [
+    ...urbanRoostersBattles.filter((battle) => Boolean(battle.clashSummary?.trim())).map((battle) => ({
+      path: battle.href,
+      date: battle.releaseDate,
+    })),
     ...lordOfTheMicsBattles.filter((battle) => Boolean(battle.clashSummary?.trim())).map((battle) => ({
       path: `/lord-of-the-mics/${battle.slug}`,
       date: battle.date,
@@ -95,20 +98,25 @@ export default function sitemap(): MetadataRoute.Sitemap {
     })),
   ].map(({ path, date }) => ({
     url: `${SITE_URL}${path}`,
-    lastModified: getLastModified(date),
+    lastModified: getLastModified(date) ?? LAST_REFRESH_DATE,
     changeFrequency: "weekly",
     priority: 0.8,
   }));
 
   const mcPages: MetadataRoute.Sitemap = allProfileMcs.filter(hasIndexableMcProfile).map((mc) => {
-    const mcBattles = [...pengameBattles, ...gzoneBattles].filter(
-      (b) => b.mc1 === mc.id || b.mc2 === mc.id || b.mc3 === mc.id || b.mc4 === mc.id,
-    );
-    const latestBattle = mcBattles.sort((a, b) => (b.date || "").localeCompare(a.date || ""))[0];
+    const coreDates = [...pengameBattles, ...gzoneBattles]
+      .filter((b) => b.mc1 === mc.id || b.mc2 === mc.id || b.mc3 === mc.id || b.mc4 === mc.id)
+      .map((b) => b.date)
+      .filter(Boolean);
+    const catalogueDates = archiveMcBattles
+      .filter((b) => b.participants.includes(mc.id))
+      .map((b) => b.date)
+      .filter(Boolean);
+    const latestDate = [...coreDates, ...catalogueDates].sort((a, b) => (b || "").localeCompare(a || ""))[0];
 
     return {
       url: `${SITE_URL}/mc/${mc.slug}`,
-      lastModified: getLastModified(latestBattle?.date) || new Date("2026-11-01"),
+      lastModified: getLastModified(latestDate) ?? LAST_REFRESH_DATE,
       changeFrequency: "weekly",
       priority: 0.7,
     };

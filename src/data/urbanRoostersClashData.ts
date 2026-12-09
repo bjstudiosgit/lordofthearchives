@@ -232,7 +232,7 @@ export const urbanRoostersClashData: Record<string, UrbanRoostersClashRecord> = 
       "Hosts had to call for a second crowd noise check at the end ('Stop mucking about') after both MCs were praised as friends of the hosts, before confirming Red Wolf's clear win.",
     ],
     postBattleContext:
-      "Uploaded on 4 November 2026 under the title 'THE MOCKERYYYY! Red Wolf vs Tconz', the clash exploded to over 154,000 views—becoming the flagship viral video of Urban Roosters UK's Road to FMS run and propelling both battlers straight into the follow-up Cypher Mode 3 vs 3 showdown.",
+      "Uploaded on 4 November 2026 under the title 'THE MOCKERYYYY! Red Wolf vs Tconz', the clash exploded to over 178,000 views—becoming one of the flagship viral hits of Urban Roosters UK's Road to FMS run and propelling both battlers straight into the follow-up Cypher Mode 3 vs 3 showdown.",
     judgementSummary: {
       verdict: "Red Wolf wins (Official Crowd Decision)",
       summary:
@@ -839,7 +839,7 @@ export const urbanRoostersClashData: Record<string, UrbanRoostersClashRecord> = 
       "After the crowd overwhelmingly cheered for Tenant, the host admitted laughing: 'I can't even look A Petrelli in the face right now, but yeah, Tennant won.'",
     ],
     postBattleContext:
-      "Uploaded on 1 December 2026 as 'UNBOTHERED vs UNFILTERED??!', the victory marked an important bounce-back showcase win for Tenant after his Episode 1 judges' loss to Eklipse, highlighting his improved stage confidence and sharper live composure.",
+      "Uploaded on 5 December 2026 as 'UNBOTHERED vs UNFILTERED??!', the victory marked an important bounce-back showcase win for Tenant after his Episode 1 judges' loss to Eklipse, highlighting his improved stage confidence and sharper live composure.",
     judgementSummary: {
       verdict: "Tenant wins (Official Crowd Decision)",
       summary:

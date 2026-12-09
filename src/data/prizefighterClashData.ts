@@ -3111,3 +3111,908 @@ prizefighterClashData["ozone-season-4-2025-therealrp-vs-ritchie-rich-opening-rou
   postBattleContext:
     "With this unanimous 3-0 victory, TheRealRP advanced to the Ozone Prizefighter Season 4 Semi-Finals against Ricko and ultimately reached the Grand Final against Arkay. Ritchie Rich was eliminated from the singles bracket.",
 };
+
+prizefighterClashData["ozone-season-3-2024-relapse-vs-trickyy-semi-final"] = {
+  winner: "Trickyy",
+  resultSource: "official",
+  score: "2-1 (Split Decision)",
+  host: "Ozone Media (Prizefighter Live)",
+  judges: ["Papa T", "Haz", "Hitman"],
+  judgementSummary: {
+    verdict: "Trickyy wins 2-1 (Split Decision)",
+    summary:
+      "Burnley's Trickyy edged Tamworth's Relapse via a razor-thin 2-1 split decision to punch his ticket to the Ozone Prizefighter Season 3 Final. Judge Papa T awarded the clash to Relapse—scoring Round 1 a draw due to a late fluff from Trickyy, giving Round 2 to Relapse after Trickyy's delivery dipped when he pulled out his phone, and calling Round 3 a whitewash for Relapse. Judge Haz tied the verdict at 1-1 by backing Trickyy—giving Round 1 narrowly to Relapse (praising his Porky Pig bar), Round 2 just about to Trickyy for his skippy bar and accent, and edging a razor-tight Round 3 to Trickyy after consulting his written paperwork and crediting Trickyy's third-round energy. With the panel deadlocked, remote online judge Hitman cast the deciding vote for Trickyy after edging both Rounds 1 and 2 in Trickyy's favour, prompting the host to declare that the semi-final 'should have been a final' and was 'levels.'",
+  },
+  clashSummary:
+    "The Ozone Prizefighter Season 3 (2024) Semi-Final matched Tamworth's RELAPSE—fresh off forcing the first forfeit in Prizefighter history against Jdot—against Burnley's Season 1 finalist TRICKYY on Prizefighter Live, sponsored by Call Rummins Drinks. With a place in the Season 3 Grand Final against the winner of Jlmz vs Rygwan on the line and three judges adjudicating (Papa T and Haz in-studio, with Hitman judging remotely online to stay insulated from studio room reactions), the matchup unfolded as one of the fiercest back-and-forth grime clashes of the season.\n\nRound one exploded immediately. Relapse opened on the front foot targeting Trickyy's Dog Squad crew and Season 1 finals defeat ('lost little puppy that's out in the rain... ain't got a pound to your name... got spun out your boots in Season 1'). Trickyy answered with aggressive projection and sharp nameplay, threatening to take off Relapse's kneecaps before declaring 'after this body-bag clash, you're never gonna be in a position to relapse!' Relapse seized momentum on his second turn, earning a studio wheel-up for calling Dog Squad 'a blatant cat,' claiming back the bye-through Mikey gave Trickyy, and dropping the 'Porky Pig / sauce and chips' roast that Judge Haz specifically praised afterward. Trickyy responded with the loudest sequence of the entire opening round—earning multiple reloads as he fired 'Jacob Wilde not Bradley Green, I thought he was Blizzard after putting his weight on... big boy sausage on barms with steak and bacon... used to talk about fat people in his clashes and went and became one—look at that chin and that chin and that chin!' Relapse closed the stanza attacking Trickyy's Season 1 loss to Deanoh and flipping 'John Dove' before the round wrapped on a tight margin.\n\nRound two kept the studio on edge as the host reminded the panel not to confer and to score individually. Trickyy led with a ruthless body-shaming salvo charting Relapse's jump from 'medium tracksuits' to 'double XLs' and joking he could no longer buckle his belt, though Judge Papa T later docked him for pulling his phone out mid-round. Relapse countered by calling back Jdot's opening-round walkout ('I hope that he stays till it's finished'), targeting Trickyy's mate Polar, and shrugging off weight jokes with 'you can say that I'm fat with glasses, but you're out here running round with a frame that's twiggy.' Trickyy hit back with sharp local research—branding Relapse a 'waste MC from Tamworth' raised in Shameless's Chatsworth estate with three quid in his manpurse and a five-year MCing gap. Relapse answered with one of his cleanest comedic pockets of the battle, rolling through 'swerving lorries,' 'works at an offie... murdering coffee,' 'an extra from Corrie,' and comparing Trickyy and Blxtz to 'Big Ears and Noddy.' Trickyy closed the second round with repeated reloads, threatening to 'smack him to a different country' and dropping his skippy 'brew a diss or get ugly—tea two and a biscuit will be lovely' hook.\n\nRound three turned into an all-out war for the final spot. Relapse restarted cleanly on a wheel-up with his 'mental man / Trickyy's in need of a dental plan / fried like eggs on a pan' opener before dismissing Trickyy as 'not Flowzone worthy.' Trickyy detonated the studio on his reply, triggering an immediate reload with 'Relapse, get back to rehab, your mum said she wants her TV back—he's had her TV at Cash Converters!' before landing 'which chin will I hit if a man chin him?' and a bold 2024 topical shock line ('go missing just like Jay Slater... I'll be back just like Terminator, hasta la vista, I'll see you later'). Relapse responded by mocking Trickyy's football bets, fruit machines, and Season 1 Rumble clash with Deanoh before threatening to make him vanish like Houdini. After Trickyy pressed Relapse for talking street fiction he never backs up in person, Relapse emptied the clip with a reloaded closer—turning 'fat with glasses' into a 'crack den sitting on a mattress' angle, citing Kontact and Blxtz, rattling off a regional roll-call from Burnley, Preston, and Manchester to Birmingham, Nottingham, and London, and finishing with 'food on credit, no direct debit—talking porkies to the porkies.'\n\nBoth MCs shared warm sportsmanship as deliberations went down to the wire. Papa T sided with Relapse after docking Trickyy for checking his phone in Round 2 and calling Round 3 a whitewash for Relapse. Haz balanced the scorecard at 1-1—giving Relapse Round 1 and Trickyy Round 2 before pausing to inspect his written notes and handing a razor-close Round 3 to Trickyy for his energy. Online judge Hitman broke the tie, crediting Trickyy with edging Rounds 1 and 2 to seal the 2-1 split decision. The host hailed the clash as final-worthy levels, confirmed Trickyy's place in the Season 3 Final against the winner of Jlmz vs Rygwan, and warned that Relapse dropping into the Season 3 Rumble threw 'a massive spanner into the works.'",
+  performanceAnalysis: [
+    {
+      performer: "Trickyy",
+      overview:
+        "Burnley's Trickyy relied on explosive reload moments, relentless personal angles, and unmistakable Northern punchline delivery to edge out a gruelling 2-1 split decision. While pulling out his phone in Round 2 cost him Papa T's scorecard, his multi-reload Blizzard weight-gain sequence in Round 1, his skippy 'tea two and a biscuit' closer in Round 2, and his viral Cash Converters TV and Jay Slater bars in Round 3 convinced both Haz and remote judge Hitman to send him through to the Season 3 Final.",
+      lyricalThemes:
+        "Relapse / rehab name flips; UC gaff and 20p jacking; Blizzard weight-gain and sausage on barms; medium tracksuits to double XLs; Chatsworth estate and Tamworth manpurse; Humpty Dumpty and Krusty the Clown; 'tea two and a biscuit'; Cash Converters TV; Jay Slater and Terminator; street credibility check.",
+      keyTechnicalHighlights: [
+        {
+          title: "Round 1: 'Blizzard Weight Gain' & Sausage on Barms Reloads",
+          description:
+            "Trickyy sparked repeated reloads in Round 1 by exposing Relapse's hypocrisy on fat jokes, chaining 'sausage on barms with steak and bacon' into 'look at that chin and that chin and that chin.'",
+        },
+        {
+          title: "Round 2: Tamworth Manpurse & 'Tea Two and a Biscuit' Pocket",
+          description:
+            "Praised directly by Judge Haz for its skippy cadence and Burnley accent, Trickyy's Round 2 closer earned back-to-back reloads on 'smack him to a different country' and 'tea two and a biscuit will be lovely.'",
+        },
+        {
+          title: "Round 3: Cash Converters TV & Jay Slater / Terminator Surge",
+          description:
+            "Trickyy opened Round 3 with a reloaded 'mum wants her TV back from Cash Converters' haymaker before chaining topical 2024 shock humour into Terminator wordplay.",
+        },
+      ],
+    },
+    {
+      performer: "Relapse",
+      overview:
+        "Tamworth's Relapse turned in an authoritative, crowd-commanding performance that won over Papa T cleanly and pushed Haz to consult his written notes on a razor-thin Round 3. Maintaining crisp 140 BPM rhythm without touching his phone, Relapse dismantled Trickyy's Dog Squad affiliation, Season 1 final defeat to Deanoh, and Burnley background through vivid British comedy, multiple wheel-ups, and an expansive closing roll-call.",
+      lyricalThemes:
+        "Dog Squad puppy / blatant cat flips; Mikey's bye-through; Porky Pig and sauce and chips; Season 1 defeat to Deanoh and Blxtz angles; frame that's twiggy; offie / murdering coffee / Corrie extra / Big Ears and Noddy; dental plan and Flowzone worthy; football bets and fruities; crack den mattress and regional roll-call.",
+      keyTechnicalHighlights: [
+        {
+          title: "Round 1: 'Dog Squad / Blatant Cat' Reload & Porky Pig Punch",
+          description:
+            "Relapse locked in an early studio wheel-up calling Dog Squad 'a blatant cat' and followed with the 'Porky Pig / sauce and chips' line that Judge Haz credited for edging Round 1.",
+        },
+        {
+          title: "Round 2: 'Offie Coffee, Corrie Extra & Big Ears and Noddy' Run",
+          description:
+            "Showcased effortless Northern grime flow and vivid domestic comedy, rolling seamlessly from 'swerving lorries' to comparing Trickyy and Blxtz to Big Ears and Noddy.",
+        },
+        {
+          title: "Round 3: 'Dental Plan', 'Crack Den Mattress' & Regional Roll-Call",
+          description:
+            "Relapse bookended Round 3 with two studio reloads and a high-energy closing verse rattling off North-West, Midlands, and London connections that Papa T called a third-round whitewash.",
+        },
+      ],
+    },
+  ],
+  notableBars: [
+    {
+      performer: "Relapse",
+      theme: "Round 1 — Dog Squad Puppy & No Pound to Your Name",
+      bar: "You're a lost little puppy that's out in the rain, Dog Squad — I've never laughed so much in my life until I started howling again! / You're old as fuck, ain't found any fame, and you ain't got a pound to your name!",
+      explanation:
+        "Relapse opens the semi-final by flipping Trickyy's Dog Squad affiliation into a stray-puppy roast and questioning his career earnings.",
+    },
+    {
+      performer: "Relapse",
+      theme: "Round 1 — Blatant Cat, Mikey's Bye-Through & Making a Mash",
+      bar: "Call yourself Dog Squad, but you're a blatant cat / ... Mikey gave you a bye-through, right now man I'm claiming it back! / ... Dog Squad is shit, I'll crush them potatoes like when I'm making a mash!",
+      explanation:
+        "Triggers Relapse's first wheel-up of the clash, attacking Trickyy's route into the semi-final and crew reputation.",
+    },
+    {
+      performer: "Relapse",
+      theme: "Round 1 — Walking Stick, 46 & Porky Pig",
+      bar: "You're just an awkward prick and Barzzy would have just slaughtered Trick / I'll get my nan to hit you with a walking stick and you look about 46 / Your bird's coming like a Porky Pig and you still wanna call her fit — all I would need is sauce and chips!",
+      explanation:
+        "Relapse's standout Round 1 comedic closer; Judge Haz explicitly cited the Porky Pig bar when awarding Relapse the opening round.",
+    },
+    {
+      performer: "Relapse",
+      theme: "Round 1 — Obliterated by Deanoh & John Dove Wordplay",
+      bar: "Shave your tash, you're a cunt, you got obliterated by Deanoh — after that you didn't bath for a month, you actually stunk! / ... Fuck what you call Rude Boy cause your last name's Dove and your first name's John — spin man right round the radio, John!",
+      explanation:
+        "Dredges up Trickyy's Season 1 Grand Final loss to Deanoh before landing a playful radio-spin rhyme.",
+    },
+    {
+      performer: "Relapse",
+      theme: "Round 2 — Stays Till It's Finished & Frame That's Twiggy",
+      bar: "I hope that he's not gonna spray like Jdot, I hope that he stays till it's finished! / He looks like a fairy so everybody in the room can start making wishes! / ... You can say that I'm fat with glasses, but you're out here running round with a frame that's twiggy!",
+      explanation:
+        "Callbacks Jdot's opening-round forfeit and flips Trickyy's weight jokes right back onto Trickyy's slim build.",
+    },
+    {
+      performer: "Relapse",
+      theme: "Round 2 — Offie Coffee, Corrie Extra & Big Ears and Noddy",
+      bar: "I'll come with the force like swerving lorries / I'll come with the bang like bursting shotties, after the clash you'll be hurt and soggy / He looks like he works at an offie, and he's worried he can't sleep like he's murdering coffee / He's an extra from Corrie, and Trickyy and Blxtz are like Big Ears and Noddy!",
+      explanation:
+        "Relapse's slickest Round 2 rhyme chain, blending classic British soap and children's-TV caricatures in an effortless 140 BPM pocket.",
+    },
+    {
+      performer: "Relapse",
+      theme: "Round 3 — Dental Plan, Eggs on a Pan & Flowzone Worthy",
+      bar: "If you don't know by now I'm a mental man, Trickyy's in need of a dental plan / ... This dude's getting fried like eggs on a pan and I bring the stress to a man! / Anyway, you're a little bummer from Burnley, I've made you suffer from early / I get murky, you weren't Flowzone worthy, so I don't show no mercy!",
+      explanation:
+        "Earns an immediate Round 3 reload before dismissing Trickyy's underground grime credentials.",
+    },
+    {
+      performer: "Relapse",
+      theme: "Round 3 — Football Bets, Season 1 Rumble & Houdini",
+      bar: "He's always getting spun on the football bets and fruities / At the Rumble in Season 1, Deanoh attacked him with his tits and boobies / You ain't coming with tricks, you're deluded — anytime I see you on a vid, it gets muted / ... Wanna come test for the tricks? I'll make man magically vanish, say I'm Houdini!",
+      explanation:
+        "Targets Trickyy's gambling habits and Season 1 Rumble humiliation before spinning a clean 'tricks / Houdini' name flip.",
+    },
+    {
+      performer: "Relapse",
+      theme: "Round 3 — Crack Den Mattress, Regional Roll-Call & Talking Porkies",
+      bar: "You're probably gonna say that I'm fat with glasses / ... It ain't hard to tell that he lives in a crack den, sitting on a mattress! / ... Got guys in Burnley, guys in Clitheroe, guys in Accrington, I'll straight get rid of ya / ... He wants all his food on credit, no direct debit — I see a man talking porkies to the porkies!",
+      explanation:
+        "Relapse's reloaded closing barrage—pre-empting Trickyy's weight angles, calling out towns across Lancashire and the UK, and ending with a double-meaning 'porkies' line.",
+    },
+    {
+      performer: "Trickyy",
+      theme: "Round 1 — Leg Kick Kneecaps & Never in a Position to Relapse",
+      bar: "Who's this pussy called Relapse? ... One big leg kick take off his kneecaps! / Catch man at the UC gaff... Wasteman, you can never beat Ash, I'll jack man for his last 20p lad! / Trust me, after this body-bag clash, you're never gonna be in a position to relapse!",
+      explanation:
+        "Trickyy's aggressive first-round entrance, locking into sharp nameplay on Relapse's moniker right out of the gate.",
+    },
+    {
+      performer: "Trickyy",
+      theme: "Round 1 — Blizzard Weight Gain, Sausage on Barms & Chin on Chin",
+      bar: "Jacob Wilde not Bradley Green — I thought he was Blizzard after putting his weight on! / Soon as my man awakens, big boy sausage on barms with steak and bacon / My man used to talk about fat people in his clashes and went and became one! / Look at that chin and that chin and that chin!",
+      explanation:
+        "The single biggest reload moment of Round 1, run back multiple times as Trickyy exposed Relapse's past fat-joke hypocrisy.",
+    },
+    {
+      performer: "Trickyy",
+      theme: "Round 2 — Medium Tracksuits to Double XLs & Can't Buckle His Belt",
+      bar: "Man went from buying medium tracksuits, now he's buying double XLs / Obvious that man stopped loving himself, obvious that man stopped pushing himself / ... Literally stuffing himself, my man there can't buckle his belt / Man seen pussy twice in his life, so he's become a pro at fucking himself!",
+      explanation:
+        "Opens Round 2 by pressing the weight-gain angle with merciless, repetitive internal rhymes.",
+    },
+    {
+      performer: "Trickyy",
+      theme: "Round 2 — Raised in Chatsworth, Tamworth Manpurse & Five-Year Recap",
+      bar: "Should have never been on the damn earth, looks like you were raised in Chatsworth / ... Just a waste MC from Tamworth / ... Got about three quid there in his manpurse! / Relapse, just in case you need a recap, been about five years since you MC'd lad!",
+      explanation:
+        "Pairs a Shameless Chatsworth estate jab with Tamworth location research and a dig at Relapse's gap between grime sets.",
+    },
+    {
+      performer: "Trickyy",
+      theme: "Round 2 — Humpty Dumpty & Clown Like Krusty",
+      bar: "You've got one of them faces I love to punch — I'll leave him choked up and cracked like Humpty Dumpty! / Boy you're out of your mind, must be, I'm in man's prime right now, no rusty / Wasteman Relapse, never seen pussy — pussyhole looks like a clown, that's Krusty!",
+      explanation:
+        "Ramps up the aggression and cadence speed to wrest back control of the second round.",
+    },
+    {
+      performer: "Trickyy",
+      theme: "Round 2 — Smack Him to a Different Country & Tea Two and a Biscuit",
+      bar: "Don't think you can get comfy, trust this road here's gonna get bumpy / My targets make man try to bump me, so I can smack him to a different country! / Maybe I'll brew a diss or get ugly — tea two and a biscuit will be lovely!",
+      explanation:
+        "Trickyy's double-reloaded Round 2 closer, singled out by Judge Haz for its skippy flow and unmistakable Lancashire delivery.",
+    },
+    {
+      performer: "Trickyy",
+      theme: "Round 3 — Get Back to Rehab & Cash Converters TV",
+      bar: "Relapse, get back to rehab, your mum said she wants her TV back! / ... Oh, he's had her TV at Cash Converters — she wants her TV back!",
+      explanation:
+        "Ignites an immediate Round 3 reload with a razor-sharp 'Relapse / rehab' pawn-shop domestic scenario.",
+    },
+    {
+      performer: "Trickyy",
+      theme: "Round 3 — Which Chin Will I Hit?, Jay Slater & Terminator",
+      bar: "Which chin will I hit if a man chin him? / ... Chat shit, you can end up getting lost — go missing just like Jay Slater! / Ooh, yeah yeah man I went there first, think about the outcome later / I'll be back just like Terminator — hasta la vista, I'll see you later!",
+      explanation:
+        "Chains double-chin comedy straight into an audacious topical 2024 news shock line and classic Terminator film reference.",
+    },
+    {
+      performer: "Trickyy",
+      theme: "Round 3 — Talking Street Fiction & Quiet in Person",
+      bar: "See man talking actual mack about actual shit that he don't do really / ... Talk shit wasteman, but you don't say shit when you see me! / ... Only reason he tried beef my ting for a rude boy, yeah you know you can't beat me — wanna cause shit, come beef me!",
+      explanation:
+        "Pushes back directly on Relapse's aggressive street talk with raw, confrontational studio presence.",
+    },
+  ],
+  oddMoments: [
+    "Judge Papa T specifically marked Trickyy down in Round 2 after Trickyy pulled his phone out mid-verse, noting his delivery dipped slightly compared to Relapse's phone-free flow.",
+    "At the end of Round 2, the host had to step in sharply to tell the panel 'No conferring, no conferring — just make your individual decision.'",
+    "During deliberations, Judge Haz paused the broadcast to flip through his written notes on a razor-tight Round 3 before backing Trickyy ('I'm going on paper, I've got it written down here — you can look at my paper').",
+    "With the in-studio judges locked at 1-1, remote judge Hitman delivered the deciding vote online from outside the studio so room reactions would not sway the final call.",
+  ],
+  coolMoments: [
+    "Trickyy detonating Round 1 with his multiple-reload 'Blizzard after putting his weight on / sausage on barms / chin and that chin' haymaker.",
+    "Relapse earning early wheel-ups on 'Dog Squad / blatant cat' in Round 1 and delivering his seamless 'offie / Corrie / Big Ears and Noddy' comedy run in Round 2.",
+    "Trickyy's back-to-back reloaded punchlines across Rounds 2 and 3—'tea two and a biscuit will be lovely' and 'your mum said she wants her TV back from Cash Converters!'",
+    "Both MCs showing genuine mutual respect as the host declared 'That should have been a final — that was levels.'",
+  ],
+  postBattleContext:
+    "With this razor-thin 2-1 split decision victory, Trickyy advanced to his second Ozone Prizefighter Grand Final—facing Season 3 Semi-Final winner Jlmz—and went on to capture the Season 3 1v1 championship. Relapse dropped into the Season 3 Royal Rumble—which the host warned threw 'a massive spanner into the works'—and proved that warning prophetic by winning the Rumble trophy with a dominant 7 points.",
+};
+
+prizefighterClashData["ozone-season-1-2024-cash-vs-trickyy-semi-final"] = {
+  winner: "Trickyy",
+  resultSource: "official",
+  score: "2-1 (Split Decision)",
+  host: "Ozone Media (Prizefighter Live)",
+  judges: ["Fire Dan", "Haz", "Hitman"],
+  judgementSummary: {
+    verdict: "Trickyy wins 2-1 (Split Decision)",
+    summary:
+      "Burnley veteran Trickyy edged teenage Exeter challenger Cash by a razor-thin 2-1 split decision to advance to the inaugural Ozone Prizefighter Season 1 Grand Final. Both Fire Dan and remote judge Hitman (submitting his card via WhatsApp) agreed that Cash arguably had the stronger material and clearly took Round 3, but penalized him for costly stumbles in Rounds 1 and 2 to score the battle 2-1 to Trickyy ('by a whisker'). In-studio judge Haz disagreed on the stumble penalty, praising Cash's Round 1 Buju Banton punchline, scoring Round 2 level, and handing Round 3 and the overall point to Cash—leaving Hitman's WhatsApp tiebreaker to send Trickyy through.",
+  },
+  clashSummary:
+    "The Ozone Prizefighter Season 1 (2024) Semi-Final pitted teenage Exeter rising star CASH—who knocked out FlowzZ in the opening round—against seasoned Burnley clash veteran TRICKYY, fresh off his opening-round victory over RGG Tech. Hosted inside the Ozone Media studio with Fire Dan and Haz judging live and Hitman adjudicating remotely via phone and WhatsApp, the bout delivered a fierce generational clash between Cash's brash, high-energy youth and Trickyy's battle-hardened 140 BPM composure.\n\nRound one opened with Cash attacking aggressively out of the gate, targeting Trickyy and his partner Tiffany ('Tricky and Tiffany, get the epiphany, Ashley needs to stop wearing her skinny jeans'). However, Cash suffered an early stumble on his 'oopsy, silly me' line and had to ask to restart ('Listen, let me go again'). Once reset, he landed heavy blows mocking Tiffany's makeup on his jeans, calling her a catfish, and closing with the Buju Banton punchline that left Judge Haz laughing. Trickyy answered without flinching, flipping Cash's name ('Came for the Cash, not for the money'), drawing a studio reload by mocking Cash as a kid who was still bed-wetting while Trickyy was already clashing, and delivering cheeky everyday grime imagery ('put my socks on, roll a spliff, now I'm drinking Tetley... fuck a school night') alongside a Mario vs Bowser flip and 'just a fat boy from Exeter.'\n\nRound two intensified the personal exchanges. Cash opened targeting Trickyy's teeth ('two front teeth looking like Bugs Bunny'), before Trickyy fired back with a reloaded veteran flex highlighting their age gap: '23 clashes, fuck that, man like me I'ma murk him the worst way—Cash ain't even had 23 birthdays!' Trickyy mocked Cash as unable to cut it at this summit, claiming he could have stayed home and still won. Cash roared back in his second turn, vowing to send Trickyy back from Birmingham in a boot, insisting 'I don't have to fuck your girl just to win this round,' and mocking Trickyy's gaunt frame ('looking like one sloth... starving a lot'). Trickyy detonated a reloaded crowd-pleaser dubbing the battle 'Fatboy vs Yeti,' chaining Jason and Freddy horror bars, roasting Cash for spending heavy in his local deli, and asking 'Why are you called Cash when you know that you ain't got any?' Cash answered with an aggressive 'wasteman' sequence before catching a second brief hesitation resetting on the beat—the exact Round 2 slip that proved decisive—though he recovered sharply with 'You're from Burnley, going back early... and you still got spun by a teenager!'\n\nRound three belonged decisively to Cash on momentum, though Trickyy fought back cleanly to the bell. Cash opened with a reloaded 'never clashed a G like me before' run and pressed his Tiffany angle hard, later earning another wheel-up accusing Trickyy of being unstable and leeching off Tiffany's bank account. Trickyy answered by referencing his recent win over RGG Tech ('got a big right hand that'll lift man higher'), taunting Cash over his boys watching on FaceTime, and chaining 'Kaka', 'tomato', 'pasta', and 'Casper' multis. Cash then delivered his defining moment of the entire clash, leaning fully into the generational gap: 'I was probably in nappies when you started clashing! Fam, don't you think you're going out of fashion? I'm better than you and I've done it in your accent—I'm younger, hungrier!' Trickyy closed out the battle with veteran poise, insisting he could be 'up shit street with no oar on my own and I still keep rowing' before repeating his final dismissal: 'Before this clash didn't know who he was, and after this clash fam I still don't know him!'\n\nPost-battle deliberations sparked lively debate among the panel. Fire Dan stated plainly that the clash was 'Cash's to lose,' awarding Cash Round 3 cleanly but giving Rounds 1 and 2—and the battle 2-1—to Trickyy strictly because of Cash's stumbles ('a stumble is a stumble'). Haz countered that Cash's Buju Banton bar edged Round 1, Round 2 was level, and Round 3 was clearly Cash's, casting his vote for Cash despite admitting it was 'very close to a draw.' With the room tied 1-1, the host read Hitman's WhatsApp verdict live: Hitman agreed that Cash had it in the bag before stumbling in Rounds 1 and 2, awarding it 'by a whisker' 2-1 to Trickyy and sending Trickyy into the Season 1 Grand Final against Deanoh.",
+  performanceAnalysis: [
+    {
+      performer: "Trickyy",
+      overview:
+        "Burnley veteran Trickyy won the semi-final through disciplined execution, relentless veteran composure, and sharp crowd-pleasing reloads. While both Fire Dan and Hitman acknowledged Cash pushed him to the brink, Trickyy stayed clean across all three rounds, weaponizing his 23-clash experience, his 'Fatboy vs Yeti' contrast, and his 'why are you called Cash when you ain't got any?' punchlines to edge a razor-thin 2-1 split decision.",
+      lyricalThemes:
+        "Cash / money name flips; bed-wetting and school-night youth digs; Tetley tea and Mario vs Bowser; fat boy from Exeter; 23 clashes vs 23 birthdays; Fatboy vs Yeti; Jason and Freddy / local deli; RGG Tech callback; FaceTime crew; Kaka reload and Casper; rowing up shit street and 'still don't know him.'",
+      keyTechnicalHighlights: [
+        {
+          title: "Round 1: 'Came for the Cash' & Bed-Wetting / Tetley Pocket",
+          description:
+            "Trickyy neutralized Cash's early energy with clean nameplay, a reloaded 'bed-wetting' youth roast, and relaxed Northern grime phrasing ('roll a spliff, now I'm drinking Tetley... fuck a school night').",
+        },
+        {
+          title: "Round 2: '23 Birthdays' & 'Fatboy vs Yeti' Reloads",
+          description:
+            "Two signature Round 2 bursts that turned the age and physique gap into crowd-pleasing hooks, capped by 'Why are you called Cash when you know that you ain't got any?'",
+        },
+        {
+          title: "Round 3: Composed Execution & 'Still Don't Know Him' Closer",
+          description:
+            "Refusing to crumble under Cash's blistering third round, Trickyy kept his delivery stumble-free through 'Kaka / Casper' multis and a double-delivered closer that protected his narrow lead on the cards.",
+        },
+      ],
+    },
+    {
+      performer: "Cash",
+      overview:
+        "Teenage Exeter standout Cash delivered arguably the highest-ceiling writing and biggest laughs of the battle—earning Haz's vote and prompting both Fire Dan and Hitman to admit the clash was 'Cash's to lose.' His relentless Tiffany angles, 'spun by a teenager' bravado, and show-stopping Round 3 ('in nappies when you started clashing... done it in your accent') electrified the room, with only his brief stumbles in Rounds 1 and 2 costing him a spot in the Season 1 Final.",
+      lyricalThemes:
+        "Tricky and Tiffany / skinny jeans; makeup and catfish angles; Buju Banton punchline; Bugs Bunny teeth; sending Trickyy back from Brum in a boot; sloth and starving frame roasts; Burnley going back early; spun by a teenager; leeching off Tiffany's bank; in nappies when Trickyy started clashing; mimicking Trickyy's Lancashire accent.",
+      keyTechnicalHighlights: [
+        {
+          title: "Round 1: Tricky & Tiffany Scheme & Buju Banton Closer",
+          description:
+            "After recovering from an early restart, Cash locked into a venomous Tiffany scheme capped by the Buju Banton line that won over Judge Haz.",
+        },
+        {
+          title: "Round 2: 'Don't Have to Fuck Your Girl' & 'Spun by a Teenager'",
+          description:
+            "Cash paired self-aware rebuttal comedy with relentless youthful arrogance, roasting Trickyy's skinny build and chanting 'you still got spun by a teenager!'",
+        },
+        {
+          title: "Round 3: 'In Nappies' & Lancashire Accent Takeover",
+          description:
+            "Cash's undisputed peak of the clash—unanimously taking Round 3 on the studio cards by flipping Trickyy's veteran status as 'going out of fashion' and beating him in his own accent.",
+        },
+      ],
+    },
+  ],
+  notableBars: [
+    {
+      performer: "Cash",
+      theme: "Round 1 — Hopscotch & First Out the Door",
+      bar: "Came to murk this top spot / ... Jump all over this bitch like hopscotch / Everything I'm writing's top notch, everything you're writing flops so it's not much / Man acts big in his bag, but I bet he's the first out the door when it pops off!",
+      explanation:
+        "Cash sets a confident, high-tempo tone right from the opening sixteen in the studio.",
+    },
+    {
+      performer: "Cash",
+      theme: "Round 1 — Tricky and Tiffany, Skinny Jeans & Makeup",
+      bar: "Tricky and Tiffany, get the epiphany — Ashley needs to stop wearing her skinny jeans / Then I fucked Tiffany, oopsy, silly me! / Then she got makeup all on my newest jeans... bare foundation marks on a mattress — nah, she's a catfish!",
+      explanation:
+        "After a brief stumble on the first attempt, Cash restarts cleanly and nails his signature Round 1 Tiffany scheme.",
+    },
+    {
+      performer: "Cash",
+      theme: "Round 1 — Tiffany on All Fours & Buju Banton",
+      bar: "Got her on all fours on all floors — Tiffany screaming 'my knees are sore'! / ... You're injecting Buju Banton with your whore!",
+      explanation:
+        "Closes Cash's opening stanza with the Buju Banton line that Judge Haz singled out repeatedly as his reason for giving Cash Round 1.",
+    },
+    {
+      performer: "Cash",
+      theme: "Round 2 — Two Front Teeth Like Bugs Bunny",
+      bar: "Bro, I find it funny — who's this donny? Man, he looks real funny / Two front teeth looking like Bugs Bunny, and the rest are gone... heard you still get breastfed by your mummy!",
+      explanation:
+        "Opens Round 2 targeting Trickyy's teeth with classic, quick-fire visual comedy.",
+    },
+    {
+      performer: "Cash",
+      theme: "Round 2 — Back From Brum in a Boot & Don't Need Your Girl to Win",
+      bar: "Man came all the way to Brum this evening, now I'm gonna send man back in a boot! / ... Just know that I'm bigger, I'm badder than you! / ... One thing, let me just say: I don't have to fuck your girl just to win this round!",
+      explanation:
+        "Pairs blunt physical bravado with a self-aware twist on his own Round 1 girlfriend angle.",
+    },
+    {
+      performer: "Cash",
+      theme: "Round 2 — Looking Like a Sloth & Starving a Lot",
+      bar: "My man's lost, some dopey guy looking like one sloth — looks like he's gonna sniff Charlie lots / ... When I count racks man laugh a lot, cause I know you ain't even got half what I got / Don't know what to do with that half-raw box, that's why you look like you're starving a lot!",
+      explanation:
+        "Counters Trickyy's fat jokes by flipping Trickyy's skinny build into a poverty and hunger roast.",
+    },
+    {
+      performer: "Cash",
+      theme: "Round 2 — Burnley Going Back Early & Spun by a Teenager",
+      bar: "You're from Burnley, going back early! / ... Man got spun by a teenager — work like me as a teenager, my head's screwed on and you're slapped major, and you still got spun by a teenager! / ... Take man right out of the game like rugby, take man right out of the game like hockey — win this clash? You might have to drug me!",
+      explanation:
+        "Recovers strongly from his brief mid-round hesitation with an energetic closing burst weaponizing the age gap.",
+    },
+    {
+      performer: "Cash",
+      theme: "Round 3 — Unstable & Leeching Off Tiffany's Bank",
+      bar: "Trickyy, I can see in your eyes you're unstable / Talk to me, talk to me, I can save you / ... You got no friends, them shits all psych — so you leech off Tiff and you rinse her bank, you wear her thongs when it's late at night!",
+      explanation:
+        "Sparks a huge Round 3 wheel-up and reload with sharp personal domestic attacks.",
+    },
+    {
+      performer: "Cash",
+      theme: "Round 3 — In Nappies When You Started & Done It in Your Accent",
+      bar: "When I was young I thought about rapping, ten years old man I gotta make it happen / I was probably in nappies when you started clashing! / Fam, don't you think you're going out of fashion? / I'm better than you and I've done it in your accent — I'm younger, hungrier, what's gonna happen?!",
+      explanation:
+        "Cash's defining verse of the clash, turning Trickyy's veteran status upside down and cleanly sealing Round 3.",
+    },
+    {
+      performer: "Trickyy",
+      theme: "Round 1 — Came for the Cash & Bed-Wetting Reload",
+      bar: "Came for the Cash, not for the money — nah I came for the Cash! / ... Wasteman Cash, your marj should have been raising the Cash / ... Bro, I was on this when he was still back bed-wetting!",
+      explanation:
+        "Flips Cash's moniker immediately before landing a reloaded veteran jab at Cash's youth.",
+    },
+    {
+      performer: "Trickyy",
+      theme: "Round 1 — Drinking Tetley, School Night & Mario vs Bowser",
+      bar: "Normal guy when I wake up, put my socks on, roll a spliff, now I'm drinking Tetley / Still I'm doing alright, alright, been doing this all night, fuck a school night, you get me? / ... You are Mario, I am Bowser — but I don't need to kidnap a girl for an hour / Can't sit in an A-Class, go and get a shower!",
+      explanation:
+        "Showcases Trickyy's effortless, relatable British grime style while mocking Cash's schoolboy age and hygiene.",
+    },
+    {
+      performer: "Trickyy",
+      theme: "Round 1 — Fat Boy From Exeter & Round Two Not Talking",
+      bar: "This guy's no competitor, just a fat boy from Exeter! / ... Thought his job was dog walking, nah my real job is cop smoking / Round one talk that shit to the fullest — round two, why is my man not talking? Man lost this one when I walked in!",
+      explanation:
+        "Pins down Cash's hometown and sparks a late Round 1 reload predicting Cash will fade as the rounds go on.",
+    },
+    {
+      performer: "Trickyy",
+      theme: "Round 2 — 23 Clashes, 23 Birthdays & Cash Can't Cut It",
+      bar: "23 clashes, fuck that, man like me I'ma murk him the worst way — Cash ain't even had 23 birthdays! / ... Shut it, you can never reach this summit, been there, done it — the highlight of your whole lifetime, been there, already done it, Cash can't cut it! / Coulda just not turned up and I still woulda fucking won it!",
+      explanation:
+        "A reloaded veteran masterclass highlighting the massive gulf in battle experience between the two MCs.",
+    },
+    {
+      performer: "Trickyy",
+      theme: "Round 2 — Fatboy vs Yeti Reload",
+      bar: "Tune in right now, yeah it's Fatboy vs Yeti! / ... You don't want war with a man like Trickyy — can't tell you right now, you lost this already! You can hit me with the biggest shot, give him one jab and leave him unsteady!",
+      explanation:
+        "Self-deprecatingly leans into the 'Fatboy vs Yeti' visual contrast to earn another Round 2 reload.",
+    },
+    {
+      performer: "Trickyy",
+      theme: "Round 2 — Jason, Freddy, Local Deli & Ain't Got Any Cash",
+      bar: "Which man looking like Jason? To be your worst nightmare and I'm Freddy! / You can find my man looking all high, man spending bare in his local deli / ... Why are you called Cash, why you talking cash, wasteman, when you know that you ain't got any?!",
+      explanation:
+        "Combines slasher-film imagery, appetite comedy, and a blunt final Cash name flip to close his second round.",
+    },
+    {
+      performer: "Trickyy",
+      theme: "Round 3 — RGG Tech Callback & Boys Watching on FaceTime",
+      bar: "Told RGG Tech two weeks back: got a big right hand that'll lift man higher! / ... Don't rate little fucking wastemen like you, it's game time, but it ain't playtime too / Yeah, run the radio station, got the boys watching on FaceTime too — I'd love to split that face in two!",
+      explanation:
+        "Calls back his Season 1 Opening Round triumph over RGG Tech and warns Cash this is a live radio battle, not a playground game.",
+    },
+    {
+      performer: "Trickyy",
+      theme: "Round 3 — Kaka Reload, On a Roll Like Pasta & Ghost Like Casper",
+      bar: "Why is man clashing this short fat fucker? / ... Click reload in the ting like Kaka / Got no friends cause he's bullshit chatter, got one of them faces I'd love to batter / ... Too slow man I'm on a roll like pasta — look like you've seen a ghost like Casper!",
+      explanation:
+        "Keeps the intensity high in Round 3 with crisp rapid-fire end-rhymes and street hostility.",
+    },
+    {
+      performer: "Trickyy",
+      theme: "Round 3 — Up Shit Street With No Oar & Still Don't Know Him",
+      bar: "Leave this fucking career in tatters... / Still keep going, I could be on shit street with no oar on my own and I still keep rowing / My cold grime bars still keep flowing — before this clash didn't know who he was, and after this clash fam I still don't know him!",
+      explanation:
+        "Trickyy's double-delivered closing punchline, brushing off Cash's explosive third round with veteran nonchalance.",
+    },
+  ],
+  oddMoments: [
+    "Cash stumbled early in Round 1 on his 'oopsy, silly me' Tiffany line ('Listen, let me go again') and briefly paused to catch the drop in Round 2—mistakes Fire Dan and Hitman cited as the sole reason he dropped a clash he otherwise 'had in the bag.'",
+    "While waiting for Hitman's remote verdict to come through, the host dropped background music titled 'Vietnam' and joked about booking 'Fire Dan versus Hazman' for Elite Prizefighter.",
+    "Fire Dan and Haz openly sparred mid-verdict over battle-rap judging standards, with Fire Dan insisting 'a stumble is a stumble' while Haz refused to budge from giving Round 1 to Cash off the Buju Banton bar.",
+    "Hitman couldn't get through cleanly on the phone line, so the host showed his WhatsApp message to the camera and read out the deciding 'by a whisker, 2-1 to Trickyy' verdict live.",
+  ],
+  coolMoments: [
+    "Cash's electrifying Round 3 generational takedown—'I was probably in nappies when you started clashing... I'm better than you and I've done it in your accent!'",
+    "Trickyy's multiple studio reloads across Rounds 1 and 2, headlined by 'Cash ain't even had 23 birthdays' and 'Fatboy vs Yeti.'",
+    "Cash's Buju Banton closer in Round 1 leaving Judge Haz cracking up in the studio.",
+    "The host closing the broadcast by warning the Season 1 Rumble lineup that 'Cash coming out this early is not good for the Rumble contestants.'",
+  ],
+  postBattleContext:
+    "With this razor-thin 2-1 split decision victory, Trickyy advanced to the inaugural Ozone Prizefighter Season 1 Grand Final against Deanoh (where Deanoh took the title before Trickyy returned in Season 3 to win the 1v1 crown). Despite narrowly missing out on the final due to early-round stumbles, teenage Exeter standout Cash earned massive praise from all three judges and the host for a semi-final showing widely viewed as one of the sharpest debut runs of Season 1.",
+};
+
+prizefighterClashData["ozone-season-1-2024-deanoh-vs-trickyy-final"] = {
+  winner: "Deanoh",
+  resultSource: "official",
+  score: "3-0 (Unanimous Decision)",
+  host: "Big Mikee / Ozone Media (Prizefighter Live)",
+  judges: ["C4", "Fire Dan", "Haz"],
+  judgementSummary: {
+    verdict: "Deanoh wins 3-0 (Unanimous Decision)",
+    summary:
+      "East Midlands contender Deanoh swept Burnley's Trickyy 3-0 across all three judges (C4, Fire Dan, and Haz) to be crowned the inaugural Ozone Prizefighter Season 1 Champion. C4 praised Trickyy's skippy Round 2 reload flow and urged him to assert more presence as the bigger man, but awarded all three rounds to Deanoh for his aggression, his viral 'why for that' and teeth/bin-dipper reloads, and Trickyy's unfinished closing bar. Fire Dan likewise scored it 3-0 to Deanoh—crediting Trickyy's slick Round 2 flows while noting he needed to 'swing the blade' with heavier punches inside them. Haz called the final a 'mad rumble tumble' and credited Trickyy's clear skippy delivery before awarding the title to Deanoh 'by a whisker' off his Tesco shoplifting and George from Asda comedy.",
+  },
+  clashSummary:
+    "The inaugural Ozone Prizefighter Season 1 (2024) Grand Final brought together East Midlands powerhouse DEANOH (Reloaded Sounds)—who defeated Ricko and Swiftzz on his path to the decider—and Burnley veteran TRICKYY (Dog Squad), fresh off besting RGG Tech and teenage standout Cash. Hosted by Big Mikee inside the Ozone Media studio with C4, Fire Dan, and Haz adjudicating and the inaugural Prizefighter trophy waiting in the room, the championship bout delivered relentless regional energy, multiple reloads, and vivid grime comedy.\n\nRound one opened at fierce intensity. Deanoh came straight for Trickyy's appearance and lifestyle, picturing him 'on the park bench, drinking cider' with 'the same haircut as MC Grindah' before ridiculing his material directly to Big Mikee ('Mikey, who's this twat, are you serious?'). Trickyy fired back sharply with an opening pocket C4 later argued deserved a wheel-up—mocking Deanoh as 'broke and bummy,' declaring 'I came to Brum to duppy,' and closing with 'Elmer Fudd, yeah it's hunting season and you're Bugs Bunny!' Deanoh responded by targeting Trickyy's recycled lines against RGG Tech and landing a reloaded punchline aimed at Trickyy's crewmate Blxtz. Trickyy closed the first round with one of the night's smartest flips: calling out every Season 1 opponent for endlessly targeting his partner Tiffany—'it feels like Prizefighter vs Tiff! It's Deanoh vs Trickyy, remember it's Deanoh vs Trickyy!'\n\nRound two produced the clash's peak reload exchanges. Trickyy launched in defending his Northern roots ('Yeah I might live up in Emmerdale Farm, but it's your lot known for fucking them sheep!'), threatening a tour through Wolves, Notts, Brum, Derby, Walsall, Coventry, and Leicester while comparing himself to a superbike against Deanoh's Vespa. Deanoh answered with a studio-shaking wheel-up ('Fire! Lava!'), mocking Dog Squad, claiming Trickyy found his trainers in a George from Asda dustbin, and detonating the 'clashed Poco and said you'd fuck him—why for that?!' line that Judge C4 singled out as 'mental,' before taunting Trickyy to 'go get a new wife.' Trickyy hit back branding himself a '140 specialist' and calling Deanoh 'a runner-up medallist,' then earned an instant wheel-up from C4 and Big Mikee with his skippy, rhythmic 'Dean's not winning, Dean ain't seen no decent women / Dean ain't seen no clean linen' barrage. Deanoh immediately matched the reload—skanking wildly through his 'chewing on bricks' teeth bar and an outrageous 'bin dipper' routine roasting Trickyy for raiding out-of-date mince and necking unfinished bar drinks.\n\nRound three settled the championship. Trickyy opened strongly with his 'tricky decision / top of the league / beat to submission' pocket and warned 'you wanna cross Trick, you better look both sides.' Deanoh countered with the comedic highlight Judge Haz couldn't stop laughing about: alleging Trickyy got put on a six-week tag for shoplifting 'three Peperamis in his left sock' from Tesco before joking about a Burnley evening-news alert for 'a hippo on the loose.' Trickyy admitted mid-round that he had a lot going on in life and had written his third verse only the day before, pushing through a Ricko callback and Lancashire pride bars before running out of prepared ammunition for a final closing reply. Deanoh capitalized cleanly, dropping an 'EMP your nan's life support' punch before asking for one last bonus bar—answering Swiftzz's semi-final smell jab and closing with 'I wrote these bars at work, put in the work even when I'm at work—this guy's just smoking work!'\n\nThe panel rendered a unanimous 3-0 verdict crowning Deanoh champion, though every judge heaped praise on Trickyy's tournament run. C4 backed Deanoh across all three rounds while praising Trickyy's cold Round 2 flow; Fire Dan scored it 3-0 Deanoh while noting Trickyy's flows already took him halfway there and simply needed sharper knockout punches; and Haz agonized over how close it was before giving Deanoh the nod 'by an eyelash.' Following a huge studio ovation praising Trickyy for putting Burnley on the grime map, C4 presented the inaugural Ozone Grime Prizefighter trophy to Deanoh, who thanked Reloaded Sounds, his Nottingham and Leicester crews, and Big Mikee right before the studio rolled straight into the Season 1 Royal Rumble.",
+  performanceAnalysis: [
+    {
+      performer: "Deanoh",
+      overview:
+        "East Midlands contender Deanoh claimed the inaugural Ozone Prizefighter Season 1 title through relentless aggression, vivid descriptive comedy, and superior three-round consistency. Commanding the studio with mad skanking energy and big reloads—from his Round 2 'why for that' and 'bin dipper' bursts to his Round 3 Tesco Peperami shoplifting routine—Deanoh closed out the final unopposed to seal a unanimous 3-0 sweep.",
+      lyricalThemes:
+        "Park bench cider and MC Grindah haircut; old bars vs RGG Tech; Blxtz's nose; Dog Squad Ridgeback rider; George from Asda dustbin creps and coat; Poco 'why for that?'; go-getter / new wife; minus five / rolled paper; dusty moustache and phone choking; chewing on bricks and bin dipper; Tesco tag and three Peperamis; Burnley hippo on the news; EMP life support; Swiftzz callback and writing bars at work.",
+      keyTechnicalHighlights: [
+        {
+          title: "Round 2: 'George From Asda' & Poco 'Why For That?' Reload",
+          description:
+            "Sparked an immediate studio eruption ('Fire! Lava!') and was singled out by Judge C4 as 'mental,' shifting Round 2 firmly onto Deanoh's front foot.",
+        },
+        {
+          title: "Round 2: 'Chewing on Bricks' & Bin Dipper Skank Reload",
+          description:
+            "Deanoh answered Trickyy's skippy flow immediately with wild skanking presence and hyper-vivid poverty/pub-toilet comedy that Judge C4 admitted he wheeled up for the skank alone.",
+        },
+        {
+          title: "Round 3: Tesco Peperami Shoplifting & Unopposed Final Closer",
+          description:
+            "Landed the comedic highlight that won over Judge Haz before stepping up for an unopposed bonus verse ('wrote these bars at work') to put the title beyond doubt.",
+        },
+      ],
+    },
+    {
+      performer: "Trickyy",
+      overview:
+        "Burnley's Trickyy earned widespread studio respect and a standing ovation for putting Lancashire firmly on the Prizefighter map. Armed with slick 140 BPM skippy cadences, self-aware counters ('Prizefighter vs Tiff'), and a cold Round 2 reload ('Dean's not winning'), Trickyy pushed Deanoh close through the first two rounds before short preparation time left him short of a closing Round 3 verse.",
+      lyricalThemes:
+        "Broke and bummy; Elmer Fudd and Bugs Bunny; Prizefighter vs Tiff meta flip; Emmerdale Farm vs sheep; Midlands city tour and superbike vs Vespa; 140 specialist and runner-up medallist; 'Dean's not winning / clean linen'; grime, boxing, and freestyle dominance; tricky decision and crossing Trick; Ricko callback and bringing it back to Burnley.",
+      keyTechnicalHighlights: [
+        {
+          title: "Round 1: 'Elmer Fudd / Bugs Bunny' & 'Prizefighter vs Tiff'",
+          description:
+            "Opened with a sharp hunting-season punch C4 felt deserved a wheel-up before brilliantly exposing Season 1 opponents for obsessing over his girlfriend instead of clashing him.",
+        },
+        {
+          title: "Round 2: 'Dean's Not Winning / Clean Linen' Skippy Reload",
+          description:
+            "Trickyy's standout technical moment of the final, locking into an icy, rhythmic pocket that had C4 immediately telling Big Mikee to wheel it up.",
+        },
+        {
+          title: "Round 3: 'Top of the League' & 'Look Both Sides' Opening Burst",
+          description:
+            "Came out swinging in the final round with crisp championship framing before running out of written material late on.",
+        },
+      ],
+    },
+  ],
+  notableBars: [
+    {
+      performer: "Deanoh",
+      theme: "Round 1 — Park Bench Cider & MC Grindah Haircut",
+      bar: "Yo, see him on the park bench, drinking cider — he's got the same haircut as MC Grindah! / ... Mikey, who's this twat, are you serious? What the fuck are them bars, are you hearing this? Spin me, you must be delirious!",
+      explanation:
+        "Deanoh opens the Grand Final mocking Trickyy's haircut with a People Just Do Nothing reference and dismissing his bars straight to host Big Mikee.",
+    },
+    {
+      performer: "Deanoh",
+      theme: "Round 1 — Recycled Bars Against RGG & Blxtz's Nose Reload",
+      bar: "Saw you thought against RGG you used old bars — first round Ricko, I'm gonna use old bars! / I'm not the only one that's writing new bars — you got bullshit ones and I got true bars! / His boy Blxtz has got a fat nose and he punched that shit right up the new tar!",
+      explanation:
+        "Calls out Trickyy's opening-round performance against RGG Tech and lands a reloaded jab at Dog Squad affiliate Blxtz.",
+    },
+    {
+      performer: "Deanoh",
+      theme: "Round 2 — Dog Squad, George From Asda & Poco 'Why For That?'",
+      bar: "Fuck Dog Squad, you only called it that cause your mum's a Mongolian Ridgeback rider! / Ha! Mugged him, you found your creps in the George from Asda dustbin / You clashed Poco and you said you'd fuck him — why for that?!",
+      explanation:
+        "Triggers a huge studio reload ('Fire! Lava!') and earned direct praise from both C4 ('mental') and Haz.",
+    },
+    {
+      performer: "Deanoh",
+      theme: "Round 2 — Go-Getter / Go Get a New Wife",
+      bar: "Kick down the door like it's lockdown time, then I start tasing your kids and your wife / My man claims that he's a go-getter — ha, he should go get a new wife! / Blxtz has been chopping that bitch on the sly, how do you not hear them screams at night?!",
+      explanation:
+        "Spins a sharp 'go-getter / go get a new wife' wordplay punchline while driving a wedge between Trickyy and Blxtz.",
+    },
+    {
+      performer: "Deanoh",
+      theme: "Round 2 — Minus Five, Paper Rolled & Dusty Moustache",
+      bar: "Your nan's bullied at bingo because she's bald / They call me minus five because I'm cold, they call you paper because you're rolled — and you're easy to smoke! / ... I'll slap your dusty moustache off your top lip and leave your baby mum's face all soaked — how are you reading off your phone and still choke?!",
+      explanation:
+        "Chains temperature wordplay, smoking metaphors, and a brutal jab at Trickyy checking his phone.",
+    },
+    {
+      performer: "Deanoh",
+      theme: "Round 2 — Chewing on Bricks, Bin Dipper & Unfinished Drinks Reload",
+      bar: "What's going on with your teeth? Looks like you've been chewing on bricks! / ... You ain't got no food in the fridge, in your ends you're known as a bin dipper — dipping in bins for out-of-date mince, mouldy chicken wings, all type of dry tings! / He's in and out of bars all night, and the prick is necking the unfinished drinks!",
+      explanation:
+        "One of the night's biggest wheel-ups, delivered with wild studio skanking energy that won C4's Round 2 card.",
+    },
+    {
+      performer: "Deanoh",
+      theme: "Round 3 — Tesco Tag, Three Peperamis & Burnley Hippo",
+      bar: "You got put on tag for six weeks cause you got caught stealing from Tesco! / My man had ten dummies in his coat, three Peperamis in his left sock! / ... I seen that bitch on the evening news, like: 'In Burnley, there's been a hippo on the loose!'",
+      explanation:
+        "Hyper-specific British supermarket comedy that left Judge Haz laughing through deliberations.",
+    },
+    {
+      performer: "Deanoh",
+      theme: "Round 3 — EMP Your Nan's Life Support & Different Addresses",
+      bar: "Trickster has never been down for the war — I'll EMP your nan's life support! / ... On the weekend he's wearing makeup and dresses, your girl's flaps have got different addresses — I'm scanning your teeth, blood where the fuck have they gone?!",
+      explanation:
+        "Mixes Call of Duty killstreak imagery with ruthless visual comedy to widen the gap in Round 3.",
+    },
+    {
+      performer: "Deanoh",
+      theme: "Round 3 — Swiftzz Callback & Wrote These Bars at Work Closer",
+      bar: "Swiftzz said he smelt me before I came in — but I was there before him, big twat, how does that work?! / ... I wrote these bars at work, put in the work even when I'm at work — this guy's just smoking work!",
+      explanation:
+        "Deanoh's unopposed bonus closer, flipping 'work' three ways while brushing off semi-final rival Swiftzz.",
+    },
+    {
+      performer: "Trickyy",
+      theme: "Round 1 — Broke and Bummy, Elmer Fudd & Bugs Bunny",
+      bar: "What's with your look, broke and bummy? / ... Leave man wrapped up like an old dead mummy, leave man where it's never gonna be sunny / I came to Brum to duppy... Elmer Fudd, yeah it's hunting season and you're Bugs Bunny!",
+      explanation:
+        "Trickyy's sharp Round 1 opener that Judge C4 specifically remarked deserved an early studio wheel-up.",
+    },
+    {
+      performer: "Trickyy",
+      theme: "Round 1 — Spun by Trick & Prizefighter vs Tiff",
+      bar: "Tell 'em they all battled on Prizefighter — got spun by Trick, got spun by Trick, got spun by Trick, yeah! / Peak, everyone try and rip my bitch... it feels like Prizefighter vs Tiff! It's Deanoh vs Trickyy, remember it's Deanoh vs Trickyy!",
+      explanation:
+        "Cleverly exposes the tournament pattern of opponents targeting his partner Tiffany instead of clashing him directly.",
+    },
+    {
+      performer: "Trickyy",
+      theme: "Round 2 — Emmerdale Farm, Midlands Tour & Superbike vs Vespa",
+      bar: "Yeah I might live up in Emmerdale Farm, but it's your lot known for fucking them sheep! / ... Spin a prick all through Wolves, Notts and Brum, Derby, Walsall, Coventry and then Leicester! / Trust I'm a waste MC digester — big superbike compared to this Vespa, literally nobody rates ya!",
+      explanation:
+        "Turns regional rural stereotypes around before rattling off the entire Midlands map in a rapid cadence.",
+    },
+    {
+      performer: "Trickyy",
+      theme: "Round 2 — East Mids Flow, 140 Specialist & Runner-Up Medallist",
+      bar: "Who is this man with an East Mids flow screaming 'grime is dead' but he's still here gassing? / ... You ain't meant for this, I'm a mentalist, 140 specialist / I work hard, my man's on benefits — do this from ten to six to ten to six / I came for the big boy trophy, somebody tell Dean he's a runner-up medallist!",
+      explanation:
+        "Asserts pure 140 BPM grime work ethic and tries to relegate Deanoh to second place before the final bell.",
+    },
+    {
+      performer: "Trickyy",
+      theme: "Round 2 — Dean's Not Winning & Clean Linen Reload",
+      bar: "Dean's not winning, Dean ain't seen no decent women / Man turned up to the clash bare stinking, Dean ain't seen no clean linen! / Dean got boys, yeah, Dean got minions, but you never see no Dean there with 'em / Dean's some freak, yeah, Dean don't fit in — turned up in clothes that don't even fit him!",
+      explanation:
+        "Trickyy's icy, skippy Round 2 reload that had Judge C4 telling Big Mikee to jack the instrumental immediately.",
+    },
+    {
+      performer: "Trickyy",
+      theme: "Round 2 — Grime, Boxing, Freestyle & Something Deanoh Isn't",
+      bar: "Battle grime, I'll kill him, straight up kill him / Acapella battle, I'll kill him, hip-hop kill him, cage fight, boxing, kill him / Freestyle ting, I'll kill him... Dean got cadence, Dean got force, but Trickyy, I'm something that Deanoh isn't!",
+      explanation:
+        "Pays brief respect to Deanoh's cadence and force before declaring himself superior across every combat and rap format.",
+    },
+    {
+      performer: "Trickyy",
+      theme: "Round 3 — Tricky Decision, Top of the League & Submission",
+      bar: "You never win it, it's Trickyy getting the tricky decision / ... It's the final, the finish, sticky collision — top of the league, you ain't even in the division! No exhibition, beat to submission!",
+      explanation:
+        "Opens the championship round with dense internal rhymes and title-fight urgency.",
+    },
+    {
+      performer: "Trickyy",
+      theme: "Round 3 — Didn't Even Try & Cross Trick Look Both Sides",
+      bar: "Man could be in a room full of slappers, still not one would fuck this guy! / ... This season I ain't fucking tried, and still got the final — I wonder why? / ... You wanna cross Trick, you better look both sides!",
+      explanation:
+        "Boasts about reaching the Grand Final in second gear before landing a crisp road-crossing double entendre on his name.",
+    },
+    {
+      performer: "Trickyy",
+      theme: "Round 3 — Wrote This Yesterday, Ricko Callback & Back to Burnley",
+      bar: "Had a lot going on in life right now, yeah — wrote this bar just yesterday! / ... I came to Brumtown, know it's a shutdown, I'm taking this back for Lancashire / Yeah, yeah you already heard me — Ricko beat man, should have gone home earlier! I'm taking this shit right back to Burnley!",
+      explanation:
+        "Trickyy's candid final burst repping Burnley and questioning Deanoh's opening-round win over Ricko before running short of bars.",
+    },
+  ],
+  oddMoments: [
+    "Trickyy candidly admitted mid-Round 3 that he had a lot going on in his personal life and had written his third verse the day before—ultimately leaving him unable to answer Deanoh's final bonus stanza.",
+    "After the host tried to call time on Round 3, Deanoh insisted 'Nah, one more bar, one more bar!' and delivered a full unopposed closing verse taking aim at both Swiftzz and Trickyy.",
+    "Judge Haz struggled to recall the exact Tesco shoplifting food item during deliberations—laughing about 'George clothes and putting like salami and beans or something in the pocket' (referring to Deanoh's Peperami bar).",
+    "When pressed for a final vote on a tight card, Haz dramatically awarded the trophy to Deanoh 'by a whisker... by an eyelash, whisker, moustache, whatever!'",
+  ],
+  coolMoments: [
+    "Deanoh's wild studio skank during his Round 2 'chewing on bricks / bin dipper' reload, which Judge C4 confessed he wheeled up just for the skank.",
+    "Trickyy's icy, skippy 'Dean's not winning / clean linen' Round 2 reload earning instant praise across all three judges.",
+    "The entire studio applauding Burnley's Trickyy post-match ('if Burnley ain't on the map, then Trickyy's definitely put them on the map now') and inviting him back with his crew for a studio set.",
+    "Judge C4 presenting East Midlands champion Deanoh with the inaugural Ozone Grime Prizefighter Season 1 trophy on camera right before rolling into the Season 1 Royal Rumble.",
+  ],
+  postBattleContext:
+    "With this unanimous 3-0 Grand Final victory, East Midlands MC Deanoh (Reloaded Sounds) was officially crowned the inaugural Ozone Prizefighter Season 1 Champion, receiving the trophy live from Judge C4 before stepping straight into the Season 1 Royal Rumble alongside Trickyy, Big Smokez, and RGG Tech. Despite falling short in the Season 1 decider, Trickyy's breakout tournament run cemented him as a Prizefighter mainstay—leading directly to his Season 3 return, where he edged Relapse in the Semi-Final and went on to capture the Season 3 1v1 championship.",
+};
+
+prizefighterClashData["ozone-season-1-2024-rgg-tech-vs-trickyy-opening-round"] = {
+  winner: "Trickyy",
+  resultSource: "official",
+  score: "3-0 (Unanimous Decision — 2-1 on all cards)",
+  host: "Big Mikee / Ozone Media (Prizefighter Live)",
+  judges: ["Dox", "Hitman", "Trapz"],
+  judgementSummary: {
+    verdict: "Trickyy wins 3-0 (Unanimous Decision)",
+    summary:
+      "Burnley's Trickyy defeated Birmingham's RGG Tech unanimously across all three judges—taking identical 2-1 round scorecards from Dox (R1 Trickyy, R2 RGG Tech, R3 Trickyy), Hitman (R1 RGG Tech, R2 Trickyy, R3 Trickyy), and Trapz (R1 RGG Tech, R2 Trickyy, R3 Trickyy), with the host also agreeing with the verdict. RGG Tech won both Hitman and Trapz over in Round 1 off his savage family/Cash Converters rebuttal and reloaded 'chip-shop fishy' punchline, and landed a standout 'Rita Ora' line in Round 2. However, Trickyy surged ahead across Rounds 2 and 3 with big studio reloads ('Brumtown's 90s reject / ten seconds then eject' and 'friends with benefits / Jeremy Clarkson') and cleaner consistency as RGG Tech suffered costly mid-round stumbles.",
+  },
+  clashSummary:
+    "The Opening Round of Ozone Prizefighter Season 1 (2024) pitted Birmingham contender RGG TECH against Burnley visitor TRICKYY—who travelled over 100 miles south for his Ozone debut. Hosted inside the Ozone Media studio with Dox, Hitman, and Trapz judging live, the bout set an electric, hostile benchmark for the inaugural season, blending brutal domestic personals, quick-fire pawn-shop rebuttals, and multiple studio reloads.\n\nRound one opened with Trickyy going first and immediately dismantling RGG Tech's prison credibility ('Man like Trickyy, I never got caught—that's why I ain't never been on the wing!') before hitting what Judge Trapz hailed as 'smart buyback bars' ('Where's man's Xbox, TV? Cash Generator on buy-back!'). RGG Tech fired back instantly with savage family personals and a razor-sharp Cash Converters rebuttal about Trickyy's father pawning his wedding ring and Trickyy dipping into his son's savings, adding Marge Simpson and Krusty the Clown jabs. After Trickyy answered with a brisk skippy burst ('gloves off'), RGG Tech detonated the biggest reaction of the opening stanza—earning a loud studio wheel-up and reload with 'capping in your rhymes, but you never get busy... your girl got chip-shop, uh, fishy! Tell me I'm lying, or is that kind of tricky?' before closing with brutal caricatures of Trickyy's partner Tiffany until the beat cut off his final line.\n\nRound two moved onto 'The Anthem' instrumental and swung the clash firmly toward Trickyy. RGG Tech opened mimicking Trickyy's Northern twang before stumbling slightly on his delivery, handing Trickyy an immediate opening. Though Judge Trapz noted Trickyy was glancing at his phone (within tournament rules), Trickyy lit up the room for an instant reload: 'Who the fuck's this RGG Tech? Brumtown's 90s reject! Pussyhole, yeah they heard your CD—played ten seconds of a track then eject!' before landing his Street Fighter 'big uppercut that'll lift man higher—Hadouken!' line. RGG Tech rallied cleanly with a clever wordplay punchline Trapz praised as 'serious' ('your mum Rita got a real slack aura'—flipping Rita Ora), only for Trickyy to trigger a second Round 2 wheel-up with 'you and your gang on dole—give a whole new meaning to the phrase friends with benefits... drive right over a guy like Jeremy [Clarkson] in the mint Top Gear!' RGG Tech fired back mocking Tiffany as having 'more curve on a PS4 pad,' while Trickyy closed the round flexing Skywalker and basketball travelling wordplay.\n\nRound three proved decisive. Trickyy came out razor-sharp, chaining a Pudsey Bear eye-patch punchline with Dog Squad wordplay ('Round 1 he just got sent to the dogs... RGG Tech came for the W, it's my job make sure it ends in a loss!'). RGG Tech fought back fiercely—telling Big Mikee not to reload so he could keep rolling through Chronicles of Riddick, Gollum/Precious, and 'your girl makes Anne Robinson from Weakest Link look top ten beautiful women!' Trickyy replied with 'locked down like Azkaban' and 'all in your head like mental arithmetic,' right before RGG Tech suffered a costly beat-catching stumble on his 'SoundCloud rappers' entry ('let me catch it!'). Though RGG Tech recovered with Chinese chicken balls, Liverpool/United goalkeeper lines, and a closing 'still' scheme mocking a £20 brass chain, Trickyy sealed the round cleanly with an explosive pro-wrestling chain ('TLC... 3D like Bubba Ray... full impact like Double J—put the man right through the fucking stage!').\n\nAll three judges scored the battle 2-1 in favour of Trickyy for a 3-0 unanimous verdict. Dox awarded Rounds 1 and 3 to Trickyy and Round 2 to RGG Tech, while both Hitman and Trapz gave Round 1 to RGG Tech before crediting Trickyy for taking Round 2 on reloads and Round 3 on superior composure as RGG Tech stumbled. Host Big Mikee agreed with the decision, congratulating Burnley's Trickyy on advancing to the Season 1 Semi-Finals against Cash while tipping RGG Tech as a serious threat for the Season 1 Royal Rumble.",
+  performanceAnalysis: [
+    {
+      performer: "Trickyy",
+      overview:
+        "Making his Ozone Prizefighter debut after travelling over 100 miles from Burnley, Trickyy showcased relentless resilience, memorable reloads, and superior late-round consistency to earn a 3-0 unanimous verdict (2-1 on all three cards). Despite catching heat in Round 1 and glancing at his phone during Round 2, his CD-eject and 'friends with benefits / Jeremy Clarkson' wheel-ups plus his Round 3 wrestling scheme sealed his semi-final berth.",
+      lyricalThemes:
+        "Never caught / never on the wing; Cash Generator buyback; turning into the Hulk; Brumtown's 90s reject and CD eject; 100 miles to Birmingham and Hadouken uppercut; 'friends with benefits' on the dole and Jeremy Clarkson Top Gear; Skywalker and travelling; Pudsey Bear eye patch and sent to the dogs; Azkaban and mental arithmetic; WWE/TNA TLC, Bubba Ray 3D, and Double J.",
+      keyTechnicalHighlights: [
+        {
+          title: "Round 1: 'Never Been on the Wing' & Cash Generator Buyback",
+          description:
+            "Flipped prison bragging rights on their head right from bar one before landing sharp buyback bars that Judge Trapz highlighted in his breakdown.",
+        },
+        {
+          title: "Round 2: '90s Reject / CD Eject' & 'Friends With Benefits' Double Reload",
+          description:
+            "Swung the entire clash over 'The Anthem' with two massive studio reloads—first dismissing RGG Tech's CD after ten seconds, then roasting his crew's dole-claim 'friends with benefits.'",
+        },
+        {
+          title: "Round 3: Pudsey Bear, 'Sent to the Dogs' & Bubba Ray / Double J Wrestling Scheme",
+          description:
+            "Outlasted RGG Tech cleanly down the stretch with Dog Squad wordplay and a punchy pro-wrestling scheme ('TLC... 3D like Bubba Ray... full impact like Double J').",
+        },
+      ],
+    },
+    {
+      performer: "RGG Tech",
+      overview:
+        "Birmingham's RGG Tech brought ferocious personal angles, standout British pop-culture humour, and the biggest Round 1 wheel-up of the clash—winning the opening round on both Hitman and Trapz's cards. From his Cash Converters family rebuttal and 'chip-shop fishy' reload to his 'Rita Ora' wordplay and 'Anne Robinson' roast, RGG Tech proved dangerous whenever locked in, with only his Round 2 and Round 3 stumbles preventing an upset.",
+      lyricalThemes:
+        "Cash Converters wedding ring and son's savings; Marge Simpson and Krusty the Clown; 'chip-shop fishy / kind of tricky' and stepdad bars; Tiffany bacon / porcupine arms; 'mum Rita got a real slack aura' (Rita Ora); PS4 pad flat back; Chronicles of Riddick, Gollum, and Anne Robinson from The Weakest Link; Chinese chicken balls and Manchester United's keeper; £20 brass chain 'still' closer.",
+      keyTechnicalHighlights: [
+        {
+          title: "Round 1: Cash Converters Rebuttal & 'Chip-Shop Fishy' Reload",
+          description:
+            "Answered Trickyy's Cash Generator opener immediately with savage family bars before detonating the studio with his 'lick shots / lippy / chip-shop fishy' wheel-up.",
+        },
+        {
+          title: "Round 2: 'Rita Slack Aura' (Rita Ora) & PS4 Pad Curves",
+          description:
+            "Landed a razor-sharp celebrity wordplay line that Judge Trapz singled out as 'serious,' paired with visual comedy roasting Tiffany's physique.",
+        },
+        {
+          title: "Round 3: Gollum / Precious & Anne Robinson Pop-Culture Run",
+          description:
+            "Refused a reload mid-Round 3 to keep rolling through Lord of the Rings and Weakest Link roasts before late stumbles slowed his momentum.",
+        },
+      ],
+    },
+  ],
+  notableBars: [
+    {
+      performer: "Trickyy",
+      theme: "Round 1 — Never Been on the Wing & Cash Generator Buyback",
+      bar: "Yo, bro I don't care what you've seen on the wing, don't care as in when you've been on the wing / Man like Trickyy, I never got caught — that's why I ain't never been on the wing! / ... Where's man's Xbox, TV? Wash your dry hair, Cash Generator on buy-back!",
+      explanation:
+        "Trickyy's opening attack dismissing prison-wing bragging rights and introducing the pawn-shop angle that Deanoh later referenced in the Season 1 Final.",
+    },
+    {
+      performer: "Trickyy",
+      theme: "Round 1 — Gloves Off & Turning Into the Hulk",
+      bar: "Top of your game, you got pushed off — I ain't playing games anymore, man straight gloves off! / ... This guy don't wanna make me get angry, he don't wanna see me turn into the Hulk quick, boom, kapow! ... Look at him, actually wearing the full kit!",
+      explanation:
+        "Brings skippy Round 1 pacing and answers RGG Tech's huge wheel-up without folding under studio pressure.",
+    },
+    {
+      performer: "Trickyy",
+      theme: "Round 2 — Brumtown's 90s Reject & Ten Seconds Then Eject",
+      bar: "Hey, who the fuck's this RGG Tech? Brumtown's 90s reject! / Pussyhole, yeah they heard your CD — played ten seconds of a track then eject! / ... Said this guy ain't even the pussy in school that got his crisps and his Ps jacked on recess!",
+      explanation:
+        "Sparks Trickyy's first explosive Round 2 wheel-up over 'The Anthem' right after RGG Tech stumbled.",
+    },
+    {
+      performer: "Trickyy",
+      theme: "Round 2 — Over 100 Miles, Birmingham Warning & Hadouken Uppercut",
+      bar: "I came to Brumtown over 100 miles just to win Prizefighter! / My guy told me 'watch what I say cause it's Birmingham and the kid might knife ya' / Big uppercut that'll lift man higher — Hadouken, and then I pinch man's lighter!",
+      explanation:
+        "Brushes off away-crowd intimidation with a Street Fighter uppercut line he later called back in his semi-final against Cash.",
+    },
+    {
+      performer: "Trickyy",
+      theme: "Round 2 — Friends With Benefits & Jeremy Clarkson Top Gear Reload",
+      bar: "Drop bombs on the scene like terrorists, talk about money but you'll be never getting it / You and your gang on dole — give a whole new meaning to the phrase 'friends with benefits'! / ... Can't clash Trickyy bro, I'm a gold medallist — after this clash man might need a therapist! / Drive right over a guy like Jeremy... in the mint Top Gear!",
+      explanation:
+        "Trickyy's second huge Round 2 reload, flipping 'friends with benefits' into Jobcentre claims before running over RGG Tech like Jeremy Clarkson.",
+    },
+    {
+      performer: "Trickyy",
+      theme: "Round 2 — Javelin, Trophy Cabinet & Basketball Travelling",
+      bar: "Talk shanking, bro you've only thrown a javelin! / ... Just another bit of metal in my trophy cabinet / Skywalker, Force of Anakin... holding the balls, that's travelling!",
+      explanation:
+        "Closes his dominant Round 2 with sharp sports and Star Wars double entendres.",
+    },
+    {
+      performer: "Trickyy",
+      theme: "Round 3 — Pudsey Bear Eye Patch, Sent to the Dogs & Ends in a Loss",
+      bar: "Wanna clash I, you might lose your sight — get a patch on a pussyhole's eye like Pudsey! / ... RGG Tech hate the guy this year — Round 1 he just got sent to the dogs! / Wasteman, you can get sent to the shop — RGG Tech came for the W, it's my job make sure it ends in a loss!",
+      explanation:
+        "Chains BBC Children in Need mascot Pudsey Bear, Dog Squad branding, and a crisp W/L closer to open Round 3.",
+    },
+    {
+      performer: "Trickyy",
+      theme: "Round 3 — Locked Down Like Azkaban & Mental Arithmetic",
+      bar: "You get locked down, squatting like Azkaban — I turn up to your door and I'll smash the gaff! / ... Ain't no superstar, nah it's all in your head like mental arithmetic — they don't wanna see me flick my lid, they don't know who this trickster is!",
+      explanation:
+        "Keeps relentless momentum rolling through Harry Potter and classroom wordplay.",
+    },
+    {
+      performer: "Trickyy",
+      theme: "Round 3 — TLC, 3D Like Bubba Ray & Double J Wrestling Scheme",
+      bar: "You can get TLC, and by TLC I mean you get 3D like Bubba Ray! / Get the full impact like Double J — put the man right through the fucking stage! / ... Tried to tell man that it's cause of the weed, but we know you've been blowing too much of that C!",
+      explanation:
+        "Seals Round 3 cleanly with an extended WWE/TNA wrestling chain flipping TLC, Bubba Ray Dudley's 3D finisher, and Jeff Jarrett.",
+    },
+    {
+      performer: "RGG Tech",
+      theme: "Round 1 — Cash Converters Wedding Ring & Son's Savings Rebuttal",
+      bar: "Your dad gambling addict on crack, borrowed bare things he hasn't got back / His wedding ring's in Cash Converters, told your mum he got robbed for that — that man there, he's wrong for that! / Apple didn't fall far from the tree: Trickyy robbed his son's savings, all now ain't put one quid back!",
+      explanation:
+        "Directly flips Trickyy's Cash Generator opening into a brutal family rebuttal singled out by Judge Trapz.",
+    },
+    {
+      performer: "RGG Tech",
+      theme: "Round 1 — Marge Simpson & Krusty the Clown",
+      bar: "Don't come driving that, you can't push me around — man'll get straight fucked up in a round / Your girlfriend, she's like Marge, but the face is like Krusty the Clown!",
+      explanation:
+        "Pairs classic Simpsons visual comedy with blunt Birmingham aggression.",
+    },
+    {
+      performer: "RGG Tech",
+      theme: "Round 1 — Lick Shots, Lippy, Chip-Shop Fishy & Stepdad Reload",
+      bar: "It's Trickyy — capping in your rhymes, but you never get busy / You ain't never licked shots while you're getting lippy / Your girl got chip-shop — uh, fishy! Tell me I'm lying, or is that kind of tricky?! / Wait, dumb bitch tried to jump on man's dick while you was at home doing stepdad shit!",
+      explanation:
+        "The single loudest wheel-up of Round 1 ('Bro, he said chip-shop fishy, I'm dead!'), winning RGG Tech the opening round on Hitman and Trapz's cards.",
+    },
+    {
+      performer: "RGG Tech",
+      theme: "Round 1 — Tiffany, Crooked Spine & Porcupine Arms",
+      bar: "How's Tiffany, huh? I swear that's your wife — she's not okay, but she's definitely not nice / Swear that she looks like bacon, the hair on her head definitely got lice / ... Got pics online with a crooked spine, hair on her arms like a porcupine!",
+      explanation:
+        "Launches the inaugural Season 1 Tiffany angle that Cash and Deanoh later continued in the semi-final and final.",
+    },
+    {
+      performer: "RGG Tech",
+      theme: "Round 2 — Mum Rita Got a Real Slack Aura (Rita Ora)",
+      bar: "You witnessed this childhood trauma — your mum Rita got a real slack aura! / Rita, slack aura! ... You I pity — how come at your big age you still suck mummy's titty? Calm down Trickyy!",
+      explanation:
+        "Cleverly splits British pop singer Rita Ora into 'Rita... slack aura'—praised directly by Judge Trapz during deliberations.",
+    },
+    {
+      performer: "RGG Tech",
+      theme: "Round 2 — Tech Dizzy, No Vaccine & PS4 Pad Flat Back",
+      bar: "RGG and I'm Tech dizzy — ain't no way I'ma lose to you Ashley! / Clash me, mad and real sick, no vaccine... / Baby mum Tiffany got a flat back — seen more curve on a PS4 pad! / ... Ashley, you got no flows or cash!",
+      explanation:
+        "Delivers a rapid Birmingham counter-salvo with modern PlayStation controller comedy.",
+    },
+    {
+      performer: "RGG Tech",
+      theme: "Round 3 — Chronicles of Riddick, Gollum & Anne Robinson",
+      bar: "Don't want a reload, Mike let me kill it! / Dark on him: Chronicles of Riddick / Your BM's Gollum, fat like Precious — gave her a ring, she couldn't even fit it! / ... Your girl makes Anne Robinson from Weakest Link look top ten beautiful women!",
+      explanation:
+        "Refuses a studio reload to maintain pace through hilarious Lord of the Rings and Weakest Link roasts.",
+    },
+    {
+      performer: "RGG Tech",
+      theme: "Round 3 — Chinese Chicken Balls, Red Like Liverpool & United's Keeper",
+      bar: "Man'll get fried and battered like Chinese chicken balls / On mic I can't get ridiculed — man'll get left red like Liverpool! / ... You missed the ball like United's keeper / Your best tunes are the ones with features — humble guy, but I will defeat ya!",
+      explanation:
+        "Recovers from his mid-round beat stumble with sharp football and takeaway punchlines.",
+    },
+    {
+      performer: "RGG Tech",
+      theme: "Round 3 — 'Still' Scheme & £20 Gold Chain Closer",
+      bar: "One-line flow got him mastered still... / You bought a gold chain, that's brass still — ask him how did he get it still, even though it only cost twenty still, that's how you really get beheaded still!",
+      explanation:
+        "Closes Round 3 locking into a hypnotic single-word 'still' cadence to finish the opening-round war.",
+    },
+  ],
+  oddMoments: [
+    "At the end of Round 1, the backing instrumental abruptly cut off right as RGG Tech went into another bar, leaving him laughing 'I'm not gonna lie, it cut off my second bar, but fuck it!'",
+    "Judge Trapz openly debated phone etiquette mid-verdict after spotting Trickyy checking his phone during Round 2, acknowledging it was within Prizefighter rules while admitting it still affects a judge's eye.",
+    "In Round 3, RGG Tech waved off a potential studio reload mid-verse ('Don't want a reload, Mike let me kill it!') to keep rolling through his Gollum and Anne Robinson lines, only to suffer a beat-catching stumble on his very next turn.",
+    "Both MCs independently built pawn-shop angles in Round 1—Trickyy hitting 'Cash Generator on buy-back' and RGG Tech firing straight back with 'Cash Converters.'",
+  ],
+  coolMoments: [
+    "RGG Tech's Round 1 'chip-shop fishy / kind of tricky' punchline sending the studio crew into hysterics ('Bro, he said chip-shop fishy, I'm dead!') for an instant wheel-up.",
+    "Trickyy answering RGG Tech's Round 2 stumble with back-to-back studio reloads—'Brumtown's 90s reject / ten seconds then eject' and 'friends with benefits / Jeremy Clarkson.'",
+    "RGG Tech's clever 'your mum Rita got a real slack aura' (Rita Ora) wordplay drawing immediate praise from Judge Trapz.",
+    "Trickyy sealing his away-from-home win in Round 3 with the seamless WWE/TNA 'TLC / 3D like Bubba Ray / full impact like Double J' chain.",
+  ],
+  postBattleContext:
+    "With this unanimous 3-0 opening-round victory (2-1 across all three cards), Burnley's Trickyy advanced to the Ozone Prizefighter Season 1 Semi-Finals against Cash—ultimately reaching the inaugural Grand Final against Deanoh and establishing himself as a flagship Prizefighter contender. RGG Tech dropped into the Season 1 Royal Rumble alongside Big Smokez, Trickyy, and Deanoh, with host Big Mikee tipping him as a dangerous dark horse for the Rumble trophy.",
+};
+
+// Catalogued official bracket results (full clash breakdowns pending transcripts)
+prizefighterClashData["ozone-season-3-2024-jlmz-vs-dez-opening-round"] = {
+  winner: "Jlmz",
+  resultSource: "official",
+  host: "DJ Big Mikee / Ozone Media",
+};
+
+prizefighterClashData["ozone-season-3-2024-trickyy-vs-jlmz-final"] = {
+  winner: "Trickyy",
+  resultSource: "official",
+  host: "DJ Big Mikee (BSR Live)",
+};
+
+prizefighterClashData["ozone-season-4-2025-arkay-vs-zflop-opening-round"] = {
+  winner: "Arkay",
+  resultSource: "official",
+  host: "Ozone Media",
+};
+
+prizefighterClashData["ozone-season-5-dj-edition-2025-wisa-vs-lukie-genna-opening-round"] = {
+  winner: "Wisa",
+  resultSource: "official",
+  host: "DJ Big Mikee (BSR Live)",
+};
+
+prizefighterClashData["ozone-season-5-dj-edition-2025-blakey-boy-vs-yuri-stevens-opening-round"] = {
+  winner: "Blakey Boy",
+  resultSource: "official",
+  host: "DJ Big Mikee (BSR Live)",
+};
+
+prizefighterClashData["ozone-season-5-dj-edition-2025-writz-vs-dj-hadz-opening-round"] = {
+  winner: "DJ Hadz",
+  resultSource: "official",
+  host: "DJ Big Mikee (BSR Live)",
+};
+
+prizefighterClashData["ozone-season-5-dj-edition-2025-h-breaks-vs-dj-hump-opening-round"] = {
+  winner: "H:Breaks",
+  resultSource: "official",
+  host: "DJ Big Mikee (BSR Live)",
+};
+
+prizefighterClashData["ozone-season-5-dj-edition-2025-wisa-vs-blakey-boy-semi-final"] = {
+  winner: "Blakey Boy",
+  resultSource: "official",
+  host: "DJ Big Mikee (BSR Live)",
+};
+
+prizefighterClashData["ozone-season-5-dj-edition-2025-dj-hadz-vs-h-breaks-semi-final"] = {
+  winner: "H:Breaks",
+  resultSource: "official",
+  host: "DJ Big Mikee (BSR Live)",
+};
+
+prizefighterClashData["ozone-season-5-dj-edition-2025-blakey-boy-vs-h-breaks-final"] = {
+  winner: "Blakey Boy",
+  resultSource: "official",
+  host: "DJ Big Mikee (BSR Live)",
+  judgementSummary: {
+    verdict: "Blakey Boy wins (Season 5 DJ Edition Champion)",
+    summary:
+      "Manchester's Blakey Boy (Treehouse) defeated Birmingham's H:Breaks in the Prizefighter Season 5 DJ Edition Final on DJ Big Mikee's Sunday Night Grime Time Show to claim the overall season winner's trophy.",
+  },
+};
+
+prizefighterClashData["ozone-season-5-dj-edition-2025-blakey-boy-h-breaks-wisa-lukie-genna-vs-yuri-stevens-writz-dj-hadz-dj-hump-8-dj-rumble"] = {
+  winner: "Lukie Genna",
+  resultSource: "official",
+  host: "DJ Big Mikee (BSR Live)",
+  judgementSummary: {
+    verdict: "Lukie Genna wins 8-DJ Rumble (Tiebreaker vs Yuri Stevens)",
+    summary:
+      "Birmingham's Lukie Genna won the 4-round, 8-DJ tune-for-tune Rumble via sudden-death tiebreaker against Yuri Stevens to keep the Season 5 Rumble trophy in Birmingham.",
+  },
+};
