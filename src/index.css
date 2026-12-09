@@ -8,16 +8,38 @@
   --color-brand: #FFD700;
   --color-brand-dark: #DAA520;
   --color-gzone: #ff7a1a;
+  --color-pengame: #C81E2B;
 }
 
 @layer base {
   html {
+    color-scheme: dark;
     scroll-behavior: smooth;
     scroll-padding-top: 6rem; /* Accounts for the 80px fixed navbar + extra breathing room */
+    scrollbar-width: thin;
+    scrollbar-color: #3f3f46 #09090b;
   }
   body {
     @apply bg-zinc-950 text-zinc-100 font-sans antialiased;
   }
+}
+
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+
+::-webkit-scrollbar-track {
+  background: #09090b;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #3f3f46;
+  border-radius: 9999px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #52525b;
 }
 
 @layer utilities {
@@ -54,4 +76,26 @@
       transform: scale(1.02);
     }
   }
+}
+
+tr.league-battle-row > td {
+  transition: background-color 200ms ease;
+}
+
+tr.league-battle-row:hover,
+tr.league-battle-row:hover > td,
+tr.league-battle-row:focus-within,
+tr.league-battle-row:focus-within > td {
+  background-color: var(--league-row-hover, rgba(255, 215, 0, 0.07));
+}
+
+tr.pengame-battle-row > td {
+  transition: background-color 200ms ease;
+}
+
+tr.pengame-battle-row:hover,
+tr.pengame-battle-row:hover > td,
+tr.pengame-battle-row:focus-within,
+tr.pengame-battle-row:focus-within > td {
+  background-color: rgba(200, 30, 43, 0.22);
 }

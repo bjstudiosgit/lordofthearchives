@@ -1,6 +1,6 @@
 import { hasCompletedBattleAnalysis, type Battle } from "./battleTypes";
 
-export const lastUpdated = "6 Dec 2026";
+export const lastUpdated = "9 Dec 2026";
 
 export const hasBattleArchiveData = (battle: Battle): boolean =>
   hasCompletedBattleAnalysis(battle);
@@ -27,7 +27,7 @@ export const pengameBattles: Battle[] = [
     "archiveStatus": "in-progress",
     "statusNote": "Video released",
     "membersOnly": false,
-    "views": "26006"
+    "views": "28k"
   },
   {
     "id": "pg-2026-tQCR7NvsQ40",
@@ -50,7 +50,7 @@ export const pengameBattles: Battle[] = [
     "archiveStatus": "in-progress",
     "statusNote": "Video released",
     "membersOnly": false,
-    "views": "64700"
+    "views": "67k"
   },
   {
     "id": "pg-2026-4aKeYj7vgr4",
@@ -73,7 +73,7 @@ export const pengameBattles: Battle[] = [
     "archiveStatus": "in-progress",
     "statusNote": "Video released",
     "membersOnly": false,
-    "views": "52k"
+    "views": "53k"
   },
   {
     "id": "pg-2026-mA7WY5rB88U",
@@ -118,7 +118,7 @@ export const pengameBattles: Battle[] = [
     "winner": "unknown",
     "archiveStatus": "in-progress",
     "statusNote": "Video released",
-    "views": "45k"
+    "views": "46k"
   },
   {
     "id": "pg-2026-xpDc3BqAgvw",
@@ -140,7 +140,7 @@ export const pengameBattles: Battle[] = [
     "winner": "unknown",
     "archiveStatus": "in-progress",
     "statusNote": "Video released",
-    "views": "48k"
+    "views": "50k"
   },
   {
     "id": "pg-2026-QdvSZ7x_VoM",
@@ -162,7 +162,7 @@ export const pengameBattles: Battle[] = [
     "winner": "unknown",
     "archiveStatus": "in-progress",
     "statusNote": "Video released",
-    "views": "71k"
+    "views": "74k"
   },
   {
     "id": "pg-2026-zbG_PZ3-DBo",
@@ -184,7 +184,7 @@ export const pengameBattles: Battle[] = [
     "winner": "unknown",
     "archiveStatus": "in-progress",
     "statusNote": "Video released",
-    "views": "181k"
+    "views": "195k"
   },
   {
     "id": "pg-2026-hdBX88Q_2j8",
@@ -203,10 +203,186 @@ export const pengameBattles: Battle[] = [
     "stage": "Play-offs",
     "seasonOrder": 0,
     "customEp": "PO4",
-    "winner": "unknown",
-    "archiveStatus": "in-progress",
-    "statusNote": "Video released",
-    "views": "100k"
+    "winner": "drizzgb",
+    "resultSource": "official",
+    "archiveStatus": "complete",
+    "statusNote": "Champions League Grudge Match — DrizzGB wins (Margs lean & Early Access vote)",
+    "views": "105k",
+    "host": "Margs & Ish",
+    "clashSummary": "Closing out Champions League Play-offs night at Ministry of Sound as a surprise, high-voltage impromptu grudge match after the tournament play-off fixtures concluded, Anbu Sensei and DrizzGB collided in a venomous rematch of their Fixture 1 group-stage clash. Co-host Margs joked for the promo clip that Anbu had put his Quarter-Final tournament spot on the line ('I just needed that for the clip') before shutting down onstage arguments over the coin toss ('don't change the structure of my show!') and sending Anbu Sensei in first.\n\nAnbu opened Round 1 leaning straight into his Fixture 1 victory and group-table dominance ('you got smoked at the start of the tourney... only reason you're here right now 'cause I gave you a chance, plus begging the management — please go look at the points on the table!'). He roasted DrizzGB for sitting on TikTok Live at 28 and claimed even Trappy stopped attending his clashes, before landing his sharpest lyrical highlight of the night for a reload: weaving all six Infinity Stones — Power, Time, Mind, Soul, Reality, and Space — directly into PenGame opponent references ('I just named all six Infinity Stones, 'cause they're treating a man like Thanos!'). Anbu closed with an American Psycho ('Patrick Bateman') line, openly mocked the tournament-spot rumour ('he thinks he wins, he's taking my place — I lied, nah I snaked!'), and tried to pre-empt his own viral audio clip before time.\n\nDrizzGB flipped the entire room upside down in a nuclear, double-reloaded Round 1. Pausing Ish to title the verse 'What was I doing at his house?', Drizz went straight for backstage betrayal — accusing Anbu of secretly recording PenGame meetings and even Margs himself while visiting Ginga Jay's ('Gingy's') house ('phone in his pocket... snitch, would've got all of us bagged... he sent him the file... ringing the PenGame boss asking for more dough'), getting the entire Ministry of Sound room chanting 'Let's get this snake out of here!' for Reload #1. He sparked a second deafening reload with what became an iconic PenGame roster roll-call — 'Trappy don't rate ya, Varntae don't rate ya, Brandz don't rate ya, Skamz don't rate ya, Smil3z don't rate ya, Grhymz don't rate ya, Rizzy don't rate ya, Edd don't rate ya, Monroe don't rate ya, LC hate ya, Relapse payback, bare girls flame ya — PenGame traitor!' — before calling '1-0' at the bell.\n\nAnbu Sensei attempted to reclaim footing in Round 2, boasting of his 6-0 group campaign ('who needs Drizz when we got the Sensei?'), mocking DrizzGB's appearance on LeeToTheVI's stream, and delivering an earnest 'on my mum's life' rebuttal denying mistreating drunk women or recording calls outside self-defence. He mixed Raheem Sterling and Game of Thrones ('family tree looking like Cersei's') jabs to finish a direct, focused verse.\n\nDrizzGB refused to let the pressure drop in Round 2, titling his verse 'Anbu Sensei — The Fucking Creep'. After a brutal wheelchair shock opener, he pressed hard on leaked voice notes and addresses ('at least when me and Orion did that shit, we did it with chest!'), sparked a roaring reload with a 'scrap yard / bare mileage / wheel her in right now — joke, you got scammed, dawg!' fake-out shoutout to Skamz, and accused Anbu of controlling wheel-ups and calling Bully a 'Pokémon' behind his back before finishing with a rapid 'reptilian / amphibian / Mortal Kombat finish him' closer.\n\nIn Round 3, Anbu dismissed the bout as 'a charity match' where Drizz begged for a rematch and unleashed dense punchlines across a Nando's Black Card / Bukayo Saka bar ('your sauce is limited, just like Saka'), a cross-eyed gag ('look in your eye — is it the right or the left one?'), Conor Benn ('knocked out in two'), Simpsons Apu ('Thank you, come again'), and an acronym cascade linking DVDs, bank card CVC, GBP, PDFs, EDP445, a .45, and Idi Amin.\n\nDrizzGB sealed the grudge match in Round 3 by opening straight off Anbu's viral 'I like getting choked — so fucking what? I'm a freaky nigga' audio clip ('what else is there to say about that situation?'), rolling through a clever alphabet and exam-grade scheme ('fresh out of A, need a Plan B... what happened to T? My GCSE... always SAT... A&E'), and unveiling the backstage flowers-and-Skamz story ('buying flowers for girls... left with Skamz — you're not a man, you're a mouse, you're not a mouse, you're a rat: Anbu, you fell for the trap!') before closing on UFC grappling ('likes chokeholds and tap-outs') and declaring Anbu died onstage. When told backstage wanted him to pick a winner, Margs stated candidly on mic, 'If I was gonna pick a winner, I'd give it to DrizzGB!' before opening the Early Access voting window until Saturday. Although Anbu retained his already-secured Champions League Quarter-Final place (vs Varntae), DrizzGB claimed the grudge rematch victory — a loss WhoIsOrion later threw back in Anbu's face during Semi-Final 2.",
+    "performanceAnalysis": [
+      {
+        "performer": "ANBU SENSEI",
+        "overview": "Anbu Sensei brought strong technical penmanship across all three rounds — highlighted by his reloaded Round 1 Six Infinity Stones / Thanos scheme, direct Round 2 'on my mum's life' rebuttals, and a sharp Round 3 acronym cascade (CVC / GBP / PDF / EDP445). However, facing hostile room energy and devastating backstage angles from DrizzGB, he struggled to wrest back crowd control after Round 1 and dropped the heated grudge rematch.",
+        "lyricalThemes": "Fixture 1 win and 6-0 group-table dominance, DrizzGB begging for a charity rematch, TikTok Live at 28, Six Infinity Stones / Thanos PenGame scheme, Patrick Bateman, self-defence voice-note rebuttals, LeeToTheVI stream, Nando's Black Card & Bukayo Saka, cross-eyed jokes, Conor Benn, Apu, and CVC / GBP / EDP445 acronyms.",
+        "keyTechnicalHighlights": [
+          {
+            "title": "Round 1: Six Infinity Stones / Thanos PenGame Scheme",
+            "description": "Threaded Power, Time, Mind, Soul, Reality, and Space seamlessly into real PenGame battler references to earn his biggest reload of the night."
+          },
+          {
+            "title": "Round 2: Direct 'On My Mum's Life' Rebuttal Run",
+            "description": "Met DrizzGB's explosive backstage allegations head-on with an urgent three-bar oath addressing drunk-girl rumours and self-defence recordings."
+          },
+          {
+            "title": "Round 3: Nando's Black Card, Saka & Flow-Steal",
+            "description": "Mixed crisp British cultural flips ('sauce is limited, just like Saka') with mocking DrizzGB's own pockets across each round."
+          },
+          {
+            "title": "Round 3: DVD / CVC / GBP / EDP445 Acronym Cascade",
+            "description": "Closed with tight multi-layered phonetic density chaining bank security codes, British currency, and viral shock references."
+          }
+        ]
+      },
+      {
+        "performer": "DRIZZGB",
+        "overview": "DrizzGB delivered one of the most devastating personal grudge-match performances in PenGame history, seizing Ministry of Sound from his very first round and never letting go. By weaponising backstage revelations about Ginga Jay's house, creating the viral 'everyone don't rate ya' roll-call, staging a hilarious Skamz fake-out in Round 2, and opening Round 3 straight off Anbu's viral choking clip, DrizzGB won over the room and earned Margs's nod on the mic.",
+        "lyricalThemes": "Secretly recording Margs and battlers at Ginga Jay's house ('What was I doing at his house?'), PenGame roster 'don't rate ya' roll-call, leaked voice notes and addresses, wheelchair / scrap-yard shock lines, Skamz fake-out gag, Bully Pokémon & controlling wheel-ups, Anbu's viral choking audio clip, alphabet/GCSE wordplay, flowers & Skamz date story, and UFC grappling/chokeholds.",
+        "keyTechnicalHighlights": [
+          {
+            "title": "Round 1: Ginga Jay Recording Expose ('What Was I Doing at His House?')",
+            "description": "Titled the round around Anbu's visit to Ginga Jay's yard and turned the whole venue hostile, sparking chants of 'let's get this snake out of here!' for Reload #1."
+          },
+          {
+            "title": "Round 1: Viral PenGame 'Don't Rate Ya' Roll-Call",
+            "description": "Rattled off over a dozen PenGame peers rejecting Anbu in a breathless cadence for Reload #2 — creating a signature motif WhoIsOrion later revived in Semi-Final 2."
+          },
+          {
+            "title": "Round 2: Scrap Yard / Skamz Fake-Out & Controlling Wheel-Ups",
+            "description": "Balanced savage onstage theatre with sharp league politics, calling out Anbu's closeness to Bully and John Wick and accusing him of manipulating reloads."
+          },
+          {
+            "title": "Round 3: Viral Audio Clip, GCSE Alphabet & UFC Chokeholds Closer",
+            "description": "Opened off Anbu's own viral clip, ran a tight A/B/D/T/GCSE/SAT/A&E scheme, dropped the mouse-rat-trap flowers angle, and sealed the win with UFC grappling bars."
+          }
+        ]
+      }
+    ],
+    "notableBars": [
+      {
+        "performer": "ANBU SENSEI",
+        "theme": "Round 1 — Points on the Table & TikTok Live",
+        "bar": "You got smoked at the start of the tourney, you had emotions and you still can't manage it / Only reason you're here right now 'cause I gave you a chance, plus begging the management / Please go look at the points on the table — who say that I'm lying? You man tally it! / ... 28, daily sitting on TikTok Live... Your father left — are you on TikTok Live trying to find one to save your family?",
+        "explanation": "Establishes his group-stage dominance immediately by pointing to the Champions League table before mocking DrizzGB's daily TikTok Live streams."
+      },
+      {
+        "performer": "ANBU SENSEI",
+        "theme": "Round 1 — Six Infinity Stones / Thanos Reload",
+        "bar": "I use Power to smoke off Drizzy in Time / Joseph got smoked then ran off, never relapsed in my Mind and Soul, even Sharpie knows my bars don't slap off Reality shows / I don't take no LC, Skamz on Space for a wound with arrows — I just named all six Infinity Stones, 'cause they're treating a man like Thanos!",
+        "explanation": "Anbu's technical highlight of the clash, hiding Power, Time, Mind, Soul, Reality, and Space inside PenGame opponent wordplay to trigger a loud Round 1 reload."
+      },
+      {
+        "performer": "ANBU SENSEI",
+        "theme": "Round 1 — Patrick Bateman & Tournament Spot Bluff",
+        "bar": "You just kill people in your head, reality's different — Patrick Bateman / He thinks he wins, he's taking my place — I lied, nah I snaked!",
+        "explanation": "Compares DrizzGB's tough talk to American Psycho before openly admitting he was never actually giving up his Quarter-Final tournament berth."
+      },
+      {
+        "performer": "DRIZZGB",
+        "theme": "Round 1 — Ginga Jay Recording Expose Reload",
+        "bar": "Aye Margs, I've got something to say today, and this one's dark: Anbu's the snitch of the platform, records all of the PenGame stuff — and it's still live on YouTube! Margs, he recorded you too! / ... He was chilling in Gingy's yard — that day of the meeting at the platform, he recorded all of us, man! Phone in his pocket... snitch, would've got all of us bagged!",
+        "explanation": "Detonates Ministry of Sound with backstage allegations that Anbu recorded Margs and fellow battlers during a meeting at Ginga Jay's house, sparking 'get this snake out of here' chants."
+      },
+      {
+        "performer": "DRIZZGB",
+        "theme": "Round 1 — PenGame 'Don't Rate Ya' Roll-Call Reload",
+        "bar": "Trappy don't rate ya, Varntae don't rate ya, Brandz don't rate ya, Skamz don't rate ya, Smil3z don't rate ya, Grhymz don't rate ya, Rizzy don't rate ya, Edd don't rate ya, Monroe don't rate ya, LC hate ya, Relapse payback, bare girls flame ya — PenGame traitor! How can you say that I fucking snaked ya?!",
+        "explanation": "Earns his second massive Round 1 reload with a rapid-fire PenGame roster roll-call isolating Anbu as an outcast — later homaged by WhoIsOrion in Semi-Final 2."
+      },
+      {
+        "performer": "DRIZZGB",
+        "theme": "Round 1 — Wearing a Wire & Viking Scheme",
+        "bar": "Wearing a wire, moving like the cops — using his head as a mop when I'm sweeping him up... / You got the Viking scheme from me — look at what Drizzy's doing for you!",
+        "explanation": "Reinforces the snitch accusation before claiming Anbu lifted his own Viking material and closing out a dominant opening round ('1-0')."
+      },
+      {
+        "performer": "ANBU SENSEI",
+        "theme": "Round 2 — 6-0 Champ & LeeToTheVI Stream",
+        "bar": "Who needs Drizz when we got the Sensei? Lyrics and flows, yeah that kind of Sensei / 6-0 champ in the group, they sense me / ... Went on a stream with LeeToTheVI, to his face you lied, you came up short / Everyone knows I react, so big up the YouTube fam, still holding the fort!",
+        "explanation": "Leans into his unbeaten group-stage run and addresses DrizzGB's online commentary on LeeToTheVI's stream while embracing his own YouTube reaction fanbase."
+      },
+      {
+        "performer": "ANBU SENSEI",
+        "theme": "Round 2 — 'On My Mum's Life' Rebuttals",
+        "bar": "On my mum's life, I ain't never touched girls that was heavily drunk right after events! / On my mum's life, I ain't never recorded calls if it wasn't for self-defence! / On my mum's life, he called me on WhatsApp, begging me for things that shouldn't be said!",
+        "explanation": "Delivers an intense three-part personal denial addressing DrizzGB's backstage allegations directly on stage."
+      },
+      {
+        "performer": "ANBU SENSEI",
+        "theme": "Round 2 — Raheem Sterling & Cersei's Family Tree",
+        "bar": "Nigga, your career's been swerving — admit that you're a hatchet on a drive, Raheem Sterling / How are you born with two disabilities? Your family tree is all looking like Cersei's!",
+        "explanation": "Closes Round 2 with sharp football-decline imagery and a ruthless Game of Thrones Lannister punchline."
+      },
+      {
+        "performer": "DRIZZGB",
+        "theme": "Round 2 — Voice Notes With Chest & Scrap Yard Reload",
+        "bar": "How you gonna cry about voice notes, bitch? You leaked his address! At least when me and Orion did that shit, we did it with chest! / ... Your mum belongs in a scrap yard, bare mileage on that damn car — I'll wheel her in right now! Joke, you got scammed, dawg!",
+        "explanation": "Contrasts Anbu's backstage leaks with his and WhoIsOrion's open approach before springing a wild Skamz fake-out gag that draws a huge Round 2 wheel-up."
+      },
+      {
+        "performer": "DRIZZGB",
+        "theme": "Round 2 — Bully Pokémon & Controlling Wheel-Ups",
+        "bar": "Without Bully or John to help him out, none of these guys ain't wheeling him / Bully, if you knew what I knew, you wouldn't even speak to him — 'cause backhand anime don, he calls you a pet and a Pokémon! / He ain't a chosen one, he's a choking one... You man let him control wheel-ups in a tournament that he's on — it's all wrong, get him gone!",
+        "explanation": "Targets Anbu's onstage support system and accuses him of trying to police reloads in the tournament."
+      },
+      {
+        "performer": "DRIZZGB",
+        "theme": "Round 2 — Reptilian / Mortal Kombat Closer",
+        "bar": "Face is hideous, insidious — there's a lot, not a little bit / Skin's reptilian, you lizard amphibian, I'm killing him / ... PenGame tell me don't pick at him, I see the bitch in him — Kombat, it's Mortal when I finish him!",
+        "explanation": "Accelerates into a tight multisyllabic flow switch to cap an overwhelming second round."
+      },
+      {
+        "performer": "ANBU SENSEI",
+        "theme": "Round 3 — Nando's Black Card & Bukayo Saka",
+        "bar": "All the Black Cards you'll get is in Nando's — your sauce is limited, just like Saka! / ... You're still begging Trappy for some backup, you was begging Margs for this matchup!",
+        "explanation": "Combines Nando's peri-peri sauce with Arsenal star Bukayo Saka's famous limited-edition Nando's sauce while mocking DrizzGB for chasing the rematch."
+      },
+      {
+        "performer": "ANBU SENSEI",
+        "theme": "Round 3 — Cross-Eyed, Conor Benn & Apu",
+        "bar": "As a man I gotta look in your eye, but bro — is it the right or the left one?! / ... I got told this battle was three rounds — you got knocked out in two like Conor Benn! / Come on then, he's in Springfield selling the mandem groceries: 'Thank you, come again!'",
+        "explanation": "Stacks rapid-fire visual comedy, boxing references, and a Simpsons Apu closer over a crisp Round 3 pocket."
+      },
+      {
+        "performer": "ANBU SENSEI",
+        "theme": "Round 3 — CVC, GBP & EDP445 Acronym Cascade",
+        "bar": "He was selling us DVDs, and his bank card don't have a CVC — that's why he ain't seen no GBP! / ... The charges on Drizzy are PDFs, that's why he loves watching EDP445 — 'cause you prefer teens! Four shots from a .45 killing him clean — cut off your arms, I'm Idi Amin!",
+        "explanation": "Closes his three rounds with dense three-letter acronym chaining spanning bank cards, currency, and shock-value punchlines."
+      },
+      {
+        "performer": "DRIZZGB",
+        "theme": "Round 3 — Viral Clip & GCSE Alphabet Scheme",
+        "bar": "Code word Jaycee, you're fresh out of A and you're gonna need a Plan B / Wait, can't you see? She didn't want you to give her the D / He had an ex-girlfriend, what happened to T? My GCSE! / Someone teach him respect women — well you all know that you're SAT... And your mother, I can't stand her 'cause she's always sat!",
+        "explanation": "Raps directly off Anbu's viral choking clip into a sharp alphabet and school-exam wordplay chain spanning A, Plan B, D, T, GCSE, SAT, and A&E."
+      },
+      {
+        "performer": "DRIZZGB",
+        "theme": "Round 3 — Flowers, Skamz & Rat in a Trap",
+        "bar": "You're buying flowers for girls to beat — came with you, left with Skamz, that's madness! / ... He fucks his girl then says that he's broke so he don't have to keep on dating / You made your girl pay half to see you — you're not a man, you're a mouse / You're not a mouse, you're a rat — Anbu, you fell for the trap!",
+        "explanation": "Breaks the backstage flowers-and-Skamz story (later revisited by WhoIsOrion in SF2) before springing a crisp mouse-to-rat trap punchline."
+      },
+      {
+        "performer": "DRIZZGB",
+        "theme": "Round 3 — UFC Chokeholds & Died in a Tournament Closer",
+        "bar": "Don't throw stones in a glass house, 'cause you might just end up blacked out / He plays UFC for the grappling — he likes chokeholds and tap-outs! / He got smoked by a man from an orphanage — on the field you don't want me to corner him / I swear to God he just died in a tournament!",
+        "explanation": "Ties Anbu's viral choking audio straight into UFC grappling imagery to close a decisive grudge-match triumph."
+      }
+    ],
+    "oddMoments": [
+      "Margs opened the impromptu grudge match joking that Anbu Sensei had put his Champions League Quarter-Final place on the line — only to laugh immediately, 'I just needed that for the clip!', and Anbu openly admitted in Round 1 ('I lied, nah I snaked!') that his tournament spot was never actually up for grabs.",
+      "DrizzGB paused Ish before Round 1 to title his verse 'What was I doing at his house?' — triggering live chants of 'Let's get this snake out of here!' across Ministry of Sound — and opened Round 3 by playing Anbu's viral 'I like getting choked' audio clip right into the mic.",
+      "At the final bell, backstage crew told Margs that 'the big man' wanted him to name a winner onstage; Margs candidly replied, 'If I was gonna pick a winner, I'd give it to DrizzGB!' before clarifying he wasn't making a sole formal ruling and opening Early Access voting until Saturday."
+    ],
+    "coolMoments": [
+      "Anbu Sensei's reloaded Round 1 Six Infinity Stones / Thanos scheme hiding Power, Time, Mind, Soul, Reality, and Space inside real PenGame references.",
+      "DrizzGB's double-reloaded Round 1 combining the Ginga Jay recording expose with the original viral 'Trappy don't rate ya, Varntae don't rate ya...' roster roll-call.",
+      "DrizzGB's Round 2 'wheel her in right now — joke, you got scammed, dawg!' Skamz fake-out reload and Round 3 GCSE alphabet / UFC chokeholds closer."
+    ],
+    "postBattleContext": "Because this was an impromptu grudge match filmed after the tournament Play-offs concluded, Anbu Sensei kept his already-earned Quarter-Final 4 spot against Varntae. However, DrizzGB left Ministry of Sound with clear bragging rights and Margs's on-mic nod ('If I was gonna pick a winner, I'd give it to DrizzGB!'), with WhoIsOrion later referencing Anbu's loss to DrizzGB — and paying homage to DrizzGB's 'don't rate ya' roll-call and flowers-and-Skamz angle — during Semi-Final 2.",
+    "judgementSummary": {
+      "verdict": "DRIZZGB wins (Grudge Match — Margs Lean & Early Access Vote)",
+      "summary": "Although Anbu Sensei flashed elite technical writing in patches — notably his reloaded Round 1 Six Infinity Stones / Thanos scheme and Round 3 CVC / GBP / EDP445 cascade — DrizzGB controlled Ministry of Sound from start to finish with devastating personal angles. His double-reloaded Round 1 Ginga Jay expose and 'don't rate ya' roll-call, Round 2 Skamz fake-out, and Round 3 viral-clip / GCSE / UFC chokeholds closer earned Margs's explicit on-stage verdict ('if I was gonna pick a winner, I'd give it to DrizzGB!') and sealed the grudge rematch."
+    }
   },
   {
     "id": "pg-2026-LJqvvqTiGEk",
@@ -247,10 +423,186 @@ export const pengameBattles: Battle[] = [
     "stage": "Play-offs",
     "seasonOrder": 0,
     "customEp": "PO3",
-    "winner": "unknown",
-    "archiveStatus": "in-progress",
-    "statusNote": "Video released",
-    "views": "115k"
+    "winner": "monroe",
+    "resultSource": "official",
+    "archiveStatus": "complete",
+    "statusNote": "Official Early Access vote — Monroe advances to Quarter-Final 3",
+    "views": "115k",
+    "host": "Margs & Ish",
+    "clashSummary": "Stepping into the Ministry of Sound spotlight directly after LC vs Skamz in the 2026 PenGame Champions League Play-offs, Jaycee and Monroe delivered a wild, ten-reload comedy-and-grime shootout laced with real boxing-spar tension and relentless British banter. With hosts Margs and Ish reminding the room that Anbu Sensei, Dan Dannah, RP, WhoIsOrion, and bye recipient Varntae (following Kandi's absence) were already waiting in the Quarter-Finals, Jaycee won the coin toss and boldly elected to rap first.\n\nJaycee came out swinging with direct aggression in Round 1, ridiculing Monroe's Fire in the Booth, mocking his PenGame tattoo ('got PenGame all in your skin for what? I should rip that off of your skin'), clowning him for allegedly begging Wiley to share his tracks, and casting himself as the veteran mentor ('I'm Mr. Miyagi, you're my student — wants to be me so bad he wears a skull cap'). An Arsenal football line ('got an Arsenal, rise up an old-school gunner like Persie') triggered an early reload before Jaycee could even land his decayed-teeth / Turkey punchline — prompting Margs to groan 'I hate football so much!' — before Jaycee ran back his full opener ('Group D Jaycee back in the flesh') cleanly.\n\nMonroe answered in Round 1 with effortless deadpan humour and crowd control, earning two huge reloads. After referencing Bugsy Malone and using Jaycee's real name ('I ain't gotta bring no one to jump man, Jordan — I'll jump you alone'), Monroe sparked an uproarious stoppage with a fake phone call to Jaycee's mother: 'Yeah, you alright Rachel? Your son's in the tank top again, trying to act like a bad man!' — drawing instant laughs when Jaycee protested 'My mum's name's Denise, bruv!' and the room insisted 'Your mum's name is Rachel today!' Monroe claimed a second reload flipping Jaycee's surname into 50 Cent ('bro heard his second name was Curtis and got some Versace drip — you ain't 50 Cent, you're half a quid!') before closing with Red Dead Redemption's John Marston and exposing Jaycee's past Britain's Got Talent audition singing One Direction.\n\nRound 2 kept the intensity high. Jaycee called out Monroe for allegedly crying backstage over votes, took aim at Charlie Sloth ('what, we're just letting any man through?'), and triggered a mid-verse reload with brutal comedy comparing Monroe's mother to a Bluetooth speaker ('all of the mandem connected'), calling him an 'infected E.T.', and roasting his 'teeth same colour as breadsticks' before ending on a cryptic 'Lauren and Alexis — if you know, then you know.'\n\nMonroe responded with another double-reloaded showcase after shrugging off Jaycee's jokes about whether Telford even had internet. Opening with an old-school Wildchild sample nod ('Back once again for the renegade master — spin this guy then levitate after / I'll spar you and do MMA after!'), Monroe mocked Jaycee eating Rustlers burgers, claimed he deliberately sold him weed crumbs, compared his persona to getting stuck in an Ali G phase, and vowed to 'stab man with the back of his silver spoon' for Reload #1. He brought the room down again roasting Jaycee's fake tan ('looking like a tin of baked beans 'cause you're orange — why do you look like you support Norwich?'), triggering live boxing-spar callouts onstage ('I ain't got the gloves today — battle first, big up Jaycee though!') before closing with IP-tracking and Suge Knight imagery.\n\nJaycee opened Round 3 swinging hard with blunt punchlines ('your mum stinks of cheese and onion crisps and gives out blows for lifts', 'catch him in the PM, Theresa May ting') and mocked Monroe bouncing around the stage before landing his sharpest laugh of the night for a reload: acknowledging Monroe produced Wiley's instrumental before declaring 'don't talk about PenGame around me when you're built like a fucking pencil!' — a bar even Monroe grinned at ('I am skinny, you got that — but this pencil's sharp though!'). Jaycee closed by defending his life as a father of two and mocking Monroe as living in his mum's basement.\n\nMonroe sealed the Play-off clash with a chaotic, triple-reloaded Round 3 that ran right past the bell. Firing off absurd British comedy — 'thought Michael Jackson was singing about two man called Billy and Gene', 'face like a Bin Weevil, headbutt man like Zinedine's bean', and 'your mum's Jon Snow: you're fond of blokes and your mum don't know' — he locked into a relentless grime pocket ('this my flow, little brother, not yours!') for Reload #1, then detonated two more reloads with his 'human embodiment of a Trapstar tracksuit / kick man straight in the cashews / look like your real name's Matthew / man can't stand you, just like the mum of Anbu!' sequence, briefly making Jaycee square up like he was ready to box onstage. Answering Jaycee's Fire in the Booth jab and accepting the spar challenge ('tell me the time and the place, it's on!'), Monroe kept shelling past time ('I went over by three bars — sorry, I was flowing!'). Backed by the Early Access vote, Monroe officially took Play-off 3 to advance to Quarter-Final 3 against WhoIsOrion.",
+    "performanceAnalysis": [
+      {
+        "performer": "JAYCEE",
+        "overview": "Jaycee brought fearless frontline aggression, sharp punchline rhythm, and three clean reloads across three rounds after choosing to rap first off the coin toss. From his Round 1 Van Persie/Turkey closer and Round 2 Bluetooth speaker angle to his crowd-pleasing Round 3 'built like a pencil' jab, he pushed Monroe hard throughout and even got Monroe to concede hits onstage, falling just short against Monroe's relentless comedy and triple-reloaded finale.",
+        "lyricalThemes": "Monroe's Fire in the Booth and PenGame tattoo, begging Wiley for shares, teeth and appearance jokes (Turkey, E.T., breadsticks, built like a pencil), mentor-vs-student framing (Mr. Miyagi), Arsenal / Van Persie football wordplay, Telford banter, boxing-spar challenge, and family/maturity contrast.",
+        "keyTechnicalHighlights": [
+          {
+            "title": "Round 1: Van Persie 'Old-School Gunner' & Turkey Teeth Closer",
+            "description": "Landed a crisp Arsenal / Robin van Persie reload right before pivoting straight into a brutal decayed-teeth / Turkey punchline."
+          },
+          {
+            "title": "Round 2: Bluetooth Speaker & Charlie Sloth Angles",
+            "description": "Combined direct platform critiques (questioning Monroe's Charlie Sloth Fire in the Booth and backstage vote complaints) with a reloaded Bluetooth speaker crowd-pleaser."
+          },
+          {
+            "title": "Round 3: Wiley Instrumental to 'Built Like a Pencil' Flip",
+            "description": "Gave Monroe genuine credit for Wiley's instrumental before detonating the 'don't talk about PenGame when you're built like a pencil' reload — drawing an immediate laugh and nod from Monroe himself."
+          },
+          {
+            "title": "Live Stage Presence & Spar Energy",
+            "description": "Maintained intense eye contact and competitive fire from the coin toss onward, turning Monroe's MMA/spar lines into genuine electric stage tension."
+          }
+        ]
+      },
+      {
+        "performer": "MONROE",
+        "overview": "Monroe delivered a classic Telford masterclass in deadpan comedy, relentless grime cadence, and seven total reloads across three rounds. By balancing laugh-out-loud character roasts (the viral 'Rachel' phone call, 'half a quid', 'tin of baked beans', 'Billy and Gene', 'Trapstar tracksuit') with razor-sharp personal receipts (Jaycee's Britain's Got Talent One Direction clip and boxing-spar acceptance), Monroe controlled Ministry of Sound and booked his Quarter-Final spot.",
+        "lyricalThemes": "Jaycee's real name (Jordan Curtis / 50 Cent 'half a quid'), fake-tough persona (tank top, silver spoon, Ali G phase, Britain's Got Talent One Direction audition), fake tan ('tin of baked beans', Norwich), old-school rave & grime cadences (Renegade Master), Zinedine Zidane / Jon Snow / Trapstar tracksuit comedy, and accepting Jaycee's boxing spar.",
+        "keyTechnicalHighlights": [
+          {
+            "title": "Round 1: 'Rachel' Phone Call, 'Half a Quid' & BGT Expose",
+            "description": "Claimed two Round 1 reloads through comedic storytelling — turning even a wrong mum name ('Rachel' instead of Denise) into viral room banter before exposing Jaycee's One Direction BGT audition."
+          },
+          {
+            "title": "Round 2: 'Renegade Master', Silver Spoon & Tin of Baked Beans",
+            "description": "Paired an iconic 90s rave opener with biting class and image disses ('sold one nine-bar', 'stab man with the back of his silver spoon', 'tin of baked beans 'cause you're orange') for two more reloads."
+          },
+          {
+            "title": "Round 3: Billy & Gene, Zinedine Zidane & Jon Snow Setup",
+            "description": "Packed rapid-fire pop-culture punchlines ('two man called Billy and Gene', 'Bin Weevil / Zinedine's bean', 'your mum's Jon Snow') into an effortless grime pocket."
+          },
+          {
+            "title": "Round 3: Triple-Reloaded Trapstar Tracksuit & Anbu Stray",
+            "description": "Broke the room wide open with his 'human embodiment of a Trapstar tracksuit / kick man in the cashews / mum of Anbu' sequence before shelling past the bell."
+          }
+        ]
+      }
+    ],
+    "notableBars": [
+      {
+        "performer": "JAYCEE",
+        "theme": "Round 1 — PenGame Tattoo & Begging Wiley",
+        "bar": "Your Fire in the Booth shit if I'm honest, nothing but a sly little bitch if I'm honest / Got PenGame all in your skin for what? I should rip that off of your skin if I'm honest / ... Actual bum that slaps his mum, begs Wiley to share any tracks he's done!",
+        "explanation": "Opens aggressively by dismantling Monroe's Fire in the Booth credibility, mocking his PenGame tattoo, and accusing him of chasing Wiley co-signs."
+      },
+      {
+        "performer": "JAYCEE",
+        "theme": "Round 1 — Mr. Miyagi & Skull Cap",
+        "bar": "I put blood, sweat and tears into music — Monroe, you're fully deluded / There's no way I see you as a threat: I'm Mr. Miyagi, you're my student / This guy wants to be me so bad he wears a skull cap and talks so ruthless!",
+        "explanation": "Establishes seniority via Karate Kid imagery while accusing Monroe of copying his trademark skull-cap look and aggressive persona."
+      },
+      {
+        "performer": "JAYCEE",
+        "theme": "Round 1 — Arsenal Van Persie & Turkey Teeth",
+        "bar": "If I catch you off guard, you're sticking by tactics or are you begging for mercy? / 'Cause you know I got an Arsenal, and I can rise up an old-school gunner like Persie / It looks like all of your teeth are decayed — got so much bread, when you going to Turkey?!",
+        "explanation": "Sparks an early reload off the Arsenal / Robin van Persie football bar before finishing the wheel-up with a direct jab at Monroe's teeth."
+      },
+      {
+        "performer": "MONROE",
+        "theme": "Round 1 — Bugsy Malone & 'Rachel' Phone Call",
+        "bar": "Slug in your dome, looking like Bugsy Malone when his bike got spun off the road / I ain't gotta bring no one to jump man, Jordan — I'll jump you alone / Carry on talking about these guns and knives, and I'll get your mum on the phone like: 'Yeah, you alright Rachel? Your son's in the tank top again, trying to act like a bad man!'",
+        "explanation": "Triggers Monroe's first reload and one of the funniest moments of the night — even after Jaycee shouts 'My mum's name's Denise!', the room doubles down on 'Rachel'."
+      },
+      {
+        "performer": "MONROE",
+        "theme": "Round 1 — Curtis / 50 Cent 'Half a Quid'",
+        "bar": "I ain't got bass in my voice, but man believe what I say when I rip these flows — yours are just fiction, bro / Bro heard his second name was Curtis and got some Versace drip — you ain't 50 Cent, you're half a quid!",
+        "explanation": "Plays off Jaycee's surname (Curtis, sharing 50 Cent's real first name Curtis Jackson) to downgrade him from 50 Cent to 'half a quid' for Reload #2."
+      },
+      {
+        "performer": "MONROE",
+        "theme": "Round 1 — John Marston & BGT One Direction",
+        "bar": "End of the game, get murked off like John Marston did / Anyone new that's watching this: Jaycee went on BGT singing a song by One Direction — now you wanna rap like a G?",
+        "explanation": "Pairs a crisp Red Dead Redemption reference with a killer real-life receipt exposing Jaycee's past Britain's Got Talent boy-band audition."
+      },
+      {
+        "performer": "JAYCEE",
+        "theme": "Round 2 — Slept On & Charlie Sloth",
+        "bar": "He loves screaming the fact that he's slept on, but nobody's sleeping — we think he's a weapon / This wasteman cried when he couldn't get votes / ... Charlie Sloth, I thought better of you — what, we're just letting any man through?",
+        "explanation": "Targets Monroe's underdog narrative and questions how his Fire in the Booth got cleared by Charlie Sloth."
+      },
+      {
+        "performer": "JAYCEE",
+        "theme": "Round 2 — Bluetooth Speaker & Breadsticks",
+        "bar": "Your mum's coming like a Bluetooth speaker — all of the mandem connected! / ... You look like E.T. that's been infected / You got teeth same colour as breadsticks — you're a bum, Lauren and Alexis!",
+        "explanation": "Earns his Round 2 reload with an instant-laugh Bluetooth simile before closing on sharp visual insults and an insider name drop."
+      },
+      {
+        "performer": "MONROE",
+        "theme": "Round 2 — Renegade Master & Weed Crumbs",
+        "bar": "Back once again for the renegade master — spin this guy then levitate after / When you sing I demonstrate laughter, I'll spar you and do MMA after / ... Disconnect and send him back to the loading screen like you're jumping servers / I remember you asked for a gram of the weed, and I gave man crumbs on purpose!",
+        "explanation": "Drops an iconic 90s rave hook straight into boxing banter and a hilarious personal anecdote about giving Jaycee crumbs."
+      },
+      {
+        "performer": "MONROE",
+        "theme": "Round 2 — Ali G Phase & Silver Spoon",
+        "bar": "I know your type: you sold one nine-bar and now you think that you're Monroe — it's like you're watching Ali G and got stuck in a phase / ... Don't chat to me at the next event — I'll smack this geek and the rest of them / Stab man with the back of his silver spoon — if they're still your goons, I'll step to them!",
+        "explanation": "Paints Jaycee as a suburban kid cosplaying street life via Ali G and 'silver spoon' imagery to trigger his first Round 2 reload."
+      },
+      {
+        "performer": "MONROE",
+        "theme": "Round 2 — Fake Tan Baked Beans & Norwich",
+        "bar": "Jaycee wears fake tan and tries to humiliate me? I don't give a fuck if you did a great scheme — it ain't me looking like a tin of baked beans 'cause you're orange! / I am the wolf that's taking your porridge — why do you look like you support Norwich?!",
+        "explanation": "Delivers pure deadpan British absurdity roasting Jaycee's fake tan for his second Round 2 wheel-up, sparking live spar callouts onstage."
+      },
+      {
+        "performer": "JAYCEE",
+        "theme": "Round 3 — Cheese & Onion Crisps & Theresa May",
+        "bar": "Your mum stinks of cheese and onion crisps and gives out blows for lifts... / Go and brush your teeth, Monroe, I can see what you've had for breakfast / I pull up to your block on a GTA ting, got it stuck up on my hip on a PVA ting, I catch him in the PM, Theresa May ting!",
+        "explanation": "Opens Round 3 with blunt shock humour and a snappy triple rhyme chaining GTA, PVA glue, and Prime Minister Theresa May."
+      },
+      {
+        "performer": "JAYCEE",
+        "theme": "Round 3 — Wiley Instrumental & Built Like a Pencil",
+        "bar": "He made Wiley's instrumental — I can't lie, there was slight potential / But don't talk about PenGame around me when you're built like a fucking pencil!",
+        "explanation": "Scores his biggest Round 3 reload by giving Monroe a backhanded compliment before turning PenGame's own brand into a skinny joke."
+      },
+      {
+        "performer": "JAYCEE",
+        "theme": "Round 3 — Two Kids & Mum's Basement Closer",
+        "bar": "I got two kids 'cause I treated it right... / That explains all the frustration — you've been spending every night in that one station / This guy wanks in his mum's basement and he thinks he's got chat, little dumb pagan!",
+        "explanation": "Contrasts his own stability as a father against painting Monroe as frustrated and stuck at home to close out his three rounds."
+      },
+      {
+        "performer": "MONROE",
+        "theme": "Round 3 — Billy & Gene, Zinedine & Jon Snow",
+        "bar": "He thought Michael Jackson was singing about two man called Billy and Gene / ... You got a face like a Bin Weevil — I headbutt man like Zinedine's bean / ... Your dad is a bitch, your mum's Jon Snow — you're fond of blokes and your mum don't know!",
+        "explanation": "Packs three laugh-out-loud pop-culture punches (Michael Jackson, Zinedine Zidane's headbutt, and 'you know nothing, Jon Snow') into one effortless run."
+      },
+      {
+        "performer": "MONROE",
+        "theme": "Round 3 — Top Form Flow Switch",
+        "bar": "Turned your career to a hobby by the morn... Up late running to the money by the morn / War going on right now, I'm top form — this my flow, little brother, not yours!",
+        "explanation": "Shifts into a rapid, breathless grime cadence that claims his first Round 3 reload and asserts total rhythmic ownership."
+      },
+      {
+        "performer": "MONROE",
+        "theme": "Round 3 — Trapstar Tracksuit & Anbu's Mum Stray",
+        "bar": "The human embodiment of a Trapstar tracksuit — wannabe mad yute, badman wait 'til I catch you / Kick man straight in the cashews, laugh then slap you / I feel cringe when I dap you — rap this bar then wrap you / Look like your real name's Matthew — man can't stand you, just like the mum of Anbu!",
+        "explanation": "Sparks back-to-back reloads with hilarious street-fashion comedy capped by a shocking stray at Anbu Sensei's mother that briefly brings Jaycee into a boxing stance."
+      },
+      {
+        "performer": "MONROE",
+        "theme": "Round 3 — Fire in the Booth & Spar Acceptance",
+        "bar": "Cry your eyes out — I did a Fire in the Booth when you was getting waved at a pub / ... And I'm down for the spar — tell me the time and the place, it's on / I'll punch you in your face until you forget all the glides you ain't been on!",
+        "explanation": "Flips Jaycee's Fire in the Booth critique back onto him and accepts the boxing spar head-on before shelling right past the final bell."
+      }
+    ],
+    "oddMoments": [
+      "Monroe's Round 1 fake phone call ('Yeah, you alright Rachel? Your son's in the tank top again!') sparked hilarious onstage chaos when Jaycee protested 'My mum's name's Denise, bruv!' — only for Monroe and the hosts to insist 'Your mum's name is Rachel today!'",
+      "Real boxing-spar talk boiled over mid-Round 2 after Monroe's MMA line, with Jaycee shouting 'We can have this spar — let's do it!' and Monroe joking 'Battle first, I ain't got the gloves today!' before Jaycee briefly shifted into a boxing stance again during Monroe's Round 3 reload.",
+      "Monroe got so locked into his grime flow at the end of Round 3 that he kept spitting well past time, prompting hosts to call him out before Monroe grinned, 'I went over by three bars — sorry, I was flowing!'"
+    ],
+    "coolMoments": [
+      "Monroe's double-reloaded Round 1 combining the viral 'Rachel' phone call, 'you ain't 50 Cent, you're half a quid', and exposing Jaycee's past Britain's Got Talent One Direction audition.",
+      "Jaycee's sports-bar reload in Round 1 ('old-school gunner like Persie' — making Margs laugh 'I hate football so much!') and his Round 3 'built like a pencil' punchline that earned an immediate smile from Monroe.",
+      "Monroe's triple-reloaded Round 3 combining 'Billy and Gene', 'Zinedine's bean', 'Jon Snow', and the 'human embodiment of a Trapstar tracksuit' sequence to lock in his Quarter-Final ticket."
+    ],
+    "postBattleContext": "Following the official Early Access vote, Monroe advanced out of Play-off 3 to face WhoIsOrion in Quarter-Final 3 at Ministry of Sound, where his deadpan humour and high-energy grime delivery continued to shine. Despite exiting in the Play-offs, Jaycee's aggressive presence, sharp reloads, and electric back-and-forth with Monroe helped push this clash past 115k views.",
+    "judgementSummary": {
+      "verdict": "MONROE wins (Official Early Access Vote)",
+      "summary": "In a chaotic, ten-reload Play-off clash full of real boxing-spar energy and viral comedy, Jaycee landed heavy direct blows across all three rounds (Van Persie, Bluetooth speaker, 'built like a pencil'), but Monroe's seven reloads, razor-sharp British humour ('Rachel', 'half a quid', BGT One Direction, 'tin of baked beans', 'Billy and Gene', 'Trapstar tracksuit'), and relentless Round 3 grime pocket secured the official Early Access vote to send him into Quarter-Final 3 against WhoIsOrion."
+    }
   },
   {
     "id": "pg-2026-AkH_lVVo1CI",
@@ -269,10 +621,186 @@ export const pengameBattles: Battle[] = [
     "stage": "Play-offs",
     "seasonOrder": 0,
     "customEp": "PO2",
-    "winner": "unknown",
-    "archiveStatus": "in-progress",
-    "statusNote": "Video released",
-    "views": "234k"
+    "winner": "kmarh",
+    "resultSource": "official",
+    "archiveStatus": "complete",
+    "statusNote": "Official Early Access vote — K Marh advances to Quarter-Final 2",
+    "views": "234k",
+    "host": "Margs & Ish",
+    "clashSummary": "Closing out the tournament portion of the PenGame Champions League 2026 Play-offs at Ministry of Sound, EddFirst and K Marh delivered a classic twelve-reload lyrical showcase that quickly became one of the most-viewed battles of the entire competition (234k views). With the final Quarter-Final place on the line, EddFirst stepped up first in Round 1 and immediately framed the stylistic and physical clash as 'obese vs dwarf', questioning K Marh's relevance since Season 2 and poking at his frequent vocal comparisons to Santan Dave ('just 'cause you sound like Dave don't mean that you're killing Goliath'). A punchy Goodfellas run comparing K Marh's height to Joe Pesci and 'Troy Deeney meeting Verne Troyer' earned EddFirst's first reload — complete with jacket-removal banter from Margs — before a second wheel-up landed off a '.38 Special', Neymar Jr., and Eric Cantona kung-fu kick sequence, closing with a sharp 'C-U-K' to 'C-U-C-K' chair flip.\n\nK Marh stepped into Round 1 with icy composure ('remember, I'm a lyricist — I caught all of that') and detonated one of the loudest opening stretches of the entire tournament, claiming three reloads in a single round. Opening with 'the prize is money, not chicken and coke / lately I've been feeling like a million pounds, you weigh like a million stone', he flipped Shakespeare's 'heavy is the head' into 'heavy is the Ed' and threw EddFirst's exact Dave/Goliath premise straight back in his face ('David mash up Goliath with a sling and a stone'), sending Margs into disbelief at the instant 'tennis ting' callback and prompting the hosts to halt the music just to praise the absurd standard in the building. K Marh stacked a third reload off relentless food-and-tournament double meanings ('die at / diet the end of the round', 'you ain't making the quarters, brother, your bread's running out') before recovering smoothly from a brief stumble near the end to land his gluttony and heart-problem closer.\n\nRefusing to let K Marh run away with the clash, EddFirst answered in Round 2 with the most technically dense scheme of the night: an astonishing sixteen-beat 'MAR-' alliteration chain threading K Marh, calmer, karma, marble, March, Belmarsh, master, margins, marksman, marker, Margarita, Martini, Martell, and Martin into 'I'm making K a martyr!' The room erupted for his first Round 2 reload, with hosts declaring 'this shouldn't have been a play-off'. He secured a second wheel-up moments later with ruthless height imagery ('hip height, headshot — I could put my hand on your forehead when you swing, I wouldn't get got'), a Joleon Lescott indent bar, Ken Block's Transit van, and an RP-referencing Fred Flintstone / 'make your mumsy's bedrock' punchline.\n\nK Marh matched EddFirst's two reloads in Round 2 by pushing his comedic and conceptual weight schemes to absurd heights. Launching straight into a rapid-fire list — 'Fat Controller, roast in a blender, presents in December, Uber Eats bender, Krispy Kreme club member, McDonald's top defender' — he triggered an immediate reload with a savage bowling punchline ('ironically your mum was known for three holes, and then she pushed out a bowling ball'), forcing Margs to tell the laughing crowd to calm down so K Marh could work. He kept piling on clever double meanings ('crack Egg First', 'trans fat', a triple 'not gonna work out' flip, and 'flatten Egg First down like Humpty Dumpty' for Reload #2) before capping the round with a slick closer ('I'm not surprised a fat boy ate it / Ed it').\n\nEddFirst opened Round 3 calling out K Marh's reliance on weight angles ('three rounds of fat jokes not gonna work — unless you're RP') and went straight for embarrassment, referencing Dirty Dancing and an incident where K Marh was allegedly lifted off the floor and dropped mid-verse, paired with a cartel airport stop-and-search simile. Two Round 3 reloads followed: the first off a cheeky 'pint/pipe before the ride, I ain't going out like Pinky' bar and the second off a pub-culture Guinness flip ('little half-pint, short and stout — if I glass him, I'm cutting his G', joking onstage that he had to say 'cut' instead of 'split'). He closed with rapid-fire height visuals — moving a 'Lambo booster' seat, being built like Cucha, wearing three-quarter lengths that look like bootcuts, and putting an 'elf on the shelf'.\n\nWith the battle hanging in the balance, K Marh closed Round 3 with pure penmanship, choosing surgical double-entendres over cheap laughs. Opening with 'Hunger Games / catching fire' and 'it's a funeral for the Michelin Man, so it's no shock when I black a tyre [black attire]', he followed with a clever sign-language bar ('fall on deaf ears so much, don't be surprised when the hands are quiet'), 'you are not cold 'cause you look like a polar bear', and 'you rap, but you're fat and saturated'. The decisive knockout punch came near the bell: 'you can hold sweets for the lies you told — it's no surprise you trifle loads / you need to find your home, 'cause you ain't gonna chart if there ain't no pies involved!' — triggering a roaring reload as the hosts hailed his 'pie chart' wordplay. Opening the Early Access voting window until Saturday at 6pm, PenGame voters awarded K Marh the official victory, sending him through to Quarter-Final 2 against Dan Dannah.",
+    "performanceAnalysis": [
+      {
+        "performer": "EDDFIRST",
+        "overview": "EddFirst turned in a career-defining Champions League Play-off showing, combining relentless punchline density, sharp British pop-culture humour, and six total reloads across three rounds. While his height angles kept the crowd roaring throughout, his Round 2 'MAR-' martyr scheme proved his technical writing belongs right alongside the tournament's elite pens.",
+        "lyricalThemes": "Height and stature humour (Joe Pesci, Verne Troyer, door frame, Lambo booster, Cucha, bootcuts, elf on the shelf), K Marh's Season 2 fade and vocal comparisons to Dave, extended 'MAR-' name-flip alliteration, football & motorsport references (Eric Cantona, Neymar Jr., Joleon Lescott, Ken Block), and calling out K Marh's three rounds of weight jokes.",
+        "keyTechnicalHighlights": [
+          {
+            "title": "Sixteen-Beat 'MAR-' Martyr Alliteration Scheme",
+            "description": "Constructed the technical centrepiece of the clash in Round 2, chaining K Marh, calmer, karma, marble, March, Belmarsh, master, margins, marksman, marker, Margarita, Martini, Martell, and Martin directly into 'making K a martyr'."
+          },
+          {
+            "title": "Goodfellas & Verne Troyer Opening Pocket",
+            "description": "Paired cinematic stature jokes (Joe Pesci, Troy Deeney meeting Verne Troyer) with clean football punches (Cantona kicking a fan) for two crisp Round 1 reloads."
+          },
+          {
+            "title": "Multi-Layer 'C-U-C-K' & Guinness 'Cut the G' Wordplay",
+            "description": "Elevated simple roast angles into sharp linguistic flips, twisting UK/C-U-K into a cuck-chair punchline in Round 1 and reworking Guinness's 'splitting the G' pub trend in Round 3."
+          },
+          {
+            "title": "Comedic Round 3 Escalation",
+            "description": "Neutralised K Marh's angle with a timely RP jab ('three rounds of fat jokes don't work unless you're RP') and closed with relentless visual height jokes ('three-quarter lengths look like bootcuts')."
+          }
+        ]
+      },
+      {
+        "performer": "K MARH",
+        "overview": "K Marh demonstrated why he is widely respected as one of PenGame's purest lyricists, answering every EddFirst reload with composed, double-entendre-heavy writing and six reloads of his own. Rather than relying on lazy weight jokes, he consistently hid intricate homophones, callbacks, and conceptual wordplay inside every bar — peaking with his Round 1 Goliath reversal and Round 3 'pie chart' closer to win the official Early Access vote.",
+        "lyricalThemes": "Weight and food concepts elevated via layered double meanings (diet/die at, quarters/bread, bowling ball, trans fat, work out, Michelin Man, saturated fat, trifle/pie chart), instant David-and-Goliath rebuttal, and technical superiority over shock-value grime flows.",
+        "keyTechnicalHighlights": [
+          {
+            "title": "Triple-Reloaded Round 1 & Goliath Callback",
+            "description": "Flipped EddFirst's Round 1 Dave/Goliath reference straight back on him ('heavy is the Ed... David mash up Goliath with a sling and a stone'), earning three reloads and stopping the music for host praise."
+          },
+          {
+            "title": "High-Concept Food & Money Homophones",
+            "description": "Turned weight angles into layered writing across every round — from 'die at the end of the round' and 'your bread's running out' in Round 1 to 'fat boy ate it [Ed it]' in Round 2."
+          },
+          {
+            "title": "Bowling Ball & Triple 'Work Out' Scheme",
+            "description": "Used brisk cadence and crowd control in Round 2 to land a devastating bowling-strike punchline and a triple-meaning 'not gonna work out' repetition before flattening 'Egg First' like Humpty Dumpty."
+          },
+          {
+            "title": "Black a Tyre & Pie Chart Round 3 Closer",
+            "description": "Closed the battle with clinical penmanship — combining 'funeral for the Michelin Man / black a tyre [black attire]', sign-language 'hands are quiet', and the reloaded 'trifle loads / pie chart' knockout."
+          }
+        ]
+      }
+    ],
+    "notableBars": [
+      {
+        "performer": "EDDFIRST",
+        "theme": "Round 1 — Goliath & Verne Troyer",
+        "bar": "Just 'cause you sound like Dave don't mean that you're killing Goliath — you'll get rocked, what you reaching for? / It's all Goodfella, you're a bud seller with a nerd lawyer / You're shorter than Joe Pesci — it's like Troy Deeney met Verne Troyer!",
+        "explanation": "Targets K Marh's vocal resemblance to rapper Dave before combining Goodfellas' Joe Pesci, footballer Troy Deeney, and Austin Powers' Verne Troyer for his first Round 1 reload."
+      },
+      {
+        "performer": "EDDFIRST",
+        "theme": "Round 1 — Door Frame & Eric Cantona",
+        "bar": "Your mum told you to go stand by the door frame — twenty years later, the same level! / All that talk about .38, starting to think that K's special... How is John Wick in Man United? I might kick in your fan like Cantona!",
+        "explanation": "Stacks a brutal childhood height punchline with '.38 Special' wordplay and Manchester United legend Eric Cantona's infamous kung-fu kick for his second Round 1 reload."
+      },
+      {
+        "performer": "EDDFIRST",
+        "theme": "Round 1 — C-U-C-K Closer",
+        "bar": "They just about see you K [C-U-K], I'll French kiss your ma, s'il vous plaît... Clash anyone, any place, doesn't have to be UK / You didn't pull up a chair just to reach — no, he's a C-U-C-K!",
+        "explanation": "Closes Round 1 by twisting phonetic 'C-U-K' and 'UK' rhymes into a double-meaning joke about needing a chair both for height and as a cuck."
+      },
+      {
+        "performer": "K MARH",
+        "theme": "Round 1 — Million Stone & Goliath Callback",
+        "bar": "Ed, first off, you are not winning this, bro — the prize is money, not chicken and coke / And lately I've been feeling like a million pounds — you weigh like a million stone / Heavy is the Ed, that's written and known — so how is this fatty gonna sit on his throne? / I ain't gotta break out arms: David mash up Goliath with a sling and a stone!",
+        "explanation": "Reverses EddFirst's Round 1 Dave/Goliath angle immediately while twisting 'heavy is the head' into 'heavy is the Ed', triggering back-to-back reloads and halting the beat."
+      },
+      {
+        "performer": "K MARH",
+        "theme": "Round 1 — Diet & Bread Running Out",
+        "bar": "Must be fried if I'm cheffing a course, there'll be ketchup about / Worse than losing weight, you'll die at the end of the round / Bring all the flips you want — you ain't making the quarters, brother, your bread's running out!",
+        "explanation": "Packs triple-layered homophones — 'die at / diet', Quarter-Finals / quarter-pounders, and bread/money — to claim his third reload of Round 1."
+      },
+      {
+        "performer": "K MARH",
+        "theme": "Round 1 — Gluttony & Heart Problem",
+        "bar": "You really put your money where your mouth is, and it shows you're eating good, that I ain't gonna doubt / All the P's you spent on bread don't make no sense — if you cut that, you would have plenty around / ... And it's not a fat joke when I say you got a heart problem — running this should've been your last option!",
+        "explanation": "Turns everyday idioms ('money where your mouth is', 'heart problem', 'running this') into merciless multi-layered attacks to seal an explosive opening round."
+      },
+      {
+        "performer": "EDDFIRST",
+        "theme": "Round 2 — The 'MAR-' Martyr Scheme",
+        "bar": "K Marh acting calmer 'til he realises karma / Could've had him dying on the marble back in March, being in Belmarsh by the time that's dropping after / Making margins larger, marksman with a marker, sending K disaster / Margarita, Martini, Martell — they say your name didn't fill the glass up / Martin said he would die for the brand — I'm making K a martyr!",
+        "explanation": "Unleashes an elite sixteen-beat 'MAR-' alliteration chain spanning drinks, prison, and brand loyalty before detonating 'K a martyr' for an electric Round 2 reload."
+      },
+      {
+        "performer": "EDDFIRST",
+        "theme": "Round 2 — Hip Height & Joleon Lescott",
+        "bar": "Deadshot — hip height, headshot! I could put my hand on your forehead when you swing, I wouldn't get got / Deadlock — only MC to give me trouble, that was Varntae with the dreadlocks / Leave him with an indent — leave him indented like Lescott!",
+        "explanation": "Blends cartoon-style height domination with respect for Quarter-Finalist Varntae and a sharp reference to former England defender Joleon Lescott's famous forehead scar."
+      },
+      {
+        "performer": "EDDFIRST",
+        "theme": "Round 2 — Ken Block & Bedrock",
+        "bar": "Getaway driver in the Transit van like Ken Block / RP calling me Fred Flintstone — K Marh, I'll make your mumsy's bedrock!",
+        "explanation": "Flips RP's Fred Flintstone nickname for him straight into a crowd-shaking 'bedrock' punchline to secure his second Round 2 reload."
+      },
+      {
+        "performer": "K MARH",
+        "theme": "Round 2 — Fat Controller & Bowling Ball",
+        "bar": "You are the Fat Controller, roast in a blender, presents in December, Uber Eats bender, Krispy Kreme club member, McDonald's top defender — what's your agenda? / You ain't gonna strike, that ain't how you're known at all — ironically your mum was known for three holes, and then she pushed out a bowling ball!",
+        "explanation": "Rattles off a rapid-fire fast-food inventory before delivering a savage bowling-strike punchline that forces Margs to calm the laughing crowd for a reload."
+      },
+      {
+        "performer": "K MARH",
+        "theme": "Round 2 — Egg First & Work Out",
+        "bar": "Man really crack Egg First, you seem pretty damn stressed / I leave the doughnut ringed 'cause Egg, you ain't a damn man — you're a bitch, trans fat! / ... You never knew getting through was a damn plan, but it's not gonna work out — it's too lazy, not gonna work out!",
+        "explanation": "Twists EddFirst into 'Egg First', drops a sharp 'trans fat' flip, and uses a triple-meaning 'not gonna work out' repetition mocking both his gym habits and tournament prospects."
+      },
+      {
+        "performer": "K MARH",
+        "theme": "Round 2 — Humpty Dumpty & Ate It",
+        "bar": "We can all see that the Earth's round, but I'll flatten Egg First down, have him looking like Humpty Dumpty — bruv he's done! ... I weren't even sending for you that time, but again, I'm not surprised a fat boy ate it!",
+        "explanation": "Earns his second Round 2 reload flattening 'Egg First' into Humpty Dumpty before closing on a slick 'ate it / Ed it' phonetic sting."
+      },
+      {
+        "performer": "EDDFIRST",
+        "theme": "Round 3 — Dirty Dancing & Cartel Mules",
+        "bar": "Three rounds of fat jokes not gonna work — I'm with your girl doing Dirty Dancing, you get picked up by a Johnny mid-verse! / You let a man grab you off the floor, then you got dropped — little duck, you should both go church / There's cartel drug mules that are less pressed than at airport stop-and-search!",
+        "explanation": "Calls out K Marh's repetitive angle upfront (later adding 'unless you're RP') and clowns him with a Dirty Dancing lift comparison and a razor-sharp cartel simile."
+      },
+      {
+        "performer": "EDDFIRST",
+        "theme": "Round 3 — Half-Pint & Cutting the G",
+        "bar": "Too short for the rollercoaster... Little half-pint, short and stout — if I glass him, I'm cutting his G!",
+        "explanation": "Twists the viral Guinness 'splitting the G' pub trend into a height-and-glassing punchline for his second Round 3 reload, cracking up onstage over avoiding the word 'splitting'."
+      },
+      {
+        "performer": "EDDFIRST",
+        "theme": "Round 3 — Lambo Booster & Bootcuts",
+        "bar": "If that was you switching your seat, you'd have to move your Lambo booster! / How can he act bad when he's built like Cucha? / ... You wear three-quarter lengths and they look like bootcuts! / ... I'ma put this elf on the shelf!",
+        "explanation": "Closes Round 3 with a barrage of hilarious visual height disses — from needing a booster seat in a Lamborghini to three-quarter shorts draping down like bootcut jeans."
+      },
+      {
+        "performer": "K MARH",
+        "theme": "Round 3 — Michelin Man & Hands Quiet",
+        "bar": "Sharpen your pen if you plan to fight — this ain't Hunger Games, but you're catching fire / It's a funeral for the Michelin Man, so it's no shock when I black a tyre / ... I fall on deaf ears so much, don't be surprised when the hands are quiet!",
+        "explanation": "Opens his decisive third round with elite penmanship — linking 'black a tyre / black attire' for the Michelin Man's funeral and sign language ('hands are quiet') for 'deaf ears'."
+      },
+      {
+        "performer": "K MARH",
+        "theme": "Round 3 — Polar Bear & Saturated Fat",
+        "bar": "You are not cold 'cause you look like a polar bear — they don't catch it, I'll close the case / You wanna eat so bad? Yam the pavement! / You rap, but you're fat and saturated!",
+        "explanation": "Keeps the dense double meanings flowing relentlessly, flipping 'cold/polar bear', 'eat/yam the pavement', and 'rap/fat and saturated' in quick succession."
+      },
+      {
+        "performer": "K MARH",
+        "theme": "Round 3 — Trifle Loads & Pie Chart Closer",
+        "bar": "You can hold sweets for the lies you told — it's no surprise you trifle loads / You need to find your home, 'cause you ain't gonna chart if there ain't no pies involved!",
+        "explanation": "Delivers the night's final jaw-dropper by pairing dessert wordplay ('sweets', 'trifle') with a 'pie chart' knockout punch that pulls Ministry of Sound into a roaring reload."
+      }
+    ],
+    "oddMoments": [
+      "Margs paused the music mid-Round 1 after K Marh's instant Goliath callback just to ask the entire Ministry of Sound room why everyone was performing at such an unreal level on the night.",
+      "EddFirst took his jacket off mid-Round 1 during a reload, drawing suspicious banter from the hosts ('I was watching him take his jacket off thinking what's he gonna do — no, keep that on!'), and later joked in Round 3 that 'three rounds of fat jokes do not work — unless you're RP'.",
+      "K Marh briefly stumbled near the end of his triple-reloaded Round 1 ('that nearly threw me off' — host: 'nah, it did throw you off still!') before resetting cleanly and finishing the round without missing a beat."
+    ],
+    "coolMoments": [
+      "K Marh's instantaneous Round 1 callback reversing EddFirst's Dave/Goliath bar ('heavy is the Ed... David mash up Goliath with a sling and a stone') sparked three Round 1 reloads and an ecstatic 'tennis ting' reaction from Margs.",
+      "EddFirst's sixteen-beat Round 2 'MAR-' martyr scheme drew awe from the hosts ('these men are going to be respected today — this shouldn't have been a play-off!').",
+      "K Marh's Round 3 'trifle loads / pie chart' closer brought the house down right before the bell, capping a twelve-reload Play-off instant classic that topped 234k views."
+    ],
+    "postBattleContext": "Following the Early Access voting window (closing Saturday at 6pm), K Marh officially won Play-off 2 and advanced to Quarter-Final 2 against Dan Dannah at Ministry of Sound. Despite EddFirst's elimination, his 'MAR-' martyr scheme and comedic Round 3 performance helped push this clash past 234k views, making it one of the biggest and most-replayed battles of the entire 2026 Champions League.",
+    "judgementSummary": {
+      "verdict": "K MARH wins (Official Early Access Vote)",
+      "summary": "In a twelve-reload lyrical shootout where both MCs traded six reloads apiece and delivered tournament-highlight writing — EddFirst with his Round 2 'MAR-' martyr scheme and razor-sharp height comedy, K Marh with his triple-reloaded Round 1 Goliath reversal and Round 3 'black a tyre / pie chart' closer — K Marh's surgical double-entendres and Round 3 knockout tipped the Early Access vote to send him into Quarter-Final 2 against Dan Dannah."
+    }
   },
   {
     "id": "pg-2026-SxYVqSi3lgw",
@@ -313,10 +841,186 @@ export const pengameBattles: Battle[] = [
     "stage": "Play-offs",
     "seasonOrder": 0,
     "customEp": "PO1",
-    "winner": "unknown",
-    "archiveStatus": "in-progress",
-    "statusNote": "Video released",
-    "views": "77k"
+    "winner": "skamz",
+    "resultSource": "official",
+    "archiveStatus": "complete",
+    "statusNote": "Official Early Access vote — Skamz advances to Quarter-Final 1",
+    "views": "77k",
+    "host": "Margs & Ish",
+    "clashSummary": "Opening the PenGame Champions League 2026 Play-offs at Ministry of Sound, LC and Skamz delivered one of the highest-octane back-and-forth shootouts of the entire tournament, stacking thirteen total reloads across six fiercely contested rounds for a place in the Quarter-Finals alongside automatic qualifiers Anbu Sensei, RP, WhoIsOrion, Dan Dannah, and bye recipient Varntae (following Kandi's withdrawal). With hosts Margs and Ish joking that the loser would also lose their spot on the Pro Clubs squad, Skamz won the coin toss on tails and sent LC in first.\n\nLC came out swinging with showmanship and tightly themed schemes, kicking off Round 1 with a Manchester United trio referencing Lisandro Martínez, Jadon Sancho, and Alejandro Garnacho before targeting Skamz's day job as a London bus driver and linking him to Anbu Sensei's choking narrative. Mid-round, LC unveiled bright red Sharingan contact lenses tailored specifically to Skamz's anime persona, prompting Margs and Ish to halt the clash so the camera could zoom straight onto his eyes for the first wheel-up of the night. He closed his opener with an intricate Inbetweeners punchline naming Neil, Jay, Simon, Will, and Mr. Gilbert ('Phil') before landing the 'bus wanker' haymaker and a Shakhtar Donetsk sign-off.\n\nSkamz answered immediately with relentless aggression and direct rebuttal, opening Round 1 by accusing LC of biting his catchphrases ('code word') and 'playing offside' before hitting personal angles about LC folding under pressure from Anbu Sensei and allegedly leaking voice notes. A sharp Blue Story / Rapman punchline drew Skamz's first reload, after which he requested higher mic levels from Ish and sparked a second wheel-up with football wordplay flipping LC's initials into FIFA's 'LCM' ('mid') and Liverpool boss Jürgen Klopp ('leave a red top'). Crucially, he pre-empted LC's gossip angle by brazenly owning the Burger King date rumour head-on to close the round.\n\nRound 2 escalated the pace further. LC opened by mocking Skamz doing nitrous balloons at raves and ran through a four-character Mortal Kombat sequence (Katana, Baraka, Nitara, Tanya) before pairing Jeff Hardy's Swanton Bomb with West Brom striker Salomón Rondón for a reload — grinning that he could trade football bars all night — and pivoting straight from 'Salomón' into DC powerhouse Solomon Grundy. A comedic crowd interaction with John Wick lookalike jokes earned LC a second Round 2 wheel-up before he closed on Son Heung-min and London's 136 bus route.\n\nSkamz matched LC's two reloads in Round 2 by attacking his opponent's image ('Loose Crackhead') and landing his signature tournament scheme flipping LC's 'CL' Champions League branding into tearing his 'ACL' for an instant wheel-up. The round took a starkly dark turn on the runback when Skamz threw a shock-value mental-health line telling LC to use a rope on himself — drawing audible disbelief onstage — before recovering explosive crowd energy with 'Samurai Skamz' Fruit Ninja imagery and a rapid triple-rhyme run combining Low Calibre, Excalibur, Alexandre, Sadio Mané, and Varntae's hairline for his second reload.\n\nStunned by the rope line, LC opened Round 3 with an immediate flip turning the noose imagery back on Skamz alongside a Nottingham / EastEnders Max Branning threat, a sharp drug-test bus-driver dig, and a clean Chelsea flip ('you can't spell Chelsea without the LC'). The defining stretch of LC's performance came moments later when he mocked Skamz's signature pocket and hijacked it verbatim in a blisteringly paced sequence ('sever him / with a ring / veteran / Alexandre / pepper him'), triggering back-to-back reloads as the hosts praised him for 'using the Sharingan well' by copying his opponent's technique. A YNW Melly two-friends closer — gassed up by John Wick for a third Round 3 reload — capped a ferocious final showing calling out PenGame, Cece, Tris, and Anbu.\n\nRefusing to fold after LC's triple-reloaded finale, Skamz responded with three reloads of his own in a thunderous Round 3. Dismissing LC's flow-steal as 'wannabe Skamz' and flipping LC's bus-driver jabs into a financial reality check ('I got a job and I get paid more than you — this guy came to the clash borrowing Anbu's shoes'), Skamz sparked his first wheel-up with a hypnotic 'blade in, blade up, blade down, blade out' cadence, earned a second brushing off tournament stakes for a pure knockout, and brought the building down a third time with a literary-meets-football finale linking Roald Dahl and Lamine Yamal ('I don't give a fuck what you mean like Yamal — you ain't in my league, not at all') before closing LC's 'last chapter'. In an exceptionally close clash where both MCs peaked in Round 3, Early Access voters narrowly backed Skamz to advance to Quarter-Final 1 against RP.",
+    "performanceAnalysis": [
+      {
+        "performer": "LC",
+        "overview": "LC delivered a breakthrough theatrical performance at Ministry of Sound, pairing meticulous visual preparation with sharp pop-culture schemes and fearless cadence manipulation. Across six reloads — culminating in a triple-reloaded Round 3 — he showed strong stage awareness, comedic timing, and the technical composure to steal Skamz's own signature flow cleanly under pressure.",
+        "lyricalThemes": "Football wordplay (Manchester United, Salomón Rondón, Chelsea, Son Heung-min), anime & gaming schemes (Naruto Sharingan, Mortal Kombat), Skamz's bus-driver occupation and Burger King rumour, Inbetweeners & EastEnders British TV flips, and YNW Melly / Anbu Sensei crew angles.",
+        "keyTechnicalHighlights": [
+          {
+            "title": "Sharingan Contact Lenses Prop & Thematic Payoff",
+            "description": "Wore red Sharingan contacts specifically targeting Skamz's anime persona, halting Round 1 for a camera close-up before completing the Naruto concept in Round 3 by 'copying' Skamz's exact signature flow."
+          },
+          {
+            "title": "Complete Inbetweeners Name-Flip Closer",
+            "description": "Wove all four leads (Neil, Jay, Simon, Will) plus Mr. Gilbert ('Phil') into four consecutive setups before detonating the 'bus wanker' punchline against Skamz's day job."
+          },
+          {
+            "title": "Salomón Rondón to Solomon Grundy Pivot",
+            "description": "Turned a West Brom football reload straight into a seamless DC Comics continuation on the wheel-up, showing disciplined multi-layer writing."
+          },
+          {
+            "title": "Triple-Reloaded Round 3 Escalation",
+            "description": "Rebutted Skamz's dark Round 2 line on the fly, executed an effortless double-reloaded flow-steal, and closed with a crowd-shaking YNW Melly scheme."
+          }
+        ]
+      },
+      {
+        "performer": "SKAMZ",
+        "overview": "Skamz reinforced his reputation as one of PenGame's most explosive live performers, combining high-pressure vocal projection with ruthless direct angles and seven total reloads across three rounds. Even when LC stole his cadence in Round 3, Skamz refused to blink, answering with a triple-reloaded finale that flipped the entire narrative back in his favour and secured the Early Access vote.",
+        "lyricalThemes": "Accusations of biting and leaking voice notes under pressure from Anbu Sensei, football wordplay (FIFA LCM, Jürgen Klopp, Champions League CL/ACL, Sadio Mané, Lamine Yamal), owning his day job and Burger King rumour, samurai/blade imagery, and literary story-ending closers (Roald Dahl).",
+        "keyTechnicalHighlights": [
+          {
+            "title": "Pre-Emptive Defence & Narrative Flipping",
+            "description": "Neutralised LC's two biggest personal angles head-on — shamelessly owning the Burger King story in Round 1 and turning LC's bus-driver mockery into a paycheque check in Round 3."
+          },
+          {
+            "title": "Champions League 'CL to ACL' Flip",
+            "description": "Delivered one of the sharpest tournament-specific name flips of the Play-offs by twisting LC's Champions League initials into a career-halting knee injury."
+          },
+          {
+            "title": "Samurai Skamz Multi-Syllabic Pocket",
+            "description": "Locked into rapid-fire internal rhymes ('Low Calibre / Excalibur / Alexandre' and 'parlay / Sadio Mané / Varntae') that repeatedly pulled Ministry of Sound into wheel-ups."
+          },
+          {
+            "title": "Roald Dahl & Lamine Yamal Round 3 Closer",
+            "description": "Closed a relentless triple-reloaded third round by stacking a clever phonetic Lamine Yamal football punchline inside an extended storybook-ending scheme."
+          }
+        ]
+      }
+    ],
+    "notableBars": [
+      {
+        "performer": "LC",
+        "theme": "Round 1 — Man Utd Opener",
+        "bar": "If this prick still thinks he's sick, I'll get my butcher knife and I'll do a Lisandro / Sosa, man I think you're shit, you're always right-mid like Jadon Sancho / And you're getting kicked off the pitch, I'm calling this itch Alejandro Garnacho.",
+        "explanation": "LC opens the Play-offs with three consecutive Manchester United references — Lisandro Martínez ('The Butcher'), Jadon Sancho's midfield stagnation, and Garnacho — establishing the night's football-bar standard."
+      },
+      {
+        "performer": "LC",
+        "theme": "Round 1 — Sharingan Reveal",
+        "bar": "And I know you're an anime nerd, so I had to go get my Sharingan — look, man's got the red eyes, red eyes! Wanna start wars, I'm a Jedi, Jedi! Back out the city, be a dead-eye, dead-eye!",
+        "explanation": "Reveals bright red Sharingan contact lenses tailored to Skamz's anime fandom, causing Margs and Ish to pause the beat and summon LC directly to the lens for the first reload."
+      },
+      {
+        "performer": "LC",
+        "theme": "Round 1 — Inbetweeners Bus Wanker",
+        "bar": "You'll be taking a Neil, don't hate you, but I'll kill you with Will / You're getting smoked like a Jay, do what Simon says, I'll return to my boss like Phil / See, man said Neil, Jay, Simon, Will — this is some banter: Skamz, leave it between me and you, not everybody here knows you're a bus wanker!",
+        "explanation": "Packs all four Inbetweeners characters plus Mr. Gilbert ('Phil') into a tight setup before landing the iconic 'bus wanker' punchline against Skamz's day job."
+      },
+      {
+        "performer": "SKAMZ",
+        "theme": "Round 1 — Snitch & Rapman",
+        "bar": "I see you get pressured by Anbu, you turned to a snitch, yeah he made you chatter / Them voice notes you leaked was crazy, snitching on where they're from, madder / You ain't a gallus, this ain't a Blue Story — I go schizo and wrap man: like the actor backwards, you're an actor like Rapman!",
+        "explanation": "Hits LC with allegations of leaking voice notes under pressure from Anbu Sensei before spinning Blue Story creator Rapman into a double-meaning reload punchline."
+      },
+      {
+        "performer": "SKAMZ",
+        "theme": "Round 1 — FIFA LCM & Klopp",
+        "bar": "Stop raising your voice, raise the bar — you're mid and I cannot pretend / I ain't gotta play football or FIFA just to make sure I get this LCM! ... Heard LC likes football, but I'll leave a red top like Jürgen Klopp!",
+        "explanation": "Combines 'LC' with 'mid' to form FIFA's Left Central Midfielder ('LCM') before landing a Liverpool/Jürgen Klopp 'red top' closer for his second Round 1 reload."
+      },
+      {
+        "performer": "SKAMZ",
+        "theme": "Round 1 — Burger King Ownership",
+        "bar": "Capping on pussy you don't get makes me sick / And I know I didn't pay for the Burger King — but that bitch still sucked my dick! / You lie on girls and say she was on me, these times you were begging for pics!",
+        "explanation": "Completely disarms LC's upcoming Burger King date angle by brazenly owning it on stage and turning the narrative back onto LC's own DMs."
+      },
+      {
+        "performer": "LC",
+        "theme": "Round 2 — Mortal Kombat Scheme",
+        "bar": "This is some Mortal Kombat, Sosa, you better come with your armour / LC could rise the katana, or I got metal in my arms: Baraka / Craving your blood like my name was Nitara / Andre, you're in deep waters, no one's protecting you like Tanya.",
+        "explanation": "Chains four Mortal Kombat fighters — Kitana/katana, Baraka, Nitara, and Tanya — with sharp internal assonance targeting Skamz's first name."
+      },
+      {
+        "performer": "LC",
+        "theme": "Round 2 — Rondón to Grundy",
+        "bar": "Big up my bros in West Brom, I'll strike this bitch like Salomón Rondón / And LC said Solomon — in fact, I'll turn into Grundy / And now that I turned to a beast, I'll kill Skamzy on this holy Sunday.",
+        "explanation": "Earns a reload off former West Brom striker Salomón Rondón, then immediately bridges the first name into DC monster Solomon Grundy on the wheel-up."
+      },
+      {
+        "performer": "LC",
+        "theme": "Round 2 — John Wick & 136 Bus",
+        "bar": "Skamzy, you're gonna get chinned — oh shit, oi Wick, do I look like him? ... Skamzy drives the 136, get on this bus if you wanna pick!",
+        "explanation": "Plays directly to crowd member John Wick for a spontaneous second Round 2 reload before closing with the exact South London 136 bus route."
+      },
+      {
+        "performer": "SKAMZ",
+        "theme": "Round 2 — Champions League ACL",
+        "bar": "LC stands for Loose Crackhead... Know you love flipping your name, LC, trying to make sure that it says CL — what, just for the Champions League? I'ma leave LC with an ACL!",
+        "explanation": "Flips LC's habit of inverting his name to 'CL' for the Champions League straight into a devastating ACL knee-injury reload punchline."
+      },
+      {
+        "performer": "SKAMZ",
+        "theme": "Round 2 — Excalibur Scheme",
+        "bar": "Call me Samurai Skamz, 'cause you know when the blade gets sharp and that Fruit Ninja slice get to the carpet... We all know LC's Low Calibre — you don't want me to rise Excalibur, don't think you can step to Alexandre!",
+        "explanation": "Shifts into ruthless multi-syllabic aggression, flipping LC's initials into 'Low Calibre' and rhyming it cleanly into Excalibur and his own name, Alexandre."
+      },
+      {
+        "performer": "SKAMZ",
+        "theme": "Round 2 — Sadio Mané & Varntae",
+        "bar": "You losing, I bet it's a parlay — I can shoot like Sadio Mané, or you'll get cut hair like Varntae! ... Tried to get Anbu kicked out — now you're the bitch that gotta walk out in stilettos!",
+        "explanation": "Stacks football shooting with a playful stray at Quarter-Finalist Varntae's hairline for his second Round 2 reload before mocking LC's backstage friction with Anbu."
+      },
+      {
+        "performer": "LC",
+        "theme": "Round 3 — Bus Stop & Chelsea Flip",
+        "bar": "But you can't say you're on smoke: you get drug-tested and drop guys at a bus stop! ... You can't spell Chelsea without the LC — like your club, I'll make you see the blues!",
+        "explanation": "Uses workplace drug testing to undercut Skamz's street persona before flipping his own initials inside Chelsea FC to turn Skamz's club support against him."
+      },
+      {
+        "performer": "LC",
+        "theme": "Round 3 — Sharingan Flow-Steal",
+        "bar": "I'm gonna bury you more, I'ma sever him, you'll get circled, look, with a ring / You're not a veteran, LC's meddling — Alexandre, just watch me pepper him / Took your flow and I'm doing it effortless — man I'm sick of this prick, kick him out Margs, what are you telling us?!",
+        "explanation": "Hijacks Skamz's signature rhythmic pocket with pinpoint clarity for back-to-back reloads, fulfilling the Naruto Sharingan copy-technique motif set up in Round 1."
+      },
+      {
+        "performer": "LC",
+        "theme": "Round 3 — YNW Melly Closer",
+        "bar": "I killed Anbu Sensei — like you, he's an anime dude / But the code word's YNW Melly: how many friends am I killing? Two! ... I'm killing Alexandre with a drum solo — look at what LC's doing to you!",
+        "explanation": "Ties his clash history with Anbu Sensei straight into Skamz via a ruthless YNW Melly double-homicide reference, sparking his third Round 3 reload."
+      },
+      {
+        "performer": "SKAMZ",
+        "theme": "Round 3 — Job & Shoes Reality Check",
+        "bar": "I ain't gotta use his flow, it's trash — that's not something I need to borrow / She say 'I heard your name is Jack' — that's 'cause you've been stalking the models / ... How the fuck could you call man broke? I got a job and I get paid more than you — this guy came to the clash borrowing Anbu's shoes!",
+        "explanation": "Brushes off LC's flow-steal, slips in a Jack and the Beanstalk ('stalking') bar, and flips two rounds of bus-driver jokes by claiming LC had to borrow Anbu's footwear."
+      },
+      {
+        "performer": "SKAMZ",
+        "theme": "Round 3 — Blade Chant & Knockout",
+        "bar": "Thought it's a joke, but I'm carving now — blade in, blade up, blade down, blade out! / I don't give a fuck about this crusty clown / Think that I care about this tourney? No, I already got my clout / Win or lose, I don't even care — LC's still gonna get a knockout!",
+        "explanation": "Triggers two quick Round 3 reloads through sheer kinetic delivery, hammering a hypnotic blade-work cadence before dismissing tournament politics for a straight KO."
+      },
+      {
+        "performer": "SKAMZ",
+        "theme": "Round 3 — Roald Dahl & Yamal Closer",
+        "bar": "So LC run out, you're more than done out — this ain't your story, just like Roald Dahl / I don't give a fuck what you mean like Yamal — you ain't in my league, not at all / And even if it was his story, it's not the one that we're writing on / LC, this is your last chapter — after this, your story's done!",
+        "explanation": "Combines a storybook Roald Dahl closer with a slick phonetic flip on Barcelona prodigy Lamine Yamal ('what you mean like Yamal') for his third Round 3 reload."
+      }
+    ],
+    "oddMoments": [
+      "Skamz's Round 2 shock-value line telling LC to use a rope on himself drew stunned silence and disbelief onstage, with LC pausing after the round to ask the room, 'Look, he just said I should hang myself, innit?' before flipping it at the start of Round 3.",
+      "Hosts Margs and Ish joked in the pre-battle intro that whoever lost the Play-off clash would not only be eliminated from the Champions League but also lose their spot on the Pro Clubs squad.",
+      "LC broke character mid-Round 2 to ask crowd member John Wick, 'Oi Wick, do I look like him?' after ongoing lookalike banter — unexpectedly earning a full reload off the gag."
+    ],
+    "coolMoments": [
+      "Margs and Ish stopped Round 1 mid-verse when they spotted LC's bright red Sharingan contact lenses, summoning him straight to the camera for a close-up — a motif LC later paid off in Round 3 by 'copying' Skamz's signature flow.",
+      "Both MCs traded triple-reloaded third rounds back-to-back, racking up thirteen total reloads across the clash and leaving Margs calling the battle 'ice cold'.",
+      "The entire clash turned into an impromptu football-bar derby — spanning Lisandro Martínez, Jadon Sancho, Alejandro Garnacho, FIFA LCM, Jürgen Klopp, Salomón Rondón, Son Heung-min, Sadio Mané, Chelsea, and Skamz's reloaded Lamine Yamal closer — prompting Margs to ask, 'Who gave you lot a memo? Football bars are running!'"
+    ],
+    "postBattleContext": "Backed by the official Early Access vote, Skamz advanced out of Play-off 1 into Quarter-Final 1 against TheRealRP (where RP later referenced this clash by accusing Skamz of borrowing his Round 2 'ACL' punchline from EddFirst). Despite falling short in the vote, LC's theatrical Sharingan reveal and triple-reloaded Round 3 flow-steal made this one of the most replayed performances of the Champions League Play-offs.",
+    "judgementSummary": {
+      "verdict": "SKAMZ wins (Official Early Access Vote)",
+      "summary": "In a fiercely contested thirteen-reload Play-off opener where LC arguably stole the night's most memorable visual and stylistic moment with his Sharingan flow-steal in Round 3, Skamz's relentless aggression, pre-emptive defence of LC's personal angles, and triple-reloaded Round 3 closer swung the official Early Access poll in his favour, sending him into Quarter-Final 1 against TheRealRP."
+    }
   },
   {
     "id": "pg-2026-fcqMuALRz38",
@@ -378,11 +1082,156 @@ export const pengameBattles: Battle[] = [
     "stage": "Other clashes",
     "seasonOrder": 0.5,
     "customEp": "CL",
-    "winner": "unknown",
-    "archiveStatus": "in-progress",
-    "statusNote": "Video released",
+    "winner": "anbu-sensei",
+    "resultSource": "lota",
+    "archiveStatus": "complete",
+    "statusNote": "Flannels / Pretty Boy Ugly World 3-Minute Freestyle One-Rounder",
     "membersOnly": false,
-    "views": "116021"
+    "views": "117k",
+    "host": "Margs & Ish",
+    "judges": [
+      "Smil3z",
+      "Domi Dusk",
+      "Efton"
+    ],
+    "clashSummary": "Closing out PenGame's live Flannels × Pretty Boy Ugly World showcase as an unscripted three-minute one-rounder exhibition, Anbu Sensei and veteran penman iiiBEREALZ stepped up off the cuff with Smil3z, Domi Dusk, and Efton seated onstage as guest judges — with hosts Margs and Ish joking that the trio would be judging the next tournament and warning that Efton wouldn't hand out any cheap reloads. After the coin toss landed heads twice, Anbu Sensei won the toss and elected to send iiiBEREALZ in first.\n\niiiBEREALZ opened with composed, veteran authority, anchoring his three-minute verse around his signature refrain ('I've said this once before, I'm gonna say it once again — iiiBEREALZ, or you can call man Hannibal Lecter'). Drawing on his long PenGame pedigree, he addressed past judged controversies ('so many bars been missed, it's a mockery, so many fans been pissed from the robberies'), declared he has 'more than a PenGame hit list', and landed a sharp conceptual stretch promising that next time he sends for the best he'll send for himself ('put my own damn head on my shelf — that's my EP cover'). After earning a reload around his Hannibal Lecter hook, he powered through a tight multisyllabic run ('casualty / flattery / salary / anarchy / canopy / vanity / gravity') and contrasted real substance against empty fiction ('there are no strings on me, stark contrast when I speak or grab the mic') before ending with quick off-the-dome appearance shots at Anbu's nose and pores.\n\nAnbu Sensei answered with a breathtaking display of genuine off-the-dome improvisation and live stage command, claiming two reloads before the hosts cut off further wheel-ups so he could finish his marathon run. Rebutting iiiBEREALZ's opening line immediately ('you said this once before — you won't say that dumb shit again!'), Anbu declared himself Margs's best investment, roasted his opponent's watch on the spot ('that's a fake-ass motherfucking Rolex!') for Reload #1, and dropped a custom live-event punchline tying straight into the venue sponsor ('I'm the ugly boy in this pretty world, but the money is smashed like Flannels'). After sliding across the stage like Michael Jackson, he sparked his loudest reload by turning straight to guest judge Smil3z and hijacking Smil3z's exact cadence live ('I see on the judging panel — let me take this flow from Smil3z: aye Margs, listen bro, just look at this dumb dreadhead!').\n\nOnce Ish handed him back a working mic with instructions for no more reloads, Anbu shifted into an unstoppable freestyle torrent: naming himself the 'logo' of PenGame, weaving X-Men wordplay (Logan and Jean Grey), firing a sudden stray at Birmingham rival Brandz, listing every single football position on the pitch from manager to goalkeeper, and tearing through Pixar's Cars ('Lightning McQueen — Mater, you got a gap in your teeth!'), Norse and Avatar lore (Odin and Fire Lord Sozin), Greek mythology (Trojan horse / Odysseus), a self-deprecating rebuttal to iiiBEREALZ's nose joke ('I got a long nose, yeah I'm like Phineas'), Insidious, and Harry Potter ('Voldemort') before signing off laughing 'I ain't gotta write no bars, you know that I'm taking the piss!' No official decision was announced by the hosts or guest judges at the close of the Flannels showcase, so Lord of the Archives records an independent LOTA verdict awarding the freestyle one-rounder to Anbu Sensei for his superior off-the-dome adaptability, crowd control, and live rebuttals.",
+    "performanceAnalysis": [
+      {
+        "performer": "ANBU SENSEI",
+        "overview": "Anbu Sensei stole the closing exhibition of the Flannels / Pretty Boy Ugly World night with pure freestyle showmanship. Combining instant rebuttals, live crowd interaction, custom venue wordplay, a dead-on cadence steal directed at judge Smil3z, and an astonishing closing chain of pop-culture and mythology references completely off the top, he turned a casual three-minute exhibition into a viral 116k-view showcase.",
+        "lyricalThemes": "Direct rebuttals to iiiBEREALZ's catchphrase and nose jab ('Phineas'), being Margs's best investment and the PenGame logo, fake Rolex watch roast, Flannels × Pretty Boy Ugly World sponsor flip, Michael Jackson slide, live Smil3z flow-steal, X-Men (Logan / Jean), Brandz Birmingham stray, full football-pitch position list, Pixar Cars (Lightning McQueen / Mater), Odin, Fire Lord Sozin, Odysseus, Insidious, and Voldemort.",
+        "keyTechnicalHighlights": [
+          {
+            "title": "Live Sponsor Flip & Judge Smil3z Flow-Steal Reload",
+            "description": "Custom-tailored 'ugly boy in this pretty world, money smashed like Flannels' to the venue before looking straight at guest judge Smil3z and copying his exact pocket onstage for Reload #2."
+          },
+          {
+            "title": "Instant Rebuttals & Self-Deprecating Phineas Flip",
+            "description": "Flipped iiiBEREALZ's opening slogan in bar one and turned his closing nose insult into an effortless 'long nose, yeah I'm like Phineas' laugh mid-freestyle."
+          },
+          {
+            "title": "Full 11-Man Football Position & X-Men Off-the-Dome Runs",
+            "description": "Sustained unbroken rhythm across Wolverine/Jean Grey wordplay, a stray shot at Brandz, and rattling off manager, striker, defender, wing, midfield, right-back, and goalkeeper without losing breath."
+          },
+          {
+            "title": "Cars, Mythology & Voldemort Closing Sprint",
+            "description": "Maintained astonishing reference density deep into minute three, connecting Lightning McQueen/Mater's tooth gap, Odin, Fire Lord Sozin, Odysseus's Trojan horse, Insidious, and Voldemort."
+          }
+        ]
+      },
+      {
+        "performer": "iiiBEREALZ",
+        "overview": "iiiBEREALZ brought veteran composure, crisp articulation, and structured multisyllabic writing to the one-rounder showcase. While his verse leaned more toward rehearsed conceptual writing than true off-the-dome improvisation compared to Anbu's live freestyling, his PenGame hit-list framing, 'own head on my shelf' EP cover image, and dense '-ality/-ery' rhyme chain kept the room locked in and earned a clean reload.",
+        "lyricalThemes": "Veteran PenGame pedigree and judged robberies, Hannibal Lecter persona, beating the system, 'own head on my shelf' EP cover, staying in your lane / learner driver, multisyllabic ambition and anarchy ('salary / canopy / vanity / gravity'), facts over fiction, and closing appearance jabs at Anbu's nose and pores.",
+        "keyTechnicalHighlights": [
+          {
+            "title": "PenGame Vet & Robberies Framing",
+            "description": "Opened cleanly with authentic league history ('so many bars been missed, it's a mockery — so many fans been pissed from the robberies') to establish elder-statesman presence."
+          },
+          {
+            "title": "'Own Head on My Shelf' EP Cover Concept",
+            "description": "Delivered his sharpest standalone image by claiming that sending for the best means sending for himself, putting his own head on his shelf for an EP cover."
+          },
+          {
+            "title": "Seven-Beat Multisyllabic '-ery / -ity' Pocket",
+            "description": "Sustained clean internal rhythm across casualty, flattery, salary, anarchy, canopy, vanity, and gravity after his reload."
+          },
+          {
+            "title": "Stark Contrast & Closing Appearance Jabs",
+            "description": "Balanced philosophical writing ('no strings on me, stark contrast') with direct off-the-cuff laughs at Anbu's nose and pores right at time."
+          }
+        ]
+      }
+    ],
+    "notableBars": [
+      {
+        "performer": "iiiBEREALZ",
+        "theme": "One-Rounder — Hannibal Lecter & PenGame Robberies",
+        "bar": "I've said this once before, I'm gonna say it once again: iiiBEREALZ, or you can call man Hannibal Lecter / ... I showed man how to rule the floor properly, they can't level with I so they copied / So many bars been missed, it's a mockery — so many fans been pissed from the robberies!",
+        "explanation": "Establishes his veteran authority immediately by referencing past controversial PenGame verdicts and accusing peers of copying his blueprint."
+      },
+      {
+        "performer": "iiiBEREALZ",
+        "theme": "One-Rounder — PenGame Hit List & Beating the System",
+        "bar": "I'm a vet if we're talking PenGame business, I've got more than a PenGame hit list / I kill a rapper when I leave, bear witness / But even though it's murder, feds can't call a nun to assist them — I'm beating the system!",
+        "explanation": "Combines tight internal rhymes ('business / hit list / witness', 'assist them / system') with classic PenGame veteran bravado."
+      },
+      {
+        "performer": "iiiBEREALZ",
+        "theme": "One-Rounder — Own Head on My Shelf EP Cover",
+        "bar": "Still I can turn man corpse with a thought, I can send a man straight to the morgue / ... Next time if I send for the best, then I send for myself — put my own damn head on my shelf, that's my EP cover!",
+        "explanation": "His cleverest conceptual boast of the round, claiming no opponent matches his standard so he would have to battle himself for cover art."
+      },
+      {
+        "performer": "iiiBEREALZ",
+        "theme": "One-Rounder — Stay in Your Lane / Learner",
+        "bar": "Stay in your lane, I'm swerving past — there's no lane for this learner, dawg / I do what I want 'cause I'm learning fast — now learn this chant!",
+        "explanation": "Bridges driving wordplay seamlessly back into his reloaded 'I've said this once before' hook."
+      },
+      {
+        "performer": "iiiBEREALZ",
+        "theme": "One-Rounder — Casualty / Anarchy / Gravity Pocket",
+        "bar": "Turn Anbu to a casualty — I'm done with the flattery / Aiming for triple my salary... I love me some anarchy, with the storms outside the canopy / ... Hold the boy down like it's gravity!",
+        "explanation": "Demonstrates polished technical control on the reload with an extended seven-beat multisyllabic end-rhyme run."
+      },
+      {
+        "performer": "iiiBEREALZ",
+        "theme": "One-Rounder — Stark Contrast & Ugly Yute Closer",
+        "bar": "Guns cool, yeah, but the pencil's fine — killing with facts, not fiction / See, there are no strings on me, but it's a stark contrast when I speak or grab the mic / ... iiiBEREALZ, and you're just an ugly yute — look at his nose, now look at his pores — Lord, you're a joke!",
+        "explanation": "Blends Iron Man / Ultron ('no strings on me / Stark') wordplay with a blunt, laugh-out-loud physical roast right before time."
+      },
+      {
+        "performer": "ANBU SENSEI",
+        "theme": "One-Rounder — Instant Opening Rebuttal & Fake Rolex",
+        "bar": "Yeah, you said this once before — you won't say that dumb shit again! / iiiBEREALZ? You in silence, they're laughing at this pen! / I'm the best investment of Margs — I ain't got a single day off on this fucking PenGame! / ... Look at both sides of his arms... that's a fake-ass motherfucking Rolex!",
+        "explanation": "Flips iiiBEREALZ's signature slogan on the very first line before roasting his watch completely off the top to trigger Reload #1."
+      },
+      {
+        "performer": "ANBU SENSEI",
+        "theme": "One-Rounder — Pretty Boy Ugly World / Flannels Flip",
+        "bar": "Know that I'm fire like solar sun, I don't give a fuck about panels / I'm the ugly boy in this pretty world, but the money is smashed like Flannels! / ... I'ma put metal in your teeth — Anbu Sensei might be a dentist!",
+        "explanation": "Weaves the exact live showcase branding ('Pretty Boy Ugly World' × 'Flannels') effortlessly into his freestyle pocket."
+      },
+      {
+        "performer": "ANBU SENSEI",
+        "theme": "One-Rounder — Live Smil3z Flow-Steal Reload",
+        "bar": "And I see on the judging panel — let me take this flow from Smil3z: 'Aye Margs, listen bro, just look at this dumb dreadhead!'",
+        "explanation": "Sparks his loudest reload of the night by spotting guest judge Smil3z onstage and mimicking Smil3z's trademark PenGame flow verbatim."
+      },
+      {
+        "performer": "ANBU SENSEI",
+        "theme": "One-Rounder — PenGame Logo, X-Men & Brandz Stray",
+        "bar": "I'm the face of PenGame now, my nigga I feel like the logo / Holding metal in my hand, I'm like Logan... step like Logan and Jean — you're not even the best of the X-Men! / ... I really get pissed off when Brandz wanna come and diss Sensei — fuck that Birmingham little damn bitch, how does he think he can miss the Sensei?!",
+        "explanation": "Stacks Marvel Wolverine/Jean Grey puns straight into an unprompted live diss aimed at Birmingham rival Brandz."
+      },
+      {
+        "performer": "ANBU SENSEI",
+        "theme": "One-Rounder — Full Pitch & Mater Tooth Gap",
+        "bar": "I'm the manager, and I'm the striker, and the defender, and I'm the left-wing, and I'm the cent-mid, and I'm the right-back, and I'm the goalkeeper on this pitch! / ... Now I'm like Lightning McQueen — Mater, you got a gap in your teeth, what you niggas know about Cars?!",
+        "explanation": "Showcases relentless off-the-dome breath control listing every football position before spotting iiiBEREALZ's tooth gap for a Pixar Cars punchline."
+      },
+      {
+        "performer": "ANBU SENSEI",
+        "theme": "One-Rounder — Odin, Sozin, Phineas & Voldemort Closer",
+        "bar": "I'm the father of all of these men and I feel like Odin / Rise this fire for the Lord and I start moving like Sozin / ... One of them Trojans, know that I feel like Odysseus / Man I got a long nose, yeah I'm like Phineas / ... Heart is in the wrong pieces, Voldemort / Anbu Sensei, I ain't gotta write no bars, you know that I'm taking the piss!",
+        "explanation": "Closes his three-minute freestyle marathon with rapid-fire mythology, Avatar, Harry Potter, and a hilarious self-aware Phineas rebuttal to iiiBEREALZ's nose diss."
+      }
+    ],
+    "oddMoments": [
+      "Margs introduced guest judges Smil3z, Domi Dusk, and Efton onstage as 'the future' judging panel for the next tournament, joking immediately that 'Efton ain't gonna give no one no reloads!'",
+      "Anbu Sensei briefly lost mic audio right after his second reload ('Where's my mic, Ish?') just as the hosts declared 'all the way through, no more reloads!' — before ripping straight into his unstoppable closing freestyle.",
+      "Mid-freestyle against iiiBEREALZ, Anbu Sensei suddenly fired an unprompted stray shot at Birmingham battler Brandz ('fuck that Birmingham little damn bitch!')."
+    ],
+    "coolMoments": [
+      "Anbu Sensei looking directly at guest judge Smil3z mid-freestyle and hijacking Smil3z's exact cadence onstage ('let me take this flow from Smil3z!') for an instant reload.",
+      "Anbu Sensei weaving the live event sponsor straight into an off-the-top bar ('I'm the ugly boy in this pretty world, but the money is smashed like Flannels') and flipping iiiBEREALZ's nose jab into 'I got a long nose, yeah I'm like Phineas'.",
+      "iiiBEREALZ's composed veteran delivery on his 'own head on my shelf — that's my EP cover' concept and seven-beat multisyllabic '-ery/-ity' sequence."
+    ],
+    "postBattleContext": "Staged as a fun, off-the-cuff closing exhibition at PenGame's Flannels × Pretty Boy Ugly World event with no formal decision announced onstage by the hosts or guest judges (Smil3z, Domi Dusk, and Efton), the clash still racked up over 116k views on YouTube thanks to Anbu Sensei's viral off-the-dome freestyle display. Lord of the Archives records an independent LOTA verdict.",
+    "judgementSummary": {
+      "verdict": "ANBU SENSEI wins (LOTA Result)",
+      "summary": "With no formal judge tally or host verdict announced at the close of this three-minute exhibition one-rounder, LOTA awards the win to Anbu Sensei. While iiiBEREALZ brought polished veteran penmanship ('EP cover', 'casualty / anarchy / gravity', 'Stark contrast'), Anbu Sensei completely owned the live freestyle brief — flipping iiiBEREALZ's catchphrase and nose jab on the fly, dropping a custom Flannels × Pretty Boy Ugly World bar, stealing judge Smil3z's flow for a huge reload, and reeling off an effortless off-the-dome closing blitz."
+    }
   },
   {
     "id": "pg-2026-ieVtzoqod1s",
@@ -399,11 +1248,13 @@ export const pengameBattles: Battle[] = [
     "competition": "PenGame",
     "subGroup": "2026 Battles",
     "stage": null,
+    "seasonOrder": 26,
+    "customEp": "26x26",
     "winner": "unknown",
     "archiveStatus": "in-progress",
     "statusNote": "Video released",
     "membersOnly": false,
-    "views": "31812"
+    "views": "62280"
   },
   {
     "id": "pg-2026-zvUgc-ONzvw",
@@ -411,7 +1262,7 @@ export const pengameBattles: Battle[] = [
     "mc1": "apd",
     "mc2": "brandz",
     "title": "APD vs BRANDZ",
-    "date": "2026-09-15",
+    "date": "2026-12-09",
     "dateType": "upload",
     "videoUrl": "https://www.youtube.com/watch?v=zvUgc-ONzvw",
     "battlePageEnabled": true,
@@ -420,11 +1271,13 @@ export const pengameBattles: Battle[] = [
     "competition": "PenGame",
     "subGroup": "2026 Battles",
     "stage": null,
+    "seasonOrder": 27,
+    "customEp": "26x27",
     "winner": "unknown",
     "archiveStatus": "in-progress",
-    "statusNote": "Members only",
-    "membersOnly": true,
-    "views": "0"
+    "statusNote": "Video released",
+    "membersOnly": false,
+    "views": "9019"
   },
   {
     "id": "pg-2026-vkuJmnTfhVw",
@@ -468,11 +1321,1011 @@ export const pengameBattles: Battle[] = [
     "membersOnly": true,
     "views": "0"
   },
-  { "id": "pg-cl-2026-sf2-anbu-sensei-vs-whoisorion", "slug": "cl-2026-sf2-anbu-sensei-vs-whoisorion", "mc1": "anbu-sensei", "mc2": "whoisorion", "title": "ANBU SENSEI vs WHOISORION", "date": "2026-11-25", "theme": "pengame", "season": "Champions League", "competition": "Champions League", "subGroup": "Semi-finals · Ministry of Sound", "stage": "Semi-final", "customEp": "SF2", "seasonOrder": -6, "winner": "unknown", "statusNote": "Video released", "archiveStatus": "in-progress", "membersOnly": false, "battlePageEnabled": true, "videoUrl": "https://www.youtube.com/watch?v=FsYVvA3eWvQ", "views": "65k" },
-  { "id": "pg-cl-2026-sf1-rp-vs-dan-dannah", "slug": "cl-2026-sf1-rp-vs-dan-dannah", "mc1": "rp", "mc2": "dan-dannah", "title": "RP vs DAN DANNAH", "date": "2026-11-21", "theme": "pengame", "season": "Champions League", "competition": "Champions League", "subGroup": "Semi-finals · Ministry of Sound", "stage": "Semi-final", "customEp": "SF1", "seasonOrder": -5, "winner": "unknown", "statusNote": "Video released", "archiveStatus": "in-progress", "membersOnly": false, "battlePageEnabled": true, "videoUrl": "https://www.youtube.com/watch?v=MOF02bhg-ZY", "views": "54k" },
-  { "id": "pg-cl-2026-qf1-rp-vs-skamz", "slug": "cl-2026-qf1-rp-vs-skamz", "mc1": "rp", "mc2": "skamz", "title": "RP vs SKAMZ", "date": "2026-10-18", "theme": "pengame", "season": "Champions League", "competition": "Champions League", "subGroup": "Quarter-finals · Ministry of Sound", "stage": "Quarter-final", "customEp": "QF1", "seasonOrder": -4, "winner": "unknown", "statusNote": "Video released", "archiveStatus": "in-progress", "membersOnly": false, "battlePageEnabled": true, "videoUrl": "https://www.youtube.com/watch?v=B3XY1EIUvnI" },
-  { "id": "pg-cl-2026-qf2-dan-dannah-vs-kmarh", "slug": "cl-2026-qf2-dan-dannah-vs-kmarh", "mc1": "dan-dannah", "mc2": "kmarh", "title": "DAN DANNAH vs KMARH", "date": "2026-10-18", "theme": "pengame", "season": "Champions League", "competition": "Champions League", "subGroup": "Quarter-finals · Ministry of Sound", "stage": "Quarter-final", "customEp": "QF2", "seasonOrder": -3, "winner": "unknown", "statusNote": "Video released", "archiveStatus": "in-progress", "membersOnly": false, "battlePageEnabled": true, "videoUrl": "https://www.youtube.com/watch?v=wgrfGYzQQm0", "views": "70k" },
-  { "id": "pg-cl-2026-qf3-whoisorion-vs-monroe", "slug": "cl-2026-qf3-whoisorion-vs-monroe", "mc1": "whoisorion", "mc2": "monroe", "title": "WHOISORION vs MONROE", "date": "2026-10-18", "theme": "pengame", "season": "Champions League", "competition": "Champions League", "subGroup": "Quarter-finals · Ministry of Sound", "stage": "Quarter-final", "customEp": "QF3", "seasonOrder": -2, "membersOnly": false, "battlePageEnabled": true, "videoUrl": "https://www.youtube.com/watch?v=6GnZKa2E9lA", "winner": "unknown", "statusNote": "Video released", "archiveStatus": "in-progress" },
+  {
+    "id": "pg-cl-2026-sf2-anbu-sensei-vs-whoisorion",
+    "slug": "cl-2026-sf2-anbu-sensei-vs-whoisorion",
+    "mc1": "anbu-sensei",
+    "mc2": "whoisorion",
+    "title": "ANBU SENSEI vs WHOISORION",
+    "date": "2026-11-25",
+    "dateType": "upload",
+    "theme": "pengame",
+    "season": "Champions League",
+    "competition": "Champions League",
+    "subGroup": "Semi-finals · Ministry of Sound",
+    "stage": "Semi-final",
+    "customEp": "SF2",
+    "seasonOrder": -6,
+    "winner": "anbu-sensei",
+    "resultSource": "official",
+    "statusNote": "Official Early Access vote — Anbu Sensei advances to Dec 13 Final",
+    "archiveStatus": "complete",
+    "membersOnly": false,
+    "battlePageEnabled": true,
+    "videoUrl": "https://www.youtube.com/watch?v=FsYVvA3eWvQ",
+    "views": "93k",
+    "host": "Margs & Ish",
+    "clashSummary": "ANBU SENSEI and WHOISORION headlined the final battle of the night at London's Ministry of Sound in the second Semi-Final (SF2) of the 2026 PenGame Champions League, with the last spot in the December 13th Grand Final on the line. Co-hosted by Margs and Ish—with Beano brought up to handle the coin toss—the clash opened with immediate onstage friction and loud crowd energy before Anbu Sensei called heads, lost the toss, and was forced to go first.\n\nAnbu Sensei opened Round 1 aggressively, attacking Orion's supposed rebrand by accusing him of lifting his style from Ren and Zen ('bro you should have rebranded your pen... you stole that bar about HIV from Zen') and accusing Margs of handing Orion cheap reloads. After earning a reload off his 'cancer infesting chemo' closer, Anbu pressed forward with Majin Buu and Pillsbury Doughboy weight jabs, clever Henry VIII / 'garden shedding' wordplay warning Margs not to protect a snake, and a punchy 'Who is O-' nameflip closer ('who is old Biden? ... who is old hiding? ... this little dip is for WhoIsOrion').\n\nWhoIsOrion detonated Ministry of Sound in his Round 1 reply, triggering multiple reloads across a clinical, crowd-commanding performance. He opened mocking Anbu's Slim Shady cadence ('this square don't fit in a block like Tetris'), referencing John Wick putting Skamz in a chokehold, claiming Anbu should have lost to Basher, and flipping Ozempic jabs into 'I'm carrying Anbu's casket, I'll show you a deadlift.' Orion then tore into Anbu's streaming persona ('Hello, Anbu Reacts... I don't subscribe to your shit, but you get my followers when I hit you with a submachine'), mocked Monroe's trumpet line ('when he blows his nose, it sounds like a tuba'), and brought the house down with his viral LC Exposure closer—calling out Anbu for censoring his screen evidence ('Me and Drizz ain't friends, but we got respect for not blurring the screen and evidence... we know you watch Asian porn cause you were a pussy and you censored it') and challenging Anbu not to have Margs edit the clip down.\n\nRound 2 escalated the intensity even further. Anbu Sensei opened sharply with an Ozempic weight flip, accused Orion of stealing from Ren while attacking Skamz, and landed a clever double entendre pairing Harvey Price with Batman villain Two-Face ('Harvey Price with a tenner, the flip of a coin—Harvey dented!'). Turning Orion's anticipated wheelchair angle back on his stamina ('put you in the wheelchair meant for my mum—you'd do it yourself if you ran two laps'), Anbu shifted into a relentless flow switch featuring Jon Jones MMA imagery, Black Death wordplay, and a Kung Fu Panda closer ('look like Po, nigga, I'm Tai Lung').\n\nWhoIsOrion answered Round 2 with ruthless shock value and theatrical versatility. He opened with a chain of wheelchair wordplay ('just like your mummy, you needed a push... only your mum will chair for you, we don't wanna wheel him'), cited Anbu's losses to LC and Drizz, and dropped the room-shaking 'ever since they caught him bashing, he ain't been feeling himself' double entendre alongside brutal maternal lines. Calling out Anbu for befriending female battlers (Meg, Char B, and Kutch) and mimicking Kandi, Orion delivered his standout theatrical sequence of the round—mimicking a robotic Stephen Hawking / Jarvis voice machine ('I wish I never had you, stop feeding me cat food... this the only way I can stand you')—before closing by calling Anbu by his government name, Elijah.\n\nRound 3 delivered pure comedy, anime technicality, and unforgettable stage theatrics. Anbu Sensei opened with his potato and 'twin you ate in the womb' lines—causing Orion to laugh onstage that he had predicted the angle—before mixing JDZ Media 'boot' imagery, Paid in Full / RICO wordplay, and WWE Roman Reigns / SmackDown bars. Anbu earned a huge comedic reload with his 'Thomas the Tank / congestion charges / toilet looking like a Blackwall Tunnel / sat on your phone, came out with an iPad' sequence, then closed with Jujutsu Kaisen ('Hollow Purple... Domain Expansion') and dismissed Orion's predictable wheelchair angles.\n\nWhoIsOrion closed the night with a chaotic, triple-reloaded Round 3 built around storytelling and props. He detailed Anbu buying flowers at a PenGame event only for Skamz to take his girl home ('gave her a ring and you fell for her, shame you ain't got Owen's heart... left a hole in your chest like Tony Stark... Skamz had her in the back of the bus, and the bitch won't stand like Rosa Parks'), mocked Anbu for threatening to sue PenGame and LC, and hit an Elon Musk / Tesla robot punchline. Orion then orchestrated the 'get-back of the season' for Sevz—having Sevz throw a condom prop at Anbu as payback for Anbu's past Kutch clip—before rattling off a viral 'everyone hates you' roll-call ('Sevz don't rate ya, Margs don't rate ya, George don't rate ya... even security don't rate ya!') and shutting down the stage with a lethal double-entendre closer ('hit man with a condom slap, I told you I would wrap this dickhead... lay text on the floor... let the Magnum pop... stay protected: mission abort'). Under PenGame's Early Access voting system, Anbu Sensei officially won the member vote to advance to the December 13th Final against Dan Dannah—a verdict that sparked widespread debate online, where a large majority of YouTube commenters felt WhoIsOrion had taken the live clash.",
+    "performanceAnalysis": [
+      {
+        "performer": "ANBU SENSEI",
+        "overview": "ANBU SENSEI officially advanced to the Champions League Final via PenGame's Early Access member vote after delivering three high-velocity, punch-dense rounds at Ministry of Sound. Despite losing the coin toss and facing a fiercely vocal crowd backing Orion's theatrics, Anbu stayed locked into sharp wordplay—from his Round 1 'garden shedding' and 'Who is old Biden' flips to his Round 2 'Harvey Dent' / 'Tai Lung' cadence switch and his reloaded Round 3 'Thomas the Tank / Blackwall Tunnel / iPad' comedy run.",
+        "lyricalThemes": "Orion's rebrand and stolen HIV/Ren/Zen styles; Margs favouritism and cheap reloads; cancer infesting chemo; Majin Buu and Pillsbury Doughboy; Henry VIII beheading and 'garden shedding' snake wordplay; 'Who is old Biden / hiding' nameflips; Ozempic weight loss; Harvey Price / Harvey Dent coin flip; wheelchair stamina flip; Jon Jones MMA and Black Death; Kung Fu Panda Po vs Tai Lung; ate his twin in the womb; JDZ boot; Paid in Full / RICO; Roman Reigns SmackDown; Thomas the Tank, Blackwall Tunnel, and iPad; Jujutsu Kaisen Hollow Purple and Domain Expansion; Kandi rematch chokes.",
+        "keyTechnicalHighlights": [
+          {
+            "title": "Round 1: 'Garden Shedding' & 'Who Is Old Biden' Nameflips",
+            "description": "Paired a layered double meaning ('garden shedding' / 'guarding, shedding' a snake) with a rhythmic closing sequence flipping WhoIsOrion's name across 'old Biden' and 'old hiding.'"
+          },
+          {
+            "title": "Round 2: 'Harvey Price / Harvey Dent' & Kung Fu Panda Flow Switch",
+            "description": "Blended British pop culture with Batman's Two-Face coin flip before accelerating through Jon Jones, Black Death, and a sharp 'look like Po, I'm Tai Lung' closer."
+          },
+          {
+            "title": "Round 3: 'Thomas the Tank / Blackwall Tunnel / iPad' Reload",
+            "description": "Showcased self-aware comedic timing ('I like dumb jokes!'), earning a full Round 3 reload with rapid-fire visual absurdity about congestion charges and squashing a phone into an iPad."
+          },
+          {
+            "title": "Round 3: Jujutsu Kaisen 'Hollow Purple / Domain Expansion'",
+            "description": "Acknowledged his niche anime style directly onstage before threading Gojo's Hollow Purple and Domain Expansion seamlessly into his closing pocket."
+          }
+        ]
+      },
+      {
+        "performer": "WHOISORION",
+        "overview": "WHOISORION delivered one of the most complete, crowd-commanding performances of the 2026 Champions League—combining blistering multi-reloaded Round 1 personals, theatrical Round 2 voice acting, and an unforgettable Round 3 prop finale that convinced a majority of public YouTube commenters he had won the clash. Even in official elimination via the Early Access vote, Orion's versatility, timing, and stage ownership cemented his status as one of the platform's premier live performers.",
+        "lyricalThemes": "Slim Shady mimicry and Tetris block; John Wick chokehold on Skamz; Basher and Drizz callbacks; Ozempic vs casket deadlift; 'Anbu Reacts' Twitch / submachine wordplay; LC Exposure proof ('goon / gooner'); Monroe trumpet and tuba nose; Mount Rushmore and Everest; Drizz screen evidence and censored Asian porn; R. Kelly; wheelchair 'chair / wheel him' puns; 'bashing / feeling himself'; Meg, Char B, and Kutch; Kandi comparison; Stephen Hawking / Jarvis machine voice; Elijah name drop; flowers, Skamz, Owen Hart, Tony Stark, Oyster card, and Rosa Parks; suing PenGame and LC; ChatGPT / Tesla robot; Sevz condom prop payback; 'everyone hates you' roll-call; 'wrap this dickhead / latex / Magnum / mission abort.'",
+        "keyTechnicalHighlights": [
+          {
+            "title": "Round 1: 'Anbu Reacts / Submachine' & Censored Screen Closer",
+            "description": "Triggered multiple reloads by dismantling Anbu's streaming persona with Twitch/gun wordplay ('subscribe / followers / submachine') before landing the viral LC Exposure screen-blur closer."
+          },
+          {
+            "title": "Round 2: Stephen Hawking / Jarvis Voice-Machine Routine",
+            "description": "Elevated the wheelchair angle into unforgettable theatre by adopting a robotic text-to-speech cadence delivering 'I wish I never had you... this the only way I can stand you.'"
+          },
+          {
+            "title": "Round 3: Owen Hart, Tony Stark & Rosa Parks Storytelling Run",
+            "description": "Wove backstage PenGame gossip about Anbu's flowers and Skamz into back-to-back cultural haymakers linking Owen Hart, Iron Man, Oyster cards, and Rosa Parks."
+          },
+          {
+            "title": "Round 3: Sevz Condom Prop & 'Wrap This Dickhead / Magnum' Finale",
+            "description": "Turned stage chaos and Sevz's condom-toss payback into a triple-reloaded closer packed with layered wordplay ('wrap this dickhead', 'latex / lay text', 'Magnum pop', 'mission abort')."
+          }
+        ]
+      }
+    ],
+    "notableBars": [
+      {
+        "performer": "ANBU SENSEI",
+        "theme": "Round 1 — Rebrand Your Pen, Zen & Cancer Infesting Chemo",
+        "bar": "How can you claim that you came with a rebrand, bro you should have rebranded your pen! / You stole that bar about HIV from that guy that burned your head — it was Zen! / ... How can you stand here proud when you copied off Ren's whole style to try win it? / ... If Star Relief is the sign for the brand, you're a cancer infesting chemo!",
+        "explanation": "Anbu opens the semi-final accusing Orion of recycling Ren and Zen's styles and questioning Margs' favouritism, earning his first reload of the night."
+      },
+      {
+        "performer": "ANBU SENSEI",
+        "theme": "Round 1 — Henry VIII & 'Garden Shedding' Snake Wordplay",
+        "bar": "You think you're on smoke like a 3.5, well like Henry the 8th, I'm beheading / There ain't an ounce of strain for this clash, no more than a weed in a garden bedding / Margs, please don't protect this snake, I don't want to see you garden shedding!",
+        "explanation": "Chains cannabis measurements and Tudor history into a slick double entendre on 'garden shedding' (guarding a snake that sheds its skin)."
+      },
+      {
+        "performer": "ANBU SENSEI",
+        "theme": "Round 1 — 'Who Is Old Biden / Hiding' Nameflip Closer",
+        "bar": "Copped your style from Ren and Zen at every event, bro — who is old Biden? / I'm in charge, you fell cause you don't listen to presidents — who is old Biden? / Sneak your girl in at every event, she cannot be leng, bro — who is old hiding? / You ain't getting no consolation, this little dip is for WhoIsOrion!",
+        "explanation": "Closes Round 1 by bending Orion's moniker phonetically across presidential and relationship jabs."
+      },
+      {
+        "performer": "ANBU SENSEI",
+        "theme": "Round 2 — Ozempic Weight & Harvey Price / Harvey Dent",
+        "bar": "When you came back on the platform, your skill went up — now you hold less weight like you're taking Ozempic! / ... Looking like Harvey Price with a tenner, the flip of a coin — Harvey dented!",
+        "explanation": "Flips 'holding less weight' into Ozempic wordplay before fusing Harvey Price with Two-Face (Harvey Dent's coin flip)."
+      },
+      {
+        "performer": "ANBU SENSEI",
+        "theme": "Round 2 — Wheelchair Two Laps, Jon Jones & Black Death",
+        "bar": "Put you in the wheelchair meant for my mum — but you'd do it yourself if you ran two laps! / ... Daniel, call me DC — yeah I'm Jon Jones, you're gonna see me kicking with fat men in London / See you as the plague, they call me a rat cause I'm causing a Black Death!",
+        "explanation": "Pre-empts Orion's wheelchair angle by roasting his fitness, then accelerates through UFC and medieval plague imagery."
+      },
+      {
+        "performer": "ANBU SENSEI",
+        "theme": "Round 2 — Kung Fu Panda 'Po vs Tai Lung' Closer",
+        "bar": "Wait, you really thought I was done? You're a fat motherfucker... / They already know that I drill my soul, I'm king with a blade, it's the size of my thumb / Look like Po, nigga, I'm Tai Lung!",
+        "explanation": "Caps his breathless Round 2 flow switch by casting himself as Kung Fu Panda villain Tai Lung against Orion's Po."
+      },
+      {
+        "performer": "ANBU SENSEI",
+        "theme": "Round 3 — Ate Your Twin in the Womb & JDZ Boot",
+        "bar": "Don't give me a spud, you fucking potato — I'll chip your tooth into Lays and fries / You had a twin that you ate in the womb, that's the reason you came out looking this size! / ... I'll hit you with a JDZ, cause it's nothing but boot when I aim for your eyes!",
+        "explanation": "Pairs absurd prenatal size comedy with classic UK grime wordplay linking JDZ Media and kicking someone's face."
+      },
+      {
+        "performer": "ANBU SENSEI",
+        "theme": "Round 3 — Thomas the Tank, Blackwall Tunnel & Sat on Your Phone",
+        "bar": "You got a face like Thomas the Tank — you don't really want smoke like an actual funnel! / When you eat, you're congestion charges — toilet looking like a Blackwall Tunnel! / Sat on your phone, came out with an iPad — not everybody on earth needs free speech!",
+        "explanation": "Anbu's biggest comedic reload of the night ('I like dumb jokes!'), turning London traffic and weight jokes into instant laughs."
+      },
+      {
+        "performer": "ANBU SENSEI",
+        "theme": "Round 3 — Jujutsu Kaisen Hollow Purple & Predictable Wheelchair",
+        "bar": "Anime bars are a niche, that's true, not everyone here is understanding — leave him Hollow with Purple blood, bow, stomach's the Domain Expansion! / ... Same damn battle with Kandi twice, same bars, you somehow choked that night / Nigga, I knew you were bringing the wheelchair — you're predictable, shit's so light!",
+        "explanation": "Weaves Jujutsu Kaisen techniques directly into a dismissal of Orion's past chokes and expected wheelchair angles."
+      },
+      {
+        "performer": "WHOISORION",
+        "theme": "Round 1 — Slim Shady, Tetris & Casket Deadlift",
+        "bar": "You got a fucked up face and a fucked up fetish — big baby, you in Slim Shady, it's sad how you copying Em, pathetic! / All that aggression got me puzzled, this square don't fit in a block like Tetris! / ... I've been gymming, this can't be Ozempic — don't believe me, it's calm, I'm carrying Anbu's casket, I'll show you a deadlift!",
+        "explanation": "Shuts down Ozempic weight jabs right out of the gate by turning gym terminology into a lethal 'casket / deadlift' punchline."
+      },
+      {
+        "performer": "WHOISORION",
+        "theme": "Round 1 — 'Anbu Reacts' & Submachine Reload",
+        "bar": "Hello, Anbu Reacts — adjust the screen, watch me squeeze and attack! / ... I've killed you here and on your stream — I don't subscribe to your shit, but you get my followers when I hit you with a submachine!",
+        "explanation": "Sparks Orion's first massive Round 1 reload by flipping streaming terms ('subscribe', 'followers') into automatic weaponry ('submachine')."
+      },
+      {
+        "performer": "WHOISORION",
+        "theme": "Round 1 — Gooner, Monroe's Tuba & Censored Screen Closer",
+        "bar": "This time LC showed us the proof: you're not a goon, you're a gooner! / Monroe wanted a trumpet for me, the joke is he could have used it — when he blows his nose, it sounds like a tuba! / ... Me and Drizz ain't friends, but we got respect for not blurring the screen and evidence — but we know you watch Asian porn cause you were a pussy and you censored it! / LC Exposure — you said you don't care, but you made Margs edit it out! If you ain't embarrassed and you own your shit, this time don't take the clip down!",
+        "explanation": "The defining Round 1 haymaker—reloaded twice in the room and featured in the video's cold open."
+      },
+      {
+        "performer": "WHOISORION",
+        "theme": "Round 2 — Wheelchair 'Chair / Wheel Him' & Feeling Himself",
+        "bar": "Just like your mummy, you needed a push — you wasn't on a roll, you had movement! / Only your mum will chair for you, we don't wanna wheel him, man blew it! / ... Varntae, you should have slapped him — ever since they caught him bashing, he ain't been feeling himself!",
+        "explanation": "Stacks double meanings on 'chair / cheer' and 'wheel him / wheel-up' before flipping 'feeling himself' into a devastating exposure jab."
+      },
+      {
+        "performer": "WHOISORION",
+        "theme": "Round 2 — Befriending Meg, Char B & Kutch & Mimicking Kandi",
+        "bar": "You never pull G-strings like a Tarzan, you ain't picked in the end — you befriended Meg, Char B and Kutch for the chance you can hit one of them! / ... If I'm mimicking Ren, this brother's mimicking Kandi — you mention horrific events like the chicks in the Thames, for the black girls that died I'mma make sure you're visiting them!",
+        "explanation": "Rebuts Anbu's Ren-biting claim by comparing Anbu's shock angles to Kandi and calling out his backstage reputation."
+      },
+      {
+        "performer": "WHOISORION",
+        "theme": "Round 2 — Stephen Hawking / Jarvis Machine-Voice Scheme",
+        "bar": "Your mum is a non-walking Timmy Burch, Joe Swanson, Transformer, Stephen Hawking! / ... My vision is better like Jarvis, she needs a machine to talk like: 'Anbu, don't say you're a bad yute, pussy — I wish I never had you, stop feeding me cat food, and I wish you were gone like your dad too! This the only way I can stand you!'",
+        "explanation": "Orion's viral theatrical centerpiece of Round 2, performing a robotic speech-synthesizer impression capped by a brutal 'stand you' double entendre."
+      },
+      {
+        "performer": "WHOISORION",
+        "theme": "Round 3 — Flowers, Skamz, Owen Hart, Tony Stark & Rosa Parks",
+        "bar": "God is my witness: he bought flowers for his bitch at a PenGame event a few months ago — then Skamz took her home and dicked it! / ... How you let your girl get grabbed by Skamz? A man got scammed! / It's dark — you gave her a ring and you fell for her, it's a shame that you ain't got Owen's heart! / Left a hole in your chest like Tony Stark / PTSD from Oyster cards — Skamz had her in the back of the bus, and the bitch won't stand like Rosa Parks!",
+        "explanation": "Relentless Round 3 storytelling chaining Owen Hart, Iron Man, Oyster cards, and Rosa Parks into one breath-stealing scheme."
+      },
+      {
+        "performer": "WHOISORION",
+        "theme": "Round 3 — Sevz Condom Prop & 'Even Security Don't Rate Ya'",
+        "bar": "How you carrying a toy for Kutch just to get Sevz in a clip? Revenge is a bitch — since he's a virgin, throw a condom at this prick! / Sevz don't rate ya! Margs don't rate ya! George don't rate ya! ... Flowers hate ya! Tissues hate ya! One sec — even security don't rate ya!",
+        "explanation": "Turns Sevz's condom-toss payback and an escalating roster list into pure Ministry of Sound mayhem."
+      },
+      {
+        "performer": "WHOISORION",
+        "theme": "Round 3 — Wrap This Dickhead, Latex & Mission Abort Closer",
+        "bar": "First round: bars! Second round: flows! Third round: props! This man is a pisshead! / Hit man with a condom slap — I told you I would wrap this dickhead! / And latex on the floor — pick one, let the Magnum pop, this nigga got warts / I just showed you the baby — yeah, then I stay protected: mission abort!",
+        "explanation": "Caps the triple-reloaded finale by tying his entire three-round gameplan together through razor-sharp contraceptive double entendres ('wrap', 'latex / lay text', 'Magnum', 'mission abort')."
+      }
+    ],
+    "oddMoments": [
+      "Right before Round 1, Margs teased co-host Ish ('This is one of your best performances, you still got a job') only for Ish's microphone to cut out immediately ('Is that a jinxed it? What, it's not working?'), while Beano was called up purely to flip the coin ('got a fresh trim for no reason').",
+      "At the start of Anbu Sensei's Round 3, Orion burst out laughing mid-verse on the 'ate your twin in the womb' line, interrupting to say 'I predicted this one! You saw my other battle — now he knows how it feels!'",
+      "During Orion's Round 3 'get-back of the season' prop moment, Sevz threw a condom at Anbu as payback for an earlier clip involving Kutch—but missed Anbu's chest completely, drawing loud laughs from the hosts ('He missed! You're supposed to throw it at his chest, man!').",
+      "Orion's Round 3 'John might...' and 'even security don't rate ya' roll-call caused repeated stoppages and reloads onstage, with Orion pacing the stage declaring 'This is my house! Everything I wanna do on the stage I can do!'"
+    ],
+    "coolMoments": [
+      "WhoIsOrion triggering back-to-back Round 1 reloads with his 'Anbu Reacts / submachine' scheme and viral LC Exposure screen-blur closer.",
+      "Anbu Sensei's seamless Round 2 cadence switch from 'Harvey Price / Harvey Dent' into Jon Jones, Black Death, and Kung Fu Panda ('look like Po, I'm Tai Lung').",
+      "WhoIsOrion's theatrical Round 2 Stephen Hawking / Jarvis robotic voice impression landing the devastating 'this the only way I can stand you' punchline.",
+      "Anbu Sensei's self-aware Round 3 comedic reload ('Thomas the Tank / Blackwall Tunnel / sat on your phone, came out with an iPad') followed immediately by Orion's triple-reloaded Rosa Parks and Magnum closer."
+    ],
+    "postBattleContext": "At the close of the Ministry of Sound broadcast, the hosts announced that PenGame Early Access members held the exclusive vote from 6 PM until the following Sunday to decide the final spot for December 13th. On 30 November 2026, PenGame officially confirmed via its Finals announcement video ('ANBU SENSEII vs DAN DANNAH') that Anbu Sensei won the vote to advance to a blockbuster Champions League Final rematch against Dan Dannah. The official decision sparked heated backlash across YouTube comments on both the battle and the Finals announcement, with a large share of fans arguing WhoIsOrion won the live clash and criticizing the Early Access voting format.",
+    "judgementSummary": {
+      "verdict": "ANBU SENSEI wins (Official Early Access Vote)",
+      "summary": "Anbu Sensei officially won PenGame's Early Access member vote to secure the second spot in the December 13, 2026 Champions League Final against Dan Dannah. Across three intense rounds at Ministry of Sound, Anbu brought blistering flow switches, clever wordplay ('garden shedding', 'Harvey Dent', 'Blackwall Tunnel', 'Domain Expansion'), and relentless direct combativeness. However, the result proved one of the most fiercely debated verdicts of the 2026 season: WhoIsOrion's crowd control, multiple reloads, viral LC Exposure closer, Round 2 Stephen Hawking voice routine, and Round 3 Rosa Parks / Sevz prop finale led a clear majority of public YouTube commenters to argue Orion edged the live battle."
+    }
+  },
+  {
+    "id": "pg-cl-2026-sf1-rp-vs-dan-dannah",
+    "slug": "cl-2026-sf1-rp-vs-dan-dannah",
+    "mc1": "rp",
+    "mc2": "dan-dannah",
+    "title": "RP vs DAN DANNAH",
+    "date": "2026-11-21",
+    "dateType": "upload",
+    "theme": "pengame",
+    "season": "Champions League",
+    "competition": "Champions League",
+    "subGroup": "Semi-finals · Ministry of Sound",
+    "stage": "Semi-final",
+    "customEp": "SF1",
+    "seasonOrder": -5,
+    "winner": "dan-dannah",
+    "resultSource": "official",
+    "statusNote": "Official Early Access vote — Dan Dannah advances to Dec 13 Final",
+    "archiveStatus": "complete",
+    "membersOnly": false,
+    "battlePageEnabled": true,
+    "videoUrl": "https://www.youtube.com/watch?v=MOF02bhg-ZY",
+    "views": "59k",
+    "host": "Margs & Ish",
+    "clashSummary": "TheRealRP and DAN DANNAH opened the 2026 PenGame Champions League Semi-Finals at London's Ministry of Sound with the first ticket to the December 13th Grand Final on the line. Following a coin toss handled by Kid, RP called tails, won the toss, and elected to send PenGame veteran Dan Dannah first—setting up an electric clash between Dan's polished, booming stage command and RP's fearless Midlands underdog grit.\n\nDan Dannah started Round 1 with trademark championship presence, rallying the crowd on his 'Let me hear you say war!' intro before opening with biblical and street imagery ('if I see red, I'll split you in two just like Moses parted the sea... this is more than art, this is artillery'). Dan dismissed RP's semi-final path as lucky ('only here cause Skamz choked his verse') and looked straight past him toward the finals ('it's gonna be me against Anbu or Orion on that side'), weaving Malcolm in the Middle, Falcon, and half-Arab/half-Caucasian mountain wordplay before roasting RP's wardrobe ('you dress like nobody pays you... you look like an uncle, you still get fathered').\n\nRP fired back in Round 1 with fearless irreverence and instant comedic momentum, insisting he rises to the occasion every time people write him off. After mocking Dan's large head, heavy sweating, and lack of a neck ('you can't put Dan Dannah in a headlock cause he ain't got no neck, he'll duck it'), RP detonated the room for a huge reload with a seamless six-movie Martin Lawrence scheme ('looks like a smacked-out Martin Lawrence—and this is Open Season, some Death at a Funeral hype, if I got Nothing to Lose, bring Bad Boys to your Big Momma's House, but I don't wanna do Life!'). Riding the wave, RP dropped Bernie Mac bars, called Dan 'a fucking nerd like Stax,' and celebrated his Cinderella climb 'from an Academy kid to the semi-finals.'\n\nRound 2 saw Dan Dannah lock into ruthless, high-precision punchlines that earned a big mid-verse reload. Labeling RP 'another Academy prospect thinking he can contest—this is my conquest,' Dan threw sharp callbacks to Skamz and Roose, delivered 'you ain't got no bark, no bite, you just smell like dog—woof! ... put my hands in your face like a clock,' and broke down RP's initials with surgical venom: 'How is this guy taller than me, these times you can't even raise a bar?! ... Just call you racist, now RP's trying to flip the script and do bare PR! ... Boy tryna roleplay a gangsta, we all know RP's not G—if you wanna blow up on PenGame, I'll hit you with an RPG!'\n\nRP answered Round 2 over a Producer Pax instrumental by pressing Dan's physical appearance and street authenticity ('Daniel—why'd you sweat like a fiend? ... when I'm on about moving bricks, I ain't on about moving bricks of Lego!'). He threatened to fix Dan's dental work, dubbed him a 'sweaty neckless rat,' mocked his chin when he grins, and closed with a cheeky Midlands punchline shouting out Relapse ('don't think that I won't go bingo with Relapse and run a train on your nan—cause I will!').\n\nRound 3 delivered peak semi-final intensity from both MCs. Dan Dannah came out cooking—earning another reload as he brushed off mother jokes ('say some shit about my marj, oh please!'), declared 'this is PenGame, not Endgame, I'm a Titan like Thanos if I snap out,' and tore into RP's résumé ('named RP because your raps are poor... Birmingham don't even rate you bro, you already got spun by Drizz, clashed Varntae, got sonned by him'). Dan closed clinically with 'back out the tool like Go-Go Gadget... being disrespectful might get you the moment, but what you gonna do when the time is past?'\n\nRP emptied everything he had left in an emotional, high-speed Round 3 that earned a massive reload and brought Ministry of Sound to its feet. Rallying the Midlands, he declared 'I grew up with an Arabic name around racists—how am I done? I was born for surviving!' before tearing through a breathtaking multisyllabic flow switch ('resorting to biting like I was warring with Tyson, tighter than the jaws of a lion... getting you dead and buried up in a cemetery'). RP finished by auditing Dan's controversial recent wins—bringing up Storm, Sevz, Trappy ('you might have beat Trappy on paper, but everyone knows that you never won that'), and Zen—before both MCs shared warm mutual respect ('Big love, Dan, man!'). Following the Early Access member vote, Dan Dannah officially advanced to the December 13th Champions League Final to face Anbu Sensei.",
+    "performanceAnalysis": [
+      {
+        "performer": "DAN DANNAH",
+        "overview": "DAN DANNAH booked his ticket to the 2026 Champions League Final with a composed, championship-grade performance built on booming delivery, ruthless structural discipline, and surgical dismantling of RP's initials and résumé. Earning decisive reloads in Rounds 2 and 3, Dan systematically framed the clash as a veteran headliner schooling an overmatched Academy Cinderella story.",
+        "lyricalThemes": "Moses parting the sea and artillery; Skamz choking his verse; looking ahead to Anbu or Orion in the final; eyebrows and Malcolm in the Middle; half-Arab / half-Caucasian mountains; Academy prospect vs conquest; Skamz and Roose callbacks; hands in your face like a clock; RP / PR / roleplay / RPG acronym teardown; PenGame vs Endgame Thanos Titan; theory vs practical; 'RP because your raps are poor'; Drizz and Varntae losses; Go-Go Gadget; substance over disrespectful moments.",
+        "keyTechnicalHighlights": [
+          {
+            "title": "Round 1: 'Moses / Artillery' & Looking Straight Past RP",
+            "description": "Set an immediate big-stage standard, flexing veteran comfort at Ministry of Sound by openly discussing his December 13th final matchup mid-round."
+          },
+          {
+            "title": "Round 2: RP / PR / Roleplay / RPG Acronym Teardown",
+            "description": "Dan's reloaded centrepiece of Round 2, flipping RP's initials four ways in one breath—from 'taller than me, can't raise a bar' to 'PR', 'roleplay', and 'RPG.'"
+          },
+          {
+            "title": "Round 3: 'PenGame Not Endgame' Thanos & Theory/Practical Pocket",
+            "description": "Combined Marvel imagery with razor-sharp battle critique ('he's more theatrical, I'm on violence... with theory, so I'll show you the practical')."
+          },
+          {
+            "title": "Round 3: 'Raps Are Poor' & 'Time Is Past' Championship Closer",
+            "description": "Audited RP's losses to Drizz and Varntae before dismissing shock humour with a poised closer ('being disrespectful might get you the moment, but what you gonna do when the time is past?')."
+          }
+        ]
+      },
+      {
+        "performer": "TheRealRP",
+        "overview": "TheRealRP turned in a fearless, crowd-pleasing semi-final showing that vindicated his remarkable Academy-to-Semis Cinderella run. Combining hilarious British comedy (his reloaded six-film Martin Lawrence scheme), raw autobiographical grit ('grew up with an Arabic name around racists'), and a blistering Round 3 multisyllabic flow switch, RP pushed the tournament veteran hard from bell to bell before bowing out with huge respect.",
+        "lyricalThemes": "Sweaty muppet and no neck / headlock ducking; six-movie Martin Lawrence scheme (Open Season, Death at a Funeral, Nothing to Lose, Bad Boys, Big Momma's House, Life); Bernie Mac and 30 racks; Stax nerd jab; Academy kid to semi-finals; Daniel sweating and Lego bricks; Relapse bingo nan joke; Midlands pride; Arabic name around racists; Tyson biting / jaws of a lion / cemetery flow switch; auditing Dan's battles vs Storm, Sevz, Trappy, and Zen; halal/haram pig bar; wearing the same vest.",
+        "keyTechnicalHighlights": [
+          {
+            "title": "Round 1: Six-Movie Martin Lawrence Scheme Reload",
+            "description": "Triggered an instant Ministry of Sound reload by threading Open Season, Death at a Funeral, Nothing to Lose, Bad Boys, Big Momma's House, and Life into a single punchy run."
+          },
+          {
+            "title": "Round 2: Producer Pax Pocket & Relapse Bingo Closer",
+            "description": "Balanced aggressive street counters ('when I'm on about moving bricks, I ain't on about Lego') with classic tongue-in-cheek Midlands shock comedy."
+          },
+          {
+            "title": "Round 3: 'Born for Surviving' & Tyson / Cemetery Speed Switch",
+            "description": "Earned a huge Round 3 reload with authentic personal grit ('grew up with an Arabic name around racists') before accelerating through 'warring with Tyson / jaws of a lion / dead and buried up in a cemetery.'"
+          },
+          {
+            "title": "Round 3: Dan Dannah Résumé Audit (Storm, Sevz, Trappy & Zen)",
+            "description": "Directly challenged Dan's aura by spotlighting fan-debated verdicts against Storm, Sevz, and Trappy alongside his brutal battle with Zen."
+          }
+        ]
+      }
+    ],
+    "notableBars": [
+      {
+        "performer": "DAN DANNAH",
+        "theme": "Round 1 — Moses Parting the Sea & Artillery",
+        "bar": "I brought the wave, got this tsunami with me — if I see red, I'll split you in two just like Moses parted the sea! / Who on earth is R to the P? You smell like an alcoholic, so all these shots at you like bars on the street — this is more than art, this is artillery!",
+        "explanation": "Dan establishes immediate Ministry of Sound authority with layered wordplay linking alcoholic 'shots', street 'bars', and heavy artillery."
+      },
+      {
+        "performer": "DAN DANNAH",
+        "theme": "Round 1 — Looking Past RP & Malcolm in the Middle",
+        "bar": "The final is mine now — it's gonna be me against Anbu or Orion on that side! / We'll meet in the middle just like eyebrows — huh? Meet in the middle like Malcolm! / ... How are you half Arab and half Caucasian? Have you even been to the mountains?!",
+        "explanation": "Dismisses RP as a stepping stone to the December 13th Final while chaining pop-culture and geographic wordplay."
+      },
+      {
+        "performer": "DAN DANNAH",
+        "theme": "Round 1 — Dress Like Nobody Pays You & Uncle Fathered",
+        "bar": "Heard your music, nobody plays you, but you dress like nobody pays you / That's why girls don't want to date you... / Heard your own pops won't even claim you — you look like an uncle, you still get fathered!",
+        "explanation": "Closes Round 1 with clean, conversational disrespect mocking RP's look, music streams, and maturity."
+      },
+      {
+        "performer": "DAN DANNAH",
+        "theme": "Round 2 — Academy Prospect, Whitewashed & Clock Hands",
+        "bar": "Another Academy prospect thinking he can contest — this is my conquest! / ... You ain't got no bark, no bite, you just smell like dog — woof! / You smell like you don't wash — calm down, you're still getting whitewashed! / Don't know what time it is? Then watch: I put my hands in your face like a clock!",
+        "explanation": "Builds rhythmic momentum through crisp domestic and timekeeping similes in Round 2."
+      },
+      {
+        "performer": "DAN DANNAH",
+        "theme": "Round 2 — Taller Than Me, Bad PR & RPG Acronym Flip Reload",
+        "bar": "How is this guy taller than me, these times you can't even raise a bar?! / ... Just call you racist, now RP's trying to flip the script and do bare PR! / I don't even know what RP means — boy tryna roleplay a gangsta, we all know RP's not G! / If you wanna blow up on PenGame, I'll hit you with an RPG!",
+        "explanation": "Dan's defining Round 2 reload—dismantling RP's initials across PR, roleplay, and rocket-propelled grenades."
+      },
+      {
+        "performer": "DAN DANNAH",
+        "theme": "Round 3 — PenGame Not Endgame & Theory vs Practical",
+        "bar": "Lend you lead from my pencil, cause this is PenGame, not Endgame — I'm a Titan like Thanos if I snap out! / He's more theatrical, I'm on violence, don't make me act a fool — it's ludicrous they think I won't grab my tool / With theory, so I'll show you the practical — I'ma send this uncle back to school!",
+        "explanation": "Pairs Thanos Titan framing with a sharp contrast between comedic theatrics and direct lyrical violence."
+      },
+      {
+        "performer": "DAN DANNAH",
+        "theme": "Round 3 — Lanky Corpse & Named RP Because Your Raps Are Poor",
+        "bar": "Just cause you're standing tall, all I see is a lanky corpse / The bars are dead, all that trash you talk — named RP because your raps are poor! / You're an actual dork — out of everyone left, you don't belong in this Champions war!",
+        "explanation": "Delivers one more lethal acronym flip while asserting the gulf in pedigree between them."
+      },
+      {
+        "performer": "DAN DANNAH",
+        "theme": "Round 3 — Birmingham Résumé Audit & Go-Go Gadget Reload",
+        "bar": "Birmingham don't even rate you bro, you already got spun by Drizz / Clashed Varntae, got sonned by him — if I say that you won one, one's lying! / ... We could go for a scrap, then I'll back out the tool like Go-Go Gadget! How dare you approach a savage? You're so-so average!",
+        "explanation": "Triggers a Round 3 reload by dragging up RP's previous losses to DrizzGB and Varntae."
+      },
+      {
+        "performer": "DAN DANNAH",
+        "theme": "Round 3 — Disrespectful Moment vs When Time Is Past Closer",
+        "bar": "Slap RP when I raise this palm, break your face, go shine like glass — and now look, your life's gone dark! / ... Being disrespectful might get you the moment, but what you gonna do when the time is past?",
+        "explanation": "Closes the semi-final with veteran composure, dismissing shock-value laughs in favour of lasting championship quality."
+      },
+      {
+        "performer": "TheRealRP",
+        "theme": "Round 1 — Sweaty Muppet & Can't Put Him in a Headlock",
+        "bar": "People need to stop warning me, I know Dan Dannah's a don, trust me — but look at the size of his head, I imagine the size of his mum's pussy! / Got me battling a sweaty muppet... You can't put Dan Dannah in a headlock cause he ain't got no neck, he'll duck it!",
+        "explanation": "RP immediately punctuates Dan's serious Round 1 aura with blunt, laugh-out-loud physical comedy."
+      },
+      {
+        "performer": "TheRealRP",
+        "theme": "Round 1 — Six-Movie Martin Lawrence Scheme Reload",
+        "bar": "He looks like a smacked-out Martin Lawrence! / And this is Open Season, some Death at a Funeral hype / If I got Nothing to Lose, bring Bad Boys to your Big Momma's House — but I don't wanna do Life!",
+        "explanation": "RP's instant-classic Round 1 wheel-up, seamlessly chaining six Martin Lawrence film titles without forcing a single syllable."
+      },
+      {
+        "performer": "TheRealRP",
+        "theme": "Round 1 — Bernie Mac, Packet of Crisps & Academy to Semis",
+        "bar": "Trust I'm becoming like Bernie Mac — we're both over 30, lad, but you ain't never seen 30 racks! / ... Lots of people are writing me off, so I'll open him up like a packet of crisps / I've come a long way from battling Drizz... I went from an Academy kid to the semi-finals my darling, I'm a master in this!",
+        "explanation": "Turns underdog dismissal into a proud declaration of his journey from PenGame Academy to Ministry of Sound."
+      },
+      {
+        "performer": "TheRealRP",
+        "theme": "Round 2 — Daniel Sweating & Bricks of Lego",
+        "bar": "Daniel — why'd you sweat like a fiend? Why are you not very clean? Why's your head the biggest of heads that man has ever seen? / ... Just know when I'm on about moving bricks, I ain't on about moving bricks of Lego!",
+        "explanation": "Opens Round 2 over Pax's beat using Dan's full name before contrasting street weight with children's toys."
+      },
+      {
+        "performer": "TheRealRP",
+        "theme": "Round 2 — Spin the Devil, Dan's Chin & Relapse Bingo Closer",
+        "bar": "So cold I can spin the devil... I spin Dan's chin when it grins, but I swear Dan's chin's on a different level! / ... Don't think that I won't go bingo with Relapse and run a train on your nan — cause I will!",
+        "explanation": "Ends Round 2 with trademark outrageous Midlands shock comedy shouting out fellow Tamworth battler Relapse."
+      },
+      {
+        "performer": "TheRealRP",
+        "theme": "Round 3 — Arabic Name Around Racists & Born for Surviving",
+        "bar": "They said I can't slaughter the Titan — I'm mocking, I'm biting him, I'm more than a tyrant! / ... I grew up with an Arabic name around racists — how am I done? I was born for surviving!",
+        "explanation": "Grounds Round 3 in authentic autobiographical grit that drew loud respect from the London room."
+      },
+      {
+        "performer": "TheRealRP",
+        "theme": "Round 3 — Warring With Tyson & Cemetery Flow Switch Reload",
+        "bar": "Trust me, you know about war and he's lying — I'll be resorting to biting like I was warring with Tyson, tighter than the jaws of a lion! / And it's definitely necessary, I'm getting you dead and buried up in a cemetery — you never be getting any, you better be getting ready... I'll be peppering whoever I get in the semis!",
+        "explanation": "RP's electric Round 3 reload (featured in the cold open), showcasing blistering multisyllabic speed and pocket control."
+      },
+      {
+        "performer": "TheRealRP",
+        "theme": "Round 3 — Storm, Sevz & Haram Pig Wordplay",
+        "bar": "The comments say you got bodied by Storm, somehow you went on and won it — and then you went against Sevz who spun him, so I know I can better this fuckwit! / ... I could slice his throat like a goat, but he'd still be haram cause a pig is a pig!",
+        "explanation": "Audits Dan's recent close calls before landing a biting halal/haram double entendre."
+      },
+      {
+        "performer": "TheRealRP",
+        "theme": "Round 3 — Trappy on Paper, Zen Bloodbath & Same Vest Closer",
+        "bar": "You might have beat Trappy on paper, but everyone knows that you never won that — even you know that you never won that! / And I'll dead him again — when you went against Zen you fully got terrorised, you twat, got left in a bloodbath! / Why you always wearing the same vest? Who's the punches landing on? You're getting your lungs stabbed!",
+        "explanation": "Closes his Champions League campaign swinging at Dan's toughest past battles with relentless aggression."
+      }
+    ],
+    "oddMoments": [
+      "Kid was called up to handle the opening coin toss before RP called tails and forced Dan Dannah to rap first.",
+      "Midway through Round 1, Dan Dannah openly predicted the December 13th Final ('it's gonna be me against Anbu or Orion on that side') right in front of RP before the battle had even finished its opening round.",
+      "Right after RP's Round 3 reload, he candidly told the Ministry of Sound crowd why he had to elevate his speed: 'It's a semi-final, I had to bring it, man — it's Dan Dannah, are you mad?!'",
+      "Despite three rounds of brutal insults about necks, nan bingo, and past losses, RP ran out of breath at the final bell and immediately showed genuine respect ('Breath went... big love, Dan, man!')."
+    ],
+    "coolMoments": [
+      "TheRealRP's instant-classic Round 1 reload chaining six Martin Lawrence film titles (Open Season, Death at a Funeral, Nothing to Lose, Bad Boys, Big Momma's House, and Life).",
+      "Dan Dannah's reloaded Round 2 acronym teardown flipping RP across 'can't raise a bar', 'PR', 'roleplay', and 'RPG.'",
+      "TheRealRP's passionate Round 3 autobiographical burst ('grew up with an Arabic name around racists — I was born for surviving!') leading straight into his reloaded 'warring with Tyson / jaws of a lion / cemetery' flow switch.",
+      "Dan Dannah's commanding Round 3 reload ('PenGame not Endgame... Go-Go Gadget') sealing his spot in the December 13th Champions League Final."
+    ],
+    "postBattleContext": "Following the Early Access member vote after the Ministry of Sound broadcast, PenGame officially confirmed on 30 November 2026 ('ANBU SENSEII vs DAN DANNAH') that Dan Dannah advanced from Semi-Final 1 to headline the December 13, 2026 Champions League Final against Anbu Sensei. Though eliminated one step shy of the final, TheRealRP's fearless Academy-to-Semis run—capped by his Martin Lawrence reload and blistering Round 3 speed switch—earned huge respect across the UK battle scene.",
+    "judgementSummary": {
+      "verdict": "DAN DANNAH wins (Official Early Access Vote)",
+      "summary": "Dan Dannah officially won the PenGame Early Access member vote to become the first finalist for the December 13, 2026 Champions League Final against Anbu Sensei. While TheRealRP brought unforgettable comedy (his reloaded six-film Martin Lawrence scheme) and an explosive Round 3 speed switch that earned loud love from Ministry of Sound, Dan Dannah's booming big-stage control, cleaner three-round structure, and reloaded Round 2 ('PR / roleplay / RPG') and Round 3 ('PenGame not Endgame / raps are poor') teardowns carried him through."
+    }
+  },
+  {
+    "id": "pg-cl-2026-qf1-rp-vs-skamz",
+    "slug": "cl-2026-qf1-rp-vs-skamz",
+    "mc1": "rp",
+    "mc2": "skamz",
+    "title": "RP vs SKAMZ",
+    "date": "2026-11-04",
+    "dateType": "upload",
+    "theme": "pengame",
+    "season": "Champions League",
+    "competition": "Champions League",
+    "subGroup": "Quarter-finals · Ministry of Sound",
+    "stage": "Quarter-final",
+    "customEp": "QF1",
+    "seasonOrder": -4,
+    "winner": "rp",
+    "resultSource": "official",
+    "statusNote": "Official Early Access vote — RP advances to Semi-Final 1",
+    "archiveStatus": "complete",
+    "membersOnly": false,
+    "battlePageEnabled": true,
+    "videoUrl": "https://www.youtube.com/watch?v=B3XY1EIUvnI",
+    "views": "56923",
+    "host": "Margs & Ish",
+    "clashSummary": "TheRealRP and SKAMZ kicked off the four-battle 2026 PenGame Champions League Quarter-Finals knockout card at Ministry of Sound in a high-energy, prop-filled clash where the loser went home immediately. After the hosts shouted out Young Wick doing work experience for the day and John Wick ran the coin toss, Skamz called tails, won the toss, and sent RP to open the tournament's knockout stage.\n\nRP started Round 1 targeting Skamz's day job and finances ('he drives a bus for a living on minimum wage... when it comes to going away, he's broke as fuck so he visits the Lakes!'), mixing Mona Lisa wordplay and Wiz Khalifa / half-Arabic cannabis lines with harsh jabs at Skamz's dreadlocks and street credibility. RP also planted an early seed about Skamz begging for food on a date and accused him of either being trash or choking on the mic.\n\nSkamz exploded in Round 1 with one of the hottest opening verses of the entire Champions League, earning three massive reloads onstage. Declaring 'from now on, 1-0,' Skamz opened with crisp video-game wordplay ('code word GTA: as soon as I got RP, I was levelling'), threatened to leave a red top like Bully, and triggered huge crowd reactions with 'six foot three, still looking like Relapse—you're skinny, he's obese, both crack fiends that are weak in the kneecaps! / No drive, you need a remap... that's cause I'm trying to get an RPM!' He chained 'put this giraffe in a box, then move it, move it—code word Madagascar' into 'stomp on his head till his whole frame looks like the Pixar lamp,' before detonating the room with a WWE sequence referencing John Wick's infamous onstage hold: '619, get him off the road, put him through the Walls of Jericho—man can't put man in a full Nelson... Margs, you better chat to your host, or I'll hit John Wick with an RKO!'\n\nRound 2 flipped the momentum into an electric tactical chess match over Producer Pax's beats. RP came out firing on Skamz's bus-driving angle ('you go upstairs and double-decker'), shouted out Midlands peers LC, Relapse, Drizz, Edd, Varntae, and Monroe while claiming Kandi should have stood in Skamz's place, and detonated a massive reload: 'If I see you driving the 136, I'll smash up the bus like Conor McGregor!' RP then pre-empted the Starco £10 robbery angle, shut down racism accusations by noting he is half-Lebanese, and closed with a Dover-to-France punchline.\n\nSkamz countered RP's Round 2 trap with razor-sharp poise and his own stage prop. After bigging up Producer Pax, Skamz walked straight through the Starco angle—mocking RP for crying in the group chat instead of retaliating, then pulling a real £10 note out of his pocket mid-verse: 'Because Starco took that ten pounds that you needed to get higher—here you go bro, you can have it! See, I never support these bitches, but I always support crack habits!' Even RP laughed and tapped his cap onstage ('Fair enough, 1-1! He backed out the stack still, he got me there!'). Skamz closed Round 2 flipping Conor McGregor into a homeless lookalike and Arnold Schwarzenegger ('straight after I terminate ya, we don't wanna see you back').\n\nRound 3 decided the quarter-final—and RP rose to the moment with a show-stealing prop and unexpected cadence switch. Before the beat dropped, RP brought out a Burger King prop mocking Skamz's rumoured date ('we got you patterned bro, you ain't gotta get on your knees for this one, though!'), then switched into a silky, high-speed rap pocket that drew an instant reload ('No one's heard me on this before!'): accusing Skamz of rigging votes against Relapse ('fiddle with the numbers like you're Man City'), weaving 'seven Gs / quarter / quarters' wordplay, breaking down the Burger King date story in hilarious detail, and closing by bringing up Skamz biting EddFirst's ACL bar and smiling in John Wick's full Nelson.\n\nSkamz battled back in Round 3 with punchy counters—calling out RP's bye into the quarters ('your last opponent didn't turn up, so for that reason I'ma turn up—put you in the ground just like a turnip'), flipping RP's Burger King ('BK') prop into Boy Better Know ('your mum calls me BBK, I'm her bareback king'), and closing with 'RPK', 'Chardonnay', and Death Note ('taking this L and dying—offline, Yagami'). However, Skamz's third round fell noticeably shorter and lacked the explosive reload momentum of his opener. When the Early Access vote closed, TheRealRP officially claimed the Quarter-Final victory to advance to Semi-Final 1 against Dan Dannah.",
+    "performanceAnalysis": [
+      {
+        "performer": "TheRealRP",
+        "overview": "TheRealRP captured the Quarter-Final victory through tactical adaptation, killer British comedy, and a clutch Round 3 takeover after surviving Skamz's blistering triple-reloaded opener. Responding to being down early with his viral '136 bus / Conor McGregor' reload in Round 2 and sealing the decider with a Burger King prop, 'Man City rigged votes' rap-flow switch, and Relapse/EddFirst callbacks, RP showed genuine knockout poise.",
+        "lyricalThemes": "Minimum-wage bus driver and Lake District holidays; Mona Lisa and half-Arabic / Wiz Khalifa; dreadlocks and begging for food on dates; upstairs double-decker; Midlands solidarity (LC, Relapse, Drizz, Edd, Varntae, Monroe) and Kandi replacement; 136 bus / Conor McGregor smash-up; Starco £10 pre-emption and half-Lebanese rebuttal; Dover to France Deebo punch; Burger King prop and getting on knees for food; rigging Relapse votes like Man City; seven Gs / quarter / quarters; EddFirst ACL bite and John Wick full Nelson.",
+        "keyTechnicalHighlights": [
+          {
+            "title": "Round 2: '136 Bus / Conor McGregor' Reload",
+            "description": "Weaponized Skamz's bus route with UFC history ('if I see you driving the 136, I'll smash up the bus like Conor McGregor!') to swing momentum back immediately after Round 1."
+          },
+          {
+            "title": "Round 3: Burger King Date Prop & 'On Your Knees' Breakdown",
+            "description": "Answered Skamz's Round 2 tenner prop immediately by producing Burger King food onstage and narrating Skamz's alleged broke-date meltdown line by line."
+          },
+          {
+            "title": "Round 3: 'Man City Rigged Votes' Unseen Rap-Flow Switch",
+            "description": "Surprised the entire venue by locking into an unfamiliar, rapid rap cadence ('fiddle with the numbers like you're Man City') that earned an instant reload."
+          },
+          {
+            "title": "Round 3: 'Seven Gs / Quarters' & John Wick Full Nelson Closer",
+            "description": "Stacked drug-weight wordplay onto the Quarter-Finals stage before closing cleanly on Skamz's viral full-Nelson encounter with John Wick."
+          }
+        ]
+      },
+      {
+        "performer": "SKAMZ",
+        "overview": "SKAMZ delivered arguably the single loudest opening round of the Quarter-Finals—earning three reloads with seamless GTA, RPM remap, Madagascar, Pixar lamp, and John Wick RKO haymakers—and displayed top-tier composure in Round 2 by pulling out a £10 note to flip RP's own Starco angle. Only a shorter, less explosive third round allowed RP's late surge to snatch the official vote.",
+        "lyricalThemes": "GTA RP levelling; coke, heroin, and ketamine; red top like Bully; 6'3\" Relapse crack-fiend contrast; 'remap / RPM' car flip; Madagascar giraffe box; Pixar lamp head stomp; WWE 619, Walls of Jericho, and hitting John Wick with an RKO; Starco £10 robbery and real £10 note prop ('always support crack habits'); homeless Conor McGregor and Arnold Schwarzenegger Terminator; Yorkshire callback; turn-up / turnip; BK to BBK ('bareback king'); RPK and Chardonnay; Death Note L / Light Yagami.",
+        "keyTechnicalHighlights": [
+          {
+            "title": "Round 1: 'GTA RP' & 'Remap / RPM' Double Wordplay Reload",
+            "description": "Opened with surgical nameplay ('as soon as I got RP, I was levelling') before flipping automotive remapping into 'RPM' and 'flip this car.'"
+          },
+          {
+            "title": "Round 1: Madagascar, Pixar Lamp & John Wick RKO Triple Reload",
+            "description": "Detonated Ministry of Sound by chaining animated visual gags into a hilarious, self-aware wrestling threat aimed directly at co-host John Wick."
+          },
+          {
+            "title": "Round 2: Real £10 Note Prop & 'Support Crack Habits' Flip",
+            "description": "Turned RP's own Starco setup upside down by pulling out a tenner onstage—drawing a candid 'fair enough, 1-1, he got me there' concession straight from RP."
+          },
+          {
+            "title": "Round 3: 'BK / BBK' & Death Note 'L / Yagami' Closer",
+            "description": "Flipped RP's Burger King prop on the fly into Boy Better Know ('bareback king') before ending with crisp anime wordplay."
+          }
+        ]
+      }
+    ],
+    "notableBars": [
+      {
+        "performer": "TheRealRP",
+        "theme": "Round 1 — Minimum-Wage Bus Driver & Visits the Lakes",
+        "bar": "He drives a bus for a living on minimum wage / We ain't living the same, I live in the States... / When it comes to going away, he's broke as fuck, so he visits the Lakes!",
+        "explanation": "RP opens the Quarter-Finals mocking Skamz's bus-driving wage and modest UK staycations."
+      },
+      {
+        "performer": "TheRealRP",
+        "theme": "Round 1 — Mona Lisa, Half-Arabic & Begging on Dates",
+        "bar": "Try Lisa, but the slut is a Mona — yeah, Mona Lisa! / ... Half Arabic, but I don't smoke shisha / ... Seen you on a date, you were begging for food — you're a beggar of a man and a hell of a tramp!",
+        "explanation": "Mixes quick wordplay with an early preview of the Burger King date angle he fully unpacks in Round 3."
+      },
+      {
+        "performer": "TheRealRP",
+        "theme": "Round 2 — Upstairs Double-Decker & Searched at the Door",
+        "bar": "You and your old man bussing your sister — you go upstairs and double-decker! / Don't say that you're gonna stab me if I happen to get you under pressure — everyone got searched at the door, we know you ain't got no fucking wetter!",
+        "explanation": "Turns Skamz's bus job into a blunt double-decker shock line before puncturing his knife talk."
+      },
+      {
+        "performer": "TheRealRP",
+        "theme": "Round 2 — Kandi Should Stand There & 136 Bus Conor McGregor Reload",
+        "bar": "Big up LC, Relapse, Drizz, and Edd, cause they should have been here instead of this dude! / ... Should have been Kandi stood in his place, man, it should have never been you! / ... If I see you driving the 136, I'll smash up the bus like Conor McGregor!",
+        "explanation": "RP's loudest Round 2 wheel-up (featured in the cold open), fusing Skamz's bus route with Conor McGregor's notorious UFC bus attack."
+      },
+      {
+        "performer": "TheRealRP",
+        "theme": "Round 2 — Half-Lebanese Rebuttal & Dover to France",
+        "bar": "You saying you roll with a knife reminds me of Starco robbing a tenner — because that is the fakest shit! / Tried to say that I hate Muslims when I'm half-Lebanese — nah, you are the racist pricks! / ... If I gave him a big Deebo, wouldn't be caught in Dover — man would awake in France!",
+        "explanation": "Pre-empts Skamz's racism and Starco angles before landing a hard-hitting cross-Channel punchline."
+      },
+      {
+        "performer": "TheRealRP",
+        "theme": "Round 3 — Man City Rigged Votes Flow Switch Reload",
+        "bar": "It's round three and now I'm about to slap Skamz silly — we all know you rigged the votes, what a damn pity! / Because you fully got smoked when you clashed Relapse, but then you fiddle with the numbers like you're Man City! / ... A mad nitty get wrapped up like a dank Philly!",
+        "explanation": "Triggers an immediate Round 3 reload as RP unveils a rapid, unexpected rap cadence accusing Skamz of rigging his Relapse vote."
+      },
+      {
+        "performer": "TheRealRP",
+        "theme": "Round 3 — Seven Gs, Quarters & Burger King Date Breakdown",
+        "bar": "I just landed with seven Gs, but I ain't bought a fucking quarter, man / ... Your time's up, you won't make it past the quarters, man! / You took a bird out on a date, that's thoughtful, man — but yo, you took her Burger King, that's an awful plan! / ... Said he left his money at home like some sort of tramp — still wanted to eat, so he got on his knees and begged for it like some corny tramp!",
+        "explanation": "Chains drug-weight 'quarter' wordplay into the hilarious Burger King date exposé backing up his pre-round prop."
+      },
+      {
+        "performer": "TheRealRP",
+        "theme": "Round 3 — EddFirst ACL Bite & John Wick Full Nelson Closer",
+        "bar": "You stole EddFirst's ACL bar, then got a wheel-up / Then John Wick put you in the full Nelson — stood smiling like he liked it, God help him! / ... Lost one battle, but clearly never lost a war!",
+        "explanation": "Cuts through Skamz's tough guy persona by bringing up EddFirst's bar and the viral full-Nelson clip."
+      },
+      {
+        "performer": "TheRealRP",
+        "theme": "Round 1 — Pro Is a Lie / Choke on the Mic",
+        "bar": "Don't be surprised if I throw you a right and you wake up, but you can't open your eyes / ... Try saying you're a pro is a lie, cause you're either trash or you choke on the mic!",
+        "explanation": "Sets up RP's aggressive closing pace in Round 1 by spotlighting Skamz's history of choking."
+      },
+      {
+        "performer": "SKAMZ",
+        "theme": "Round 1 — Code Word GTA: RP Levelling & Red Top Bully",
+        "bar": "When I'm at my best, I'm the best — my opponent best get a settlement / ... Code word GTA: as soon as I got RP, I was levelling! / ... RP is the type of guy that can smoke anything — except this veteran! / ... Margs, you know I'm on badness fully — if I get in my bag I'm violent, I'll leave a red top like the one on Bully!",
+        "explanation": "Opens his triple-reloaded Round 1 with clever Grand Theft Auto RP levelling wordplay and crisp PenGame references."
+      },
+      {
+        "performer": "SKAMZ",
+        "theme": "Round 1 — 6'3\" Relapse & Remap / RPM Car Flip Reload",
+        "bar": "Six foot three, still looking like Relapse — you're skinny, he's obese, both crack fiends that are weak in the kneecaps! / No drive, you need a remap — all them jokes, put that to an end / You didn't realise I said remap? That's cause I'm trying to get an RPM!",
+        "explanation": "Featured in the video cold open—turning automotive remapping into a surgical 'RP / RPM' punchline."
+      },
+      {
+        "performer": "SKAMZ",
+        "theme": "Round 1 — Madagascar Giraffe & Pixar Lamp Stomp",
+        "bar": "See how I flip that bar? Same way I can flip this car — put this giraffe in a box, then 'move it, move it', code word Madagascar! / ... Stomp on his head till his whole frame looks like the Pixar lamp!",
+        "explanation": "Uses RP's 6'3\" lanky frame for back-to-back animated visual haymakers that sent the room into uproar."
+      },
+      {
+        "performer": "SKAMZ",
+        "theme": "Round 1 — 619, Walls of Jericho & John Wick RKO Reload",
+        "bar": "619, get him off the road, so put him through the Walls of Jericho / Man can't put man in a full Nelson — you must take this for a joke! / Margs, you better chat to your host, or I'll hit John Wick with an RKO!",
+        "explanation": "Earns a third Round 1 reload by leaning into his viral full-Nelson incident with co-host John Wick via WWE finishers."
+      },
+      {
+        "performer": "SKAMZ",
+        "theme": "Round 2 — Starco £10 Robbery & Real £10 Prop",
+        "bar": "How can a man get robbed by Starco? That makes you an asshole / ... Now you can't pay your supplier, because Starco took that ten pounds that you needed to get higher / Oh man, that's more than tragic — here you go bro, you can have it! See, I never support these bitches, but I always support crack habits!",
+        "explanation": "Skamz pulls out a real tenner onstage to neutralize RP's own setup—drawing a candid '1-1, he got me there' smile straight from RP."
+      },
+      {
+        "performer": "SKAMZ",
+        "theme": "Round 2 — Homeless Conor McGregor & Arnold Schwarzenegger",
+        "bar": "Nah, you look like Conor McGregor as a homeless crackhead beggar — maybe an Arnold Schwarzenegger: let me tell you why that's bad, because straight after I terminate ya, we don't wanna see you back! / RP is a relapse bender — Champions League, you are not a contender!",
+        "explanation": "Flips RP's Round 2 Conor McGregor bus punch straight back onto RP's appearance and tournament pedigree."
+      },
+      {
+        "performer": "SKAMZ",
+        "theme": "Round 3 — Opponent Didn't Turn Up / Turnip & Contract Torn Up",
+        "bar": "Your last opponent didn't turn up, so for that reason I'ma turn up — put you in the ground just like a turnip, and get your contract torn up!",
+        "explanation": "Calls out RP's bye into the quarter-finals with a tight triple-rhyme wordplay opener."
+      },
+      {
+        "performer": "SKAMZ",
+        "theme": "Round 3 — Muhammad Ali & BK to BBK Bareback King",
+        "bar": "You need to get out of the ring — Muhammad Ali, this is more than a sting / Bringing up BK, but your mum calls me BBK — I'm her bareback king!",
+        "explanation": "Flips RP's Burger King ('BK') prop directly into grime collective Boy Better Know ('BBK') on the spot."
+      },
+      {
+        "performer": "SKAMZ",
+        "theme": "Round 3 — RPK, Chardonnay & Death Note Yagami Closer",
+        "bar": "If you say that I'm a black cop, just know that I shoot: RPK, fuck RP, you're losing today / Claim that you're based and make a whine on me — code word Chardonnay! / ... Don't get mad at me, you're taking this L and dying — offline, Yagami!",
+        "explanation": "Closes with crisp assault-rifle, wine, and Death Note ('L / Light Yagami') punchlines."
+      }
+    ],
+    "oddMoments": [
+      "The hosts paused the pre-battle intro to give a round of applause to 'Young Wick,' who was doing work experience at Ministry of Sound for the day.",
+      "Skamz racked up so many wheel-ups in Round 1—culminating in his 'hit John Wick with an RKO' line—that he apologized at the buzzer ('sorry for too many reloads, man!').",
+      "After Skamz pulled a real £10 note out of his pocket during Round 2 to mock the Starco robbery, RP openly tipped his hat on the mic ('Fair enough, 1-1! He backed out the stack still, he got me there — I laid the trap, man walked around it!').",
+      "Right before Round 3, RP fired back with a Burger King prop ('we got you patterned bro, you ain't gotta get on your knees for this one!'), and both MCs traded live banter over the WhatsApp community banner and producer Jacker."
+    ],
+    "coolMoments": [
+      "Skamz's electric triple-reloaded Round 1 chaining 'GTA RP levelling', 'remap / RPM', 'Madagascar', 'Pixar lamp', and 'John Wick RKO.'",
+      "TheRealRP flipping momentum immediately in Round 2 with his viral 'driving the 136, I'll smash up the bus like Conor McGregor!' reload.",
+      "Skamz pulling out a real £10 note in Round 2 ('I always support crack habits!') and earning genuine mid-battle props from RP.",
+      "TheRealRP unveiling a brand-new rapid rap flow in Round 3 ('fiddle with the numbers like you're Man City') backed by his hilarious Burger King date exposé."
+    ],
+    "postBattleContext": "After the Early Access voting window (6 PM until Sunday 6 PM) closed, TheRealRP officially won Quarter-Final 1 to advance to Semi-Final 1 against Dan Dannah at Ministry of Sound, while Skamz bowed out of the 2026 Champions League knockout bracket despite turning in one of the season's most memorable first rounds.",
+    "judgementSummary": {
+      "verdict": "TheRealRP wins (Official Early Access Vote)",
+      "summary": "TheRealRP officially won PenGame's Early Access member vote to knock out Skamz and advance to Semi-Final 1 against Dan Dannah. While Skamz stormed out to a 1-0 lead with a triple-reloaded Round 1 ('GTA RP', 'remap / RPM', 'Madagascar', 'John Wick RKO') and won respect with his real £10 note prop in Round 2, RP countered sharply with his '136 bus / Conor McGregor' wheel-up before taking over the deciding Round 3 via his Burger King prop, unseen 'Man City rigged votes' rap flow switch, and relentless closing execution."
+    }
+  },
+  {
+    "id": "pg-cl-2026-qf2-dan-dannah-vs-kmarh",
+    "slug": "cl-2026-qf2-dan-dannah-vs-kmarh",
+    "mc1": "dan-dannah",
+    "mc2": "kmarh",
+    "title": "DAN DANNAH vs KMARH",
+    "date": "2026-10-18",
+    "dateType": "upload",
+    "theme": "pengame",
+    "season": "Champions League",
+    "competition": "Champions League",
+    "subGroup": "Quarter-finals · Ministry of Sound",
+    "stage": "Quarter-final",
+    "customEp": "QF2",
+    "seasonOrder": -3,
+    "winner": "dan-dannah",
+    "resultSource": "official",
+    "statusNote": "Official Early Access vote — Dan Dannah advances to Semi-Final 1",
+    "archiveStatus": "complete",
+    "membersOnly": false,
+    "battlePageEnabled": true,
+    "videoUrl": "https://www.youtube.com/watch?v=wgrfGYzQQm0",
+    "views": "127k",
+    "host": "Margs & Ish",
+    "clashSummary": "DAN DANNAH and K MARH delivered an instant-classic 'Battle of the Night' in the second Quarter-Final (QF2) of the 2026 PenGame Champions League at London's Ministry of Sound—a long-awaited collision between two scene veterans that the hosts declared could have run six rounds. Skipping the usual pre-battle promo readings because Bully and the whole venue were desperate to see it start, Dan Dannah called heads on the coin toss, lost, and was sent first by K Marh.\n\nDan Dannah exploded into Round 1 with booming projection and relentless momentum, earning an early reload over his signature 'War!' call-and-response. He came out guns blazing ('got no behaviour like Margs and Loons... turn you into bars when I kill you, right now I feel like Majin Buu'), declared himself 'the Titan like I fought with Zeus,' and tore through a blistering closer ('kick him and kick him... fold if I flip, on a blackout just like a solar eclipse').\n\nK Marh answered Round 1 with surgical venom, sparking a massive double reload that shook the venue. Flipping Dan's 'Titan' moniker immediately ('call yourself Dan the Tighten—you're a spanner with a loose screw, backwards type!'), K Marh mocked Dan's career longevity ('acting like a damn cartoon when you should have been a Family Guy... all these seasons you've been the goat, none of that time couldn't cook the mutton!'). After his first wheel-up, K Marh ignited a second reload with his cold-open haymaker ('you're just a mug, dark as red rum—last drink, listen unc: bars kick like Ray on his bloodclart chin... go hang up your bloodclart kicks, cause no matter what you do or how hard you try, you just can't win!'), closing with a brutal roast telling Dan he dried up into a prune and should have gotten in a coffin before a booth.\n\nRound 2 produced the highest peak of the entire Quarter-Finals card. Dan Dannah stepped up over an Able to Plug instrumental and sparked an unforgettable triple reload. Opening with 'shoot first and I'll ask questions later,' Dan detonated Ministry of Sound with a stacked sci-fi and wrestling barrage: 'Space Invader... keyboard warrior, use your spacebar... D-A-N, you're already in danger... sword by my side, feel like Braveheart... I'm not a Jedi, still a lightsaber, still gonna turn it red like Darth Vader! All blacked out like the Black Power Ranger—might be this season's underdog, well I'm this season's Undertaker!' On his third runback, Dan poured it on with Lord of the Rings ('dwarf for this ting') and John Cena invisibility bars before closing exhausted as the hosts joked about him forgetting a towel.\n\nK Marh refused to yield an inch in Round 2. After an accidental mid-intro button press from Ish forced a brief reset, K Marh carved straight into Dan's veteran status ('Sir Geriatric ain't cutting through... you got flatlines, I hate to say you're dead—it's got to the point PenGame don't actually pay for rap, just pay respect!'). Comparing himself to a killer putting down an old sick dog who only catches crumbs, K Marh earned a huge reload mocking Dan's vocal theatrics ('how you singing in a clash like a bitch? You're just shouting and making sound effects—me, I'm twice the monster you are, call me King, King Kong!'), then closed coldly: 'If the mic weren't wireless, I'd just middle of the battle hang you with the cord... had a clean entrance, but trust me your exit's worse!'\n\nRound 3 escalated into pure war as both MCs emptied their clips. Dan Dannah earned a double reload declaring himself 'PenGame's warlord' and 'immortal,' slicing into K Marh's breath control and stature ('ironic that you always fall short—midget! Literally look at him, that's why we call short!'). Dan dismissed K Marh's viral EddFirst verse as an easy target, accused him of having only one flow, and delivered a killer Demon Slayer scheme ('you're like Zenitsu stuck on First Form, I'm Tanjiro Sun Breathing!') before dredging up K Marh's losses to F-Don, FT, and a 16-year-old Lil Shakz and finishing with 'she told me you got a short temper—I'm like nah, just short-man syndrome!'\n\nK Marh fired back in Round 3 with a staccato, choppy cadence the hosts hailed as 'surgical' ('Dan! Dannah! Tramp! Rapper! ... Can't shake me, I'm too Dapper—Dan, you're not suited to take this seat!'). Mocking Dan's hygiene, head size, and recent loss to Sevz ('clearly dementia, cause clearly you don't remember years of failure'), K Marh earned a final reload before delivering a stinging closing image dismissing Dan as 'a statue still: good for remembrance only—you had a good run, don't get no trophies!' Following the Early Access member vote, Dan Dannah officially edged out this six-round-worthy war to advance to Semi-Final 1 against TheRealRP.",
+    "performanceAnalysis": [
+      {
+        "performer": "DAN DANNAH",
+        "overview": "DAN DANNAH earned an official Quarter-Final victory in arguably the finest clash of his 2026 Champions League campaign. Stacking six reloads across three relentless rounds—highlighted by his triple-reloaded Round 2 'D-A-N / Darth Vader / Undertaker' clinic and his double-reloaded Round 3 Demon Slayer and 'short-man syndrome' teardown—Dan paired unmatched stage projection with sharp, tailored opponent angles.",
+        "lyricalThemes": "Margs and Loons; Majin Buu and Titan / Zeus; solar eclipse blackout; Marvin Taser and MJ/Kairo; Space Invader and keyboard spacebar; D-A-N in danger and Sergeant Major; Braveheart, lightsaber, Darth Vader, Black Power Ranger, and Undertaker; Lord of the Rings dwarf and John Cena; PenGame warlord and immortal; falling short / midget wordplay; EddFirst easy target; Demon Slayer Zenitsu First Form vs Tanjiro Sun Breathing; F-Don, FT, and 16-year-old Lil Shakz losses; short-man syndrome.",
+        "keyTechnicalHighlights": [
+          {
+            "title": "Round 1: 'Majin Buu / Titan / Solar Eclipse' High-Tempo Opener",
+            "description": "Set an immediate championship pace after losing the coin toss, earning a clean Round 1 reload with booming stage command."
+          },
+          {
+            "title": "Round 2: 'D-A-N / Darth Vader / Undertaker' Triple Reload",
+            "description": "The defining sequence of the entire night—threading Space Invaders, keyboard spacebar, Star Wars, Power Rangers, and WWE Undertaker into a breathless triple-reloaded explosion."
+          },
+          {
+            "title": "Round 3: 'Always Fall Short / Call Short' & Demon Slayer Scheme",
+            "description": "Deconstructed K Marh's height and one-flow reputation through sharp Demon Slayer anime wordplay (Zenitsu stuck on First Form vs Tanjiro Sun Breathing)."
+          },
+          {
+            "title": "Round 3: Résumé Audit & 'Short-Man Syndrome' Closer",
+            "description": "Weaponized K Marh's historical defeats to F-Don, FT, and a teenage Lil Shakz before landing a crisp girlfriend / 'short-man syndrome' closer."
+          }
+        ]
+      },
+      {
+        "performer": "K MARH",
+        "overview": "K MARH pushed Dan Dannah to the absolute limit in a razor-close Quarter-Final classic that showcased elite lyrical precision, cold British sarcasm, and dynamic flow control. Earning huge reloads in all three rounds—from his double-reloaded 'Family Guy / cook the mutton / Ray on his bloodclart chin' opener to his Round 2 'King, King Kong' / sick-dog clinic and his surgical Round 3 staccato breakdown—K Marh left Ministry of Sound with immense credit despite bowing out on the vote.",
+        "lyricalThemes": "Dan the Tighten / spanner with a loose screw; retiring / cartoon / Family Guy; goat that couldn't cook mutton; red rum / Ray on his bloodclart chin; hanging up kicks; wings / vegan living / dried-up prune / coffin before booth; Sir Geriatric and flatlines; PenGame paying respect instead of for rap; putting down an old sick dog; shouting and sound effects vs King, King Kong; hanging with a wireless mic cord; clean entrance, worse exit; staccato 'Dapper Dan' breakdown; lab-grown / hygiene; Sevz loss and dementia; statue good for remembrance only.",
+        "keyTechnicalHighlights": [
+          {
+            "title": "Round 1: 'Dan the Tighten / Family Guy / Cook the Mutton' Double Reload",
+            "description": "Turned Dan's Titan persona inside out before igniting a second reload with 'dark as red rum... bars kick like Ray on his bloodclart chin.'"
+          },
+          {
+            "title": "Round 2: 'Putting Down a Sick Dog' & 'King, King Kong' Reload",
+            "description": "Dismantled Dan's longevity with cold precision ('PenGame don't pay for rap, just pay respect') before mocking his theatrical shouting to earn a massive Round 2 reload."
+          },
+          {
+            "title": "Round 2: Wireless Mic Cord & 'Exit's Worse' Closer",
+            "description": "Delivered chilling, effortless visual menace ('if the mic weren't wireless, I'd just middle of the battle hang you with the cord')."
+          },
+          {
+            "title": "Round 3: Surgical Staccato Cadence & 'Statue for Remembrance Only'",
+            "description": "Switched into a razor-sharp stop-start rhythm that had the hosts calling it 'surgical,' closing by framing Dan as a legacy statue who wins no trophies."
+          }
+        ]
+      }
+    ],
+    "notableBars": [
+      {
+        "performer": "DAN DANNAH",
+        "theme": "Round 1 — Margs & Loons, Majin Buu & Father Zeus",
+        "bar": "Made it to the quarter-finals, I've been mopping and barging through — I'm far too rude, got no behaviour like Margs and Loons! / Turn you into bars when I kill you, right now I feel like Majin Buu / ... I'm at the top spot, man I can't be moved — I'm the Titan like I fought with Zeus!",
+        "explanation": "Dan establishes relentless quarter-final energy right from bar one, weaving PenGame hosts, Dragon Ball Z, and Greek mythology."
+      },
+      {
+        "performer": "DAN DANNAH",
+        "theme": "Round 1 — Solar Eclipse Blackout Reload",
+        "bar": "Watch you fall to the floor, and kick him and kick him and kick him and kick him... / You gon' fold if I flip, on a blackout just like a solar eclipse — I'm explosive, you'll get blown into bits!",
+        "explanation": "Triggers Dan's opening reload with escalating physical aggression and crisp celestial imagery."
+      },
+      {
+        "performer": "DAN DANNAH",
+        "theme": "Round 2 — Space Invader, Spacebar & D-A-N in Danger",
+        "bar": "Take you out of this world like a spacecraft — what can I say, I'm a Space Invader! / Keyboard warrior, use your spacebar — keep your distance, pussy stay far, cause it's not safe! / Tag my name: D-A-N, you're already in danger — ready for war, I'm Sergeant Major!",
+        "explanation": "Launches his historic triple-reloaded Round 2 by flipping space imagery into spelling out his own name inside 'danger.'"
+      },
+      {
+        "performer": "DAN DANNAH",
+        "theme": "Round 2 — Lightsaber, Darth Vader & This Season's Undertaker Reload",
+        "bar": "Sword by my side, feel like Braveheart — I got my flickie, it's short like you / I'm not a Jedi, still a lightsaber, still gonna turn it red like Darth Vader! / All blacked out like the Black Power Ranger — might be this season's underdog, well I'm this season's Undertaker!",
+        "explanation": "The headline cold-open explosion of the clash—combining Star Wars, Power Rangers, and WWE into a deafening Ministry of Sound reload."
+      },
+      {
+        "performer": "DAN DANNAH",
+        "theme": "Round 2 — Lord of the Rings Dwarf & John Cena's Cousin",
+        "bar": "If you want we could war in the ring — this is Lord of the Rings, because you're a dwarf for this ting! / ... Make you disappear, we can't see you — it's like you're John Cena's cousin!",
+        "explanation": "Keeps the triple-reloaded Round 2 rolling with crisp height jokes and pop-culture payoffs."
+      },
+      {
+        "performer": "DAN DANNAH",
+        "theme": "Round 3 — PenGame's Warlord, Immortal & Always Fall Short Reload",
+        "bar": "Who's gonna say that I'm lying when I say that I'm PenGame's warlord? / How many man tried to kill me and failed — does that make me immortal?! / ... I'ma kick you out of this tournament — it's ironic that you always fall short! Midget! / Now man are like 'nah, that was uncalled for' — literally look at him, that's why we call short!",
+        "explanation": "Sparks Dan's first Round 3 reload with double wordplay on falling short in tournaments and K Marh's stature."
+      },
+      {
+        "performer": "DAN DANNAH",
+        "theme": "Round 3 — One Flow Mastered & Demon Slayer Sun Breathing",
+        "bar": "Everyone says K-Marh's got sick flows — personally, one flow that K's mastered! / How can you be a Demon Slayer when you're afraid of the darkness? You're like Zenitsu stuck on First Form — I'm Tanjiro Sun Breathing!",
+        "explanation": "Delivers a pinpoint anime metaphor equating K Marh's signature flow to Zenitsu knowing only Thunder Breathing First Form."
+      },
+      {
+        "performer": "DAN DANNAH",
+        "theme": "Round 3 — F-Don, FT & Teenage Lil Shakz Losses Reload",
+        "bar": "Remember you clashed F-Don, got your arse kicked — you clashed FT and you got collared — you got smoked by Lil Shakz, he was only sixteen back then bro, that was disastrous!",
+        "explanation": "Triggers another Round 3 eruption by exposing K Marh's toughest historical PenGame defeats."
+      },
+      {
+        "performer": "DAN DANNAH",
+        "theme": "Round 3 — Short-Man Syndrome Closer",
+        "bar": "Even your girlfriend loves my lingo, shouts out home streaming 'War!' at the intro / She told me you got a short temper — I'm like nah, just short-man syndrome!",
+        "explanation": "Ties his entire Round 3 height angle together with a sleek, crowd-pleasing final punch."
+      },
+      {
+        "performer": "K MARH",
+        "theme": "Round 1 — Dan the Tighten, Family Guy & Goat Mutton Reload",
+        "bar": "You should call yourself Dan the Tighten — you're a spanner with a loose screw, backwards type! / ... You're reaching the age of a man's retiring — trying to be an artist, acting like a damn cartoon when you should have been a Family Guy! / All these seasons you've been the goat — none of that time couldn't cook the mutton!",
+        "explanation": "Dismantles Dan's 'Titan' and 'GOAT' labels immediately, sparking K Marh's first Round 1 wheel-up."
+      },
+      {
+        "performer": "K MARH",
+        "theme": "Round 1 — Red Rum, Ray on His Bloodclart Chin & Hang Up Your Kicks",
+        "bar": "When I push the button, you're an older waste of talent — compute the fact: you're truly good for nothing! / You're just a mug, dark as red rum — last drink, listen unc: bars kick like Ray on his bloodclart chin! / You must be drunk, can't think — go hang up your bloodclart kicks, cause no matter what you do or how hard you try, you just can't win!",
+        "explanation": "Featured in the cold open—igniting a massive second Round 1 reload with blistering Jamaican patois and Wray & Nephew rum punchlines."
+      },
+      {
+        "performer": "K MARH",
+        "theme": "Round 1 — Dried-Up Prune & Coffin Before the Booth",
+        "bar": "Trust me, I'll give you wings that ain't pieces of chicken... / You dried up, now I gotta body a prune — probably knew it was gonna end horrible for you, should've got in a coffin 'fore you got in a booth!",
+        "explanation": "Closes Round 1 with ruthless, deadpan lyricism questioning Dan's longevity."
+      },
+      {
+        "performer": "K MARH",
+        "theme": "Round 2 — Sir Geriatric, Flatlines & Pay Respect",
+        "bar": "Sir Geriatric ain't cutting through... You won't raise a blade to save your life, you got flatlines — I hate to say you're dead! / It's got to the point PenGame don't actually pay for rap, just pay respect!",
+        "explanation": "Opens Round 2 with surgical wordplay framing Dan as a legacy veteran booked out of courtesy rather than form."
+      },
+      {
+        "performer": "K MARH",
+        "theme": "Round 2 — Putting Down a Sick Dog",
+        "bar": "Yeah you've been a vet, but I'm a killer — and it's like I gotta put down my sick dog, it got too old to live comfortable! / For years you've been chasing your tail, and you ain't caught a bite of nothing except crumbs, you fool!",
+        "explanation": "Flips 'vet' (veteran / veterinarian) into an extended mercy-killing metaphor aimed at Dan's trophy drought."
+      },
+      {
+        "performer": "K MARH",
+        "theme": "Round 2 — Shouting Sound Effects vs King, King Kong Reload",
+        "bar": "How you singing in a clash like a bitch? You're just shouting and making sound effects — me, I'm twice the monster you are, call me King, King Kong!",
+        "explanation": "Sparks a massive Round 2 reload by mocking Dan's vocal gimmicks and doubling his monster status."
+      },
+      {
+        "performer": "K MARH",
+        "theme": "Round 2 — Wireless Mic Cord & Clean Entrance, Worse Exit",
+        "bar": "If the mic weren't wireless, I'd just middle of the battle hang you with the cord! / ... You took a shot at the top, had a clean entrance, but trust me your exit's worse!",
+        "explanation": "Delivers cold, minimal visual horror to close a heavyweight second round."
+      },
+      {
+        "performer": "K MARH",
+        "theme": "Round 3 — Surgical Staccato Breakdown, Dapper Dan & Sevz Dementia Reload",
+        "bar": "Dan! Dannah! Tramp! Rapper! You get slapped, you get badd-up — fish boy might get battered! / ... Can't shake me, I'm too Dapper — Dan, you're not suited to take this seat, cause basically you're too basic, please go home with your ABCs! / ... You just lost to Sevz, you really tried — told yourself that you was gonna win, oh man, clearly dementia, cause clearly you don't remember years of failure!",
+        "explanation": "Locks into a razor-sharp stop-start rhythm that had the hosts hailing the verse as 'surgical' for a final reload."
+      },
+      {
+        "performer": "K MARH",
+        "theme": "Round 3 — Statue Good for Remembrance Only Closer",
+        "bar": "Talk about a one-trick pony — he ain't gonna pop, he's a statue still: good for remembrance only! / You had a good run, but nothing you meddle with — don't get no trophies!",
+        "explanation": "Caps K Marh's remarkable performance with an icy, quotable dismissal of Dan's career legacy."
+      }
+    ],
+    "oddMoments": [
+      "The hosts skipped the usual sponsor/announcement reads before Round 1 because Bully and the whole Ministry of Sound crowd were impatient to watch the 'Battle of the Night' begin.",
+      "Right after K Marh's explosive double-reloaded Round 1, a host cracked up admitting: 'Aye, I nearly punched Wick — and I'm not even sure which one!'",
+      "At the start of K Marh's Round 2, co-host Ish accidentally hit a button cutting the drop ('Ish pressed the button by accident, 100%!'), forcing a quick clean restart.",
+      "After Dan Dannah's exhausting triple-reloaded Round 2, the hosts teased him for forgetting to bring a towel onstage ('Sound check's 11am bro!'), and during Round 3's reload banter the host joked about thinking of YouTube reactors before running it back again."
+    ],
+    "coolMoments": [
+      "K Marh's double-reloaded Round 1 combining 'Dan the Tighten', 'Family Guy', 'goat couldn't cook the mutton', and 'bars kick like Ray on his bloodclart chin.'",
+      "Dan Dannah's iconic triple-reloaded Round 2 chaining Space Invaders, 'D-A-N in danger', lightsaber/Darth Vader, Black Power Ranger, and 'this season's Undertaker.'",
+      "K Marh's chilling Round 2 'putting down a sick dog', 'call me King, King Kong' reload, and wireless mic cord threat.",
+      "Both veterans trading haymakers in Round 3—Dan's Demon Slayer 'Zenitsu vs Tanjiro' / 'short-man syndrome' double reload answered immediately by K Marh's surgical staccato cadence and 'statue good for remembrance only' closer."
+    ],
+    "postBattleContext": "Widely hailed inside Ministry of Sound as the Battle of the Night—with the hosts joking it could have gone six rounds—Dan Dannah officially won the Early Access member vote to advance to Semi-Final 1 against TheRealRP (and ultimately reach the December 13th Champions League Final against Anbu Sensei). Despite exiting at the quarter-final stage, K Marh's surgical three-round display cemented the clash as one of the standout battles of 2026.",
+    "judgementSummary": {
+      "verdict": "DAN DANNAH wins (Official Early Access Vote)",
+      "summary": "Dan Dannah officially edged K Marh in PenGame's Early Access member vote to advance to Semi-Final 1 against TheRealRP. In one of the highest-quality knockout clashes of the 2026 Champions League, K Marh matched Dan punch for punch with elite lyricism ('Dan the Tighten', 'Ray on his bloodclart chin', 'King, King Kong', and his surgical Round 3 staccato breakdown), but Dan Dannah's booming big-stage dominance—anchored by his unforgettable triple-reloaded Round 2 ('D-A-N / Darth Vader / Undertaker') and double-reloaded Round 3 ('Demon Slayer / short-man syndrome')—carried him through."
+    }
+  },
+  {
+    "id": "pg-cl-2026-qf3-whoisorion-vs-monroe",
+    "slug": "cl-2026-qf3-whoisorion-vs-monroe",
+    "mc1": "whoisorion",
+    "mc2": "monroe",
+    "title": "WHOISORION vs MONROE",
+    "date": "2026-10-31",
+    "dateType": "upload",
+    "theme": "pengame",
+    "season": "Champions League",
+    "competition": "Champions League",
+    "subGroup": "Quarter-finals · Ministry of Sound",
+    "stage": "Quarter-final",
+    "customEp": "QF3",
+    "seasonOrder": -2,
+    "winner": "whoisorion",
+    "resultSource": "official",
+    "statusNote": "Official Early Access vote — WhoIsOrion advances to Semi-Final 2",
+    "archiveStatus": "complete",
+    "membersOnly": false,
+    "battlePageEnabled": true,
+    "videoUrl": "https://www.youtube.com/watch?v=6GnZKa2E9lA",
+    "views": "101172",
+    "host": "Margs & Ish",
+    "clashSummary": "WHOISORION and MONROE clashed in the third Quarter-Final (QF3) of the 2026 PenGame Champions League at London's Ministry of Sound, delivering a wildly entertaining collision of Orion's theatrical stagecraft and Monroe's relentless, rapid-fire weight comedy. After Little Wick—doing work experience for the day—flipped the coin, Monroe called tails, won the toss, and sent WhoIsOrion to open.\n\nWhoIsOrion wasted zero time bringing back his shock-value edge despite acknowledging his recent rebrand ('I did some things that I did regret, I rebranded, put that shit to bed'). Exposing Monroe's real name ('Andrew Rowe, a man who modelled when he was a kid') and mocking his Jamaican heritage claims via spray-tan and boxing-rope lines, Orion ignited a tense studio debate and double reload by targeting Monroe's father with an alleged Gay Pride photo and dubbing Monroe's hairline 'HIV.' Monroe interrupted loudly onstage ('On my mother's life, it's not even my dad—why are you capping?'), prompting the hosts to shut down the chatter before Orion ran it back twice and capped Round 1 cleanly: 'Your dad is known for spinning dicks, my dad is known for spinning decks—my dad listens to Nas, your dad listens to Lil Nas X!'\n\nMonroe answered Round 1 over a Rizzi and Producer Pax instrumental with blunt, laugh-out-loud physical roasts. Opening with 'If you don't want someone to call you fat in a battle, then don't turn up fat!' and referencing Trappy confronting Orion at a football game—drawing immediate 'That's cap!' protests and an early reload—Monroe rattled off punch after punch: 'you let vegetables win,' 'wish you were Slim, Slim, Slim,' 'mandem pray you don't pass the telly—if the game is on, by the time that you move, the fans have left the stands already,' and a Call of Duty Zombies closer ('like a Ray Gun to a pagan, this machine might Pack-a-Punch').\n\nRound 2 produced one of the most talked-about stage moments of the entire 2026 season. WhoIsOrion tore into Monroe's boxing background ('George Foreman... you ain't Tyson, you got no Fury—if he's wild, I'm Deontay Wilder... on the mic you're more like Tyson, that's just cause you've been biting ear!'), compared his facial hair to Britney Spears, and then detonated Ministry of Sound with a choreographed lighting stunt—reloaded twice: 'With Dan, you said you would snap like Thanos, but Dan Dannah snapped your spine out! You don't know, but I'm actually Thanos—if I snap on him, I'll knock his lights out!' On Orion's finger snap, the entire venue dropped into pitch darkness as Orion delivered his punchline in the dark ('You can still see his teeth is yellow as fuck—each tooth literally looks like a Minion from Despicable Me!') before closing with a slick Johnny Depp film chain (Willy Wonka, Edward Scissorhands, Pirates of the Caribbean). Even Monroe smiled onstage afterward, joking he didn't know they could cut the lights and revealing production had told him not to bring a tuba.\n\nMonroe fired back in Round 2 with relentless, witty fat jokes that earned a mid-round reload he jokingly called a 'soft reload' for the YouTube comments. Mocking Orion as 'knee-deep in patties, asleep at Maccies,' joking 'they said get the stick and he grabbed a breadstick,' and declaring 'turned up here for the 1v1, but he's so fat it was like 1v5,' Monroe kept the room laughing with 'calorie bandit,' 'tried to be a chef and the apron split,' and 'one time I tried breaking his wrist, and I ended up doing a Chinese burn!'\n\nRound 3 showcased both MCs at full speed. WhoIsOrion opened with an 'M-O-N-R-O-E' cadence and cleverly parodied Monroe's punchline formula ('All he does is give you a popular reference, then rhymes it—it's lazy! Think I'm playing? Let me try it: you look like David Beckham if you were raised in Peckham... or Voldemort in stolen shorts and lady leggings!'). After a lively reload and beat switch, Orion chained Marilyn Monroe, Star Wars ('I'm your father... looks like Jar Jar'), UK politics ('Yaya Touré... Tory... Reformer... voting for Nigel Farage'), and a closing Mo Farah flip.\n\nMonroe closed the night with an electrifying, double-reloaded Round 3 that featured in the video cold open. Opening with 'your house smells like shoes and broccoli... built like a human stress ball, fuck all the props,' Monroe pivoted into gritty defiance ('You're warring a child of God... I feel like LeeToTheVI with a reaction when I say you ain't there! ... Fuck this battle and fuck this crowd—you was fat back then, you're still fat now!'). Admitting candidly that his breath control was dipping ('never lack on the bars... always space for fat jokes on PenGame!'), Monroe emptied the clip with GTA San Andreas ('same order as Big Smoke'), Dragon Slayers / Reyes callbacks, 'loads of cake in,' and 'Big Narstie asked for his jeans back.' Following the Early Access member vote, WhoIsOrion officially won Quarter-Final 3 to advance to Semi-Final 2 against Anbu Sensei.",
+    "performanceAnalysis": [
+      {
+        "performer": "WHOISORION",
+        "overview": "WHOISORION booked his place in the Champions League Semi-Finals with a masterclass in live-venue showmanship, creative writing, and memorable theatre. Headlined by his viral Round 2 Thanos finger-snap blackout—which turned Ministry of Sound's lighting rig into the knockout punchline of the night—alongside his Round 1 Lil Nas X reload and Round 3 parody of Monroe's writing style, Orion controlled the spectacle across all three rounds.",
+        "lyricalThemes": "Old Orion vs rebrand; Andrew Rowe child modelling; fake Jamaican / blackface / boxing ropes lynch; Brian Gay Pride dad angle and 'HIV' hairline; spinning decks vs dicks / Nas vs Lil Nas X; George Foreman, Passive style biting, Tyson Fury, Deontay Wilder, and Mike Tyson ear biting; Britney Spears and Aries Spears; Thanos snap lights-out blackout and Minion teeth; Johnny Depp (Willy Wonka, Edward Scissorhands, Pirates of the Caribbean); parodying Monroe's pop-culture reference formula (David Beckham, Voldemort, Chinese Lady Gaga); Marilyn Monroe, Star Wars Jar Jar, Yaya Touré / Tory / Nigel Farage, and Mo Farah.",
+        "keyTechnicalHighlights": [
+          {
+            "title": "Round 1: Andrew Rowe Expose & 'Nas vs Lil Nas X' Double Reload",
+            "description": "Unsettled Monroe immediately with deep family angles—sparking a live argument onstage—before closing his double-reloaded verse on 'spinning decks / Nas vs Lil Nas X.'"
+          },
+          {
+            "title": "Round 2: Boxing Scheme & Thanos Snap Venue Blackout",
+            "description": "Delivered the signature production moment of the 2026 Quarter-Finals, coordinating with Ministry of Sound lighting to cut the venue pitch black on his Thanos snap before roasting Monroe's yellow 'Minion' teeth in the dark."
+          },
+          {
+            "title": "Round 2: Johnny Depp 'In Debt' Film Chain",
+            "description": "Seamlessly connected Willy Wonka, Edward Scissorhands, and Pirates of the Caribbean into a sharp 'brother's in debt [Depp]' closer."
+          },
+          {
+            "title": "Round 3: Parodying Monroe's Formula & Yaya Touré / Farage Wordplay",
+            "description": "Deconstructed Monroe's own punchline style live on stage before closing with layered political wordplay linking Yaya Touré, Tories, Reform UK, and Nigel Farage."
+          }
+        ]
+      },
+      {
+        "performer": "MONROE",
+        "overview": "MONROE kept Ministry of Sound roaring from start to finish with sharp, self-aware British humour and relentless fat-joke inventiveness that proved he belonged on the Champions League knockout stage. Even after acknowledging his breath control dipped in Round 3 and joking about a 'soft reload' in Round 2, his Call of Duty Pack-a-Punch bars, '1v5' / 'breadstick' punchlines, and double-reloaded 'fuck this battle and fuck this crowd' defiance made QF3 an unforgettable crowd-pleaser.",
+        "lyricalThemes": "Don't turn up fat; Trappy football game confrontation; podcast confession; letting vegetables win; Eminem 'wish you were Slim'; blocking the telly during football; Cap'n Crunch and Ray Gun Pack-a-Punch; asleep at Maccies; grabbing a breadstick; Big Pun '95 and '1v5'; calorie bandit and apron split; Chinese burn wrist lock; shoes and broccoli / human stress ball; 'child of God' and LeeToTheVI reaction; 'fuck this battle and fuck this crowd'; GTA San Andreas Big Smoke order; Dragon Slayers / Reyes; loads of cake in; rave armbands and Big Narstie's jeans.",
+        "keyTechnicalHighlights": [
+          {
+            "title": "Round 1: 'Let Vegetables Win', Blocking the Telly & Ray Gun Pack-a-Punch",
+            "description": "Answered Orion's chaotic opener with instant laughs—from 'wish you were Slim, Slim, Slim' to the hilarious visual of Orion walking past the TV during a football match."
+          },
+          {
+            "title": "Round 2: 'Grabbed a Breadstick', '1v5' & Chinese Burn Comedy",
+            "description": "Kept the comedic standard sky-high after Orion's Thanos blackout with quick, absurd punchlines that kept the entire room laughing."
+          },
+          {
+            "title": "Round 3: 'Child of God', LeeToTheVI & 'Fuck This Crowd' Double Reload",
+            "description": "Shifted gears into fiery, crowd-challenging grit ('fuck this battle and fuck this crowd—you was fat back then, you're still fat now!') to earn two huge final-round wheel-ups."
+          },
+          {
+            "title": "Round 3: Big Smoke San Andreas & Big Narstie Jeans Closer",
+            "description": "Pushed through fading breath control to finish strong with classic gaming, Dragon Slayers, and UK grime visual comedy."
+          }
+        ]
+      }
+    ],
+    "notableBars": [
+      {
+        "performer": "WHOISORION",
+        "theme": "Round 1 — Old Orion Rebrand & Andrew Rowe Child Modelling",
+        "bar": "I heard they want the old Orion — that's known for the vio and dissing dead... / I did some things that I did regret, I rebranded, put that shit to bed / ... His name is Andrew Rowe, a man who modelled when he was a kid — I heard your songs about you in the hustle, but you were coddled, you little bitch!",
+        "explanation": "Opens Quarter-Final 3 by addressing his own rebrand before puncturing Monroe's tough-guy persona with childhood research."
+      },
+      {
+        "performer": "WHOISORION",
+        "theme": "Round 1 — Fake Jamaican, Uncle Boxing Ropes & Gay Rights",
+        "bar": "Please stop claiming that you're Jamaican just cause your uncle does blackface — that's bad taste! / Your uncle boxed and showed you the ropes — come to find out that it's really a lynch! / ... He might throw a batty man left at me, cause your father is known for gay rights!",
+        "explanation": "Triggers the heated onstage argument with Monroe ('it's not even my dad!') and sparks Orion's first reload."
+      },
+      {
+        "performer": "WHOISORION",
+        "theme": "Round 1 — Spinning Decks & Nas vs Lil Nas X Double Reload",
+        "bar": "This boy's hair is a wannabe H, your new nickname is HIV! / ... Your dad is known for spinning dicks, my dad is known for spinning decks / Yeah, my dad, he listens to Nas — your dad listens to Lil Nas X!",
+        "explanation": "Caps his double-reloaded Round 1 with a razor-sharp musical punchline contrasting hip-hop legend Nas with Lil Nas X."
+      },
+      {
+        "performer": "WHOISORION",
+        "theme": "Round 2 — Boxing Scheme, Tyson Biting Ear & Britney Spears",
+        "bar": "You best call up George Foreman — he's been copying Passive's style! / You ain't Tyson, you got no Fury — if he's wild, I'm Deontay Wilder! / When you're on the mic you're more like Tyson — that's just cause you've been biting ear! / ... I'll slice his beard — if you had one: you got the same facial hair as Britney Spears!",
+        "explanation": "Turns Monroe's boxing background into an extended punchline chain accusing him of biting Passive's style."
+      },
+      {
+        "performer": "WHOISORION",
+        "theme": "Round 2 — Thanos Snap Venue Blackout & Minion Teeth Reload",
+        "bar": "Play with me, you will see what I'm bout — H-I-V, fuck around and find out! / C'est la vie, put man on timeout — take your shoes off, bro, this my house! / With Dan, you said you would snap like Thanos, but Dan Dannah snapped your spine out! / You don't know, but I'm actually Thanos — if I snap on him, I'll knock his lights out! / You can still see his teeth is yellow as fuck, my nigga, it's peak — each tooth literally looks like a Minion from Despicable Me!",
+        "explanation": "The headline cold-open moment of the clash: Ministry of Sound dropped the stage lights on Orion's snap so he could deliver the yellow-teeth Minion punchline in total darkness."
+      },
+      {
+        "performer": "WHOISORION",
+        "theme": "Round 2 — Willy Wonka, Edward Scissorhands & Johnny Depp Closer",
+        "bar": "He looks like a mix in between Willy Wonka and Edward Scissorhands, G — either way, this brother's in debt, this pirate ain't no Caribbean, see? Make man walk the plank! / ... You're not artistic or autistic, you're just awkward, fam!",
+        "explanation": "Threads three iconic Johnny Depp characters into a smooth 'in debt / Depp' financial closer."
+      },
+      {
+        "performer": "WHOISORION",
+        "theme": "Round 3 — Parodying Monroe's Pop-Culture Reference Formula",
+        "bar": "All he does is give you a popular reference, then rhymes it — it's lazy! Think I'm playing? Let me try it: 'You look like David Beckham, if you were raised in Peckham... or you look like Voldemort in stolen shorts and lady leggings!' / ... How you all up in Poker Face, looking like a Chinese Lady Gaga?!",
+        "explanation": "Deconstructs Monroe's writing pattern by effortlessly mimicking it better onstage."
+      },
+      {
+        "performer": "WHOISORION",
+        "theme": "Round 3 — Marilyn Monroe & Star Wars Jar Jar Reload",
+        "bar": "Pull up skirt, call him Marilyn Monroe — your nan buys second-hand Prada, why do you white boys beg it with Gaza? / You ain't got a dad, Monroe — I'm your father! Peak, cause your mother looks like Jar Jar!",
+        "explanation": "Flips Monroe's name and Star Wars lore right into a Round 3 beat-switch reload."
+      },
+      {
+        "performer": "WHOISORION",
+        "theme": "Round 3 — Yaya Touré / Tory / Nigel Farage & Mo Farah Closer",
+        "bar": "Your girl's sideman looks like Yaya Touré — and that's why he hates black men, ever since then he's been a Reformer! Yours is voting for Nigel Farage! / ... You ain't got a light for the Zaza, but you got an anal plug with a charger — this is only the starter, M-R-O, that's the M-O like Farah!",
+        "explanation": "Chains football, UK political parties (Tory / Reform / Farage), and Olympic legend Mo Farah to close out his semi-final clincher."
+      },
+      {
+        "performer": "MONROE",
+        "theme": "Round 1 — Don't Turn Up Fat & Trappy Football Game Reload",
+        "bar": "If you don't want someone to call you fat in a battle, then don't turn up fat! / I seen Trappy put it on you at the football game, but you never did jack! / ... You put your tongue where someone's shat, then told everybody on a podcast!",
+        "explanation": "Shuts down complaints about weight jokes immediately and sparks an early reload with real-life league call-outs."
+      },
+      {
+        "performer": "MONROE",
+        "theme": "Round 1 — Let Vegetables Win & Eminem 'Wish You Were Slim'",
+        "bar": "I'd punch you, but I can't get to your chin — how can you talk about battling Monroe? Rudeboy, you let vegetables win! / This guy's shaped like a bowling pin... I bet you feel like an Eminem fan right now cause you wish you were Slim, Slim, Slim!",
+        "explanation": "Delivers razor-sharp, effortless weight comedy tying Eminem's Slim Shady moniker to Orion's build."
+      },
+      {
+        "performer": "MONROE",
+        "theme": "Round 1 — Passing the Telly & Call of Duty Pack-a-Punch",
+        "bar": "Mandem pray you don't pass the telly — if the game is on, by the time that you move, the fans have left the stands already! / ... Monroe, like a Ray Gun to a pagan, this machine might Pack-a-Punch!",
+        "explanation": "Pairs a universally relatable British football-watching joke with crisp Call of Duty Zombies weaponry wordplay."
+      },
+      {
+        "performer": "MONROE",
+        "theme": "Round 2 — Asleep at Maccies, Breadstick & 1v5 Reload",
+        "bar": "When I was out there meeting baddies, you was knee-deep in patties, asleep at Maccies! / ... He was in a gang one time — they said 'get the stick' and he grabbed a breadstick! / You're built like Big Pun in '95, 18 miles from side to side — turned up here for the 1v1, but he's so fat it was like 1v5!",
+        "explanation": "Draws a Round 2 reload with back-to-back absurd visual haymakers mocking Orion's frame."
+      },
+      {
+        "performer": "MONROE",
+        "theme": "Round 2 — Calorie Bandit, Apron Split & Chinese Burn",
+        "bar": "The calorie bandit... lay off the Cajun chips before I break your hips / Tried to be a chef and the apron split, my G, you got blatant tits! / ... One time I tried breaking his wrist, and I ended up doing a Chinese burn!",
+        "explanation": "Keeps the crowd howling with slapstick physical imagery."
+      },
+      {
+        "performer": "MONROE",
+        "theme": "Round 3 — Shoes and Broccoli & Human Stress Ball",
+        "bar": "Let me chat to this loser properly — your house smells like shoes and broccoli! / ... You're built like a human stress ball, cinnamon buns, still living at mummy's — fuck all the props, I'm killing this dummy!",
+        "explanation": "Opens Round 3 dismissing Orion's theatrical gimmicks with delightfully odd everyday imagery."
+      },
+      {
+        "performer": "MONROE",
+        "theme": "Round 3 — Child of God, LeeToTheVI & 'Fuck This Crowd' Double Reload",
+        "bar": "You're warring a child of God — I rise the cross, your climbing stops, I'm the righteous one, your timing's off / I'll threaten this guy with a diet and take it there — you let man braid your hair — I feel like LeeToTheVI with a reaction when I say 'you ain't there!' / ... Fuck this battle and fuck this crowd — you was fat back then, you're still fat now!",
+        "explanation": "Featured in the cold open—igniting a massive double reload by referencing UK battle reactor LeeToTheVI and flipping off the entire venue."
+      },
+      {
+        "performer": "MONROE",
+        "theme": "Round 3 — Big Smoke San Andreas & Loads of Cake In",
+        "bar": "You're the reason some men ain't got food on a plate — got the same order as Big Smoke when you pulled up like San Andreas! / ... Nobody thinks that you're talking money or Ps when you say you get loads of cake in!",
+        "explanation": "Turns GTA San Andreas's legendary fast-food order and UK slang for money ('cake') into clean crowd-pleasers."
+      },
+      {
+        "performer": "MONROE",
+        "theme": "Round 3 — Rave Armbands & Big Narstie Jeans Closer",
+        "bar": "When you lift your arms in a rave, it looks like you've got an arm full of armbands / ... Big Narstie asked for his jeans back — and he means that with his heart, fam!",
+        "explanation": "Closes Monroe's Champions League campaign on one last laugh-out-loud grime visual."
+      }
+    ],
+    "oddMoments": [
+      "Midway through Orion's Round 1, Monroe protested loudly over Orion's Gay Pride father photo ('On my mother's life, it's not even my dad — why are you capping?'), leading the hosts to cut off the argument ('too much chatting today, I need more rapping!').",
+      "After Orion's choreographed Thanos-snap lights-out stunt in Round 2, Monroe cracked up admitting he hadn't realised they could control the venue lights—and revealed production had told him not to bring a tuba prop (a detail Orion later mocked in Semi-Final 2).",
+      "Monroe openly teased himself over his Round 2 reload ('I'm a soft reload, they're getting at me in the comments') and candidly admitted in Round 3 that his breath control was fading while insisting 'there's always space for fat jokes on PenGame!'",
+      "Mid-battle, the hosts paused to instruct Ministry of Sound staff to eject anyone caught filming on phones, reminding attendees that only allocated crew were permitted to record."
+    ],
+    "coolMoments": [
+      "WhoIsOrion coordinating with Ministry of Sound's lighting desk to cut the entire venue pitch black on his Round 2 Thanos finger snap ('if I snap on him, I'll knock his lights out!') before delivering the yellow-teeth Minion punchline in the dark.",
+      "WhoIsOrion's Round 1 double-reloaded closer ('my dad listens to Nas, your dad listens to Lil Nas X') and Round 3 parody of Monroe's reference-rhyme formula.",
+      "Monroe firing back with effortless British comedy across all three rounds—'let vegetables win', 'pass the telly', 'grabbed a breadstick', '1v5', and 'same order as Big Smoke.'",
+      "Monroe's fiery, double-reloaded Round 3 defiance ('I feel like LeeToTheVI... fuck this battle and fuck this crowd — you was fat back then, you're still fat now!')."
+    ],
+    "postBattleContext": "Following the Early Access member vote after the Ministry of Sound quarter-finals broadcast, WhoIsOrion officially defeated Monroe to advance to Semi-Final 2 against Anbu Sensei—where Orion even referenced Monroe's banned tuba prop during Round 1. Monroe exited at the quarter-final stage with huge crowd love for his relentless humour and Round 3 defiance.",
+    "judgementSummary": {
+      "verdict": "WHOISORION wins (Official Early Access Vote)",
+      "summary": "WhoIsOrion officially won PenGame's Early Access member vote to knock out Monroe and advance to Semi-Final 2 against Anbu Sensei. While Monroe kept Ministry of Sound laughing all night with creative weight comedy and a fiery double-reloaded Round 3 ('fuck this battle and fuck this crowd'), WhoIsOrion's unmatched showmanship—headlined by his viral Round 2 Thanos-snap venue blackout, his 'Nas vs Lil Nas X' Round 1 closer, and his Round 3 stylistic parody and UK politics scheme—secured the quarter-final win."
+    }
+  },
   {
     "id": "pg-cl-2026-qf4-anbu-sensei-vs-varntae",
     "slug": "cl-2026-qf4-anbu-sensei-vs-varntae",
@@ -489,7 +2342,7 @@ export const pengameBattles: Battle[] = [
     "stage": "Quarter-final",
     "customEp": "QF4",
     "seasonOrder": -1,
-    "views": "111k",
+    "views": "127k",
     "winner": "anbu-sensei",
     "resultSource": "lota",
     "statusNote": "Video released",
@@ -104209,29 +106062,19 @@ for (const battle of pengameBattles) {
   }
 }
 
-export const getBattlePageStem = (battle: Pick<Battle, "slug">): string =>
-  battle.slug
+const normalizeBattleStem = (value: string): string =>
+  value
     .normalize("NFKD")
     .replace(/[\u0300-\u036f]/g, "")
     .toLowerCase()
     .replace(/[^a-z0-9]/g, "");
 
-export const getBattleLegacyPageStem = (battle: Pick<Battle, "slug">): string =>
-  battle.slug
-    .normalize("NFKD")
-    .replace(/[\u0300-\u036f]/g, "")
-    .toLowerCase()
-    .replace(/-vs-/g, "vs")
-    .replace(/vs-/g, "vs");
+const DIRTY_SEO_SLUG_PATTERN = /^(?:s?cl-)?202[6-9]-|-(?:playoffs?)$/i;
 
-export const getBattlePageSlug = (battle: Pick<Battle, "slug">): string =>
-  `${getBattlePageStem(battle)}.html`;
-
-export const getBattleHref = (battle: Pick<Battle, "slug">): string =>
-  `/battle/${getBattlePageStem(battle)}`;
-
-export const getBattleRouteHref = (battle: Pick<Battle, "slug">): string =>
-  `/battle/${getBattlePageStem(battle)}`;
+const cleanDirtyBattleSlug = (slug: string): string =>
+  slug
+    .replace(/^(?:s?cl-)?202[6-9]-(?:(?:sf|qf|po|f|r|fixture)\d+-|\d{2}-\d{2}-)?/i, "")
+    .replace(/-(?:playoffs?)$/i, "");
 
 const getRepeatPairKey = (battle: Pick<Battle, "mc1" | "mc2" | "mc3">): string | undefined => {
   if (battle.mc3) return undefined;
@@ -104262,20 +106105,81 @@ for (const clashes of Object.values(
     });
 }
 
+const canonicalBattleStems = new Map<string, string>();
+const usedBattleStems = new Set<string>();
+
+// Pass 1: preserve all existing clean PenGame battle URLs as-is
+for (const battle of pengameBattles) {
+  if (DIRTY_SEO_SLUG_PATTERN.test(battle.slug)) continue;
+  const stem = normalizeBattleStem(battle.slug);
+  canonicalBattleStems.set(battle.slug, stem);
+  usedBattleStems.add(stem);
+}
+
+// Pass 2: assign clean, collision-free SEO stems to 2026 / Champions League slugs
+const dirtySlugBattles = pengameBattles
+  .filter((battle) => DIRTY_SEO_SLUG_PATTERN.test(battle.slug))
+  .sort((a, b) => {
+    const dateA = a.date ? Date.parse(a.date) : Number.MAX_SAFE_INTEGER;
+    const dateB = b.date ? Date.parse(b.date) : Number.MAX_SAFE_INTEGER;
+    return dateA - dateB || (a.seasonOrder ?? Number.MAX_SAFE_INTEGER) - (b.seasonOrder ?? Number.MAX_SAFE_INTEGER);
+  });
+
+for (const battle of dirtySlugBattles) {
+  const baseStem = normalizeBattleStem(cleanDirtyBattleSlug(battle.slug));
+  const repeatNumber = repeatClashNumbers.get(battle.id);
+  let candidate =
+    repeatNumber && repeatNumber > 1 && !baseStem.endsWith(String(repeatNumber))
+      ? `${baseStem}${repeatNumber}`
+      : baseStem;
+
+  if (usedBattleStems.has(candidate)) {
+    let suffix = repeatNumber && repeatNumber > 1 ? repeatNumber + 1 : 2;
+    while (usedBattleStems.has(`${baseStem}${suffix}`)) {
+      suffix += 1;
+    }
+    candidate = `${baseStem}${suffix}`;
+  }
+
+  canonicalBattleStems.set(battle.slug, candidate);
+  usedBattleStems.add(candidate);
+}
+
+export const getBattlePageStem = (battle: Pick<Battle, "slug">): string =>
+  canonicalBattleStems.get(battle.slug) ?? normalizeBattleStem(battle.slug);
+
+export const getBattleLegacyPageStem = (battle: Pick<Battle, "slug">): string =>
+  battle.slug
+    .normalize("NFKD")
+    .replace(/[\u0300-\u036f]/g, "")
+    .toLowerCase()
+    .replace(/-vs-/g, "vs")
+    .replace(/vs-/g, "vs");
+
+export const getBattlePageSlug = (battle: Pick<Battle, "slug">): string =>
+  `${getBattlePageStem(battle)}.html`;
+
+export const getBattleHref = (battle: Pick<Battle, "slug">): string =>
+  `/battle/${getBattlePageStem(battle)}`;
+
+export const getBattleRouteHref = (battle: Pick<Battle, "slug">): string =>
+  `/battle/${getBattlePageStem(battle)}`;
+
 export const getRepeatClashNumber = (battle: Pick<Battle, "id" | "mc1" | "mc2" | "mc3">): number | undefined =>
   repeatClashNumbers.get(battle.id);
 
 export const findBattleByRouteSlug = (routeSlug: string, battles: Battle[] = pengameBattles): Battle | undefined => {
   const cleanSlug = decodeURIComponent(routeSlug).replace(/\/+$/g, "");
   const cleanStem = cleanSlug.replace(/\.html$/i, "");
-  const legacyStem = cleanStem.replace(/\.html$/i, "");
 
-  return battles.find(
-    (battle) =>
-      battle.slug === cleanSlug ||
-      battle.slug === cleanStem ||
-      getBattlePageSlug(battle) === cleanSlug ||
-      getBattlePageStem(battle) === cleanStem ||
-      getBattleLegacyPageStem(battle) === legacyStem,
+  return (
+    battles.find((battle) => getBattlePageStem(battle) === cleanStem) ??
+    battles.find(
+      (battle) =>
+        battle.slug === cleanSlug ||
+        battle.slug === cleanStem ||
+        getBattlePageSlug(battle) === cleanSlug ||
+        getBattleLegacyPageStem(battle) === cleanStem,
+    )
   );
 };

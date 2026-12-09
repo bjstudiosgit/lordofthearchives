@@ -658,7 +658,7 @@ export default function BattleDetailClient({
               <div className="space-y-4">
                 <div className="flex justify-between items-center py-3 border-b border-white/5">
                   <span className="text-zinc-400 text-xs uppercase tracking-widest">Date</span>
-                  <span className="text-zinc-100 font-bold">{formatBattleDate(battle.date)}{battle.dateType === "upload" ? " · YouTube upload" : ""}</span>
+                  <span className="text-zinc-100 font-bold">{formatBattleDate(battle.date)}</span>
                 </div>
                 <div className="flex justify-between items-center py-3 border-b border-white/5">
                   <span className="text-zinc-400 text-xs uppercase tracking-widest">Views</span>

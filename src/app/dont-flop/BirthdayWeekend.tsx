@@ -1,9 +1,21 @@
 import Image from "next/image";
-import Link from "next/link";
 import { Fragment } from "react";
 import { allProfileMcs, getArchiveMcHref } from "../../data/archiveMcProfiles";
 import { dontFlopBattles } from "../../data/dontFlop";
+import { formatBattleDate } from "../../data/battleDates";
 import { formatViewCount } from "../../data/viewCounts";
+import {
+  BattleArchiveRow,
+  BattleArchiveTable,
+  BattleDateCell,
+  BattleEpisodeCell,
+  BattleMatchupCell,
+  BattleSides,
+  BattleStatusCell,
+  BattleViewsCell,
+  EventSectionHeader,
+  LeagueEventSection,
+} from "../../components/league";
 
 const fourthFlyer = "/assets/events/dont-flop-fourth-birthday-day-2.webp";
 const card = [
@@ -359,7 +371,11 @@ const additionalEvents = {
 };
 
 const profiles = new Set(allProfileMcs.map(({ slug }) => "/mc/" + slug));
-const cell = "px-2 py-3 md:px-6 md:py-5";
+const battlesByVideoId = new Map(
+  dontFlopBattles
+    .filter((entry) => Boolean(entry.videoId))
+    .map((entry) => [entry.videoId, entry] as const),
+);
 
 export default function BirthdayWeekend({ fifth = false, eventId }: { fifth?: boolean; eventId?: keyof typeof additionalEvents }) {
   const event: EventCard | undefined = eventId ? additionalEvents[eventId] : undefined;
@@ -369,80 +385,99 @@ export default function BirthdayWeekend({ fifth = false, eventId }: { fifth?: bo
     { start: 0, title: "Day One", date: "2013-11-09" },
     { start: 8, title: "Day Two", date: "2013-11-10" },
   ] : []);
+  const footerNote =
+    event?.note ||
+    (!event && !fifth
+      ? "The flyer advertised Unanymous vs O-Red and Dialect vs Daylyt. Both matchups are unconfirmed."
+      : undefined);
+
   return (
-    <section id={eventId ?? (fifth ? "fifth-birthday-weekend" : "fourth-birthday-day-2")} className="mt-8 scroll-mt-32">
-      <h2 className="mb-5 text-xl font-semibold md:text-2xl">
-        {event?.title ?? (fifth ? "5th Birthday Weekend" : "4th Birthday Weekend (Day 2)")} <span className="text-zinc-400">{"\u00b7"} {event?.venue ?? (fifth ? "Stylus, Leeds University Union" : "Cable, London")}</span>
-      </h2>
-      <div className="grid items-start gap-5 lg:grid-cols-[minmax(0,1fr)_15rem]">
-        <div className="min-w-0 overflow-x-auto rounded-3xl border border-white/5 bg-zinc-900/20">
-          <table className="w-full border-collapse text-left">
-            <thead className="border-b border-white/5 bg-zinc-900/40 text-xs text-zinc-400">
-              <tr>
-                {["Ep", "Battle", "Date", "Views", "Status"].map((label) => (
-                  <th key={label} scope="col" className={cell}>{label}</th>
-                ))}
-              </tr>
-            </thead>
-            <tbody className="divide-y divide-white/5">
-              {bouts.map(([left, right, videoId], index) => {
-                const battle = dontFlopBattles.find((entry) => entry.videoId === videoId);
-                const href = battle && "/dont-flop/" + battle.slug;
-                const confirmed = event?.confirmed?.includes(left);
-                const group = groups.reduce<(typeof groups)[number] | undefined>((current, next) => next.start <= index ? next : current, undefined);
-                const date = group?.date ?? event?.date ?? "2012-10-21";
-                return (
-                  <Fragment key={left}>
-                  {group?.start === index && (
-                    <tr><th colSpan={5} className={cell + " text-sm text-brand"}>{group.title}{group.venue && " \u00b7 " + group.venue}</th></tr>
-                  )}
-                  <tr className="hover:bg-white/5">
-                    <td className={cell + " font-mono text-xs text-brand"}>
-                      {href ? <Link href={href}>{index + 1}</Link> : index + 1}
-                    </td>
-                    <td className={cell}>
-                      <div className="flex flex-wrap items-center gap-2 text-sm font-semibold md:text-lg">
-                        {[left, right].map((side, sideIndex) => (
-                          <Fragment key={side}>
-                            {sideIndex > 0 && (href
-                              ? <Link href={href} aria-label={"Open " + left + " vs " + right} className="text-xs text-zinc-400 hover:text-brand">VS</Link>
-                              : <span className="text-xs text-zinc-400">VS</span>)}
-                            {side.split(" & ").map((name, artistIndex) => {
-                              const profile = getArchiveMcHref(name);
-                              return (
-                                <Fragment key={name}>
-                                  {artistIndex > 0 && <span className="text-zinc-400">&amp;</span>}
-                                  {profiles.has(profile) ? <Link href={profile} className="hover:text-brand hover:underline">{name}</Link> : name}
-                                </Fragment>
-                              );
-                            })}
-                          </Fragment>
-                        ))}
-                      </div>
-                    </td>
-                    <td className={cell + " whitespace-nowrap text-xs text-zinc-400"}>{date ? <time dateTime={date}>{date.split("-").reverse().join("-")}</time> : "\u2014"}</td>
-                    <td className={cell + " font-mono text-xs"}>{formatViewCount(battle?.views, "\u2014")}</td>
-                    <td className={cell + " text-xs font-semibold text-brand"}>{battle ? "Catalogued" : confirmed || (!event && !fifth) ? "Confirmed" : "Advertised"}</td>
-                  </tr>
-                  </Fragment>
-                );
-              })}
-            </tbody>
-          </table>
-        </div>
+    <LeagueEventSection
+      id={eventId ?? (fifth ? "fifth-birthday-weekend" : "fourth-birthday-day-2")}
+      title={event?.title ?? (fifth ? "5th Birthday Weekend" : "4th Birthday Weekend (Day 2)")}
+      venue={event?.venue ?? (fifth ? "Stylus, Leeds University Union" : "Cable, London")}
+      footer={footerNote}
+      aside={
         <div className="space-y-3">
-        <a href={flyer} className="block w-full max-w-60 overflow-hidden rounded-2xl border border-white/10 hover:border-brand">
-          <Image src={flyer} alt={event ? event.title + " flyer" : fifth ? "Full fifth birthday weekend flyer" : "Full fourth birthday weekend Day 2 flyer"} width={event?.width ?? (fifth ? 723 : 503)} height={event?.height ?? (fifth ? 960 : 640)} sizes="240px" className="aspect-[4/5] w-full object-contain" />
-        </a>
-        {event?.extraFlyer && (
-          <a href={event.extraFlyer.src} className="block w-full max-w-60 overflow-hidden rounded-2xl border border-white/10 hover:border-brand">
-            <Image {...event.extraFlyer} sizes="240px" className="h-auto w-full" />
+          <a
+            href={flyer}
+            className="block w-full max-w-60 overflow-hidden rounded-2xl border border-white/10 transition-colors hover:border-brand focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-brand/60"
+          >
+            <Image
+              src={flyer}
+              alt={event ? event.title + " flyer" : fifth ? "Full fifth birthday weekend flyer" : "Full fourth birthday weekend Day 2 flyer"}
+              width={event?.width ?? (fifth ? 723 : 503)}
+              height={event?.height ?? (fifth ? 960 : 640)}
+              sizes="240px"
+              className="aspect-[4/5] w-full bg-zinc-950 object-contain"
+            />
           </a>
-        )}
+          {event?.extraFlyer && (
+            <a
+              href={event.extraFlyer.src}
+              className="block w-full max-w-60 overflow-hidden rounded-2xl border border-white/10 transition-colors hover:border-brand focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-brand/60"
+            >
+              <Image {...event.extraFlyer} sizes="240px" className="h-auto w-full" />
+            </a>
+          )}
         </div>
-      </div>
-      {event?.note && <p className="mt-3 text-sm text-zinc-400">{event.note}</p>}
-      {!event && !fifth && <p className="mt-3 text-sm text-zinc-400">The flyer advertised Unanymous vs O-Red and Dialect vs Daylyt. Both matchups are unconfirmed.</p>}
-    </section>
+      }
+    >
+      <BattleArchiveTable>
+        {bouts.map(([left, right, videoId], index) => {
+          const battle = videoId ? battlesByVideoId.get(videoId) : undefined;
+          const href = battle ? "/dont-flop/" + battle.slug : undefined;
+          const confirmed = event?.confirmed?.includes(left);
+          const group = groups.reduce<(typeof groups)[number] | undefined>((current, next) => next.start <= index ? next : current, undefined);
+          const date = group?.date ?? event?.date ?? "2012-10-21";
+          const statusLabel = battle ? "Catalogued" : confirmed || (!event && !fifth) ? "Confirmed" : "Advertised";
+
+          return (
+            <Fragment key={`${left}-${right}-${index}`}>
+              {group?.start === index && (
+                <EventSectionHeader
+                  label={
+                    <>
+                      {group.title}
+                      {group.venue ? ` \u00b7 ${group.venue}` : ""}
+                    </>
+                  }
+                />
+              )}
+              <BattleArchiveRow href={href}>
+                <BattleEpisodeCell
+                  label={index + 1}
+                  href={href}
+                  ariaLabel={href ? `Open ${left} vs ${right}` : undefined}
+                />
+                <BattleMatchupCell>
+                  <BattleSides
+                    sides={[left, right].map((side) => ({
+                      participants: side.split(" & ").map((name) => {
+                        const profile = getArchiveMcHref(name);
+                        return {
+                          name,
+                          href: profiles.has(profile) ? profile : undefined,
+                        };
+                      }),
+                    }))}
+                    battleHref={href}
+                    vsAriaLabel={href ? `Open ${left} vs ${right}` : undefined}
+                    unlinkedVsTitle="Recording not indexed"
+                  />
+                </BattleMatchupCell>
+                <BattleDateCell
+                  label={date ? formatBattleDate(date) : "\u2014"}
+                  dateTime={date || undefined}
+                  title="Event date"
+                />
+                <BattleViewsCell label={formatViewCount(battle?.views, "\u2014")} />
+                <BattleStatusCell status={statusLabel} />
+              </BattleArchiveRow>
+            </Fragment>
+          );
+        })}
+      </BattleArchiveTable>
+    </LeagueEventSection>
   );
 }

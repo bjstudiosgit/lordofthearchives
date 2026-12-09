@@ -1,16 +1,21 @@
-import Link from "next/link";
-import Image from "next/image";
-import React from "react";
-import { Calendar, Play, Trophy, ExternalLink, ShieldCheck } from "lucide-react";
-import BattleRow from "../talk-is-cheap/BattleRow";
 import { formatBattleDate } from "../../data/battleDates";
 import { getArchiveMcName } from "../../data/archiveMcProfiles";
-import { clashMoneyBattles, getClashMoneyMcHref, type ClashMoneyBattle } from "../../data/clashMoney";
+import { clashMoneyBattles, getClashMoneyMcHref } from "../../data/clashMoney";
+import {
+  BattleArchiveRow,
+  BattleArchiveTable,
+  BattleDateCell,
+  BattleEpisodeCell,
+  BattleMatchupCell,
+  BattleSides,
+  BattleStatusCell,
+  BattleViewsCell,
+  LeagueArchiveLayout,
+  LeagueEventSection,
+  LeagueHeader,
+} from "../../components/league";
 
 const SITE_URL = "https://www.lordofthearchives.co.uk";
-
-const serializeStructuredData = (value: object) =>
-  JSON.stringify(value).replace(/</g, "\\u003c");
 
 export const metadata = {
   title: "Clash Money Rap Battle Archive | M1 Motorway Wars & 2v2s",
@@ -75,24 +80,6 @@ const breadcrumbStructuredData = {
   ],
 };
 
-function McTeamLink({ name }: { name: string }) {
-  const parts = name.split(" & ");
-  return (
-    <span className="inline-flex flex-wrap items-center gap-1.5">
-      {parts.map((part, i) => (
-        <React.Fragment key={part}>
-          {i > 0 && <span className="text-zinc-500 font-normal">&</span>}
-          <Link
-            href={getClashMoneyMcHref(part)}
-            className="hover:text-brand hover:underline underline-offset-4 transition-colors font-semibold"
-          >
-            {getArchiveMcName(part)}
-          </Link>
-        </React.Fragment>
-      ))}
-    </span>
-  );
-}
 export default function ClashMoneyPage() {
   const mainBattles = clashMoneyBattles.filter((b) => b.series === "Main");
   const trialsBattles = clashMoneyBattles.filter((b) => b.series === "Trials");
@@ -101,121 +88,84 @@ export default function ClashMoneyPage() {
     {
       id: "main",
       title: "Main Stage Battles",
-      badge: "Main",
       battles: mainBattles,
-      description: "Headline 1v1 and 2v2 clashes featuring Blizzard, Dialect, Bru-C, Unanymous, Oshea, P-Solja, Ty Healy and more.",
+      description:
+        "Headline 1v1 and 2v2 clashes featuring Blizzard, Dialect, Bru-C, Unanymous, Oshea, P-Solja, Ty Healy and more.",
     },
     {
       id: "trials",
       title: "Clash Money Trials",
-      badge: "Trials",
       battles: trialsBattles,
-      description: "Development division showcasing emerging clash MCs and trial tier matchups from 2015 to 2016.",
+      description:
+        "Development division showcasing emerging clash MCs and trial tier matchups from 2015 to 2016.",
     },
   ];
 
   return (
-    <main className="min-h-screen bg-zinc-950 pb-24 pt-32 text-white selection:bg-brand selection:text-black">
-      <script
-        type="application/ld+json"
-        dangerouslySetInnerHTML={{
-          __html: serializeStructuredData(collectionStructuredData),
-        }}
+    <LeagueArchiveLayout structuredData={[collectionStructuredData, breadcrumbStructuredData]}>
+      <LeagueHeader
+        logoSrc="/assets/leagues/clash-money-logo.png"
+        logoWidth={240}
+        logoHeight={240}
+        title={
+          <>
+            Clash <span className="text-brand">Money</span>
+          </>
+        }
+        description={
+          <>
+            Explore the recovered catalog of 110 Clash Money battles across the Main stage and Trials series (2015–2016), featuring original YouTube recordings, linked MC profiles and verified event dates.
+          </>
+        }
       />
-      <script
-        type="application/ld+json"
-        dangerouslySetInnerHTML={{
-          __html: serializeStructuredData(breadcrumbStructuredData),
-        }}
-      />
 
-      <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
-        {/* League Hero Header */}
-        <div className="mb-16 flex flex-col items-start gap-8 md:flex-row md:items-center md:gap-12">
-          <Image src="/assets/leagues/clash-money-logo.png" alt="" width={240} height={240} priority aria-hidden="true" className="h-40 w-40 shrink-0 object-contain md:h-48 md:w-48" />
-          <div className="min-w-0 flex-1">
-            <h1 className="font-display text-4xl uppercase italic leading-none text-white md:text-6xl">
-              Clash <span className="text-brand">Money</span>
-            </h1>
-            <p className="mt-4 text-sm leading-relaxed text-zinc-300 md:text-lg">
-              Explore the recovered catalog of 110 Clash Money battles across the Main stage and Trials series (2015–2016),
-              featuring original YouTube recordings, linked MC profiles and verified event dates.
-            </p>
-          </div>
-        </div>
+      {sections.map((section) => (
+        <LeagueEventSection
+          key={section.id}
+          id={section.id}
+          title={
+            <>
+              {section.title} <span className="text-zinc-400 font-normal">({section.battles.length})</span>
+            </>
+          }
+          subtitle={section.description}
+        >
+          <BattleArchiveTable>
+            {section.battles.map((battle, index) => {
+              const battleHref = `/clash-money/${battle.slug}`;
 
-        {/* Sections for Main and Trials */}
-        <div className="space-y-16">
-          {sections.map((section) => (
-            <section key={section.id} id={section.id} className="scroll-mt-32">
-              <div className="mb-6 flex flex-col gap-2 sm:flex-row sm:items-baseline sm:justify-between">
-                <div>
-                  <h2 className="font-display text-2xl uppercase italic text-white md:text-3xl">
-                    {section.title} <span className="text-brand">({section.battles.length})</span>
-                  </h2>
-                  <p className="mt-1 text-xs text-zinc-400 md:text-sm">{section.description}</p>
-                </div>
-              </div>
-
-              <div className="overflow-hidden rounded-3xl border border-white/5 bg-zinc-900/20">
-                <div className="overflow-x-auto">
-                  <table className="w-full text-left text-xs md:text-sm">
-                    <thead>
-                      <tr className="border-b border-white/5 bg-zinc-900/40 text-[10px] md:text-xs font-semibold uppercase tracking-wider text-zinc-400">
-                        <th className="px-3 py-4 md:px-6">#</th>
-                        <th className="px-3 py-4 md:px-6">Matchup</th>
-                        <th className="hidden px-3 py-4 md:table-cell md:px-6">Date</th>
-                        <th className="px-3 py-4 text-right md:px-6 md:text-left">Status</th>
-                        <th className="px-3 py-4 text-right md:px-6">Video</th>
-                      </tr>
-                    </thead>
-                    <tbody className="divide-y divide-white/5">
-                      {section.battles.map((battle, index) => (
-                        <BattleRow key={battle.id} href={`/clash-money/${battle.slug}`}>
-                          <td className="px-3 py-4 font-mono text-[10px] text-zinc-500 md:px-6 md:text-xs">
-                            {index + 1}
-                          </td>
-                          <td className="px-3 py-4 md:px-6">
-                            <div className="flex flex-wrap items-center gap-1.5 md:gap-2.5 text-zinc-100">
-                              <McTeamLink name={battle.mc1} />
-                              <Link
-                                href={`/clash-money/${battle.slug}`}
-                                className="font-display italic text-zinc-400 hover:text-brand transition-colors text-xs md:text-sm font-bold"
-                              >
-                                VS
-                              </Link>
-                              <McTeamLink name={battle.mc2} />
-                            </div>
-                          </td>
-                          <td className="hidden px-3 py-4 text-xs text-zinc-400 md:table-cell md:px-6">
-                            <span className="inline-flex items-center gap-2">
-                              <Calendar size={13} className="text-zinc-600" />
-                              {formatBattleDate(battle.releaseDate)}
-                            </span>
-                          </td>
-                          <td className="px-3 py-4 text-right md:px-6 md:text-left">
-                            <span className="text-xs md:text-sm font-semibold tracking-wide text-brand">
-                              Catalogued
-                            </span>
-                          </td>
-                          <td className="px-3 py-4 text-right md:px-6">
-                            <Link
-                              href={`/clash-money/${battle.slug}`}
-                              className="inline-flex items-center gap-1 text-[11px] font-bold uppercase tracking-wider text-brand hover:underline"
-                            >
-                              <Play size={12} /> Watch
-                            </Link>
-                          </td>
-                        </BattleRow>
-                      ))}
-                    </tbody>
-                  </table>
-                </div>
-              </div>
-            </section>
-          ))}
-        </div>
-      </div>
-    </main>
+              return (
+                <BattleArchiveRow key={battle.id} href={battleHref}>
+                  <BattleEpisodeCell
+                    label={index + 1}
+                    href={battleHref}
+                    ariaLabel={`View ${battle.mc1} vs ${battle.mc2}`}
+                  />
+                  <BattleMatchupCell>
+                    <BattleSides
+                      sides={[battle.mc1, battle.mc2].map((side) => ({
+                        participants: side.split(" & ").map((part) => ({
+                          name: getArchiveMcName(part),
+                          href: getClashMoneyMcHref(part),
+                        })),
+                      }))}
+                      battleHref={battleHref}
+                      vsAriaLabel={`View ${battle.mc1} vs ${battle.mc2}`}
+                    />
+                  </BattleMatchupCell>
+                  <BattleDateCell
+                    label={formatBattleDate(battle.releaseDate)}
+                    dateTime={battle.releaseDate || undefined}
+                    title="YouTube release date"
+                  />
+                  <BattleViewsCell label={"\u2014"} ariaLabel="Views unavailable" />
+                  <BattleStatusCell status="Catalogued" />
+                </BattleArchiveRow>
+              );
+            })}
+          </BattleArchiveTable>
+        </LeagueEventSection>
+      ))}
+    </LeagueArchiveLayout>
   );
 }

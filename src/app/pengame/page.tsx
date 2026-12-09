@@ -1,6 +1,6 @@
 "use client";
 import React from "react";
-import BattleRow from "../talk-is-cheap/BattleRow";
+import Link from "next/link";
 import {
   getBattleRouteHref,
   hasBattleArchiveData,
@@ -11,9 +11,22 @@ import { hasBattlePage, type Battle } from "../../data/battleTypes";
 import { pengameMcs } from "../../data/mcs";
 import { formatBattleDate, parseBattleDate } from "../../data/battleDates";
 import { formatViewCount } from "../../data/viewCounts";
-import Link from "next/link";
-import Image from "next/image";
-import { Calendar, Trophy } from "lucide-react";
+import {
+  BattleArchiveRow,
+  BattleArchiveTable,
+  BattleDateCell,
+  BattleEpisodeCell,
+  BattleMatchupCell,
+  BattleSides,
+  BattleStatusCell,
+  BattleViewsCell,
+  EventSectionHeader,
+  LEAGUE_INLINE_LINK_CLASS,
+  LeagueArchiveLayout,
+  LeagueEventSection,
+  LeagueHeader,
+  type BattleSide,
+} from "../../components/league";
 
 const seasonDisplayOrder: Record<string, number> = {
   "Champions League": 11,
@@ -250,6 +263,7 @@ export default function PengamePage() {
     return formatViewCount(viewStr);
   };
 
+  const archivedBattleCount = pengameBattles.filter(hasBattleArchiveData).length;
   const seasons = pengameBattles.reduce((acc, battle) => {
     const seasonKey = String(battle.season);
     if (!acc[seasonKey]) acc[seasonKey] = [];
@@ -273,255 +287,219 @@ export default function PengamePage() {
     ] as const)
     .sort(([seasonA], [seasonB]) => getSeasonRank(seasonB) - getSeasonRank(seasonA));
 
-  return (
-    <div className="min-h-screen pt-32 pb-24 bg-zinc-950 text-white selection:bg-brand selection:text-black">
-      <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-        {/* Header Section */}
-        <div className="mb-16 flex flex-col items-start gap-8 md:flex-row md:items-center md:gap-12">
-            <Image
-              src="/assets/leagues/pengame-logo.png"
-              alt=""
-              width={320}
-              height={320}
-              priority
-              aria-hidden="true"
-              className="h-40 w-40 shrink-0 object-contain md:h-48 md:w-48"
-            />
-            <div className="min-w-0 flex-1">
-              <h1 className="font-display text-4xl uppercase italic leading-none text-white md:text-6xl">
-                PenGame <span className="text-brand">Rap Battles</span>
-              </h1>
-              <p className="mt-4 text-sm leading-relaxed text-zinc-300 md:text-lg">
-                PenGame grew out of Margs&apos;s 2017 rap challenge, which invited other MCs to record over his beat before becoming a platform for filmed battles. In a <a href="https://www.lovehackney.uk/people/margs" target="_blank" rel="noopener noreferrer" className="font-semibold text-white underline decoration-white/30 underline-offset-4 transition-colors hover:text-brand hover:decoration-brand">Love Hackney interview</a>, Margs also spoke about spending a short time in prison in 2006 and wanting to create opportunities for young artists, including planned creative workshops inside prisons. This archive begins with PenGame&apos;s 2020 battles and now catalogues {pengameBattles.length} clashes across its early seasons, Academy, Cold War and Premier Division. Browse the battles and judge scorecards below, or visit the <Link href="/league" className="font-semibold text-white underline decoration-white/30 underline-offset-4 transition-colors hover:text-brand hover:decoration-brand">PenGame League Table</Link> for records and standings.
-              </p>
-          </div>
+  const renderSeasonSubtitle = (season: string) => {
+    if (season === "1") {
+      return "The debut season featuring: F-DON, AYMUNI, ASHLEY TRAGIC, F.T, SHORTY WOA, SAIDU, BIGGA & DAN DANNAH";
+    }
+    if (season === "Cold War") {
+      return "PenGame Cold War featured the return of KANDI, RA'SIAH, PASSIVE, SKAMZ, GRAMS, MISSINK, TAPPED24, DRIZZGB, SEVZ, F-DON & K.I.M.E and introduced BONNIE GODIVA & JMUNI";
+    }
+    if (season === "2") {
+      return "Season 2 featured all new artists: KMARH, KURLY, FRIZZ PRICE, REN DMC, LIL SHAKZ, POCAA, CHEEZEE & EL BANDZO";
+    }
+    if (season === "3") {
+      return "Season 3 featured: AMITY, DBC, SKAMZ, JUNIE, ICUREDAMSTERDAM, ANIMAL, MESSIE, BMF ALZ & returning legends";
+    }
+    if (season === "4") {
+      return "Season 4 opened with SKAMZ vs DAN DANNAH and featured: WHOISORION, DHANI, SEVZ, GRAMS, BLACK T, RENAYA, DRIZZGB, A PETRELLI, SMIL3Z, PRYNLEE, ALIAANO, JC, KANDI & iiiBEREALZ";
+    }
+    if (season === "3.5") {
+      return "Special Christmas 2023 battles featuring: DRIZZGB, KANDI, SEVZ, TWENTY8, GRAMS, STORM, F.T & BLAZN";
+    }
+    if (season === "2023") {
+      return "The 2023 Tournament featuring Groups A-D, Quarter Finals, the 2v2 special, Semi Finals and the Grand Final.";
+    }
+    if (season === "5") {
+      return (
+        <div className="space-y-4 mt-2">
+          <p className="text-zinc-400 text-sm leading-relaxed">
+            Season 5 had the return of KANDI, PRYNLEE, iiiBEREALZ, GRAMS, WHOISORION, DEENO, DAN DANNAH, DRIZZGB, STORM, SMIL3Z, SEVZ &amp; SKAMZ
+          </p>
+          <p className="text-zinc-400 text-sm leading-relaxed">
+            and the introduction of: ESS2MAD, JM, FENDRY, MISSINK, CUCHA, PASSIVE, HUNCE, ANBU SENSEI, DOMI DUSK, JAYCEE, TRAPPY, AD, CHE3KZ, PREMEBOI J, ZEN, CAVEMAN, RAHIKA, RICKO, KARMA10TNF, MR.BENZ, MARCEL, PENNO, MILLZ, FOZ, RA&apos;SIAH, 220, K.I.M.E, 2MWAD, MELLO, TAPPED24 &amp; CHAR.B
+          </p>
+          <p className="text-zinc-400 text-sm leading-relaxed">
+            also introduced was PENGAME NORTH which brought in many artists from the North of England.
+          </p>
         </div>
+      );
+    }
+    return undefined;
+  };
 
-        {orderedSeasons.map(([season, seasonBattles]) => (
-          <div key={season} id={`season-${season.toLowerCase().replace(/[^a-z0-9]+/g, "-")}`} className="mb-16 scroll-mt-32">
-            <div className="mb-8">
-              <h3 className="text-xl md:text-2xl font-semibold text-zinc-200">
-                {getSeasonTitle(season)}
-              </h3>
-              {season === "1" && (
-                <p className="text-zinc-400 text-sm mt-2 leading-relaxed">
-                  The debut season featuring: F-DON, AYMUNI, ASHLEY TRAGIC, F.T, SHORTY WOA, SAIDU, BIGGA & DAN DANNAH
-                </p>
-              )}
-              {season === "Cold War" && (
-                <p className="text-zinc-400 text-sm mt-2 leading-relaxed">
-                  PenGame Cold War featured the return of KANDI, RA'SIAH, PASSIVE, SKAMZ, GRAMS, MISSINK, TAPPED24, DRIZZGB, SEVZ, F-DON & K.I.M.E and introduced BONNIE GODIVA & JMUNI
-                </p>
-              )}
-              {season === "Champions League" && (
-                <p className="text-zinc-400 text-sm mt-2 leading-relaxed">
-                  The 2026 Champions League run includes Boxpark fixtures, official audio releases, and newly listed battles awaiting full video uploads.
-                </p>
-              )}
-              {season === "2" && (
-                <p className="text-zinc-400 text-sm mt-2 leading-relaxed">
-                  Season 2 featured all new artists: KMARH, KURLY, FRIZZ PRICE, REN DMC, LIL SHAKZ, POCAA, CHEEZEE & EL BANDZO
-                </p>
-              )}
-              {season === "3" && (
-                <p className="text-zinc-400 text-sm mt-2 leading-relaxed">
-                  Season 3 featured: AMITY, DBC, SKAMZ, JUNIE, ICUREDAMSTERDAM, ANIMAL, MESSIE, BMF ALZ & returning legends
-                </p>
-              )}
-              {season === "4" && (
-                <p className="text-zinc-400 text-sm mt-2 leading-relaxed">
-                  Season 4 opened with SKAMZ vs DAN DANNAH and featured: WHOISORION, DHANI, SEVZ, GRAMS, BLACK T, RENAYA, DRIZZGB, A PETRELLI, SMIL3Z, PRYNLEE, ALIAANO, JC, KANDI & iiiBEREALZ
-                </p>
-              )}
-              {season === "3.5" && (
-                <p className="text-zinc-400 text-sm mt-2 leading-relaxed">
-                  Special Christmas 2023 battles featuring: DRIZZGB, KANDI, SEVZ, TWENTY8, GRAMS, STORM, F.T & BLAZN
-                </p>
-              )}
-              {season === "2023" && (
-                <p className="text-zinc-400 text-sm mt-2 leading-relaxed">
-                  The 2023 Tournament featuring Groups A-D, Quarter Finals, the 2v2 special, Semi Finals and the Grand Final.
-                </p>
-              )}
-              {season === "5" && (
-                <div className="space-y-4 mt-2">
-                  <p className="text-zinc-400 text-sm leading-relaxed">
-                    Season 5 had the return of KANDI, PRYNLEE, iiiBEREALZ, GRAMS, WHOISORION, DEENO, DAN DANNAH, DRIZZGB, STORM, SMIL3Z, SEVZ & SKAMZ
-                  </p>
-                  <p className="text-zinc-400 text-sm leading-relaxed">
-                    and the introduction of: ESS2MAD, JM, FENDRY, MISSINK, CUCHA, PASSIVE, HUNCE, ANBU SENSEI, DOMI DUSK, JAYCEE, TRAPPY, AD, CHE3KZ, PREMEBOI J, ZEN, CAVEMAN, RAHIKA, RICKO, KARMA10TNF, MR.BENZ, MARCEL, PENNO, MILLZ, FOZ, RA'SIAH, 220, K.I.M.E, 2MWAD, MELLO, TAPPED24 & CHAR.B
-                  </p>
-                  <p className="text-zinc-400 text-sm leading-relaxed">
-                    also introduced was PENGAME NORTH which brought in many artists from the North of England.
-                  </p>
-                </div>
-              )}
-            </div>
-            {/* Battles Table */}
-            <div className="bg-zinc-900/20 rounded-3xl border border-white/5 overflow-hidden">
-              <div className="overflow-x-auto">
-                <table className="w-full text-left border-collapse">
-                  <thead>
-                    <tr className="border-b border-white/5 bg-zinc-900/40">
-                      <th className="px-2 py-3 md:px-6 md:py-5 text-[10px] md:text-xs font-semibold tracking-wide text-zinc-400">Ep</th>
-                      <th className="px-2 py-3 md:px-6 md:py-5 text-[10px] md:text-xs font-semibold tracking-wide text-zinc-400">Battle</th>
-                      <th className="hidden md:table-cell px-2 py-3 md:px-6 md:py-5 text-[10px] md:text-xs font-semibold tracking-wide text-zinc-400">Date</th>
-                      <th className="hidden md:table-cell px-2 py-3 md:px-6 md:py-5 text-[10px] md:text-xs font-semibold tracking-wide text-zinc-400">Views</th>
-                      <th className="px-2 py-3 md:px-6 md:py-5 text-[10px] md:text-xs font-semibold tracking-wide text-zinc-400 text-right md:text-left">Status</th>
-                    </tr>
-                  </thead>
-                  <tbody className="divide-y divide-white/5">
-                    {seasonBattles.map((battle, index) => {
-                      const mc1 = pengameMcs.find(m => m.id === battle.mc1);
-                      const mc2 = pengameMcs.find(m => m.id === battle.mc2);
-                      const mc3 = battle.mc3 ? pengameMcs.find(m => m.id === battle.mc3) : undefined;
-                      const mc4 = battle.mc4 ? pengameMcs.find(m => m.id === battle.mc4) : undefined;
-                      const repeatClashLabel = !battle.mc3 ? getRepeatClashLabel(battle) : undefined;
-                      const battleSection = season === "2023"
-                        ? battle.subGroup
-                        : season === "Champions League"
-                          ? battle.subGroup
-                        : season === "Cold War"
-                          ? battle.group ? `Group ${battle.group}` : battle.stage
-                        : season === "5"
-                          ? getSeason5Section(battle)
-                          : undefined;
-                      const previousBattleSection = index > 0
-                        ? season === "2023"
-                          ? seasonBattles[index - 1].subGroup
-                          : season === "Champions League"
-                            ? seasonBattles[index - 1].subGroup
-                          : season === "Cold War"
-                            ? seasonBattles[index - 1].group
-                              ? `Group ${seasonBattles[index - 1].group}`
-                              : seasonBattles[index - 1].stage
-                          : season === "5"
-                            ? getSeason5Section(seasonBattles[index - 1])
-                            : undefined
-                        : undefined;
-                      const sectionIndex = battleSection
-                        ? seasonBattles
-                            .slice(0, index + 1)
-                            .filter((item) => (
-                              season === "5" ? getSeason5Section(item) : item.subGroup
-                            ) === battleSection).length
-                        : 0;
-                      const episodeLabel = season === "5" && battleSection === "Box Park 2v2 Tournament"
-                        ? `2v2x${sectionIndex}`
-                        : season === "5" && battleSection === "Regional Battles"
-                          ? `RBx${String(sectionIndex).padStart(2, "0")}`
-                          : season === "5" && battleSection === "Dungeon Battles"
-                            ? `DBx${String(sectionIndex).padStart(2, "0")}`
-                          : season === "5" && season5EpisodeLabels[battle.slug]
-                            ? season5EpisodeLabels[battle.slug]
-                            : season === "2025"
-                              ? `25x${String(index + 1).padStart(2, "0")}`
-                            : battle.customEp || getFallbackEpisodeLabel(season, index);
-                      const analysisComplete = hasBattleArchiveData(battle);
-                      const pageAvailable = hasBattlePage(battle);
+  return (
+    <LeagueArchiveLayout>
+      <LeagueHeader
+        logoSrc="/assets/leagues/pengame-logo.png"
+        title={
+          <>
+            PenGame <span className="text-brand">Rap Battles</span>
+          </>
+        }
+        description={
+          <>
+            PenGame grew out of Margs&apos;s 2017 rap challenge, inviting MCs to record over his beat before evolving into the UK&apos;s flagship filmed battle rap platform. In a{" "}
+            <a
+              href="https://www.lovehackney.uk/people/margs"
+              target="_blank"
+              rel="noopener noreferrer"
+              className={LEAGUE_INLINE_LINK_CLASS}
+            >
+              Love Hackney interview
+            </a>
+            , Margs spoke about turning his 2006 prison experience into a mission to create creative opportunities for young artists. Spanning from the 2020 debut season through the 2023 Tournament, PenGame North, Academy, Cold War, 2026 Dungeon and Pretty Boy Ugly World clashes, and the full 2026 Champions League run from Boxpark to Ministry of Sound, this archive indexes {pengameBattles.length} clashes — including {archivedBattleCount} fully archived battles with round-by-round breakdowns, verified bars, and official results. Browse every season below, or visit the{" "}
+            <Link href="/league" className={LEAGUE_INLINE_LINK_CLASS}>
+              PenGame League Table
+            </Link>{" "}
+            for records and standings.
+          </>
+        }
+      />
 
-                      return (
-                        <React.Fragment key={battle.id}>
-                          {battleSection && battleSection !== previousBattleSection && (
-                            <tr className="border-y border-white/10 bg-transparent">
-                              <th colSpan={5} className="px-4 py-4 md:px-6 text-left text-xs md:text-sm font-semibold text-brand">
-                                {battleSection}
-                              </th>
-                            </tr>
-                          )}
-                          <BattleRow href={pageAvailable ? getBattleRouteHref(battle) : battle.videoUrl ?? undefined} animatedIndex={index}>
-                            <td className="px-2 py-3 md:px-6 md:py-6">
-                              {pageAvailable ? (
-                                <Link href={getBattleRouteHref(battle)} className="font-mono text-brand text-[10px] md:text-sm hover:underline" aria-label={`Episode ${episodeLabel} details`}>
-                                  {episodeLabel}
-                                </Link>
-                              ) : (
-                                <span className="font-mono text-[10px] text-zinc-500 md:text-sm">{episodeLabel}</span>
-                              )}
-                            </td>
-                            <td className="px-2 py-3 md:px-6 md:py-6">
-                              <div className="block group-hover:translate-x-1 transition-transform">
-                                <span className="text-sm md:text-lg font-semibold text-zinc-100 group-hover:text-brand transition-colors flex items-center gap-1.5 md:gap-3">
-                                  <span className="flex items-center gap-1 md:gap-2">
-                                    {battle.winner === battle.mc1 && <Trophy size={14} className="text-brand md:w-[18px] md:h-[18px]" />}
-                                    <Link href={`/mc/${mc1?.slug}`} className="hover:text-brand hover:underline underline-offset-4 transition-colors">
-                                      {mc1?.name || battle.mc1}
-                                    </Link>
-                                    {battle.mc3 && (
-                                      <>
-                                        <span className="text-zinc-400">&</span>
-                                        {(battle.winner === battle.mc3 || battle.winner2 === battle.mc3) && <Trophy size={14} className="text-brand md:w-[18px] md:h-[18px]" />}
-                                        <Link href={`/mc/${mc3?.slug}`} className="hover:text-brand hover:underline underline-offset-4 transition-colors">
-                                          {mc3?.name || battle.mc3}
-                                        </Link>
-                                      </>
-                                    )}
-                                  </span>
-                                  {pageAvailable ? (
-                                    <Link href={getBattleRouteHref(battle)} className="text-zinc-400 text-[10px] md:text-sm hover:text-brand transition-colors" aria-label={`Read ${mc1?.name || battle.mc1} vs ${mc2?.name || battle.mc2} analysis`}>VS</Link>
-                                  ) : (
-                                    <span className="text-[10px] text-zinc-600 md:text-sm" title="Analysis pending editorial review">VS</span>
-                                  )}
-                                  <span className="flex items-center gap-1 md:gap-2">
-                                    {battle.mc3 && (battle.winner === battle.mc2 || battle.winner2 === battle.mc2) && <Trophy size={14} className="text-brand md:w-[18px] md:h-[18px]" />}
-                                    <Link href={`/mc/${mc2?.slug}`} className="hover:text-brand hover:underline underline-offset-4 transition-colors">
-                                      {mc2?.name || battle.mc2}
-                                    </Link>
-                                    {battle.mc4 && (
-                                      <>
-                                        <span className="text-zinc-400">&</span>
-                                        {(battle.winner === battle.mc4 || battle.winner2 === battle.mc4) && <Trophy size={14} className="text-brand md:w-[18px] md:h-[18px]" />}
-                                        <Link href={`/mc/${mc4?.slug}`} className="hover:text-brand hover:underline underline-offset-4 transition-colors">
-                                          {mc4?.name || battle.mc4}
-                                        </Link>
-                                      </>
-                                    )}
-                                    {!battle.mc3 && battle.winner === battle.mc2 && <Trophy size={14} className="text-brand md:w-[18px] md:h-[18px]" />}
-                                  </span>
-                                  {repeatClashLabel && (
-                                    <span className="text-sm md:text-lg font-semibold text-zinc-100">
-                                      {repeatClashLabel}
-                                    </span>
-                                  )}
-                                </span>
-                              </div>
-                            </td>
-                            <td className="hidden md:table-cell px-2 py-3 md:px-6 md:py-6">
-                              <div className="flex items-center gap-2 text-zinc-400 text-xs">
-                                <Calendar size={14} className="opacity-50" />
-                                {battle.statusNote === "Matchup unconfirmed" ? "Unconfirmed" : battle.isUnreleased ? "In production" : formatBattleDate(battle.date)}
-                                {battle.dateType === "upload" && <span className="text-zinc-500">Upload</span>}
-                              </div>
-                            </td>
-                            <td className="hidden md:table-cell px-2 py-3 md:px-6 md:py-6">
-                              <div className="flex items-center gap-2 text-zinc-100 font-mono text-xs">
-                                <span className="w-1 h-1 rounded-full bg-brand/50" />
-                                {formatBattleViews(battle.views)}
-                              </div>
-                            </td>
-                            <td className="px-2 py-3 md:px-6 md:py-6 text-right md:text-left">
-                              <span className={`text-xs md:text-sm font-semibold tracking-wide ${
-                                hasBattleArchiveData(battle)
-                                  ? "text-emerald-300"
-                                  : battle.videoUrl
-                                    ? "text-brand"
-                                    : "text-zinc-400"
-                              }`}>
-                                {battle.membersOnly ? "Members only" : analysisComplete ? "Archived" : battle.statusNote === "Matchup unconfirmed" ? "Unconfirmed" : "Catalogued"}
-                              </span>
-                            </td>
-                          </BattleRow>
-                        </React.Fragment>
-                      );
-                    })}
-                  </tbody>
-                </table>
-              </div>
-            </div>
-          </div>
-        ))}
+      {orderedSeasons.map(([season, seasonBattles]) => (
+        <LeagueEventSection
+          key={season}
+          id={`season-${season.toLowerCase().replace(/[^a-z0-9]+/g, "-")}`}
+          title={getSeasonTitle(season)}
+          subtitle={renderSeasonSubtitle(season)}
+        >
+          <BattleArchiveTable>
+            {seasonBattles.map((battle, index) => {
+              const mc1 = pengameMcs.find((m) => m.id === battle.mc1);
+              const mc2 = pengameMcs.find((m) => m.id === battle.mc2);
+              const mc3 = battle.mc3 ? pengameMcs.find((m) => m.id === battle.mc3) : undefined;
+              const mc4 = battle.mc4 ? pengameMcs.find((m) => m.id === battle.mc4) : undefined;
+              const repeatClashLabel = !battle.mc3 ? getRepeatClashLabel(battle) : undefined;
+              const battleSection = season === "2023"
+                ? battle.subGroup
+                : season === "Champions League"
+                  ? battle.subGroup
+                : season === "Cold War"
+                  ? battle.group ? `Group ${battle.group}` : battle.stage
+                : season === "5"
+                  ? getSeason5Section(battle)
+                  : undefined;
+              const previousBattleSection = index > 0
+                ? season === "2023"
+                  ? seasonBattles[index - 1].subGroup
+                  : season === "Champions League"
+                    ? seasonBattles[index - 1].subGroup
+                  : season === "Cold War"
+                    ? seasonBattles[index - 1].group
+                      ? `Group ${seasonBattles[index - 1].group}`
+                      : seasonBattles[index - 1].stage
+                  : season === "5"
+                    ? getSeason5Section(seasonBattles[index - 1])
+                    : undefined
+                : undefined;
+              const sectionIndex = battleSection
+                ? seasonBattles
+                    .slice(0, index + 1)
+                    .filter((item) => (
+                      season === "5" ? getSeason5Section(item) : item.subGroup
+                    ) === battleSection).length
+                : 0;
+              const episodeLabel = season === "5" && battleSection === "Box Park 2v2 Tournament"
+                ? `2v2x${sectionIndex}`
+                : season === "5" && battleSection === "Regional Battles"
+                  ? `RBx${String(sectionIndex).padStart(2, "0")}`
+                  : season === "5" && battleSection === "Dungeon Battles"
+                    ? `DBx${String(sectionIndex).padStart(2, "0")}`
+                  : season === "5" && season5EpisodeLabels[battle.slug]
+                    ? season5EpisodeLabels[battle.slug]
+                    : season === "2025"
+                      ? `25x${String(index + 1).padStart(2, "0")}`
+                    : battle.customEp || getFallbackEpisodeLabel(season, index);
+              const analysisComplete = hasBattleArchiveData(battle);
+              const pageAvailable = hasBattlePage(battle);
+              const battleHref = pageAvailable ? getBattleRouteHref(battle) : undefined;
+              const statusLabel = battle.membersOnly
+                ? "Members only"
+                : analysisComplete
+                  ? "Archived"
+                  : battle.statusNote === "Matchup unconfirmed"
+                    ? "Unconfirmed"
+                    : "Catalogued";
 
-      </div>
-    </div>
+              const side1Participants = [
+                {
+                  name: mc1?.name || battle.mc1,
+                  href: `/mc/${mc1?.slug}`,
+                  isWinner: battle.winner === battle.mc1,
+                },
+                ...(battle.mc3
+                  ? [
+                      {
+                        name: mc3?.name || battle.mc3,
+                        href: `/mc/${mc3?.slug}`,
+                        isWinner: battle.winner === battle.mc3 || battle.winner2 === battle.mc3,
+                      },
+                    ]
+                  : []),
+              ];
+              const side2Participants = [
+                {
+                  name: mc2?.name || battle.mc2,
+                  href: `/mc/${mc2?.slug}`,
+                  isWinner: battle.mc3
+                    ? battle.winner === battle.mc2 || battle.winner2 === battle.mc2
+                    : battle.winner === battle.mc2,
+                },
+                ...(battle.mc4
+                  ? [
+                      {
+                        name: mc4?.name || battle.mc4,
+                        href: `/mc/${mc4?.slug}`,
+                        isWinner: battle.winner === battle.mc4 || battle.winner2 === battle.mc4,
+                      },
+                    ]
+                  : []),
+              ];
+              const sides: BattleSide[] = [
+                { participants: side1Participants },
+                { participants: side2Participants },
+              ];
+
+              const dateLabel =
+                battle.statusNote === "Matchup unconfirmed"
+                  ? "Unconfirmed"
+                  : battle.isUnreleased
+                    ? "In production"
+                    : formatBattleDate(battle.date);
+
+              return (
+                <React.Fragment key={battle.id}>
+                  {battleSection && battleSection !== previousBattleSection && (
+                    <EventSectionHeader label={battleSection} />
+                  )}
+                  <BattleArchiveRow
+                    href={battleHref ?? battle.videoUrl ?? undefined}
+                    animatedIndex={index}
+                    hoverClassName="pengame-battle-row"
+                  >
+                    <BattleEpisodeCell
+                      label={episodeLabel}
+                      href={battleHref}
+                      ariaLabel={`Episode ${episodeLabel} details`}
+                    />
+                    <BattleMatchupCell>
+                      <BattleSides
+                        sides={sides}
+                        battleHref={battleHref}
+                        vsAriaLabel={`Read ${mc1?.name || battle.mc1} vs ${mc2?.name || battle.mc2} analysis`}
+                        suffix={repeatClashLabel}
+                      />
+                    </BattleMatchupCell>
+                    <BattleDateCell label={dateLabel} />
+                    <BattleViewsCell label={formatBattleViews(battle.views)} />
+                    <BattleStatusCell status={statusLabel} />
+                  </BattleArchiveRow>
+                </React.Fragment>
+              );
+            })}
+          </BattleArchiveTable>
+        </LeagueEventSection>
+      ))}
+    </LeagueArchiveLayout>
   );
 }
