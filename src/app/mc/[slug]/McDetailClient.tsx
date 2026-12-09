@@ -10,7 +10,7 @@ import {
   pengameBattles,
 } from "../../../data/pengameBattles";
 import { propertyItems } from "../../../data/property";
-import { formatViewCount } from "../../../data/viewCounts";
+import { formatViewCount, parseViewCount } from "../../../data/viewCounts";
 import { hasAvailableMcImage } from "../../../data/mcImageAvailability";
 import { hasBattlePage as hasAvailableBattlePage, type Battle } from "../../../data/battleTypes";
 import {
@@ -33,20 +33,6 @@ import {
   Scissors,
   Swords,
 } from "lucide-react";
-
-const parseViews = (views: Battle["views"]): number => {
-  if (!views) return 0;
-  const clean = String(views).replace(/,/g, "").trim().toUpperCase();
-  if (clean.endsWith("M")) return Math.floor(parseFloat(clean) * 1000000);
-  if (clean.endsWith("K")) return Math.floor(parseFloat(clean) * 1000);
-  return Number.parseInt(clean, 10) || 0;
-};
-
-const formatViews = (views: number): string => {
-  if (views >= 1000000) return `${(views / 1000000).toFixed(1)}M`;
-  if (views >= 1000) return `${Math.floor(views / 1000)}k`;
-  return String(views);
-};
 
 export default function McDetailClient({ slug }: { slug: string }) {
   const router = useRouter();
@@ -109,7 +95,7 @@ export default function McDetailClient({ slug }: { slug: string }) {
     (battle) => isLeagueEligibleBattle(battle) && isUnresolvedBattle(battle),
   ).length;
   const battleCount = mc.battles;
-  const totalBattleViews = battleHistory.reduce((total, battle) => total + parseViews(battle.views), 0);
+  const totalBattleViews = battleHistory.reduce((total, battle) => total + parseViewCount(battle.views), 0);
   const mcPropertyItems = propertyItems
     .filter((item) => item.usedById === mc.id)
     .sort((a, b) => b.dateSort.localeCompare(a.dateSort));
@@ -161,7 +147,7 @@ export default function McDetailClient({ slug }: { slug: string }) {
   const hasBattlePage = (battle: Battle) => Boolean(catalogueById.get(battle.id)?.battleHref) || hasAvailableBattlePage(battle);
 
   return (
-    <div className="relative min-h-screen overflow-hidden bg-zinc-950 pb-24 pt-32 text-white selection:bg-brand selection:text-black">
+    <main className="relative min-h-screen overflow-hidden bg-zinc-950 pb-24 pt-32 text-white selection:bg-brand selection:text-black">
       {hasAvailableMcImage(mc.image) && (
         <div className="pointer-events-none absolute right-0 top-16 h-[950px] w-full overflow-hidden sm:w-4/5 lg:w-3/5">
           <img
@@ -212,9 +198,9 @@ export default function McDetailClient({ slug }: { slug: string }) {
         </motion.div>
 
         {/* Profile layout */}
-        <div className="grid lg:grid-cols-12 gap-8 items-start">
-          <aside className="order-2 space-y-7 lg:col-span-4 lg:col-start-9 lg:row-start-1">
-              <h2 className="font-display text-3xl italic uppercase text-white">
+        <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 items-start">
+          <aside className="order-2 min-w-0 space-y-7 lg:col-span-4 lg:col-start-9 lg:row-start-1">
+              <h2 className="font-display text-2xl sm:text-3xl italic uppercase leading-[1.08] pr-1 text-white">
                 Lord of the Archives Assessment
               </h2>
               <div className="mt-7 space-y-7">
@@ -237,9 +223,9 @@ export default function McDetailClient({ slug }: { slug: string }) {
               </div>
             </aside>
 
-          <div className="order-1 space-y-8 lg:col-span-8 lg:col-start-1 lg:row-start-1">
-            <div className="rounded-2xl border border-white/10 bg-zinc-900/40 p-5">
-              <div className="mb-5 grid grid-cols-3 gap-4 border-b border-white/10 pb-5">
+          <div className="order-1 min-w-0 space-y-8 lg:col-span-8 lg:col-start-1 lg:row-start-1">
+            <div className="rounded-2xl border border-white/10 bg-zinc-900/40 p-4 sm:p-5">
+              <div className="mb-5 grid grid-cols-3 gap-3 sm:gap-4 border-b border-white/10 pb-5">
                 <div>
                   <p className="text-[9px] font-black uppercase tracking-[0.2em] text-zinc-500">Record</p>
                   <p className="mt-1 font-display text-2xl italic text-brand">
@@ -253,7 +239,7 @@ export default function McDetailClient({ slug }: { slug: string }) {
                 <div>
                   <p className="text-[9px] font-black uppercase tracking-[0.2em] text-zinc-500">Views</p>
                   <p className="mt-1 font-display text-2xl italic text-white">
-                    {catalogueOnly && !battleHistory.some((battle) => battle.views != null) ? "—" : formatViews(totalBattleViews)}
+                    {catalogueOnly && !battleHistory.some((battle) => battle.views != null) ? "—" : formatViewCount(totalBattleViews)}
                   </p>
                 </div>
               </div>
@@ -349,56 +335,82 @@ export default function McDetailClient({ slug }: { slug: string }) {
                 const recordingUrl = catalogueEntry?.videoUrl ?? battle.videoUrl;
                 const battlePageAvailable = hasBattlePage(battle);
 
-                const outcomeClass =
+                const outcomeBadgeClass =
                   outcome === "WIN"
-                    ? "bg-emerald-500/20 text-emerald-500"
+                    ? "border-emerald-500/35 bg-emerald-500/15 text-emerald-300"
                     : outcome === "LOSS"
-                      ? "bg-rose-500/20 text-rose-500"
-                      : "bg-zinc-700/40 text-zinc-400";
+                      ? "border-rose-500/35 bg-rose-500/15 text-rose-300"
+                      : outcome === "UPCOMING"
+                        ? "border-amber-500/35 bg-amber-500/15 text-amber-300"
+                        : "border-white/10 bg-zinc-800/70 text-zinc-400";
+                const outcomeAccentClass =
+                  outcome === "WIN"
+                    ? "bg-emerald-400"
+                    : outcome === "LOSS"
+                      ? "bg-rose-500"
+                      : outcome === "UPCOMING"
+                        ? "bg-amber-400"
+                        : "bg-zinc-700/60";
+                const outcomeLabel =
+                  catalogueEntry?.communityVerdict && (outcome === "WIN" || outcome === "LOSS")
+                    ? `Community ${outcome}`
+                    : outcome;
                 const themeTextClass = getThemeTextClass(battle);
                 const themeHoverClass = getThemeHoverClass(battle);
                 const themeHoverBgClass = getThemeHoverBgClass(battle);
+                const cardClassName =
+                  "relative overflow-hidden flex items-center justify-between gap-3 pl-5 pr-4 py-3.5 sm:pl-6 sm:pr-4 sm:py-4 bg-zinc-900/40 border border-white/5 rounded-2xl transition-all";
 
                 const battleCard = (
                   <>
-                    <div className="flex items-center gap-4 min-w-0">
-                      <div className="flex h-11 w-11 shrink-0 items-center justify-center overflow-hidden rounded-xl border border-white/10 bg-zinc-950">
+                    <span
+                      aria-hidden="true"
+                      className={`absolute inset-y-0 left-0 w-1 ${outcomeAccentClass}`}
+                    />
+                    <div className="flex items-center gap-3 sm:gap-4 min-w-0 flex-1">
+                      <div className="flex h-10 w-10 sm:h-11 sm:w-11 shrink-0 items-center justify-center overflow-hidden rounded-xl border border-white/10 bg-zinc-950">
                         <img
-                          src={battle.theme === "Dont Flop" ? "/assets/leagues/dont-flop-logo.png" : `/assets/leagues/${battle.theme.toLowerCase().split(/[^a-z ]/)[0].trim().replace(/\s+/g, "-")}-logo.png`}
+                          src={
+                            battle.theme === "Dont Flop"
+                              ? "/assets/leagues/dont-flop-logo.png"
+                              : battle.theme === "Urban Roosters UK"
+                                ? "/assets/leagues/urban-roosters-uk-logo.jpg"
+                                : `/assets/leagues/${battle.theme.toLowerCase().split(/[^a-z ]/)[0].trim().replace(/\s+/g, "-")}-logo.png`
+                          }
                           alt={`${getEventLabel(battle)} logo`}
                           className="h-full w-full object-contain"
                           loading="lazy"
                         />
                       </div>
-                      <div className="min-w-0">
-                        <div className="flex items-center gap-2 mb-1">
-                          <span className="text-[10px] font-black text-zinc-500 uppercase tracking-widest">
-                            VS {opponentLabel}
-                          </span>
-                          <span
-                            className={`${outcomeClass} text-[8px] font-black px-1.5 py-0.5 rounded uppercase tracking-widest`}
-                          >
-                            {catalogueEntry?.communityVerdict && (outcome === "WIN" || outcome === "LOSS") ? `Community ${outcome.toLowerCase()}` : outcome}
-                          </span>
-                        </div>
-                        <h3 className={`font-display italic uppercase text-xl ${themeHoverClass} transition-colors truncate`}>
+                      <div className="min-w-0 flex-1">
+                        <p className="mb-0.5 truncate text-[10px] font-bold text-zinc-500 uppercase tracking-widest">
+                          VS {opponentLabel}
+                        </p>
+                        <h3 className={`font-display italic uppercase text-lg sm:text-xl ${themeHoverClass} transition-colors truncate`}>
                           {battle.displayTitle || battle.title}
                         </h3>
                         <div className="flex flex-wrap items-center gap-x-3 gap-y-1 mt-1">
                           <span className={`text-[10px] ${themeTextClass} font-black uppercase tracking-widest`}>
                             {getEventLabel(battle)}
                           </span>
-                          {battle.views != null && <span className="text-[10px] text-zinc-500 font-bold uppercase tracking-widest">
+                          {battle.views != null && <span className="text-[10px] text-zinc-400 font-bold uppercase tracking-widest">
                             {formatViewCount(battle.views)} views
                           </span>}
-                          <span className="text-[10px] text-zinc-600 uppercase tracking-widest">
+                          <span className="text-[10px] text-zinc-500 uppercase tracking-widest">
                             {catalogueEntry?.dateLabel ?? (catalogueEntry?.yearOnly ? battle.date?.slice(0, 4) : formatBattleDate(battle.date))}
                           </span>
                         </div>
                       </div>
                     </div>
-                    <div className={`w-10 h-10 rounded-full bg-zinc-800 flex items-center justify-center ${themeHoverBgClass} group-hover:text-black transition-all shrink-0`}>
-                      {battlePageAvailable || recordingUrl ? <Play size={16} fill="currentColor" /> : <Clock size={16} />}
+                    <div className="flex items-center gap-3 shrink-0">
+                      <span
+                        className={`${outcomeBadgeClass} inline-flex min-w-[58px] items-center justify-center rounded-lg border px-2.5 py-1 text-[10px] font-black uppercase tracking-[0.14em]`}
+                      >
+                        {outcomeLabel}
+                      </span>
+                      <div className={`hidden sm:flex w-9 h-9 rounded-full bg-zinc-800/90 items-center justify-center ${themeHoverBgClass} group-hover:text-black transition-all shrink-0`}>
+                        {battlePageAvailable || recordingUrl ? <Play size={15} fill="currentColor" /> : <Clock size={15} />}
+                      </div>
                     </div>
                   </>
                 );
@@ -407,7 +419,7 @@ export default function McDetailClient({ slug }: { slug: string }) {
                   <Link
                     key={battle.id}
                     href={getBattleHref(battle)}
-                    className="flex items-center justify-between gap-3 p-4 bg-zinc-900/40 border border-white/5 rounded-2xl hover:bg-white/5 transition-all group"
+                    className={`${cardClassName} hover:bg-white/5 hover:border-white/10 group`}
                   >
                     {battleCard}
                   </Link>
@@ -418,7 +430,7 @@ export default function McDetailClient({ slug }: { slug: string }) {
                     target="_blank"
                     rel="noopener noreferrer"
                     aria-label={`Watch ${battle.title}`}
-                    className="flex items-center justify-between gap-3 p-4 bg-zinc-900/40 border border-white/5 rounded-2xl hover:bg-white/5 transition-all group"
+                    className={`${cardClassName} hover:bg-white/5 hover:border-white/10 group`}
                   >
                     {battleCard}
                   </a>
@@ -426,7 +438,7 @@ export default function McDetailClient({ slug }: { slug: string }) {
                   <div
                     key={battle.id}
                     title="Editorial analysis pending"
-                    className="flex items-center justify-between gap-3 p-4 bg-zinc-900/40 border border-white/5 rounded-2xl"
+                    className={cardClassName}
                   >
                     {battleCard}
                   </div>
@@ -437,6 +449,6 @@ export default function McDetailClient({ slug }: { slug: string }) {
         </div>
       </div>
     </div>
-  </div>
+  </main>
   );
 }

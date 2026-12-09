@@ -2746,50 +2746,62 @@ prizefighterClashData["ozone-season-3-2024-relapse-vs-jdot-opening-round"] = {
 prizefighterClashData["ozone-season-3-2024-rygwan-vs-afrodon-opening-round"] = {
   winner: "Rygwan",
   resultSource: "official",
-  score: "3-0 (Official Decision)",
-  host: "Limbs (Prizefighter Live / Ozone Media)",
+  score: "3-0 (Unanimous Decision: Haz 2-1, Fire Dan 2-1, G-Dot 2-0-1)",
+  host: "DJ Big Mikee / Ozone Media (Prizefighter Live)",
   judges: ["Haz", "Fire Dan", "G-Dot"],
   judgementSummary: {
-    verdict: "Rygwan wins 3-0 (Official Decision)",
-    summary: "Rygwan earned a clean 3-0 sweep on the judges' scorecards (Haz, Fire Dan, and G-Dot) to advance to the Ozone Prizefighter Season 3 Semi-Finals against Jlmz. While Afrodon brought blistering energy, relentless comedic disrespect, and memorable haymakers across all three rounds (the Ryland Clark and Pennywise roasts in Round 1, the lazy-eye mother flip in Round 2, and the Dublin penis and Instagram condom bars in Round 3), his aggressive delivery occasionally compromised his vocal diction and breath control. Rygwan weathered the initial storm and took over the clash with razor-sharp Northern grime syncopation, flawless 140 BPM flow pockets, and cutting personal counters (the potato-peeling routine, Cherish angles, inflated forehead roasts, and the tuna and egg bar) that won over all three judges.",
+    verdict: "Rygwan wins 3-0 (Unanimous Decision)",
+    summary:
+      "Scunthorpe's Rygwan swept all three judges' scorecards (Haz 2-1, Fire Dan 2-1, and G-Dot 2-0-1) to advance to the Ozone Prizefighter Season 3 Semi-Finals against Jlmz—though the host immediately noted the clash was far closer than a 3-0 scoreline suggested. Nottingham's Afrodon brought blistering energy, fierce Scunthorpe and rural angles (Rylan Clark, Universal Credit Jobcentre, BTEC Eddie Hall, 100 cows/sheep, Cherish, and the Dublin penis pun), taking Round 1 on Fire Dan's card and Round 3 on Haz's. However, both Fire Dan and G-Dot independently pinpointed the decisive difference: as Afrodon cranked up his intensity, his vocal diction and clarity blurred, allowing Rygwan's crisp, intelligible delivery—paired with standout reloads like 'potato head time to get peeled,' his Gumtree/Naija passport and lazy-eye self-flip, '1,000 views mixed with 1,000 dislikes,' 'sticky family album,' and 'afro gone / tuna and egg'—to lock down Rounds 2 and 3.",
   },
-  clashSummary: "The Opening Round of Ozone Prizefighter Season 3 (2024) kicked off with a high-octane regional clash between Scunthorpe's RYGWAN and Nottingham's AFRODON inside the Black Sheep Riddim (BSR) studio, presented by host Limbs on Prizefighter Live and sponsored by Call Rummins Drinks and Midlands Music Scene. With DJ Big Mikee spinning heavy 140 BPM grime instrumentals and a coveted spot in the Semi-Finals against Jlmz on the line, the clash delivered an electric contrast of styles: Afrodon's raw, hyperactive comedic disrespect versus Rygwan's intricate, rapid Northern grime cadence control.\n\nRound one ignited with Afrodon taking the microphone first, spraying aggressive personal caricatures aimed at Rygwan's background and appearance. He opened by dubbing him 'Ryland Clark if he tried grime hard,' compared him to a great white shark from a car park, and claimed Rygwan had missed his previous clash because he was stuck at the Jobcentre for a family Universal Credit meeting. Afrodon attacked Rygwan's Scunthorpe roots, called his body Pennywise, and dropped an outrageous line labeling him the Scunthorpe equivalent of Jimmy Savile. Rygwan responded with blistering syncopation over the instrumental. Mid-verse, the backing beat ran out, prompting host Limbs to pause and reset the track. Rygwan immediately capitalized on the restart, launching into his standout potato-peeling scheme: 'Why your bottom lip look flooded with fluid? Potato head but it's time to get peeled! Afro never put boots in fields!' He mocked Afrodon for wearing the same Nike top in every TikTok video with J1, called him a benefit breeder in homeless gear, and finished with personal jabs involving F.O.S and Afrodon's partner Cherish. In the judges' round assessment, Haz scored the round to Rygwan, Fire Dan awarded it to Afrodon, and G-Dot scored it a dead heat.\n\nRound two saw Afrodon come out firing over an icy instrumental, showcasing rapid video game metaphors comparing his damage to Double XP and rhyming mannequin panicking with Star Wars Anakin and Darth Vader. He took aim at Rygwan's domestic life, claiming he found his girlfriend on Gumtree and stole her passport to get her out of the country, before detonating the round's biggest comedic punchline: 'Want to know how I got a lazy eye? One eye to your mom, and one in the other direction!' Afrodon closed by calling Rygwan a homeless man with zero monthly listeners on Spotify who had no right to label anyone a TikTok rapper. Rygwan countered with ruthless technical precision. He ridiculed Afrodon's YouTube presence, claiming Afrodon's channel was filled with dead videos with 1,000 views and 1,000 dislikes. Rygwan followed with a devastating physical caricature mocking Afrodon's skull shape: 'Please get the snip, save the population! No more kids with foreheads inflated, that's a target for a bully!' He flipped Big Mikee's catchphrases and dismissed Afrodon's rural roasts by pointing out he keeps 100 cows, 100 sheep, and 100 dogs at his yard, comfortably securing Round 2 across all three judges' cards.\n\nRound three exploded into an unhinged, no-holds-barred war of words. Afrodon launched a venomous attack on Scunthorpe, claiming all anyone smells in the town is doner kebabs, and told Rygwan to quit music and return to growing potatoes. He then uncorked an outrageous family DM angle: 'Your dad messaged me on Instagram, he said yo, I wish I used a condom!' Afrodon followed with graphic bars about Rygwan's partner Cherish making the bed creak before dropping a viral geographic pun: 'It's like you come from Ireland cause when I see your girl my penis is Dublin!' Rygwan refused to be rattled by the onslaught, answering with supreme grime discipline and breathless cadence control. He attacked Afrodon's hygiene and living conditions, alleged Afrodon took ten takes to record a single bar, and unmasked him as an impostor: 'Every single time that he touches the mic, all I can smell around me is a little bit of tuna, a little bit of egg!' Rygwan closed with a breathless multi-syllabic barrage that brought cheers from the studio crew.\n\nDuring deliberations, host Limbs called for the judges' official scorecards. Judge Haz scored Rounds 1 and 2 to Rygwan and Round 3 to Afrodon, giving his overall point to Rygwan. Judge Fire Dan gave Round 1 to Afrodon and Rounds 2 and 3 to Rygwan, explaining that while Afrodon possessed incredible energy, his hyperactive projection harmed his vocal clarity compared to Rygwan's controlled, razor-sharp cadence. Judge G-Dot scored Round 1 a draw and Rounds 2 and 3 to Rygwan, also citing Rygwan's clear diction and technical flow. Host Limbs officially announced Rygwan as the 3-0 winner, sending him through to the Ozone Prizefighter Season 3 Semi-Finals against Jlmz.",
+  clashSummary:
+    "Kicking off the Opening Round of Ozone Prizefighter Season 3 (2024) on Prizefighter Live—sponsored by Call Rummins Drinks and Midlands Music Scene—Scunthorpe's Rygwan clashed Nottingham's Afrodon in an explosive Northern-versus-Midlands battle for a spot in the Semi-Finals against Jlmz. Adjudicated by judges Haz, Fire Dan, and G-Dot over pounding 140 BPM instrumentals, the clash became a defining stylistic duel between Afrodon's relentless, high-volume punchline barrage and Rygwan's poised, crystal-clear grime pocket.\n\nRound 1 opened with Afrodon coming out at full throttle, immediately calling Rygwan by his government name Ryan ('no bars like Rylan Clark if he tried grime hard'), claiming he expected him at 'Scunthorpe Jobcentre for his family's Universal Credit meeting,' and roasting his last clash outfit ('came to his last clash in a man-bag') alongside Pennywise posture and Scunthorpe Jimmy Savile jabs while defending his TikTok gift income ('I'm on TikTok earning from gifts, you're on TikTok perving on kids'). Rygwan answered attacking Afrodon's hygiene ('never seen a wash') and warning 'TikTok won't give you that,' before Afrodon swung back calling Rygwan a 'soft boy like Raheem Sterling / dropped like the Wall in Berlin' and mocking his gym posts ('BTEC Joe Rogan'). When the backing instrumental unexpectedly ran out mid-verse during Rygwan's reply ('they were flowing, I couldn't wheel it, the tune ran out'), Rygwan restarted with electric poise—launching his signature 'potato head, time to get peeled / Afro's never put boots in fields' barrage, mocking Afrodon for wearing 'the same Nike top in every TikTok with J1,' and countering 'you say F.O.S is my dad, then you're my kid.' Afrodon closed Round 1 swinging at Rygwan's deadlifts and partner Cherish, splitting the panel three ways: Haz edged Round 1 to Rygwan, Fire Dan gave it to Afrodon, and G-Dot called it a draw.\n\nRygwan seized control opening Round 2 over an icy instrumental. Declaring 'Afro on grime is committing treason' and chaining 'mannequin panicking / chin to the sky, no Anakin,' he detonated the studio's loudest Round 2 reload with an outrageous Gumtree and passport bar aimed at Afrodon's partner ('Found his girl on Gumtree—worked out if I stole her passport I could finally get her out of this country / Tell her to bug off, back to Naija, I want some jollof!') before disarming jokes about his own eyesight with a lethal self-flip: 'Want to know how I got a lazy eye? One eye to your mum, and one in the other direction!' He kept rolling through 'Emery / John Terry' and 'Jim Carrey' flows before Afrodon countered sharply, dismantling the 'TikTok rapper' label ('Rygwan's got zero monthly listeners, so don't that make him a TikTok rapper? No one knows you on TikTok!'). Rygwan immediately pulled another reload dissecting Afrodon's channel ('dead videos with a thousand views mixed with a thousand dislikes / only time you're on road is when you hitchhike') and mocking his skull shape ('Please get the snip, save the population—no more kids with foreheads inflated... Nottingham's own bum-bully'). Afrodon closed Round 2 with sharp rural roasts ('in his house he's got a hundred cows, a hundred sheep, and a hundred dogs' and 'losing to a BTEC Eddie Hall'), yet Rygwan's composure and clarity swept Round 2 across all three judges' cards.\n\nRound 3 escalated into pure high-octane chaos. Told to speak clearly into the mic, Afrodon unleashed his fiercest offensive of the night—claiming Rygwan looks 'part of the IRA,' mocking Scunthorpe's doner-kebab air ('quit all the barring, go back to farming, go grow more potatoes'), dropping an outrageous family DM joke ('Your dad messaged me on Instagram, he said yo, I wish I used one condom!'), firing shots at Leah Sharma, landing his viral geographic pun ('It's ironic that you come from Ireland—because when I see your girl, my penis is Dublin!'), and telling Rygwan his partner Cherish's baby would come out black in nine months. Rygwan refused to blink, pulling an instant 'techie, techie' reload ('Afro's got a sticky family album / Came to war with a pencil and no lead / When he wakes up he starts polishing his own head').\n\nBoth MCs emptied their notebooks in the closing turns. Afrodon took sweeping shots across the Prizefighter cast—clowning semi-finalist Jlmz for not rapping on beat, telling Season 2 champ Stretch DCM 'you look like a giraffe, get him back in the Birmingham Zoo,' and calling out Grhymz and Rygwan's '10 takes to do your Bark Off.' Rygwan slammed the door shut with razor-sharp clarity, flipping Afrodon's stage name ('It's Afrodon—don't look sick with his afro gone!'), calling him an F.O.S impostor ('Get out of F.O.S's inbox, you beg!'), roasting his Nigerian partner ('why does she look like Drogba?'), and landing his memorable closer ('Every single time that he touches the mic, all that I can smell around me is smeg—little bit of tuna, little bit of egg! ... Forehead Lego!'). Afrodon fired one last shot mocking Ryan, G-Dot, Flawzz, and Big Mikee to huge studio applause.\n\nIn post-battle deliberations, the judging panel reached an unmistakable consensus on clarity versus energy. Haz gave Rounds 1 and 2 to Rygwan and Round 3 to Afrodon (2-1 Rygwan); Fire Dan awarded Round 1 to Afrodon and Rounds 2 and 3 to Rygwan, praising Afrodon's 'sick energy' while explaining it 'messes with his diction a little bit, certain times I can't really hear the things that he's trying to say properly'; and G-Dot—after joking Rygwan's name sounded like Star Wars' 'Qui-Gon'—scored Round 1 a draw before giving Rounds 2 and 3 to Rygwan on intelligibility ('the more energy Afrodon had, the less I could understand him—it's the clarity from Rygwan that held him'). Rygwan took the official 3-0 decision into the Semi-Finals against Jlmz.",
   performanceAnalysis: [
     {
       performer: "Rygwan",
-      overview: "Rygwan showcased elite Northern grime flow mechanics, rapid syncopation, and remarkable breath discipline throughout the clash. Weathering Afrodon's chaotic comedic onslaught, Rygwan took control of the battle from Round 2 onward with superior vocal clarity, surgical timing, and damaging personal punchlines that earned him a unanimous 3-0 victory from the judges.",
-      lyricalThemes: "Head never seen a wash; benefit breeder; potato head and peeling; boots in fields; wearing same Nike top on TikTok; F.O.S and Cherish angles; dead YouTube videos with 1,000 dislikes; inflated forehead bully target; 100 cows and 100 sheep; tuna and egg smell; impostor unmasking.",
+      overview:
+        "Scunthorpe's Rygwan delivered a clinical demonstration of vocal clarity, poise, and 140 BPM pocket control. Although Fire Dan noted he took a round to settle in—and DJ Big Mikee's beat ran out right in the middle of his Round 1 verse—Rygwan took complete command of Rounds 2 and 3, balancing rapid grime flows with crisp articulation, self-aware comedy (turning his own lazy eye into a reloaded mother punchline), and cutting personal counters that swept all three judges.",
+      lyricalThemes:
+        "Potato head peeling and boots in fields; same Nike top on TikTok with J1; Gumtree / Naija passport and jollof; lazy-eye self-flip; 1,000 views and 1,000 dislikes on YouTube; inflated forehead and Nottingham's bum-bully; sticky family album; pencil with no lead; afro gone name-flip; F.O.S inbox impostor; Drogba and tuna/egg mic smell.",
       keyTechnicalHighlights: [
         {
-          title: "Potato Head & Boots in Fields Scheme",
-          description: "Rygwan's defining Round 1 sequence delivered immediately following the instrumental reset, blending rapid grime syncopation with biting regional humor.",
+          title: "Round 2 Gumtree Passport & Lazy-Eye Self-Flip Reload",
+          description:
+            "Captured total studio control over Round 2 by weaponising his own eyesight ('One eye to your mum, and one in the other direction!') straight after his reloaded Gumtree/Naija passport scheme.",
         },
         {
-          title: "Inflated Forehead & Bully Target Roast",
-          description: "A devastating visual caricature in Round 2 ridiculing Afrodon's head shape and appearance.",
+          title: "Superior Vocal Clarity & Diction Under Tempo",
+          description:
+            "Specifically cited by both Fire Dan and G-Dot as the decisive factor separating him from Afrodon—landing every syllable cleanly across rapid Northern grime flows in Rounds 2 and 3.",
         },
         {
-          title: "Northern Syncopation & Tuna/Egg Closer",
-          description: "A breathless final stanza in Round 3 delivering elite vocal clarity to seal the judging panel's unanimous decision.",
+          title: "Mid-Verse Beat-Cutoff Recovery & Closing Discipline",
+          description:
+            "Stayed unfazed when the instrumental ran out mid-Round 1, restarting into his 'potato head' flurry and closing Round 3 with surgical 'afro gone,' 'F.O.S inbox,' and 'tuna and egg' punchlines.",
         },
       ],
     },
     {
       performer: "Afrodon",
-      overview: "Afrodon brought relentless grit, raw comedic charisma, and chaotic energy to the clash. While his hyperactive delivery occasionally hindered his vocal clarity in the eyes of the judging panel, his writing produced some of the most memorable and quoted punchlines of the tournament.",
-      lyricalThemes: "Ryland Clark and car park shark; Universal Credit meeting at the Jobcentre; Pennywise comparison; Scunthorpe Jimmy Savile; Double XP and Anakin/Vader; Gumtree passport theft; lazy-eye mother flip; zero monthly listeners vs TikTok rapper; doner kebabs and potato farming; Instagram condom DM; Dublin penis pun.",
+      overview:
+        "Nottingham's Afrodon brought electrifying room energy, fearless comedic disrespect, and some of the single funniest individual lines of Season 3—winning Round 1 on Fire Dan's card and Round 3 on Haz's. From his Rylan Clark and Universal Credit opening to his logical reversal of the 'TikTok rapper' label, rural Scunthorpe jabs, BTEC Eddie Hall roast, and Dublin pun, his writing ceiling was undeniable. However, both Fire Dan and G-Dot explicitly identified the technical flaw that cost him the decision: pushing his delivery intensity so hard that key punchlines blurred and became difficult to understand in real time.",
+      lyricalThemes:
+        "Rylan Clark and Scunthorpe Jobcentre Universal Credit; man-bag and Pennywise posture; TikTok gift income vs zero monthly listeners; Wall in Berlin and BTEC Joe Rogan; Cherish and Leah Sharma angles; 100 cows/sheep and BTEC Eddie Hall; Scunthorpe doner kebab and potato farming; dad's Instagram condom DM; Ireland/Dublin penis pun; Stretch DCM giraffe and 10 takes for Bark Off.",
       keyTechnicalHighlights: [
         {
-          title: "Ryland Clark & Universal Credit Salvo",
-          description: "Afrodon's explosive Round 1 opening attacking Rygwan's name, television persona, and domestic financial situation.",
+          title: "Logical 'TikTok Rapper' Reversal",
+          description:
+            "Flips Rygwan's favourite insult completely around in Round 2 ('Rygwan's got zero monthly listeners, so don't that make him a TikTok rapper? I get why you ain't no TikTok rapper—cause no one knows you on TikTok!').",
         },
         {
-          title: "Lazy-Eye Mother Flip & Gumtree Angle",
-          description: "The comedic highlight of Round 2, turning personal jokes into a devastating family counter-punch.",
+          title: "Explosive Round 3 Punchline Volume",
+          description:
+            "Won Round 3 on Judge Haz's card with an outrageous barrage spanning Scunthorpe doner kebabs, dad's Instagram condom DM, the viral 'Ireland / penis is Dublin' pun, and shots at Stretch DCM and Jlmz.",
         },
         {
-          title: "Instagram Condom & Dublin Pun Barrage",
-          description: "An unhinged, high-velocity third-round offensive featuring shocking personal roasts and wordplay.",
+          title: "High-Voltage Energy vs Articulation Trade-Off",
+          description:
+            "Demonstrated massive stage presence and crowd appeal, but escalating speed and projection blurred his diction in Rounds 2 and 3 on Fire Dan and G-Dot's scorecards.",
         },
       ],
     },
@@ -2797,114 +2809,124 @@ prizefighterClashData["ozone-season-3-2024-rygwan-vs-afrodon-opening-round"] = {
   notableBars: [
     {
       performer: "Rygwan",
-      theme: "Round 1 — Wall in Berlin & BTEC Joe Rogan",
-      bar: "You'll get dropped like the Wall in Berlin! You go gym, but you're mentally weaker — benefit breeder, homeless geezer... Mikey, why was he chosen? BTEC Joe Rogan!",
-      explanation: "Rygwan opens his Round 1 counter-attack mocking Afrodon's gym posts and appearance.",
+      theme: "Round 1 — Potato Head Peeling & Boots in Fields",
+      bar: "Why's your bottom lip look flooded with phlegm? Potato head, but it's time to get peeled! / Afro's never put boots in fields... Most of the gyaldem you talk to ghosted — potato head, it's time to get roasted!",
+      explanation:
+        "Rygwan's defining Round 1 restart scheme after the backing instrumental ran out mid-verse.",
     },
     {
       performer: "Rygwan",
-      theme: "Round 1 — Potato Peeling & Boots in Fields",
-      bar: "Why's your bottom lip look flooded with phlegm? Potato head, but it's time to get peeled! Afro's never put boots in fields — most of the gyaldem you talk to ghosted, potato head, it's time to get roasted!",
-      explanation: "Rygwan's signature Round 1 reload scheme turning agricultural imagery into a sharp visual roast.",
+      theme: "Round 1 — Same Nike Top on TikTok & F.O.S Dad Flip",
+      bar: "It's his claim to fame on TikTok with J1 — my man wears the same Nike top in every vid! / ... You say F.O.S is my dad, then you're my kid!",
+      explanation:
+        "Mocks Afrodon's repetitive TikTok wardrobe while flipping Afrodon's F.O.S angle straight back on him.",
     },
     {
       performer: "Rygwan",
-      theme: "Round 1 — Same Nike Top in Every TikTok & F.O.S Sidekick",
-      bar: "It's his claim to fame on TikTok with J1 — my man wears the same Nike top in every vid! / ... Sat there looking like F.O.S's sidekick, ten minutes away and he can't get an Uber!",
-      explanation: "Mocks Afrodon's repetitive TikTok wardrobe and mentorship under Nottingham vet F.O.S.",
+      theme: "Round 2 — Gumtree Passport, Naija Jollof & Lazy-Eye Self-Flip Reload",
+      bar: "Found his girl on Gumtree — I worked out if I stole her passport I could finally get her out of this country / So tell her to bug off, back to Naija, I want some jollof! / ... Want to know how I got a lazy eye? One eye to your mum, and one in the other direction!",
+      explanation:
+        "Rygwan's show-stopping Round 2 reload—turning jokes about his own lazy eye into the biggest laugh of the clash.",
     },
     {
       performer: "Rygwan",
-      theme: "Round 2 — 1,000 Views Mixed With 1,000 Dislikes",
-      bar: "So I looked on YouTube, I couldn't find you clashing — just some dead videos with a thousand views mixed with a thousand dislikes! / The only time you're on road is when you hitchhike!",
-      explanation: "Earns an instant Round 2 reload over 'The Anthem' dissecting Afrodon's YouTube channel.",
+      theme: "Round 2 — 1,000 Views Mixed With 1,000 Dislikes Reload",
+      bar: "So I looked on YouTube, but I couldn't find you clashing — just some dead videos with a thousand views mixed with a thousand dislikes! / The only time you're on road is when you hitchhike!",
+      explanation:
+        "Earned a second huge Round 2 reload dissecting Afrodon's online view-to-dislike ratio.",
     },
     {
       performer: "Rygwan",
-      theme: "Round 2 — Inflated Forehead Bully Target",
+      theme: "Round 2 — Inflated Forehead & Nottingham's Bum-Bully",
       bar: "Please get the snip, save the population! No more kids with foreheads inflated — that's another target for a bully, looking like Nottingham's own bum-bully!",
-      explanation: "Rygwan fires back with a ruthless physical caricature ridiculing Afrodon's head shape.",
+      explanation:
+        "Locks up a unanimous Round 2 sweep with sharp cadence and brutal physical caricature.",
     },
     {
       performer: "Rygwan",
+      theme: "Round 3 — Sticky Family Album Reload & Pencil With No Lead",
+      bar: "Call me Gwan like Gwangz — there's only one of us walking out as a victor / My man gets off to pictures of his sister — Afro's got a sticky family album! / ... Came to war with a pencil and no lead... When he wakes up, he starts polishing his own head!",
+      explanation:
+        "Pulls an immediate 'techie, techie' Round 3 wheel-up before roasting Afrodon's bald head.",
+    },
+    {
+      performer: "Rygwan",
+      theme: "Round 3 — Afro Gone, F.O.S Inbox, Drogba & Tuna/Egg Closer",
+      bar: "Cause it's Afrodon — don't look sick with his afro gone! / ... Now you ain't F.O.S, make it clear this guy's an impostor — get out of F.O.S's inbox, you beg! / Every single time that he touches the mic, all that I can smell around me is smeg — little bit of tuna, little bit of egg! / ... Looks under construction — Forehead Lego!",
+      explanation:
+        "Rygwan's crystal-clear Round 3 closer that sealed Fire Dan and G-Dot's decisive votes.",
+    },
+    {
+      performer: "Afrodon",
+      theme: "Round 1 — Rylan Clark & Scunthorpe Jobcentre Universal Credit",
+      bar: "Yo Ryan, you have got no bars like Rylan Clark if he tried grime hard! / ... I didn't think he made that clash for one reason — thought he'd be in Scunthorpe Jobcentre for his family's Universal Credit meeting!",
+      explanation:
+        "Afrodon storms out of the gate with sharp UK TV and Jobcentre comedy to win Round 1 on Fire Dan's card.",
+    },
+    {
+      performer: "Afrodon",
+      theme: "Round 1 — Man-Bag, TikTok Gifts & Scunthorpe Jimmy Savile",
+      bar: "Nobody's telling me that this man's bad when he came to his last clash in a man-bag! / ... Cause I'm on TikTok earning from gifts — you're on TikTok, stop perving on kids! / ... He's not Jimmy Savile, but he's the Scunthorpe equivalent!",
+      explanation:
+        "Attacks Rygwan's clash attire while flipping TikTok criticism into brutal shock comedy.",
+    },
+    {
+      performer: "Afrodon",
+      theme: "Round 1 — Wall in Berlin, BTEC Joe Rogan & Bench Press",
+      bar: "Just a soft boy, come like Raheem Sterling — you'll get dropped like the Wall in Berlin! / You go gym, but you're mentally weaker... Mikee, why was he chosen? BTEC Joe Rogan! / While you're in the gym doing bench press, I'm with your girl doing more than a leg press!",
+      explanation:
+        "Targets Rygwan's gym-bro persona with crisp football, history, and podcast lookalike punches.",
+    },
+    {
+      performer: "Afrodon",
+      theme: "Round 2 — Zero Monthly Listeners 'TikTok Rapper' Reversal",
+      bar: "Whole group calling me a TikTok rapper — but Rygwan's got zero monthly listeners, so don't that make him a TikTok rapper?! / Search Rygwan on TikTok, he's got no followers — I get why you ain't no TikTok rapper, cause no one knows you on TikTok!",
+      explanation:
+        "Afrodon's cleverest angle reversal of the clash, turning the 'TikTok rapper' label straight back on Rygwan's lack of reach.",
+    },
+    {
+      performer: "Afrodon",
       theme: "Round 2 — 100 Cows, 100 Sheep & BTEC Eddie Hall",
-      bar: "In his house he's got like a hundred cows, a hundred sheep, and a hundred dogs! / ... If anybody thinks that I'm losing to a BTEC Eddie Hall, you must be mad!",
-      explanation: "Flips rural farm jokes back onto Afrodon and compares his bulky frame to strongman Eddie Hall.",
-    },
-    {
-      performer: "Rygwan",
-      theme: "Round 3 — Pencil With No Lead & 10 Takes for a Bark Off",
-      bar: "Came to war with a pencil and no lead... And I know for a fact that in total it took 10 takes to do your Bark Off! / Cause it's Afrodon — don't look sick with his afro gone!",
-      explanation: "Exposes Afrodon's freestyle retakes and flips his stage name after cutting his hair.",
-    },
-    {
-      performer: "Rygwan",
-      theme: "Round 3 — Out of F.O.S's Inbox & Tuna/Egg Mic Smell",
-      bar: "Now you ain't F.O.S, make it clear, this guy's an impostor... Get out of F.O.S's inbox, you beg! / Every single time that he touches the mic, all I can smell around me is smeg — little bit of tuna, little bit of egg!",
-      explanation: "Rygwan's razor-sharp third-round closer cited by Fire Dan and G-Dot for its superior vocal clarity.",
+      bar: "So how am I the underdog when his monthly listeners are under one?! / In his house he's got like a hundred cows, a hundred sheep, and a hundred dogs! / ... If anybody thinks that I'm losing to a BTEC Eddie Hall, you must be mad!",
+      explanation:
+        "Roasts Rygwan's rural Scunthorpe roots and bulky deadlifter frame to close Round 2.",
     },
     {
       performer: "Afrodon",
-      theme: "Round 1 — Rylan Clark & Scunthorpe Jobcentre",
-      bar: "Ryan, you have got no bars like Rylan Clark if he tried grime hard! / ... I didn't think he made that clash for one reason: thought he'd be in Scunthorpe Jobcentre for his family's Universal Credit meeting!",
-      explanation: "Afrodon opens with UK television comparisons and Jobcentre digs to take Round 1 on Fire Dan's card.",
+      theme: "Round 3 — Scunthorpe Doner Kebabs, Potato Farming & Condom DM",
+      bar: "Everywhere she goes in Scunthorpe, all they can smell is doner kebab — quit all the barring, go back to farming, go grow more potatoes! / ... And I swear your dad messaged me on Instagram, he said 'yo, I wish I used one condom!'",
+      explanation:
+        "Launches Round 3 at peak energy, helping Afrodon take the final round on Judge Haz's card.",
     },
     {
       performer: "Afrodon",
-      theme: "Round 1 — Man-Bag & Pennywise Posture",
-      bar: "Nobody's telling me that this man's bad when he came to his last clash in a man-bag! / ... Close the gap in your mouth where the wind flies, your back looks like Pennywise!",
-      explanation: "Attacks Rygwan's clash attire and dental gap with hyperactive Midlands bounce.",
+      theme: "Round 3 — Ireland / Dublin Penis Pun & Cherish",
+      bar: "It's ironic that you come from Ireland — because when I see your girl, my penis is Dublin! / ... Speaking of Cherish, you've done well there, she can get it — that baby is coming out black in about nine months!",
+      explanation:
+        "Delivers one of Afrodon's most quoted geographic puns of his Prizefighter run.",
     },
     {
       performer: "Afrodon",
-      theme: "Round 1 — TikTok Gifts & FIFA Street",
-      bar: "Cause I'm on TikTok earning from gifts — you're on TikTok, stop perving on kids! / ... This guy is a neek to me, you play with balls like it was FIFA Street!",
-      explanation: "Defends his TikTok live income while flipping gaming punchlines.",
-    },
-    {
-      performer: "Afrodon",
-      theme: "Round 2 — Double XP, Anakin & Gumtree Passport",
-      bar: "Leave man left alone, mannequin panicking, chin to the sky, no Anakin! / ... Found his girl on Gumtree — I worked out if I stole her passport, I could finally get her out of this country!",
-      explanation: "Combines Star Wars schemes with a reload-inducing Gumtree classifieds joke.",
-    },
-    {
-      performer: "Afrodon",
-      theme: "Round 2 — Lazy Eye Mother Flip",
-      bar: "Want to know how I got a lazy eye? One eye to your mum, and one in the other direction!",
-      explanation: "Afrodon delivers the biggest laugh of the clash, flipping jokes about his own eye into a mother insult.",
-    },
-    {
-      performer: "Afrodon",
-      theme: "Round 2 — Zero Monthly Listeners vs TikTok Rapper",
-      bar: "Whole group calling me a TikTok rapper — Rygwan's got zero monthly listeners, so don't that make him a TikTok rapper?! / Search Rygwan on TikTok, he's got no followers — I get why you ain't no TikTok rapper, cause no one knows you on TikTok!",
-      explanation: "Deconstructs the 'TikTok rapper' label in a clever logical reversal.",
-    },
-    {
-      performer: "Afrodon",
-      theme: "Round 3 — Scunthorpe Doner Kebabs & Instagram Condom DM",
-      bar: "Everywhere she goes in Scunthorpe, all they can smell is doner kebab — quit all the barring, go back to farming, go grow more potatoes! / ... Your dad messaged me on Instagram, he said 'yo, I wish I used one condom!'",
-      explanation: "Afrodon's high-voltage Round 3 opener that won the final round on Judge Haz's scorecard.",
-    },
-    {
-      performer: "Afrodon",
-      theme: "Round 3 — Ireland / Dublin Penis Pun",
-      bar: "It's ironic that you come from Ireland — because when I see your girl, my penis is Dublin!",
-      explanation: "Afrodon drops an outrageous geographic pun targeting Rygwan's partner Cherish.",
+      theme: "Round 3 — Stretch DCM Giraffe, Jlmz & 10 Takes for Bark Off",
+      bar: "Jlmz don't even rap on beat, so Mikee I don't need to say anymore... / Like hold up Stretch, stop trying to be rude — I swear you look like a giraffe, so Mikee get him back in the Birmingham Zoo! / And I know for a fact that in total it took 10 takes to do your Bark Off!",
+      explanation:
+        "Sweeps across the wider Prizefighter roster while exposing Rygwan's studio retakes.",
     },
   ],
   oddMoments: [
-    "DJ Big Mikee's backing instrumental unexpectedly ran out mid-verse in Round 1, forcing host Limbs to pause the clash and reset the beat so Rygwan could complete his 16.",
-    "Judge Fire Dan and host Limbs playfully debated during deliberations whether Afrodon's hyperactive energy caused his diction and microphone projection to deteriorate.",
-    "Afrodon and Rygwan engaged in a heated debate over who was truly a 'TikTok rapper,' contrasting TikTok gifting revenue against Spotify streaming metrics.",
-    "Judge G-Dot humorously compared Rygwan's name to Star Wars character Qui-Gon Jinn during the post-battle judging discussion.",
+    "In Round 1, the backing instrumental unexpectedly ran out right in the middle of Rygwan's verse ('they were flowing, I couldn't wheel it, the tune ran out'), forcing a pause and beat reset before Rygwan restarted his potato-head scheme.",
+    "At the start of Round 3, the studio crew explicitly reminded Afrodon 'Talk into the mic, Afro!'—foreshadowing the exact clarity critique that both Fire Dan and G-Dot used to score the clash.",
+    "During deliberations, Judge G-Dot humorously called Rygwan 'Qui-Gon... like that Star Wars thing' before breaking down why clarity decided the battle.",
+    "Despite a 3-0 unanimous verdict for Rygwan, the host immediately remarked on mic: 'I do believe it was a tighter clash than the scoreline predicted—when the people watch that back, it's going to be levels.'",
   ],
   coolMoments: [
-    "Rygwan's breathless flow recovery in Round 1, immediately detonating the 'potato head time to get peeled' barrage the instant DJ Big Mikee dropped the beat.",
-    "Afrodon's electrifying Round 2 lazy-eye punchline catching the entire BSR studio off guard and sparking massive laughter.",
-    "The high-velocity clash of contrasting styles: Afrodon's raw comedic Midland bounce versus Rygwan's intricate, rapid Northern grime cadences.",
-    "Rygwan maintaining composure throughout Afrodon's outrageous Round 3 onslaught before delivering a technically flawless rebuttal to lock in his Semi-Final spot.",
+    "Rygwan turning his own lazy eye into the biggest studio reload of Round 2 ('Want to know how I got a lazy eye? One eye to your mum, and one in the other direction!').",
+    "Afrodon's razor-sharp logical reversal in Round 2 dismantling the 'TikTok rapper' insult by pointing out Rygwan's zero monthly listeners and zero TikTok following.",
+    "Rygwan seamlessly recovering from the Round 1 instrumental cutoff to immediately detonate his 'potato head, time to get peeled' barrage.",
+    "Afrodon's Round 3 'Ireland / penis is Dublin' wordplay and fearless roster sweep taking shots at Jlmz, Stretch DCM, Grhymz, G-Dot, Flawzz, and Big Mikee.",
   ],
-  postBattleContext: "With this 3-0 decision, Rygwan advanced directly to the Ozone Prizefighter Season 3 Semi-Finals to clash against Jlmz. Afrodon was eliminated from the singles bracket but returned alongside Rygwan, Trickyy, and Relapse for the high-octane Season 3 Royal Rumble. The clash established Rygwan as one of the platform's premier technical flow specialists.",
+  postBattleContext:
+    "With this 3-0 opening-round victory, Scunthorpe's Rygwan advanced directly to the Ozone Prizefighter Season 3 Semi-Finals against Jlmz. Afrodon exited the 1v1 bracket but returned alongside Relapse, Trickyy, and Jlmz for the Season 3 Royal Rumble—and the judges' candid feedback on balancing energy with vocal clarity became a defining developmental milestone noted throughout his later PenGame and Urban Roosters UK clashes.",
 };
 
 prizefighterClashData["ozone-season-4-2025-therealrp-vs-ritchie-rich-opening-round"] = {
@@ -3940,6 +3962,1469 @@ prizefighterClashData["ozone-season-1-2024-rgg-tech-vs-trickyy-opening-round"] =
     "With this unanimous 3-0 opening-round victory (2-1 across all three cards), Burnley's Trickyy advanced to the Ozone Prizefighter Season 1 Semi-Finals against Cash—ultimately reaching the inaugural Grand Final against Deanoh and establishing himself as a flagship Prizefighter contender. RGG Tech dropped into the Season 1 Royal Rumble alongside Big Smokez, Trickyy, and Deanoh, with host Big Mikee tipping him as a dangerous dark horse for the Rumble trophy.",
 };
 
+prizefighterClashData["classic-prizefighter-1-2013-gritz-vs-bdot-u-opening-round"] = {
+  winner: "Gritz",
+  resultSource: "official",
+  host: "DJ Big Mikee (Silk City Radio)",
+  judgementSummary: {
+    verdict: "Gritz wins (Official Prizefighter 1 Bracket Advancement)",
+    summary:
+      "Decided via Silk City Radio listener vote following the live Sunday Night Grime Time broadcast, Gritz defeated BDot U in the opening round of Classic Prizefighter 1 to advance to the Semi-Finals against LZ. Both Birmingham MCs traded heavy studio reloads over 140 BPM instrumentals—BDot U landing sharp early blows with his Mario/Bowser opener, C4 video callout, SBTV/Daps industry digs, and Bugs Bunny closer—but Gritz seized control with relentless back-to-back wheel-ups, flipping BDot U's Rouser Guy jab into a Family Guy and Pokémon rebuttal, exposing BDot U's studio outfit with a four-way 'Arsenal / arsehole' scheme, landing the loudest punchline of the night ('birth certificate was an apology letter from Durex'), and dismantling BDot U's Spitfire and GRM Daily catalogue while rattling him into defending his mum's hair live on air.",
+  },
+  clashSummary:
+    "Kicking off the inaugural 2013 Silk City Radio Prizefighter tournament on DJ Big Mikee's Sunday Night Grime Time Show, Birmingham MCs Gritz (@Young_Gritz) and BDot U (@BdotU0121) went head-to-head with a coveted spot in the six-man Eliminator on Who's The Boss 3 on the line. Before a single beat dropped, Big Mikee killed the studio music completely so listeners could hear the pre-clash hostility in silence. Gritz—already a Who's The Boss 2 Eliminator veteran fresh off a listener-voted victory over Rouser Guy—dismissed BDot U's previous walkover win, calling himself 'Premier shit' while relegating BDot U to 'League One' and promising a 'duppy or body bag.' BDot U fired back instantly, declaring he hadn't brought bars at all: 'I've got cinder blocks for him—lick off a man's head top, cinder blocks! It's peak for Gritz.' Winning the coin toss on heads, Gritz generously handed BDot U the opening mic, setting up three ferocious rounds of unfiltered Midlands pirate-radio warfare.\n\nBDot U came out swinging in Round 1, mocking Gritz for 'shaking with his phone' before earning an instant studio reload with a sharp gaming opener ('You're a dragon gonna get slayed, no Zelda / I'm Mario and you're Bowser'). He followed up with a second immediate wheel-up targeting Gritz's appearance in a C4 video ('with your hoodie on, like your back's alright / But after this clash when I'm at you, everything won't be alright'), then dug into UK grime industry wounds—joking that Gritz 'sucked off Jamal and still got rejected for SBTV' and 'hollered at Daps and he still didn't want to be on your CD'—before mixing angry beaver and Frodo 'protective of rings' insults with Ronaldo football lines.\n\nGritz answered with one of the most explosive Round 1 turnarounds of the Silk City Radio era. Immediately flipping BDot U's pre-clash Rouser Guy jibe ('When you think I'm Rouser Guy? I'll show you now straight how to rouse a guy!'), he triggered an instant wheel-up comparing BDot U's mother to Quagmire and Meg from Family Guy—sparking heated mid-reload back-and-forth as BDot U claimed Big Mikee had 'saved him' early. Unfazed, Gritz told him 'after this clash, I'ma show you how to bar,' directly countered BDot U's Nintendo angle with Pokémon wordplay ('this clash makes sense like a Bulbasaur now trying to beat Charmander') for a second reload, and threatened to force him into retirement 'like Gary Neville, Paul Scholes, and Owen Hargreaves.' He closed the first round by roasting BDot U's actual studio attire—a red top and white trainers—in a reloaded four-way 'Arsenal / arsehole' homophone sequence.\n\nOpening Round 2 with total studio command, Gritz declared 'one bar will close this clash, no curtains,' telling BDot U his clothes, bars, and teeth all needed a surgeon before drawing another wheel-up with his Ashley Cole punchline ('Your girl looks blacker than coal, no Ashley / I thought it was midnight when she walked past me'). He capped the verse with the single biggest reaction of the broadcast—'I heard that your birth certificate was an apology letter from Durex!'—forcing even BDot U to laugh off the bar as 'lucky.' BDot U responded aggressively, mocking Gritz's local circle by naming Shatzy, Shabwan, G-Dot, Firedon, Bramma, and Tantskii as 'your kids' while painting Gritz as a 'sideman' who raises other men's children, earning a beat-pause reload from Big Mikee before pivoting into weird-family Gandalf jokes and Boy Better Know name-flips.\n\nRound 3 saw Gritz turn the clash into a full demolition of BDot U's musical credibility. After flipping BDot U's crew mentions straight back onto Tantskii and landing a reloaded chin-skincare angle and C4 callback, Gritz unleashed a lethal catalogue sweep: 'Spitfire's dead! Bar for Bar dead! Part one, part two—both of them dead! Man are like yeah, BDot's on GRM Daily—oh shit yeah, heard it, dead! Your new bar's dead, your mum's weave dead!' The line visibly rattled BDot U, who cut across the reload insisting 'My mum doesn't even wear weave bro, my mum's all natural, my mum's hair is prestige!'—only for Gritz to shrug him off and run the entire verse back into a 'striker who ain't scoring' closer.\n\nRefusing to fold, BDot U closed the clash with high-energy grit across his final 16s. Opening with Robin van Persie left-foot and 'no tekkers' flows, he pulled a big late reload roasting Gritz's teeth ('looking like a big, black, crusty version of Bugs Bunny on crack'), joked that beating him would be 'a fluke like Heskey scoring more than 30 goals,' and closed out with a graphic shock-value mother story followed by sharp football ('you're the guy that'll get left back'), Type R gear-shift, and 'all front, no back' wordplay. Though BDot U fought hard to the final bar, Gritz's relentless studio wheel-ups, tailored outfit and catalogue angles, and knockout punchlines carried the listener vote, sending Gritz through to the Prizefighter 1 Semi-Finals against LZ.",
+  performanceAnalysis: [
+    {
+      performer: "Gritz",
+      overview:
+        "Gritz delivered a textbook pirate-radio clash masterclass built for Silk City Radio's wheel-up culture. Despite giving up the first turn after winning the coin toss, he consistently hijacked studio momentum with direct rebuttals (flipping Rouser Guy and Nintendo into Family Guy and Pokémon), live-in-the-room outfit jabs, brutal industry catalogue takedowns, and crowd-stopping haymakers like his Durex birth certificate closer. Crucially, he stayed ice-calm whenever BDot U tried to talk over his reloads, letting the studio reactions and BDot U's own defensive interruptions seal the win.",
+      lyricalThemes:
+        "Rouser Guy flip; Family Guy (Quagmire and Meg) and Pokémon (Bulbasaur vs Charmander) counters; Man United retirements (Gary Neville, Paul Scholes, Owen Hargreaves); red top and white trainers 'Arsenal / arsehole' scheme; Ashley Cole midnight wordplay; Durex birth certificate apology letter; dismantling BDot U's Spitfire, Bar for Bar, and GRM Daily releases.",
+      keyTechnicalHighlights: [
+        {
+          title: "Rouser Guy Flip into Pokémon Direct Counter",
+          description:
+            "Turned BDot U's pre-clash dismissal and Round 1 Mario/Bowser scheme straight back on him with back-to-back reloaded 16s pairing Family Guy and Bulbasaur/Charmander imagery.",
+        },
+        {
+          title: "Live Studio Outfit 'Arsenal / Arsehole' Scheme",
+          description:
+            "Tailored a four-bar homophone pocket directly around BDot U wearing a red top and white trainers in the Silk City studio, stacking 'arsehole' fake-outs into a clean 'Gunner / Arsenal' punch.",
+        },
+        {
+          title: "Catalogue Demolition & Composure Under Interruption",
+          description:
+            "Methodically ticked off BDot U's Spitfire, Bar for Bar Parts 1 & 2, and GRM Daily drops as 'dead'—baiting BDot U into breaking composure to defend his mum's natural hair mid-reload.",
+        },
+      ],
+    },
+    {
+      performer: "BDot U",
+      overview:
+        "BDot U brought raw 0121 aggression, animated studio presence, and genuinely sharp battle angles from the opening bell. Coming off a walkover where his previous opponent no-showed, he proved he belonged on the Prizefighter stage with an explosive pre-clash 'cinder blocks' mentality, early Nintendo and C4/SBTV/Daps industry digs, local crew callouts, and a resilient Round 3 featuring memorable Bugs Bunny, Emile Heskey, and 'left back' wordplay. His main drawbacks were getting visibly baited during Gritz's reloads and leaning heavily on shock-value family bars late while Gritz stayed locked onto devastating punchline closures.",
+      lyricalThemes:
+        "Cinder blocks pre-clash warning; Mario/Bowser/Zelda opening; Gritz's C4 video appearance; Jamal Edwards / SBTV rejection and Daps CD snub; Frodo rings and Ronaldo bars; local Birmingham crew roll-call (Shatzy, Shabwan, G-Dot, Firedon, Bramma, Tantskii); Bugs Bunny on crack; Emile Heskey 30 goals fluke; football 'left back' and Type R gear-shift closer.",
+      keyTechnicalHighlights: [
+        {
+          title: "Strong Opening Momentum (Nintendo & Industry Digs)",
+          description:
+            "Earned back-to-back Round 1 reloads right out of the gate by pairing his Mario/Bowser opener with hyper-specific 2013 UK scene digs referencing C4, SBTV, and Daps.",
+        },
+        {
+          title: "Local Scene Roll-Call & Sideman Angle",
+          description:
+            "Stopped the beat in Round 2 by reeling off Gritz's local peers (Shatzy, Shabwan, G-Dot, Firedon, Bramma, Tantskii) to paint him as a hanger-on inside his own circle.",
+        },
+        {
+          title: "Resilient Round 3 Punchlines",
+          description:
+            "Refused to fold after Gritz's catalogue assault, pulling a late wheel-up with his 'crusty version of Bugs Bunny on crack' roast and closing with crisp Emile Heskey, 'left back,' and 'all front, no back' wordplay.",
+        },
+      ],
+    },
+  ],
+  notableBars: [
+    {
+      performer: "Gritz",
+      theme: "Round 1 — Rouser Guy Flip, Family Guy & Bulbasaur vs Charmander",
+      bar: "Hold on, wait — when you think I'm Rouser Guy? I'll show you now straight how to rouse a guy! / Your mum's the type of gyal like Quagmire, looking like Meg from Family Guy! / Your breath's more heavy than an anchor, your lips are black coming like Panther / And this clash with a dog makes sense like a Bulbasaur now trying to beat Charmander!",
+      explanation:
+        "Flips BDot U's pre-clash Rouser Guy dismissal and Round 1 Nintendo opener into back-to-back studio wheel-ups.",
+    },
+    {
+      performer: "Gritz",
+      theme: "Round 1 — Man United Retirement Trio",
+      bar: "Hold on, wait — you think you can harm me? / Trust me now, I'll make you retire — like Gary Neville, Paul Scholes, and Owen Hargreaves!",
+      explanation:
+        "Locks into a clean three-man Manchester United retirement bar right off his double reload.",
+    },
+    {
+      performer: "Gritz",
+      theme: "Round 1 — Red Top & White Trainers 'Arsenal / Arsehole' Flip",
+      bar: "BDot, black like an arsehole / Or you're dropping your shit — arsehole / Your mum texts me like 'he's a dickhead' — bet you thought I was gonna say arsehole! / Just cause you got on a red top with some white Jacks on feet, you're a Gunner — Arsenal!",
+      explanation:
+        "Uses a classic misdirection fake-out before weaponising BDot U's exact studio outfit for a fourth reloadable rhyme on 'Arsenal.'",
+    },
+    {
+      performer: "Gritz",
+      theme: "Round 2 — Close This Clash No Curtains & Surgeon Bar",
+      bar: "Don't you understand? You lose this clash / One bar will close this clash — no curtains! / Your bars? You need to change them / Your flows? You need to change 'em / In fact, your clothes, your bars, and your teeth need to get fixed by a surgeon!",
+      explanation:
+        "Sets the ruthless tone of Round 2 with crisp rhythmic cadence and a clean double-entendre opener.",
+    },
+    {
+      performer: "Gritz",
+      theme: "Round 2 — Ashley Cole Midnight Wordplay",
+      bar: "Your girl looks blacker than coal — no Ashley / I thought it was midnight when she walked past me!",
+      explanation:
+        "Earned an immediate studio wheel-up off a compact two-bar football name flip.",
+    },
+    {
+      performer: "Gritz",
+      theme: "Round 2 — Durex Birth Certificate Closer",
+      bar: "I would have thought that you had brains yet / To know that you can never try match wits / You're a bitch-made, I'm ruthless / Just walk out the room — bang! Who's next? / Oh yeah — and I heard that your birth certificate was an apology letter from Durex!",
+      explanation:
+        "Delivered the single loudest punchline reaction in the Silk City studio, leaving even BDot U laughing and calling it 'lucky.'",
+    },
+    {
+      performer: "Gritz",
+      theme: "Round 3 — Tantskii Flip & Skincare Punchline",
+      bar: "I'm like Tantskii, Cash, yeah I'm back in — he's a snitch on the road so the feds come quick / ... She's a little freak innit, cause when I'm beating it she's like 'Gritz, please wash my chin!' / Look back now, she was rubbing it in, screaming 'look what it does for my skin!'",
+      explanation:
+        "Reverses BDot U's Round 2 Tantskii name-drop straight into a reloaded shock-comedy sequence.",
+    },
+    {
+      performer: "Gritz",
+      theme: "Round 3 — Spitfire, Bar for Bar & GRM Daily Catalogue Sweep",
+      bar: "Spitfire's dead! Bar for Bar dead! Part one, part two — both of them dead! / Man are like 'yeah, BDot's on GRM Daily' — 'oh shit yeah, heard it... dead!' / Your new bar's dead, your mum's weave dead — Cashmere, I don't know what's going through your head!",
+      explanation:
+        "Systematically writes off BDot U's entire 2013 online catalogue while rattling him into interrupting the reload to defend his mother's natural hair.",
+    },
+    {
+      performer: "BDot U",
+      theme: "Round 1 — Zelda, Mario & Bowser Opener",
+      bar: "I've got sick lyrics, I'm making man mimic / I'm gonna spin that Gritz in a minute / ... This clash, well nobody can help ya / You're a dragon gonna get slayed, no Zelda / I'm Mario and you're Bowser — so you know what fam, no one can help ya!",
+      explanation:
+        "Kicks off the entire 2013 Prizefighter tournament with an instant studio reload built on Nintendo boss-fight imagery.",
+    },
+    {
+      performer: "BDot U",
+      theme: "Round 1 — C4 Video, SBTV Rejection & Daps CD Snub",
+      bar: "I saw you on a C4 video with your hoodie on, like your back's alright / But after this clash when I'm at you, you just know that everything won't be alright! / ... Peak! Like when you sucked off Jamal and still got rejected for SBTV! / Peak! Like when you hollered at Daps and he still didn't want to be on your CD!",
+      explanation:
+        "Targets Gritz's real Midlands grime appearances and industry rejections with razor-sharp 2013 scene specificity.",
+    },
+    {
+      performer: "BDot U",
+      theme: "Round 1 — Frodo Rings & Ronaldo / Daps Flip",
+      bar: "Everyone knows you ain't getting no cash / You're more protective of rings than Frodo — everyone knows that you're jamming up ass! / ... Ronaldo in this, don't look for the pass / I'm putting my team on the map like Daps!",
+      explanation:
+        "Stacks Lord of the Rings crude comedy into a slick football and Midlands grime double-meaning bar.",
+    },
+    {
+      performer: "BDot U",
+      theme: "Round 2 — Local Scene Roll-Call & Sideman Reload",
+      bar: "Ayo Shatzy and Shabwan, they're your kids / G-Dot, Firedon, they're your kids / Bramma, Tantskii, they're your kids — but they don't want you one fizz or twizz / Sideman, that's what you are, you're a bitch — you're the type to go raise the next man's kids!",
+      explanation:
+        "Earned a beat-paused reload from Big Mikee by calling out half the Birmingham scene to frame Gritz as a hanger-on.",
+    },
+    {
+      performer: "BDot U",
+      theme: "Round 3 — Crusty Bugs Bunny on Crack",
+      bar: "All you just said was gas / Gonna catch me back home with the facts / Don't come around here with your bad boy act with teeth like that / Looking like a big, black, crusty version of Bugs Bunny on crack!",
+      explanation:
+        "BDot U's biggest Round 3 visual roast, earning a final wheel-up ahead of the closing 16s.",
+    },
+    {
+      performer: "BDot U",
+      theme: "Round 3 — Emile Heskey 30-Goal Fluke",
+      bar: "He said he was gonna school me tonight — oh wow, looks like I skipped that class! / ... You got wack rhymes, you got no flow, bitch best just go home / If you win this clash, then boy it's a fluke — like Heskey scoring more than 30 goals!",
+      explanation:
+        "Delivers a classic era-defining Premier League punchline roasting Gritz's chances of winning.",
+    },
+    {
+      performer: "BDot U",
+      theme: "Round 3 — 'Left Back' & 'All Front, No Back' Closer",
+      bar: "Football, I'm the guy that'll start the attack / You can be Ashley Cole or Ronaldo — you're the guy that'll get left back! / ... You're like a girl with chest but no ass — cause you're all front, can't see no back yet!",
+      explanation:
+        "Wraps up his final verse with crisp double-meaning football and anatomical wordplay.",
+    },
+  ],
+  oddMoments: [
+    "Before the battle started, DJ Big Mikee deliberately muted the instrumental ('We're going to talk in silence') so Silk City Radio listeners could hear every word of Gritz and BDot U's trash talk.",
+    "After Gritz's Round 1 Family Guy reload, BDot U protested on mic that Gritz had 'got gassed before the wheel-up even came' and accused Big Mikee of saving him.",
+    "In Round 3, Gritz's throwaway 'your mum's weave dead' bar triggered a hilarious live interruption from BDot U insisting 'My mum doesn't even wear weave bro! My mum's all natural! My mum's hair is prestige!' while Gritz shrugged 'You don't need to explain it to me.'",
+    "BDot U mocked Gritz before Round 1 for visibly shaking while holding his phone ('The way Gritz is shaking with his phone is peak!')—an early glimpse of phone-reading clash banter that became a running theme across Prizefighter a decade later.",
+  ],
+  coolMoments: [
+    "BDot U's quotable pre-clash warning in dead studio silence: 'It's not even bars, you know—I've got cinder blocks for him! Lick off a man's head top, cinder blocks!'",
+    "Gritz immediately answering BDot U's Round 1 Nintendo opener with his reloaded Family Guy and 'Bulbasaur trying to beat Charmander' Pokémon counter.",
+    "Gritz's live studio-outfit flip turning BDot U's red top and white trainers into a four-way 'arsehole / Arsenal' punchline.",
+    "The entire Silk City Radio studio erupting over Gritz's Round 2 closer ('I heard that your birth certificate was an apology letter from Durex!'), leaving even BDot U grinning through the reload.",
+  ],
+  postBattleContext:
+    "Winning this opening-round Silk City Radio clash sent Gritz straight into the Classic Prizefighter 1 Semi-Finals against LZ—a fierce two-part war that went to a rematch before Gritz reached the inaugural Prizefighter 1 Grand Final against Jmarnz. Both Gritz and BDot U later returned to share the mic in the Prizefighter 1 8-Man Royal Rumble on DJ Big Mikee's show.",
+};
+
+prizefighterClashData["classic-prizefighter-6-2015-gdot-vs-adon-semi-final"] = {
+  winner: "GDot",
+  resultSource: "official",
+  host: "DJ Big Mikee (Silk City Radio)",
+  judgementSummary: {
+    verdict: "GDot wins (Official Prizefighter 6 Semi-Final Advancement)",
+    summary:
+      "After two fiercely contested opening rounds that had Silk City Radio listeners tweeting it dead even, Birmingham's GDot broke the Prizefighter 6 Semi-Final wide open in Round 3 to defeat Northampton's Adon and book his place in the Grand Final against Flawzz. Adon proved a gritty, hostile away challenger—rebounding from early beat-drop stumbles with sharp Tesco food, iPhone 6 vs Motorola, Dido/Syco, bus-ride, and Strika angles—but GDot's triple-reloaded Round 3 teardown over 'Goblin' ('wearing his girlfriend's Jordans / we could share 'em, they're awesome!'), paired with his 'nan on Insta,' 'only see dough inside Greggs,' and 'Phil Mitchell / biting off Scarda / banned from Dixie' reloads, proved decisive on the judges' cards.",
+  },
+  clashSummary:
+    "Staged live on DJ Big Mikee's Sunday Night Grime Time Show on Silk City Radio, the first Classic Prizefighter 6 Semi-Final pitted Birmingham 0121 representative GDot (@Gdot0121)—flanked in the studio by Firedon following his tight opening-round win over Strika—against Northampton and East Midlands challenger Adon (@Adon_UK), who reached the semi-final after his previous opponent Syco failed to show. With a coveted spot in the Prizefighter 6 Grand Final awaiting the winner ahead of the opposite multi-MC semi-final featuring Flawzz, Chucky, Sykx, and Lady Shocker, the two spitters squared off across three tense, uncompromising rounds of 16-bar exchanges.\n\nGDot opened Round 1 immediately dismantling Adon's alias and physique: 'You're not a don, first off, that's blatant / You're just a fat bastard, that's pagan / Wanna be a badman, you're not a gunman—cause you ain't got no arms: Rayman!' Adon fired straight back with raw, confrontational baby-mum imagery, stopping mid-verse to settle the room before pushing through graphic cuckoldry bars. GDot recaptured momentum on his second 16, earning a crisp reload by accusing Adon of 'stealing flows trying to look like Militant,' mocking his past defeat to Vigilance, and flipping Wretch 32 ('I'm Wretch 32, hold your nan for ransom') before tagging him as 'Butterbean' who 'can't box' with a 'Down Syndrome chin bone.' Adon steadied himself cleanly to close the first round with sharp punchlines—roasting GDot's partner for trying to 'cop that food, and I don't mean shopping at Tesco' and declaring 'I'm that iPhone 6, and you man come like a dead Motorola.'\n\nRound 2 became a tense back-and-forth slugfest. GDot opened effortlessly with a playing-card scheme ('I'll jack your queen with a spade / I'm an ace... come like your hairline, scared of your face') and a standout Midlands street jab ('You don't hustle on the regs—only see dough when you're inside Greggs / I run this without the use of my legs'). Adon initially stumbled catching the beat drop, resetting twice before igniting the studio with an angry swipe at no-show opponent Syco ('You should have stayed at home like Syco / You're not hot, tea's cold like Dido'), calling out Firedon standing beside GDot in the booth and threatening to 'slap that tash right off of your face.' GDot answered by pulling out a fan-favourite wheel-up ('Why is your nan on Insta? Bare throwbacks of '60s winter / She blocked you for the things that you're into—didn't like you with a quiff in your picture') and branding Adon a 'fat bastard, you sweat gravy.'\n\nUnwilling to back down on enemy turf, Adon hit back hard across his remaining Round 2 turns—belittling GDot's street credentials ('Going on like you're a murderer—you got 28 days for fighting your prick'), mocking his age and bus journey ('You're 38, still on the dole... your last bus was a long time ago, so get walking—you'll be halfway home by the morning'), and brushing off GDot's 'default win' gibe by firing straight at GDot's first-round clash: 'Strika's a shit MC and you've only beat my man by a whistle!' The line sparked visible room tension, with Adon snapping at the studio crowd ('Man thought I was just gonna lay down? It's a semi-final! I'll just carry on getting weird looks, innit?'). Heading into Round 3, Big Mikee reported live Twitter reaction: 'A lot of people are tweeting and saying that it's even still—it's all about what the judges say.'\n\nRound 3 decided the entire semi-final. After Adon opened strongly—mocking GDot for selling '£10 draws out your oldie's flat,' offering to take on GDot and Firedon five-on-one, and joking GDot's partner 'ate 40 pies'—Big Mikee dropped Averyx's brother's instrumental 'Goblin,' and GDot detonated the room with a legendary triple-reloaded 16. First wheeled on 'I end your reign, you just drizzle / My punchlines explode, no missile / Your dad's gay—Brokeback, no cripple,' then wheeled a second time on 'While your mum's shoplifting bread from Lidl / Adon's wearing his girlfriend's Jordans,' GDot ran the verse back a third straight time to land the knockout punch: 'And he's worn 'em since she bought 'em—couldn't afford 'em, probably saw 'em, he was like we could share 'em, they're awesome!'\n\nAdon pushed back aggressively—branding GDot 'a cretin' who looks like 'Lee Bloom with a facelift' and boasting he was 'bigger than him even in his own town'—but GDot slammed the door shut with another reloaded barrage exposing Adon's Midlands influences: calling him 'Phil Mitchell when he's on crack,' accusing him of 'biting off Scarda—Adon looking like Scarda's father,' joking his mother got 'banned from Dixie,' and telling him 'give it up, stop studying Jaykae!' Closing his final 16 with 'you'll be the first body in a white hearse' and a 'Sports Direct' parting shot, GDot sealed a gritty semi-final win—branded 'very sticky indeed' by DJ Big Mikee—to advance to the Prizefighter 6 Grand Final against Flawzz.",
+  performanceAnalysis: [
+    {
+      performer: "GDot",
+      overview:
+        "GDot showcased ruthless Birmingham clash poise and elite round-three closing power. While Rounds 1 and 2 stayed fiercely competitive against a fired-up Northampton opponent, GDot consistently out-punched Adon in memorable imagery—Rayman, Wretch 32, Greggs, Nan on Insta—before taking complete control of the Silk City studio in Round 3 with a triple-reloaded 'girlfriend's Jordans' 16 over 'Goblin' and a devastating Birmingham scene dissection accusing Adon of biting Scarda and studying Jaykae.",
+      lyricalThemes:
+        "Adon name-flip and weight roasts (Rayman, Butterbean, sweating gravy, banned from Dixie); Militant, Vigilance, Scarda, and Jaykae Midlands biting angles; Wretch 32 nan ransom; playing cards and receding hairline; only seeing dough inside Greggs; nan on Instagram; Brokeback/Lidl/girlfriend's Jordans triple reload; Phil Mitchell on crack and Sports Direct closer.",
+      keyTechnicalHighlights: [
+        {
+          title: "Triple-Reloaded Round 3 'Goblin' Verse",
+          description:
+            "Broke a dead-even semi-final wide open with three consecutive studio wheel-ups stacking 'drizzle / missile / Brokeback no cripple,' 'shoplifting bread from Lidl,' and the hilarious 'wearing his girlfriend's Jordans—we could share 'em, they're awesome!' closer.",
+        },
+        {
+          title: "Sharp Midlands Scene Research & Biting Allegations",
+          description:
+            "Systematically challenged Adon's originality across all three rounds, calling out his loss to Vigilance, his walkover semi-final entry, and accusing him of copying Militant, Scarda, and Jaykae.",
+        },
+        {
+          title: "Consistent Punchline Craft Over 140 BPM",
+          description:
+            "Locked effortlessly into every instrumental drop without stumbling, delivering compact four-bar schemes like his playing-card opener ('jack your queen with a spade / I'm an ace') and 'only see dough when you're inside Greggs.'",
+        },
+      ],
+    },
+    {
+      performer: "Adon",
+      overview:
+        "Representing Northampton and the East Midlands in hostile Birmingham territory, Adon turned what some expected to be a one-sided home fixture into a genuine war through two rounds. Despite a couple of beat-catching resets in Round 2, his fearless in-room attitude—taking shots directly at Firedon in GDot's corner, addressing the studio's 'weird looks,' and attacking GDot's narrow win over Strika—kept listeners split 50/50 entering Round 3. Ultimately, he couldn't match GDot's huge Round 3 studio reloads.",
+      lyricalThemes:
+        "Graphic baby-mum angles; Tesco food double meaning and iPhone 6 vs dead Motorola; Syco no-show / Dido tea's cold reload; calling out Firedon as studio backup; 28-day jail jab, age 38 on the dole, and missing the last bus; Strika narrow win rebuttal; £10 draws out an oldie's flat and 40 pies.",
+      keyTechnicalHighlights: [
+        {
+          title: "Fearless Away-From-Home Presence",
+          description:
+            "Refused to be intimidated by GDot's home crowd or Firedon standing in his corner, directly calling out both Firedon and studio side-eyes ('It's a semi-final man—I'll just carry on getting weird looks, innit?').",
+        },
+        {
+          title: "Direct Round 2 Rebuttals & Lifestyle Roasts",
+          description:
+            "Kept the clash dead level through two rounds by undermining GDot's win over Strika ('only beat my man by a whistle') alongside grounded street roasts about 28-day lockups, missing the last bus, and selling £10 draws.",
+        },
+        {
+          title: "Compact Pop-Culture & Everyday Punchlines",
+          description:
+            "Landed sharp, quotable contrast bars including 'cop that food, and I don't mean shopping at Tesco,' 'iPhone 6 vs dead Motorola,' and 'tea's cold like Dido.'",
+        },
+      ],
+    },
+  ],
+  notableBars: [
+    {
+      performer: "GDot",
+      theme: "Round 1 — Rayman No Arms Opener",
+      bar: "You're not a don, first off, that's blatant / You're just a fat bastard, that's pagan / Wanna be a badman, you're not a gunman — cause you ain't got no arms: Rayman!",
+      explanation:
+        "Sets the tone in the opening four bars with a clever video-game double meaning on 'arms' (weapons vs Rayman's limbless character design).",
+    },
+    {
+      performer: "GDot",
+      theme: "Round 1 — Militant, Vigilance & Wretch 32 Nan Ransom Reload",
+      bar: "You're not about this life, you're innocent / Stealing flows trying to look like Militant / I really thought it was brilliant — watching you getting spun by Vigilance! / ... I'll kidnap your nan, darn — I'm Wretch 32, hold your nan for ransom!",
+      explanation:
+        "Earns the first major wheel-up of the semi-final by mixing Midlands clash history with Wretch 32 name-play.",
+    },
+    {
+      performer: "GDot",
+      theme: "Round 1 — Down Syndrome Chin & Butterbean",
+      bar: "What the fuck is wrong with your chin bone? Your chin looks like it's got Down Syndrome! / ... Can't box, but you look like Butterbean!",
+      explanation:
+        "Pairs brutal physical comedy with a spot-on comparison to heavyweight cult boxer Butterbean.",
+    },
+    {
+      performer: "GDot",
+      theme: "Round 2 — Playing Cards, Hairline & Greggs Dough",
+      bar: "I'll jack your queen with a spade / I'm an ace, you're getting too brave / Better know your place, come like your hairline — scared of your face! / ... You don't hustle on the regs — only see dough when you're inside Greggs! / I'm overly sick, don't need no meds — I run this without the use of my legs!",
+      explanation:
+        "Strings together card-deck wordplay, hairline comedy, and an elite UK high-street punchline on bakery dough.",
+    },
+    {
+      performer: "GDot",
+      theme: "Round 2 — Nan on Insta & Sweating Gravy",
+      bar: "Why is your nan on Insta? Bare throwbacks of '60s winter / She blocked you for the things that you're into — didn't like you with a quiff in your picture! / ... Adon, you look weighty — fat bastard, you sweat gravy!",
+      explanation:
+        "Brings out one of GDot's signature crowd-pleasing schemes for an instant Round 2 reload.",
+    },
+    {
+      performer: "GDot",
+      theme: "Round 3 — Triple-Reloaded 'Goblin' Verse (Brokeback, Lidl & Girlfriend's Jordans)",
+      bar: "You spit dribble / I end your reign, you just drizzle / My punchlines explode, no missile / Your dad's gay — Brokeback, no cripple! / ... While your mum's shoplifting bread from Lidl / Adon's wearing his girlfriend's Jordans — and he's worn 'em since she bought 'em / Couldn't afford 'em, probably saw 'em — he was like 'we could share 'em, they're awesome!'",
+      explanation:
+        "The clash-winning sequence—wheeled up three consecutive times over 'Goblin' to break open a tied semi-final.",
+    },
+    {
+      performer: "GDot",
+      theme: "Round 3 — Phil Mitchell, Biting Scarda, Banned from Dixie & Studying Jaykae",
+      bar: "Originality, what you lack — Adon's biting bars like a snack / You're Phil Mitchell when he's on crack! / You wear clothes darker, try and look marga — fat bastard with a belly full of lager / You're not harder, biting off Scarda — Adon looking like Scarda's father! / ... Fat bitch got herself banned from Dixie! / Give it up, stop studying Jaykae!",
+      explanation:
+        "Cements Round 3 dominance with a loaded reload hitting EastEnders, Dixie Chicken, and Midlands grime heavyweights Scarda and Jaykae.",
+    },
+    {
+      performer: "GDot",
+      theme: "Round 3 — White Hearse & Sports Direct Closer",
+      bar: "You bite flows and follow my work, but I know that you're hollow like work / ... Let you ride first — you'll be the first body in a white hearse! / ... So stop thinking you're famous when you're still wearing Sports Direct!",
+      explanation:
+        "Closes the battle cleanly with crisp internal rhyme schemes and one final budget-fashion dig.",
+    },
+    {
+      performer: "Adon",
+      theme: "Round 1 — Tesco Food & iPhone 6 vs Dead Motorola",
+      bar: "Your girl's out here trying to cop that food — and I don't mean shopping at Tesco! / ... And I'm that iPhone 6, and you man come like a dead Motorola!",
+      explanation:
+        "Adon's cleanest Round 1 punchlines, pairing street drug slang with a sharp 2015 tech contrast.",
+    },
+    {
+      performer: "Adon",
+      theme: "Round 2 — Syco No-Show, Dido & Firedon Backup Callout",
+      bar: "Okay, so you should have stayed at home like Syco / You're not hot, tea's cold like Dido! / ... I'm the white boy, I set pace — and I'll slap that tash right off of your face! / ... You brought Firedon here as your backup — so don't hype up fam, just back up! You'll get the one, but won't get back up!",
+      explanation:
+        "Draws a big Round 2 reload while fearlessly calling out both no-show opponent Syco and Firedon standing in GDot's corner.",
+    },
+    {
+      performer: "Adon",
+      theme: "Round 2 — 28 Days, Age 38 on the Dole & Missing the Last Bus",
+      bar: "You're going on like you're a murderer — you got 28 days for fighting your prick! / And you're 38, you're still on the dole... You're pissed cause you ain't got no whip / Your last bus was a long time ago — and you're boring, so get walking! You'll be halfway home by the morning!",
+      explanation:
+        "Lands a grounded, hilarious lifestyle breakdown mocking GDot's age, short sentence, and late-night transport situation.",
+    },
+    {
+      performer: "Adon",
+      theme: "Round 2 — Strika Narrow-Win Rebuttal",
+      bar: "Okay, so Strika's a shit MC and you've only beat my man by a whistle! / You could have been out learning your bars, but instead you was beating your sister!",
+      explanation:
+        "Directly undercuts GDot's first-round Prizefighter 6 victory over Strika, sparking audible tension across the studio.",
+    },
+    {
+      performer: "Adon",
+      theme: "Round 3 — £10 Draws, Five-on-One Firedon Challenge & 40 Pies",
+      bar: "Claiming you trap — blud you sell £10 draws out your oldie's flat! / You ain't balling, don't know who you're fooling — nah you ain't shifting gear, you're stalling! / Bring anyone, bring Firedon — it could be five of you man against one, best know that you man'll still get spun! / ... The fat bitch looking like she ate 40 pies!",
+      explanation:
+        "Opens Round 3 on the front foot with sharp car-gear wordplay and unapologetic Midlands grit.",
+    },
+    {
+      performer: "Adon",
+      theme: "Round 3 — Bigger in His Own Town",
+      bar: "Mikee, why did you give me this clown? Bigger than him even in his own town! / ... I take so much crack and get my P back, but it's always your mum that's stalling — you best tell that bitch that I want my tenner, one day late I'll chin her!",
+      explanation:
+        "Refuses to fold after GDot's triple reload, closing his night talking straight to DJ Big Mikee in Birmingham.",
+    },
+  ],
+  oddMoments: [
+    "In Round 2, Adon struggled twice to catch the beat drop ('I'm losing it, let me catch it again') before stopping mid-verse to shout out no-show opponent Syco ('probably locked in from his fucking front room!').",
+    "After Adon mocked GDot's opening-round clash with Strika, tense studio silence broke out—prompting Adon to ask the room 'Man thought I was just gonna lay down? It's a semi-final! I'll just carry on getting weird looks, innit?'",
+    "Before Round 3 began, DJ Big Mikee read live listener tweets noting that fans had the semi-final dead even, reminding both MCs 'it's all about what the judges say.'",
+    "During the outro, Big Mikee originally announced a 'four-way semi-final' featuring Flawzz, Chucky, Sykx, and Lady Shocker two Sundays later on the 25th—which ultimately unfolded as the 3-way clash between Chucky, Flawzz, and Sykx plus Lady Shocker vs Sykx.",
+  ],
+  coolMoments: [
+    "GDot's opening four-bar Rayman punchline ('you're not a gunman—cause you ain't got no arms: Rayman!') immediately setting the standard for the semi-final.",
+    "GDot's triple consecutive studio wheel-up over Averyx's brother's beat 'Goblin' in Round 3—building from 'Brokeback, no cripple' and 'shoplifting bread from Lidl' to the show-stopping 'wearing his girlfriend's Jordans—we could share 'em, they're awesome!'",
+    "Adon standing his ground in Birmingham with zero backing, calling out Firedon in GDot's corner ('Bring anyone, bring Firedon—it could be five of you man against one!').",
+    "GDot's Round 3 Midlands history barrage hitting Phil Mitchell, Scarda, Dixie Chicken, and Jaykae in one reloaded 16.",
+  ],
+  postBattleContext:
+    "With this Semi-Final victory, GDot punched his ticket directly into the Classic Prizefighter 6 Grand Final against Flawzz—who emerged from the other side of the bracket featuring Chucky, Sykx, and Lady Shocker. Both GDot and Adon later reunited on the Silk City Radio mic for the Prizefighter 6 Royal Rumble.",
+};
+
+prizefighterClashData["classic-prizefighter-6-2015-lady-shocker-vs-sykx-opening-round"] = {
+  winner: "Sykx",
+  resultSource: "official",
+  host: "DJ Big Mikee (Silk City Radio)",
+  judgementSummary: {
+    verdict: "Sykx wins (Official Prizefighter 6 Bracket Advancement)",
+    summary:
+      "In a fierce Birmingham-versus-London grime clash live on Silk City Radio, home-city contender Sykx defeated East London veteran Lady Shocker to advance to the Prizefighter 6 three-way Semi-Final alongside Chucky and Flawzz. Lady Shocker brought fearless E3 energy, sharp personal punches ('I get more girls than you and you've got a dick,' 'Blizzard if he got bigger,' 'trying to sing like Drake,' and her Xbox home-invasion closer), and heavy résumé pressure, but Sykx's relentless Birmingham crowd-pleasers—targeting her Lord of the Mics losses to Xtra, LK, and Raptor, contrasting her Wolfpack run against Villun's rise, roasting her 'Russell Howard's Good News' fame, and delivering reloaded visual burns ('Izzie Gibbs with a weave,' 'Waka Flocka')—carried him through.",
+  },
+  clashSummary:
+    "Bringing a rare East London versus Birmingham crossover to DJ Big Mikee's Sunday Night Grime Time Show on Silk City Radio, Classic Prizefighter 6 matched E3 grime veteran Lady Shocker—carrying Lord of the Mics, Don't Flop, and Wolfpack pedigree—against Midlands clash regular Sykx, returning to Prizefighter after his Season 3 Final run and Who's The Boss triumph. With even footballer Bradley Wright-Phillips shouted out as locked into the live broadcast, the clash rapidly erupted into a ruthless, uncensored war of regional pride, scene credentials, and quick-fire 140 BPM reloads.\n\nLady Shocker opened aggressively in Round 1, roasting Sykx's weight ('spin him round, get his calories burning'), mocking his TV video views, and alleging his mother slapped him with an ASBO to stop him doing music. Sykx swung straight back at her E3 ties—branding her 'Wiley's side chick,' claiming she only made Lord of the Mics 'cause you gave Jammer head in Skepta's,' and joking 'the reason Cadell don't love you back is cause he don't know you're a gyal.' Shocker immediately pulled a big studio reload flipping his frame and tournament history ('Under his belly rolls he's got a six-pack / He got a front takeaway... You was on number three, but you didn't win that! Never been viral—ten times the views in a day, ain't got a Don't Flop, Lord of the Mics—how's he a rival?'). Sykx fired straight back reeling off her clash defeats—'LK spun you, Raptor spun you, Xtra spun you... When Xtra backed off his shirt in a clash, you wanted to lick man's nipples!'—before Shocker earned another reload comparing him to 'Old T's Godzilla' and 'Blizzard if he got bigger—a lot bigger, but you're a lot shitter,' finishing with a stinging question: 'Who can name a Sykx tune? No one!'\n\nRound 2 centred squarely on Birmingham pride against London hype. Sykx ignited the booth with a reloaded Midlands manifesto ('Only got a big name in London, everybody there is gassing your bars / Nobody cares if you come from London—from Birmingham, Birmingham, that's my town!'), drawing laughs by saying 'you look like Izzie Gibbs with a weave,' dismissing Wolfpack ('From Brum we listen to Chucky and Sox—nobody cares who Wolfpack are!'), and even landing a cheeky jab at the host ('The only man who knows you is Mikee—and that's cause he's the same age as my dad!'). He kept the pressure rolling with a sharp TV reference ('I got some bad news—this ain't the Good News... I've got fans all over the world, but your biggest fan is Russell Howard!') while giving props to Prizefighter 3 opponent Tana and dismissing Seasons 4 and 5.\n\nLady Shocker refused to yield an inch on away turf. Accusing Sykx of being a snitch whose mother is a police officer ('I'd give him a wallop in the side of his head, but his mum'll make a warrant for my arrest!') for a loud Round 2 reload, she attacked DJ Big Mikee's decision to bring him back ('He lost on Prizefighter before, why's Mikee letting him come back because he's failing? Fuck off—someone else should've came in!'). Sykx immediately countered with one of the sharpest battle-rap comparisons of the entire clash, invoking Shocker's former crewmate: 'I know Villun was also in Wolfpack—big up Villun, he smashed it G / He's on Lord of the Mics, he got big—you're on Lord of the Mics and you're clashing me!' before declaring 'I don't care who wins out of Chucky or Flawzz, cause the winner of that's gonna get it too.'\n\nIn Round 3, Lady Shocker reclaimed the room with her biggest punchline of the night. Flipping every masculine-appearance joke Sykx had thrown at her, she earned an instant wheel-up: 'My man's got jokes, saying more bullshit about looking like a bloke / Bruv, I get more girls than you—and you've got a dick, so who's the real joke?!' Sykx answered with a reloaded barrage mocking London accents, calling her 'Waka Flocka,' and insisting 'my mum ain't a cop,' before Shocker doubled down telling his mum to 'come strip and search me and raid my flat.' Sykx briefly stumbled over his own punchline ('in my sandwich baking—oh come again, I spoilt that bar bro, my bad!'), but composed himself cleanly on the restart to deliver the reload: 'Why am I clashing you on Silk City? You should be in the kitchen making a sandwich!'\n\nBoth MCs emptied the tank across the closing exchanges. Lady Shocker mocked Sykx for 'trying to sing like Drake,' claimed she turned his videos off after '30 seconds got bleak,' and finished with ruthless E3 comedy threatening to raid his yard, rearrange his kicks, and 'turn on your Xbox, get some headshots and leave it on after I play with it.' Sykx fired back comparing his Who's The Boss victory against her Lord of the Mics defeat ('looks like Jammer with a pussy... I won on Who's The Boss, you lost on Lord of the Mics') and dropped a cheeky final four-bar dig ('you're such a roadman, you beat Strika's mum on FIFA!') before DJ Big Mikee closed out the broadcast calling it 'very, very sticky indeed.' Sykx took the official bracket win, moving on to clash Chucky and Flawzz in the Prizefighter 6 three-way Semi-Final.",
+  performanceAnalysis: [
+    {
+      performer: "Sykx",
+      overview:
+        "Sykx thrived on home Birmingham soil, combining sharp UK grime historical research with biting visual comedy and relentless regional confidence. Rather than relying on generic gender insults alone, he consistently landed specific, hard-hitting career angles—referencing Lady Shocker's losses to Xtra, LK, and Raptor, contrasting her Wolfpack stint against Villun's breakout success, mocking her Russell Howard's Good News fame, and leveraging his own Who's The Boss victory. Even after fluffing his Round 3 sandwich punchline on the first take, he laughed it off and recovered cleanly to win the room.",
+      lyricalThemes:
+        "E3 / Wiley / Jammer / Skepta / Cadell digs; past clash losses (Xtra shirtless bar, LK, Raptor); Birmingham pride over London hype (Chucky & Sox vs Wolfpack); Izzie Gibbs with a weave and Waka Flocka lookalikes; Russell Howard's Good News; Villun Lord of the Mics comparison; Who's The Boss vs LOTM résumé; kitchen sandwich bar and Strika's mum on FIFA closer.",
+      keyTechnicalHighlights: [
+        {
+          title: "Villun / Wolfpack Career Contrast",
+          description:
+            "Delivered one of the clash's cleanest angle punches by praising Shocker's former crewmate Villun ('He's on Lord of the Mics, he got big—you're on Lord of the Mics and you're clashing me!').",
+        },
+        {
+          title: "Deep Grime & TV Research",
+          description:
+            "Wove specific callbacks to Xtra taking his shirt off on LOTM 4, Russell Howard's Good News, Big H, and Birmingham legends Chucky and Sox into tight 140 BPM pockets.",
+        },
+        {
+          title: "Composure After Round 3 Stumble",
+          description:
+            "When he tripped over 'sandwich baking' in Round 3, he owned it immediately ('I spoilt that bar bro, my bad!') and nailed the restart cleanly without losing momentum.",
+        },
+      ],
+    },
+    {
+      performer: "Lady Shocker",
+      overview:
+        "Travelling up from E3 to clash in Birmingham, Lady Shocker brought fearless composure, sharp punchline writing, and relentless pressure across all three rounds. She directly flipped Sykx's favourite angle against him with the clash's loudest rebuttal ('I get more girls than you and you've got a dick, so who's the real joke?!'), hammered his anonymity ('Who can name a Sykx tune? No one!'), and kept the pace high right through her hilarious Xbox home-invasion closer. Despite falling just short in Birmingham, she made Sykx work for every inch.",
+      lyricalThemes:
+        "Weight and six-pack belly rolls; Don't Flop and Lord of the Mics résumé advantage; Prizefighter 3 loss and repeat-entrant criticism; Blizzard lookalike and 'who can name a Sykx tune?'; cop-mum / snitch allegations; flipping 'looking like a bloke' into getting more girls; mocking Sykx singing like Drake; E3 Xbox home-invasion closer.",
+      keyTechnicalHighlights: [
+        {
+          title: "Round 3 Angle Reversal ('Who's the Real Joke?')",
+          description:
+            "Neutralised Sykx's recurring appearance jabs in two devastating bars ('I get more girls than you—and you've got a dick, so who's the real joke?!'), drawing an immediate studio reload.",
+        },
+        {
+          title: "Relentless Status & Relevance Pressure",
+          description:
+            "Repeatedly framed herself as the bigger national name ('Blizzard if he got bigger, a lot bigger, but you're a lot shitter / Who can name a Sykx tune? No one!') while questioning why a past Prizefighter loser was taking a fresh entrant's spot.",
+        },
+        {
+          title: "Playful Round 3 Closing Storytelling",
+          description:
+            "Closed with vivid East London personality, roasting Sykx's Drake-style singing before threatening to raid his fridge, rearrange his kicks, and leave his Xbox running after getting headshots.",
+        },
+      ],
+    },
+  ],
+  notableBars: [
+    {
+      performer: "Sykx",
+      theme: "Round 1 — Wiley, Jammer, Skepta & Cadell E3 Barrage",
+      bar: "Why the fuck am I clashing this bitch? Nah, I ain't got time to clash Wiley's side chick! / ... You're only on Lord of the Mics cause you gave Jammer head in Skepta's! / I know you're in love with Cadell — reason Cadell don't love you back is cause he don't know you're a gyal!",
+      explanation:
+        "Immediately weaponises Lady Shocker's East London grime connections with four rapid-fire scene name-drops.",
+    },
+    {
+      performer: "Sykx",
+      theme: "Round 1 — LK, Raptor & Xtra Shirtless Clash Recall",
+      bar: "LK spun you, Raptor spun you, Xtra spun you — yeah, that's simple! / When Xtra backed off his shirt in a clash, you wanted to lick man's nipples!",
+      explanation:
+        "Directly undercuts Shocker's Lord of the Mics and clash résumé by referencing her most notorious past clashes.",
+    },
+    {
+      performer: "Sykx",
+      theme: "Round 2 — Birmingham Pride, Izzie Gibbs with a Weave & Wolfpack Dismissal",
+      bar: "Only got a big name in London, everybody there is gassing your bars / Nobody cares if you come from London — from Birmingham, Birmingham, that's my town! / ... Your hair made me laugh for ages — cause you look like Izzie Gibbs with a weave! / ... From Brum we listen to Chucky and Sox — yeah, nobody cares who Wolfpack are!",
+      explanation:
+        "Electrifies the Silk City Radio booth with local 0121 pride and an instant-classic lookalike punchline.",
+    },
+    {
+      performer: "Sykx",
+      theme: "Round 2 — Russell Howard's Good News & Prizefighter 4 & 5 Shade",
+      bar: "I got some bad news — this ain't the Good News, this is the bad news! You was on Good News... / I've got fans all over the world, but your biggest fan is Russell Howard! / ... Big up Tana, mine and his clash was actually sick — well ever since then yeah nobody cared, cause Prizefighter 4 and 5 were shit!",
+      explanation:
+        "Pairs a razor-sharp mainstream TV dig with an unfiltered shout-out to his classic Prizefighter 3 opponent Tana.",
+    },
+    {
+      performer: "Sykx",
+      theme: "Round 2 — Villun vs Lady Shocker Wolfpack Comparison Reload",
+      bar: "I know Villun was also in Wolfpack — big up Villun, he smashed it G / He's on Lord of the Mics, he got big — you're on Lord of the Mics and you're clashing me! / ... I don't care who wins out of Chucky or Flawzz, cause the winner of that's gonna get it too!",
+      explanation:
+        "Earned a huge wheel-up by turning Shocker's own crewmate's success into a surgical career critique.",
+    },
+    {
+      performer: "Sykx",
+      theme: "Round 3 — Waka Flocka & Silk City Sandwich Restart",
+      bar: "Lady Shocker's a bitch I don't wanna bother, when she looks just like Waka Flocka... and my mum ain't a cop! / ... When I heard I was clashing a girl, I was like woah this shit is a madness — why am I clashing you on Silk City? You should be in the kitchen making a sandwich!",
+      explanation:
+        "Brushes off Shocker's cop-mum angle and recovers cleanly from his earlier stumble to land the crowd-pleasing restart.",
+    },
+    {
+      performer: "Sykx",
+      theme: "Round 3 — Who's The Boss vs LOTM & Strika's Mum on FIFA Closer",
+      bar: "She looks like Jammer with a pussy... And I won on Who's The Boss, you lost on Lord of the Mics — and nobody remembers, cause everyone thought it was shit! / ... You're such a roadman, you beat Strika's mum on FIFA!",
+      explanation:
+        "Contrasts their respective tournament records before closing on a playful Birmingham grime joke.",
+    },
+    {
+      performer: "Lady Shocker",
+      theme: "Round 1 — Belly Rolls Six-Pack & Prizefighter 3 Loss Reload",
+      bar: "This clash is a mismatch — under his belly rolls he's got a six-pack! / He got a front takeaway — daily he's had a six-pack! / You was on number three, but you didn't win that! Never been viral — ten times the views in a day / Ain't got a Don't Flop, Lord of the Mics — how's he a rival?",
+      explanation:
+        "Shocker's opening reload, combining weight comedy with her clear national platform advantage.",
+    },
+    {
+      performer: "Lady Shocker",
+      theme: "Round 1 — Blizzard Lookalike & 'Who Can Name a Sykx Tune?'",
+      bar: "I thought you'd be a lot thinner — you look like Old T's Godzilla! / ... You look like Blizzard if he got bigger — a lot bigger, but you're a lot shitter! / ... Who can name a Sykx tune? No one! Nobody now, nobody even knows one / Tweet Jammer as much as you want — when you wake up tomorrow, you'll still be a no-one!",
+      explanation:
+        "Earns a second Round 1 reload with a hilarious UK battle-rap lookalike bar and blunt catalogue dismissal.",
+    },
+    {
+      performer: "Lady Shocker",
+      theme: "Round 2 — Cop Mum Warrant & Repeat-Entrant Dig",
+      bar: "I'd give him a wallop in the side of his head, but his mum'll make a warrant for my arrest! / ... You lost to Tana, you'll be losing again... / He lost on Prizefighter before, why's Mikee letting him come back because he's failing? Fuck off — someone else should've came in! He's taking places — places are getting wasted!",
+      explanation:
+        "Triggers a big Round 2 wheel-up while challenging why a former Prizefighter entrant was granted another tournament slot.",
+    },
+    {
+      performer: "Lady Shocker",
+      theme: "Round 3 — E3 Greasy Flip & 'Who's the Real Joke?' Reversal",
+      bar: "You got bigger tits than me cause you're beefy / Do you know where it started? It was E3 / Nah, you don't wanna see me get greasy — see his eyes light up cause he thought I said I had something greasy! / My man's got jokes, saying more bullshit about looking like a bloke / Bruv, I get more girls than you — and you've got a dick, so who's the real joke?!",
+      explanation:
+        "Shocker's standout moment of the battle—flipping Sykx's appearance jokes completely on their head for a roaring reload.",
+    },
+    {
+      performer: "Lady Shocker",
+      theme: "Round 3 — Singing Like Drake & 30-Second Bleak Videos",
+      bar: "Trying to sing like Drake — them things there I don't rate / I get it, you're trying to be a little bit different, but you won't get big cause your face is a state / I tried to watch your vids, 30 seconds got bleak — turned it off, what a waste of time and data!",
+      explanation:
+        "Mocks Sykx's melodic tracks with relatable listener sarcasm and tight rhythm.",
+    },
+    {
+      performer: "Lady Shocker",
+      theme: "Round 3 — Xbox Headshots & Rearranging Kicks Closer",
+      bar: "Run in your yard, take your shit, raid your fridge, rearrange your kicks / Turn on your Xbox, get some headshots and leave it on after I play with it!",
+      explanation:
+        "Closes her night on vivid, petty East London comedy that keeps her energy locked until the final bar.",
+    },
+  ],
+  oddMoments: [
+    "In Round 2, Sykx randomly took a playful swipe at host DJ Big Mikee's age mid-verse: 'The only man who knows you is Mikee—and that's cause he's the same age as my dad!'",
+    "In Round 3, DJ Big Mikee paused to shout out professional footballer Bradley Wright-Phillips tuning in live to Silk City Radio ('Trust me, we got Bradley Wright-Phillips locked in, yes G!').",
+    "Sykx accidentally tripped over his own Round 3 punchline—saying 'in my sandwich baking' instead of 'in the kitchen making a sandwich'—stopped immediately laughing 'I spoilt that bar bro, alright let's catch the next drop, my bad!', and nailed the restart cleanly.",
+    "Midway through Round 2, Sykx openly slagged off Prizefighter 4 and 5 right on DJ Big Mikee's own show while praising his Season 3 clash with Tana ('ever since then nobody cared, cause Prizefighter 4 and 5 were shit!').",
+  ],
+  coolMoments: [
+    "Lady Shocker completely reversing Sykx's appearance angle in Round 3 with 'I get more girls than you—and you've got a dick, so who's the real joke?!' for an instant wheel-up.",
+    "Sykx's surgical Villun/Wolfpack comparison ('He's on Lord of the Mics, he got big—you're on Lord of the Mics and you're clashing me!') pulling one of the loudest studio reactions of the clash.",
+    "Lady Shocker's effortless 'Blizzard if he got bigger—a lot bigger, but you're a lot shitter' and 'Who can name a Sykx tune? No one!' Round 1 reload.",
+    "Sykx's Birmingham anthem moment ('From Birmingham, Birmingham, that's my town... you look like Izzie Gibbs with a weave!') igniting the Silk City booth.",
+  ],
+  postBattleContext:
+    "Winning this Classic Prizefighter 6 opening clash sent Sykx through to the dramatic three-way Semi-Final against Chucky and Flawzz, where Flawzz ultimately emerged to face GDot in the Grand Final. Both Lady Shocker and Sykx returned together on the Silk City Radio mic for the Prizefighter 6 Royal Rumble.",
+};
+
+prizefighterClashData["classic-prizefighter-6-2015-chucky-flawzz-vs-sykx-3-way-semi-final"] = {
+  winner: "Flawzz",
+  resultSource: "official",
+  host: "DJ Big Mikee (Silk City Radio)",
+  judgementSummary: {
+    verdict: "Flawzz wins (Official Prizefighter 6 3-Way Semi-Final Advancement)",
+    summary:
+      "In an unforgettable, marathon three-way Birmingham grime war on Silk City Radio—turned into a triple-threat after East London's Lady Shocker failed to make the studio—Flawzz (Troy) outlasted both Chucky (Bradley) and Sykx to book his place in the Classic Prizefighter 6 Grand Final against GDot. All three MCs traded ferocious personal history, local crew exposures, and explosive studio reloads, with Sykx landing surgical Stay Fresh scar, Trojan Horse, and Pinocchio/Toblerone haymakers and Chucky firing back with High Rise/BBM, Ant & Dec, Mayhem NODB, and Depzman/Villun/KB/Sox salvos. Ultimately, Flawzz's relentless aggression, triple-reloaded Round 2 'Eddie Murphy / hairline telling me it's 7:30' showstopper, brutal 'Chris Eubank hairline / Frank Bruno nostrils / Yaya Touré' Round 3 dismantling, and fearless final overtime verse carried him through to the Final.",
+  },
+  clashSummary:
+    "Originally billed by DJ Big Mikee as a four-way semi-final featuring Flawzz, Chucky, Sykx, and East London's Lady Shocker, the second Classic Prizefighter 6 Semi-Final on Silk City Radio became an all-Birmingham three-way free-for-all after Lady Shocker failed to arrive for the Sunday broadcast. With Grim Sickers and Bruce Lee locked in the studio and a place in the Grand Final against GDot three weeks away on the line, Chucky (Bradley), Flawzz (Troy), and Sykx unleashed what DJ Big Mikee aptly dubbed a 'lyrical marathon'—still emptying every bar they had prepared for Shocker while ripping into each other's real-life Midlands history.\n\nRound 1 opened at boiling point. Sykx immediately tore into Shocker's no-show ('Yo Shox where you at? Couldn't get no damn P for a taxi, couldn't get no damn P for a tram!') before hitting Flawzz ('Troy needs rehab') and Chucky ('Bradley, your girl's got her tits out on Snapchat'). Flawzz fired straight back warning Sykx 'you'll get 15 shots that'll take your wig clean off,' before Chucky pulled a huge reload dropping real Midlands dirt on Sykx—claiming he got 'kicked out of High Rise cause you're a snake in the group' and mocked him for acting like 'Johnny Bravo' when 'MG told you to suck your mum—all he did was delete the BBM app!' Chucky doubled up with another reload targeting Flawzz ('collecting football stickers,' 'looking like Ant and Dec' with his dad, and 'Jay Sean in Egypt—just another trapstar on JobSeekers'). Tension boiled over when Sykx hit back calling Chucky 'KitKat Chunky' and 'Sean Kingston,' sparking heated studio crosstalk before Chucky referenced Sykx's link-up with Kast. Flawzz seized control with a reloaded verse pairing cold Ronan Keating wordplay with brutal lines on Chucky ('Your forehead dents make you look 90! Dark shit, you look grimy, I can tell your yard is untidy!')—prompting Chucky himself to pause mid-clash and admit 'I'll rate you though bruv, right now I'm gassed!' After Sykx confronted Chucky over seeing Kast in midtown and saying nothing, Flawzz closed Round 1 unloading his entire prepared Lady Shocker barrage ('I stepped in shit—now it looks like I got your face on my crep! God protect you, stay at home!').\n\nRound 2 exploded over 'The Anthem' with back-to-back studio classics. Sykx came out ruthless, earning a massive wheel-up targeting Flawzz's real facial scar: 'He wants to be in Stay Fresh so much that he's got the logo carved on his face! I'm only joking, it's way more deep—he got that scar on his face cause of beef!' Flawzz fired right back without flinching, calling out Sykx's police-mum rumours, dismissing him as 'not Eminem, not Devlin, not Pro Green—you want Gremlin,' and locking into a ferocious 'Basically' cadence pocket. Chucky scored a crisp reload claiming Flawzz tagged himself at the gym 'when the prick's in his mum's house playing on the Wii Fit,' while Sykx landed another wheel-up mocking Shocker as 'Edgar Davids / Ronaldinho,' exposing Chucky over Depzman, Villun, and 'taking Satnav's car for repair,' and dropping 'I'mma bring down Troy like the Trojan horse!'\n\nThen Flawzz delivered the single biggest moment of the entire semi-final—detonating the studio with a legendary triple consecutive wheel-up: 'Chucky boy looks like Eddie Murphy / Right now it's about half past eleven, with your hairline telling me it's 7:30—that's four hours later!' As Grim Sickers and the booth erupted and Big Mikee shouted 'He's popping off!', Flawzz ran the verse back three straight times through 'darker than Akon' and 'Alopecia done lost his hair,' rattling Chucky into a brief beat stumble before Chucky rallied calling Flawzz 'Syco's dad.' Sykx kept pace closing Round 2 with sharp jabs at all three targets—telling Chucky to change his name to 'Pinocchio, not cause you tell big-ass lies, but cause you got a nose like a Toblerone,' and hitting Flawzz with Ricky Hatton and Joe Calzaghe boxing bars.\n\nRound 3 stretched into an exhausting, no-mercy war of attrition. Opening first in the final stanza, Flawzz pulled an immediate reload dropping Dot Rotten and WWE Jeff Hardy Swanton Bomb wordplay before flipping 'Joker and Batman' and 'pussy juice in your mustache—go wash that, A$AP Rocky!' Sykx countered exposing Chucky's trip to Leamington Spa ('went up to Leamington Spa to link Jade Preston—didn't get head!') and claiming 'he got banged out by a pussy called Edwin,' while Chucky came back reloading Brinsford prison bars and a Stormzy 'not that deep' reference.\n\nFlawzz sealed his ticket to the Final with a breathtaking closing stretch—packing 'C.A.T like Novelist's head,' 'SpongeBob square face,' 'hairline of Chris Eubank, nostrils of Frank Bruno,' 'Yaya Touré / Kenco bean / shittest in F.O.G,' and 'you're not gonna get signed like Devlin' into a devastating multi-target barrage that triggered wild laughter and 'wait till you see the screenshots on my phone' crosstalk. Sykx fired back cleverly flipping the Devlin tag ('It's ironic I look like Devlin—got these geezers looking like Ghetts!') and calling Chucky's head 'a Malteser,' while Chucky rattled off an unforgiving Birmingham loss list ('slapped by Depz, spun by Villun, spun by KB, spun by Sox... what happened when you saw Mayhem [NODB]? You was on your toes!'). Offered one last optional turn by DJ Big Mikee, Flawzz stepped forward for an emphatic final 16 ('in too deep without armbands / flakiest lips') to lock up official advancement into the Prizefighter 6 Grand Final against GDot.",
+  performanceAnalysis: [
+    {
+      performer: "Flawzz",
+      overview:
+        "Flawzz (Troy) put on an unforgettable big-game performance under relentless two-front fire, absorbing intensely personal bars about his scar, prison stint, and ex-partner Trina while firing back with the single biggest studio reloads of the night. His triple-reloaded Round 2 'Eddie Murphy / hairline telling me it's 7:30' showstopper shifted the entire room, and his Round 3 stamina—stacking Chris Eubank, Frank Bruno, Yaya Touré, Novelist, Jeff Hardy, and an emphatic final overtime 16—cemented his path to the Prizefighter 6 Final.",
+      lyricalThemes:
+        "Ronan Keating; Chucky's 'forehead dents look 90' and 'Eddie Murphy / hairline 7:30' triple reload; Lady Shocker 'face on my crep' demolition; Sykx 'not Eminem/Devlin/Pro Green—Gremlin' and 'Basically' flow; Dot Rotten and Jeff Hardy Swanton Bomb; Novelist, Chris Eubank hairline, Frank Bruno nostrils, Yaya Touré, and 'shittest in F.O.G'; London too shook to clash.",
+      keyTechnicalHighlights: [
+        {
+          title: "Triple-Reloaded Round 2 'Hairline 7:30' Showstopper",
+          description:
+            "Stopped the Silk City studio cold three times in a row ('Right now it's about half past eleven, with your hairline telling me it's 7:30—that's four hours later!'), visibly shifting momentum in his favour.",
+        },
+        {
+          title: "Unshakeable Composure Under Heavy Personal Attacks",
+          description:
+            "Took brutal angles regarding his facial scar, HMP Brinsford, and Trina without losing rhythm, even earning an on-mic salute from rival Chucky in Round 1 ('I'll rate you though bruv, right now I'm gassed!').",
+        },
+        {
+          title: "Marathon Round 3 Stamina & Multi-Target Demolition",
+          description:
+            "Outlasted both rivals across the marathon final round, landing stacked celebrity lookalikes (Chris Eubank, Frank Bruno, Yaya Touré, SpongeBob, Novelist) before stepping up for the decisive final overtime 16.",
+        },
+      ],
+    },
+    {
+      performer: "Sykx",
+      overview:
+        "Sykx was razor-sharp, ruthless, and fiercely researched throughout all three rounds—refusing to let either Birmingham veteran bully him in the booth. From his cold opening dismissal of Lady Shocker's no-show to his shocking Stay Fresh facial-scar bar on Flawzz, his 'bring down Troy like the Trojan horse' wordplay, his Pinocchio/Toblerone roast on Chucky, and his slick Devlin/Ghetts counter in Round 3, Sykx kept the three-way razor-close from start to finish.",
+      lyricalThemes:
+        "Lady Shocker no-show taxi/tram roast, Edgar Davids/Ronaldinho, and 'taxi's here in five minutes'; Flawzz's Stay Fresh logo facial-scar beef bar and 'Troy / Trojan horse'; Chucky's KitKat Chunky/Sean Kingston, midtown Kast confrontation, Depzman/Villun/Satnav car story, Pinocchio/Toblerone nose, and Leamington Spa trip; Devlin/Ghetts flip and Malteser head.",
+      keyTechnicalHighlights: [
+        {
+          title: "Round 2 Stay Fresh Logo Facial-Scar Shock Bar",
+          description:
+            "Set up a playful Stay Fresh punchline before twisting it straight into real street history ('I'm only joking, it's way more deep—he got that scar on his face cause of beef!'), earning an instant wheel-up.",
+        },
+        {
+          title: "Surgical Name-Play & Storytelling",
+          description:
+            "Wove hyper-specific Birmingham stories (Longbridge, Satnav's car, midtown Kast, Leamington Spa) alongside crisp punchlines like 'bring down Troy like the Trojan horse' and 'nose like a Toblerone.'",
+        },
+        {
+          title: "Quick-Witted Round 3 Devlin / Ghetts Rebuttal",
+          description:
+            "Instantly flipped Flawzz's 'you're not gonna get signed like Devlin' dig into 'It's ironic I look like Devlin—got these geezers looking like Ghetts!' while sparring live with Chucky.",
+        },
+      ],
+    },
+    {
+      performer: "Chucky",
+      overview:
+        "Birmingham veteran Chucky (Bradley) brought raw, unapologetic personal dirt, boisterous energy, and deep Midlands clash history to the triple-threat. He scored early wheel-ups exposing Sykx's High Rise departure and BBM app deletion alongside hilarious Ant & Dec and JobSeekers jabs at Flawzz, kept the room crackling with his Wii Fit and Brinsford rounds, and unloaded a fierce Round 3 grime history roll-call citing Depzman, Villun, KB, Sox, and Mayhem NODB. A couple of mid-clash stumbles—and getting caught on the wrong end of Flawzz's triple-reloaded hairline verse—narrowly cost him the final spot.",
+      lyricalThemes:
+        "Sykx kicked out of High Rise, MG / deleting BBM app, and Kast link-up; Flawzz collecting football stickers, Ant & Dec with his dad, Jay Sean on JobSeekers, gym-tagging while playing Wii Fit, HMP Brinsford, and Syco's dad; Stormzy 'not that deep'; Midlands loss list (Depzman, Villun, KB, Sox, Mayhem NODB).",
+      keyTechnicalHighlights: [
+        {
+          title: "Round 1 High Rise & BBM App Exposure",
+          description:
+            "Immediately turned the clash intensely personal with back-to-back Round 1 reloads detailing Sykx's High Rise exit and Johnny Bravo / BBM deletion.",
+        },
+        {
+          title: "Round 2 Wii Fit & Brinsford Counter-Punching",
+          description:
+            "Stopped the beat mocking fake gym check-ins ('tagging in gym when the prick's in his mum's house playing on the Wii Fit') before bringing heavy Round 3 Brinsford angles.",
+        },
+        {
+          title: "Round 3 Midlands Grime Roll-Call Closer",
+          description:
+            "Closed with formidable regional authority, ticking off Depzman, Villun, KB, Sox, and Mayhem NODB in one blistering 16.",
+        },
+      ],
+    },
+  ],
+  notableBars: [
+    {
+      performer: "Flawzz",
+      theme: "Round 1 — Ronan Keating & Forehead Dents Look 90 Reload",
+      bar: "You man are like Ronan Keating — make songs for the girl, but you ain't beating! / ... She was like 'why is my son sleeping?' I was like 'nah, Troy's not breathing!' / ... Your forehead dents make you look 90! Dark shit, you look grimy, I can tell your yard is untidy!",
+      explanation:
+        "Electrified the booth so hard that Chucky paused mid-battle to admit 'I'll rate you though bruv, right now I'm gassed!'",
+    },
+    {
+      performer: "Flawzz",
+      theme: "Round 1 — Stepped in Shit / Face on My Crep (Lady Shocker Bar)",
+      bar: "I'm a reckless yute, I stepped in shit — now it looks like I got your face on my crep! / Repeated the bar in case you was deaf, you dog! / ... God protect you — stay at home, you don't want none of this!",
+      explanation:
+        "Double-reloaded dismissal of Lady Shocker's no-show to close Round 1 with ruthless authority.",
+    },
+    {
+      performer: "Flawzz",
+      theme: "Round 2 — Not Eminem/Devlin & 'Basically' Flow Pocket",
+      bar: "You're not Eminem, you're not Devlin, you're not Pro Green — you want Gremlin! / ... Basically man know I'm tapped, you drink water straight from the tap / Basically if we have a scrap, basically you'll be lying on your back!",
+      explanation:
+        "Fires straight back after Sykx's facial-scar reload with aggressive cadence and rapid UK rap comparisons.",
+    },
+    {
+      performer: "Flawzz",
+      theme: "Round 2 — Triple-Reloaded Eddie Murphy / Hairline 7:30 Showstopper",
+      bar: "To clash with me, I can't see any worth in it / Chucky boy looks like Eddie Murphy / Right now it's about half past eleven — with your hairline telling me it's 7:30! That's four hours later! / ... Alopecia done lost his hair!",
+      explanation:
+        "The defining moment of the entire Prizefighter 6 Semi-Final—wheeled up three consecutive times with Grim Sickers and the room going wild.",
+    },
+    {
+      performer: "Flawzz",
+      theme: "Round 3 — Dot Rotten, Jeff Hardy Swanton Bomb & A$AP Rocky",
+      bar: "Looking like a one-Dot Rotten, but your mum knits cotton! / ... When I get barmy, I'm Jeff Hardy — I'll Swanton Bomb him! / ... You move like Joker, I move like Batman / I can see pussy juice in your mustache — go wash that, A$AP Rocky!",
+      explanation:
+        "Opens the marathon third round with another studio wheel-up stacking grime, WWE, and hip-hop imagery.",
+    },
+    {
+      performer: "Flawzz",
+      theme: "Round 3 — Chris Eubank, Frank Bruno, Yaya Touré & Shittest in F.O.G",
+      bar: "You're a C.A.T like Novelist's head — so it's ironic you share Novelist's head! / You got the hairline of Chris Eubank — blud, you got the nostrils of Frank Bruno! / ... Am I clashing with Yaya Touré? Your head favours a Kenco bean — you was the shittest in F.O.G! / You hold the weight of a plastic fork — I'm heavy like 25 stone!",
+      explanation:
+        "A devastating Round 3 visual demolition targeting both Sykx and Chucky that effectively sealed his Grand Final berth.",
+    },
+    {
+      performer: "Sykx",
+      theme: "Round 1 — Lady Shocker No-Show Taxi & Tram Opener",
+      bar: "Yo Shox where you at? Can't see her! / You're meant to be some big MC, but you couldn't find no way to the clash — couldn't get no damn P for a taxi, couldn't get no damn P for a tram!",
+      explanation:
+        "Immediately addresses the elephant in the Silk City studio as the billed four-way begins as a three-way.",
+    },
+    {
+      performer: "Sykx",
+      theme: "Round 2 — Stay Fresh Logo Carved on His Face Reload",
+      bar: "Flawzz is a pussy, he's part of my fate / He wants to be in Stay Fresh so much that he's got the logo carved on his face! / I'm only joking, it's way more deep — he got that scar on his face cause of beef!",
+      explanation:
+        "Sykx's coldest punchline of the clash—twisting a grime-crew joke into real personal beef for an instant Round 2 reload.",
+    },
+    {
+      performer: "Sykx",
+      theme: "Round 2 — Depzman/Villun Car Story & Bring Down Troy Like the Trojan Horse",
+      bar: "Don't tell your lies round here, sending you off without Depz and Villun — no you didn't bro, I was there, you had to take Satnav's car for repair! / ... I'mma bring down Troy like the Trojan horse! / Me, Chucky, and Flawzz went in — and Shocker, your taxi's here in five minutes!",
+      explanation:
+        "Pairs hyper-specific local Birmingham storytelling with clever classical wordplay on Flawzz's real name Troy.",
+    },
+    {
+      performer: "Sykx",
+      theme: "Round 2 — Pinocchio / Toblerone Nose & Lady Shocker Bloke Bar",
+      bar: "Not gonna lie she's alright cause she's a gyal — but if you was a bloke, we'd think you were shit! / And Chucky, you should change your name to Pinocchio — not cause you tell big-ass lies, but cause you got a nose like a Toblerone!",
+      explanation:
+        "Lands one of the sharpest misdirection roasts of the entire night against Chucky's nose.",
+    },
+    {
+      performer: "Sykx",
+      theme: "Round 3 — Leamington Spa, Rocky Balboa & Devlin/Ghetts Flip",
+      bar: "You went up to Leamington Spa to go link some gyal called Jade Preston — didn't get head, no he didn't fuck! / Man claiming that he's Rocky Balboa, but he got banged out by a pussy called Edwin! / ... It's ironic I look like Devlin — got these geezers looking like Ghetts! / Look at his head, it's round, looking like a Malteser!",
+      explanation:
+        "Answers Flawzz's Round 3 onslaught with sharp personal research and a slick Devlin-to-Ghetts counter.",
+    },
+    {
+      performer: "Chucky",
+      theme: "Round 1 — Kicked Out of High Rise & Johnny Bravo BBM App Reload",
+      bar: "I can do personals too, and every word of it's true / Or I can talk about how you got kicked out of High Rise cause you're a snake in the group! / ... MG told you to suck your mum, why didn't you go bust your strap? Man goes on like Johnny Bravo — all he did was delete the BBM app!",
+      explanation:
+        "Draws a huge early reload by airing real behind-the-scenes Midlands crew fallout.",
+    },
+    {
+      performer: "Chucky",
+      theme: "Round 1 — Football Stickers, Ant & Dec & Trapstar on JobSeekers Reload",
+      bar: "Stop talking about figures — little man ting, you're collecting football stickers! / ... I used to take a picture with you and your dad, swear down you was looking like Ant and Dec! / ... Flawzz looks like Jay Sean if he's in Egypt — just another trapstar on JobSeekers!",
+      explanation:
+        "Back-to-back Round 1 comedic reloads mocking Flawzz's stature and street persona.",
+    },
+    {
+      performer: "Chucky",
+      theme: "Round 2 — Tagging in Gym While Playing Wii Fit Reload",
+      bar: "Everyday he's tagging in gym, when the prick's in his mum's house playing on the Wii Fit! / Gunfam, talkfam — we don't believe it!",
+      explanation:
+        "Earns a Round 2 reload poking fun at social-media gym check-ins.",
+    },
+    {
+      performer: "Chucky",
+      theme: "Round 3 — Depzman, Villun, KB, Sox & Mayhem NODB Closer",
+      bar: "Yes, you got slapped by Depz, spun by Villun, spun by KB — on top of that you got spun by Sox! / ... You spit like you're down to cause mayhem, but what happened when you saw Mayhem? You was on your toes!",
+      explanation:
+        "Unloads an authoritative roll-call of Midlands grime heavyweights to cap his third-round war.",
+    },
+  ],
+  oddMoments: [
+    "Originally promoted as a four-way semi-final including Lady Shocker, the clash turned into a three-way free-for-all after Shocker didn't attend—yet all three Birmingham MCs still spat their entire notebooks of prepared Shocker bars live on air.",
+    "After Sykx called him 'KitKat Chunky' in Round 1, Chucky erupted ('Are you fucking nuts? Stop it now!') before candidly admitting on mic 'obviously the drink had me a bit...' and snapping back into clash mode.",
+    "Midway through Round 1, Flawzz's 'forehead dents make you look 90' reload hit so hard that Chucky openly broke character to praise him live: 'I'll rate you though bruv, I'm not even gonna stand up and act like I don't rate you, because right now I'm gassed!'",
+    "When all three MCs seemed spent after three gruelling rounds, DJ Big Mikee asked 'Are we done there? It's entirely up to you!'—prompting Flawzz to jump back on the mic for one extra closing 16 that Big Mikee called 'a lyrical marathon.'",
+  ],
+  coolMoments: [
+    "Flawzz's legendary triple consecutive studio wheel-up in Round 2 ('Right now it's about half past eleven, with your hairline telling me it's 7:30—that's four hours later!') with Grim Sickers and the whole Silk City studio erupting.",
+    "Sykx's ice-cold Round 2 Stay Fresh twist ('He wants to be in Stay Fresh so much that he's got the logo carved on his face—I'm only joking, it's way more deep, he got that scar on his face cause of beef!').",
+    "Chucky firing back with authentic Birmingham scene lore—from High Rise and BBM deletions in Round 1 to Depzman, Villun, KB, Sox, and Mayhem NODB in Round 3.",
+    "Sykx effortlessly turning Flawzz's 'not gonna get signed like Devlin' jab straight into 'It's ironic I look like Devlin—got these geezers looking like Ghetts!' in the final round.",
+  ],
+  postBattleContext:
+    "Surviving this marathon three-way Birmingham war sent Flawzz directly into the Classic Prizefighter 6 Grand Final three weeks later against GDot. All three competitors—Chucky, Flawzz, and Sykx—returned alongside GDot, Strika, Adon, and Lady Shocker for the Classic Prizefighter 6 Royal Rumble, while Chucky and Flawzz later renewed their fierce personal rivalry in a classic one-on-one Grime Prizefighter DVD Clash.",
+};
+
+prizefighterClashData["classic-prizefighter-6-2015-gdot-vs-flawzz-final"] = {
+  winner: "Flawzz",
+  resultSource: "lota",
+  host: "DJ Big Mikee (Silk City Radio)",
+  judgementSummary: {
+    verdict: "Flawzz wins (LOTA & Community Verdict)",
+    summary:
+      "The archived Playback Visuals upload ends directly after Flawzz's final wheel-up with no on-mic judges' decision captured, so no official Silk City scorecard is preserved on the footage. However, from the full clash performance and unanimous viewer consensus in the comments ('gdot went in but flawz spun him', 'Flawzz smashed him')—backed by Flawzz's own comment reply ('Only one came out tho')—Flawzz takes the LOTA verdict for Classic Prizefighter 6. GDot arrived with fierce shock value—including his infamous 'I'll slap your son like, Gwan to ya bed!' bar—and multiple studio reloads ('nah fam, it's just music', 'mixed-race BDot U'), but Flawzz stayed far more composed when tensions boiled over, avoided GDot's Round 3 stumble, branded him 'G-Spot' for the entire night, and sealed the final with a ruthless Kano callback ('G-Spot, you spit for wheel-ups; I'm Kano, I spit to kill').",
+  },
+  clashSummary:
+    "GDot and Flawzz collided in the volatile Grand Final of Classic Prizefighter 6 (2015), filmed by Playback Visuals inside the Silk City Radio studio with DJ Big Mikee controlling the decks. Both finalists had earned their spot the hard way—GDot by dispatching Strika in the opening round and out-punching Adon in the semi-final, and Flawzz by surviving a gruelling three-way Birmingham war against Chucky and Sykx. With the Classic Prizefighter 6 crown on the line, the final quickly escalated beyond routine radio banter into genuine studio friction, repeated wheel-ups, and one of the sharpest closing haymakers in classic Prizefighter history.\n\nFlawzz opened Round 1 on the front foot, immediately accusing GDot of borrowing bars from Firedon ('I'm getting irate, you pirate—get them Firedon bars, you borrowed them!') before landing a crude maternal punchline that earned the final's very first reload. GDot answered with crisp gym and multisyllabic wordplay, dismissing Flawzz as 'taking up space in the game: irrelevance' and proving he was 'worth more than 11 pence.' Flawzz surged back in his second 16 with aggressive street claims about taxing Reeboks, an X-Men Storm and Kaka/Lethal B run, and a hilarious Birmingham diss labelling GDot the 'Brumtown George Michael' who 'literally lived on the roads.' GDot swung momentum right back by attacking Flawzz's real name (Troy) and heritage ('If shit got real and I slapped Troy, then he won't act like a black boy') before wheeling up a closing shot linking Flawzz and Syco ('ain't that haram?'). Flawzz closed the opening frame by coining the 'G-Spot' nickname that haunted GDot all clash and pulling rank on Midlands grime pedigree ('Where was you when I was spitting with Dre, Tess, Dot, J-One, and Detox?').\n\nRound 2—spun over 'The Anthem'—pushed the studio close to boiling point. GDot opened by taking aim at Flawzz's heritage, accusing him of begging Jaykae and Invasion, and introducing deeply personal angles about Flawzz's ex-partner Trina. Flawzz flipped the angle effortlessly on his very first exchange ('You can mention my ex, yo it's okay I've got next—I wouldn't be seen with yours!'), grabbing an instant wheel-up before tearing through rapid comedic insults including calling GDot's dad Fred Flintstone. On his second 16, GDot crossed every boundary in the room: claiming Flawzz talked to feds, bringing up Trina and jail padmate rumours, and dropping his infamous shock line—'I'll slap your son like, Gwan to ya bed!' The room instantly tensed up as Flawzz cut in dead serious ('On my granddad's grave, in any other situation that would be so unequal... that's facts bloke, I'll die for mine!'), while GDot kept reloading the sequence and adding a Birmingham clash jab ('You'll get bullied on cam like Tantskii').\n\nStill visibly heated at the start of his second Round 2 verse, Flawzz began breaking down GDot's style ('Relying on wordplay's not gonna save you... you spray too much, but lack that end product') before pausing mid-round to address the son bar directly on air. DJ Big Mikee stepped in to steady the room ('It's a final, you know, you both want it—let's go, levels!'), and Flawzz channeled the anger cleanly back into his 16, dropping a Jeremy Kyle mum roast and an 'immortal one / oral don with a snorkel on' scheme. GDot seized immediately on Flawzz's real-life frustration in his third 16, earning a massive multi-wheel reload by mocking Flawzz's restraint ('If I punch you now, you won't do shit—you'll be like, nah fam, it's just music!'). Flawzz answered coolly by joking that GDot wasn't mixed race but Turkish, and humiliating him over social media ('you followed me for like two years blud, and all now you ain't got a follow back!').\n\nRound 3 switched to Swift's heavy 'M-Sport' instrumental and delivered pure Silk City theatre. GDot got wheeled just two bars into his opening verse—despite Big Mikee telling him he was going to let it run—and got pulled back a second time after roasting Flawzz's nose as '3 foot 2, looking like a mixed-race BDot U,' prompting GDot to laugh on mic that the room was accusing him of 'snaking reloads.' He powered through his full 32 shouting out 'murk Sykx, murk Slix' and doubling down on crude Trina bars. Flawzz retaliated immediately with a reloaded 'G-Spot' barrage ('your big ears are looking like breezeblocks, and your breath's much hotter than teapots'), while GDot scored another wheel-up referencing Deeno murking Flawzz, sending Flawzz's son to watch Ben 10, and alleging Flawzz got arrested shoplifting from Primark.\n\nThe closing exchange decided the entire final. Flawzz glided through a composed second 16 with personal shots about GDot's cousin, setting up GDot's final verse. GDot started sharply ('your time's passed like a granddad watch', Jada Pinkett, and another shock line aimed at Flawzz's son) before stumbling midway through the 16 and asking to restart—getting called out immediately by the room ('man stumbled though ain't he, 'cause man was talking no stumbles'). Although GDot recovered cleanly to mock Flawzz's prison time and call back his Round 1 win over Strika, Flawzz stepped up for the last word and landed the knockout blow. After roasting GDot's gums ('like roasted ham') and getting banned from Asda for stealing two sweets, Flawzz punctured GDot's entire reload-driven performance with an instant-classic Kano closer ('You at your greatest couldn't top me at my worst... G-Spot, you spit for wheel-ups; I'm Kano, I spit to kill!'), closing the Classic Prizefighter 6 Final on an emphatic high.",
+  performanceAnalysis: [
+    {
+      performer: "GDot",
+      overview:
+        "GDot fought the Classic Prizefighter 6 Final like a fearless provocateur, bringing ruthless shock value, deep Birmingham scene references, and relentless wheel-up energy that repeatedly rattled the Silk City studio. He landed several of the clash's loudest live reactions—especially his infamous 'I'll slap your son like, Gwan to ya bed!' shock line, his Round 2 'nah fam, it's just music' reload, and his Round 3 'mixed-race BDot U' nose bar—while pushing Flawzz to the edge with personal material about Trina and jail rumours. However, his over-reliance on shock lines and reload-chasing eventually left him exposed, and his mid-verse stumble in the final 16 handed Flawzz the opening to close the show decisively.",
+      lyricalThemes:
+        "Flawzz's real name (Troy) and heritage; Syco / haram wordplay; Jaykae and Invasion Alert begging allegations; Flawzz's ex Trina and the infamous 'Gwan to ya bed!' son bar; jail padmate and snitching claims; Tantskii bullied on cam; 'nah fam, it's just music' studio flip; mixed-race BDot U nose roast; Deeno murking Flawzz; Ben 10 and Primark shoplifting allegations; Strika Round 1 callback.",
+      keyTechnicalHighlights: [
+        {
+          title: "The Infamous 'Gwan to Ya Bed!' Round 2 Bar",
+          description:
+            "GDot's shock line ('I'll slap your son like, Gwan to ya bed!') triggered real studio tension, rattled Flawzz into stopping mid-round to address it live, and went on to live in grime clash folklore.",
+        },
+        {
+          title: "'Nah Fam, It's Just Music' Round 2 Reload",
+          description:
+            "Capitalising straight off Flawzz's live anger over the son bar, GDot triggered one of the biggest multi-wheel studio reactions of the clash by daring Flawzz to back up his tough talk on the spot.",
+        },
+        {
+          title: "Mixed-Race BDot U & 'Snaking Reloads' Run",
+          description:
+            "Over Swift's 'M-Sport' in Round 3, GDot kept getting pulled back even after DJ Big Mikee vowed to let it run—joking about being accused of 'snaking reloads' after comparing Flawzz's nose to Prizefighter alum BDot U.",
+        },
+      ],
+    },
+    {
+      performer: "Flawzz",
+      overview:
+        "Flawzz showcased veteran grime clash craft, devastating wit, and superior composure under extreme personal provocation to win over both the studio and the audience. Even when GDot's Round 2 'Gwan to ya bed!' son bar visibly crossed a real-life line and forced a tense mid-round exchange, Flawzz regathered himself without stumbling once across three demanding rounds. He controlled the clash's framing from Round 1 by saddling GDot with the 'G-Spot' moniker, dismantled GDot's style directly ('relying on wordplay's not gonna save you'), and closed the final with a surgical Kano reference that reframed all of GDot's wheel-ups in a single knockout punchline.",
+      lyricalThemes:
+        "Borrowed Firedon bars; 'G-Spot' nickname running motif; Brumtown George Michael and living on the roads; Midlands grime pedigree (Dre, Tess, Dot, J-One, Detox); flipping the ex-girlfriend angle; Fred Flintstone dad and Jeremy Kyle mum roasts; two-year unreturned Twitter/social follow; breezeblock ears and teapot breath; Asda two-sweets ban; Kano 'spit to kill' closing thesis.",
+      keyTechnicalHighlights: [
+        {
+          title: "Kano 'Spit for Wheel-Ups vs Spit to Kill' Closer",
+          description:
+            "With the final verse of the entire tournament, Flawzz directly dismantled GDot's reload-chasing approach—invoking Kano's legendary clash ethos to seal the final on the spot.",
+        },
+        {
+          title: "'G-Spot' Branding & Round 3 Breezeblocks Reload",
+          description:
+            "Introduced in Round 1 and driven home over 'M-Sport' in Round 3, Flawzz's 'G-Spot' chant stuck so hard that virtually the entire YouTube comment section adopted it.",
+        },
+        {
+          title: "Instant Ex-Girlfriend Flip & Composure Under Pressure",
+          description:
+            "Immediately neutralised GDot's Round 2 Trina angle with a reloaded 'I've got next, I wouldn't be seen with yours' counter, and recovered seamlessly after addressing the heated son-bar moment live on mic.",
+        },
+      ],
+    },
+  ],
+  notableBars: [
+    {
+      performer: "Flawzz",
+      theme: "Firedon Bar-Biting Opener (Round 1)",
+      bar: "I'm getting irate, you pirate—get them Firedon bars, you borrowed them!",
+      explanation:
+        "Flawzz comes straight out of the gate accusing GDot of recycling material from fellow Birmingham Prizefighter staple Firedon, setting an aggressive pace for an early Round 1 reload.",
+    },
+    {
+      performer: "Flawzz",
+      theme: "Brumtown George Michael & Living on the Roads (Round 1)",
+      bar: "I'm a hard worker and you're idle—Brumtown George Michael, that's you my don! / I'm sick with the flows, you got rips in your clothes, looking at you differently broke—you literally lived on the roads!",
+      explanation:
+        "Sharp double-meaning wordplay pairing 'idol/idle' with a classic Birmingham roast and a brutal literal flip of 'living on the roads.'",
+    },
+    {
+      performer: "Flawzz",
+      theme: "Midlands Pedigree & 'G-Spot' Debut (Round 1)",
+      bar: "And it's GDot, he likes to nibble girls' G-Spot, his breath kicks like Reeboks! / Where was you when I was spitting with Dre, Tess, Dot, J-One, and Detox?",
+      explanation:
+        "Launches the clash-defining 'G-Spot' moniker while flexing his deep Midlands grime roots against GDot's newer stature.",
+    },
+    {
+      performer: "Flawzz",
+      theme: "Instant Ex-Girlfriend Counter (Round 2)",
+      bar: "You can remix my bars, but I can't remix yours without me feeling bored / You can mention my ex, yo it's okay I've got next—I wouldn't be seen with yours!",
+      explanation:
+        "Defuses GDot's opening Round 2 Trina shots inside four bars, scoring an instant Silk City wheel-up over 'The Anthem.'",
+    },
+    {
+      performer: "Flawzz",
+      theme: "Stylistic Deconstruction (Round 2)",
+      bar: "Relying on wordplay's not gonna save you / Don't think you're cool 'cause I don't even rate you much / You spray too much, but lack that end product / In all truth, you don't even say too much!",
+      explanation:
+        "A crisp football-metaphor critique of GDot's clash style delivered right before the live confrontation over the son bar.",
+    },
+    {
+      performer: "Flawzz",
+      theme: "Two-Year Follow Back Humiliation (Round 2)",
+      bar: "What a twat, I can't rate none of that—you followed me for like two years blud, and all now you ain't got a follow back!",
+      explanation:
+        "Closes Round 2 on a cool, dismissive note that undercuts GDot's aggression by framing him as an ignored fan.",
+    },
+    {
+      performer: "Flawzz",
+      theme: "Breezeblocks & Teapots 'G-Spot' Reload (Round 3)",
+      bar: "Yo GDot eats crotch, you put your mouth in pussy and beatbox / Your big ears are looking like breezeblocks, and your breath's much hotter than teapots—it's not GDot, it's G-Spot!",
+      explanation:
+        "Relentless rhyme density over Swift's 'M-Sport' that earns Flawzz a roaring Round 3 wheel-up and cements the nickname.",
+    },
+    {
+      performer: "Flawzz",
+      theme: "Kano Knockout Closer (Round 3)",
+      bar: "You at your greatest couldn't top me at my worst! / There's levels to this shit for real, you need to ease up—G-Spot, you spit for wheel-ups; I'm Kano, I spit to kill!",
+      explanation:
+        "The defining closing punchline of Classic Prizefighter 6, punishing GDot's wheel-up chasing and invoking Kano's legendary grime clash ethos for a mic-drop ending.",
+    },
+    {
+      performer: "GDot",
+      theme: "Intellect / 11 Pence Multisyllables (Round 1)",
+      bar: "Flawzz, he spits no intelligence, taking up space in the game: irrelevance / That's why I show my relevance to show I'm worth more than 11 pence—my bars touch man in a clever sense!",
+      explanation:
+        "GDot establishes his technical credentials early in Round 1 with an extended multisyllabic sequence over Silk City's opening 140 BPM riddim.",
+    },
+    {
+      performer: "GDot",
+      theme: "Troy & Syco 'Ain't That Haram?' Reload (Round 1)",
+      bar: "If shit got real and I slapped Troy, then he won't act like a black boy... / You're just a traveller born in a barn, you work with the pigs, ain't talking a farm—Flawzz and Syco, you're both at fault, ain't that haram?!",
+      explanation:
+        "GDot's sharpest Round 1 outburst, targeting Flawzz's real name, heritage, and local grime ties to earn a clean wheel-up.",
+    },
+    {
+      performer: "GDot",
+      theme: "Jaykae & Invasion Alert Shot (Round 2)",
+      bar: "I can see all your flaws, it's a mess! Working for Satan, acting black when you're three-quarters Asian... Jaykae, last time you begged Invasion!",
+      explanation:
+        "Ties Birmingham grime scene politics directly into his Round 2 personal attack over 'The Anthem.'",
+    },
+    {
+      performer: "GDot",
+      theme: "Infamous 'Gwan to Ya Bed!' Bar & Tantskii Reload (Round 2)",
+      bar: "Them times Trina was whining with head when you was holding your padmate's leg / I'll slap your son like, 'Gwan to ya bed!' ... Don't gas blud, you ain't ever shanked me—you'll get bullied on cam like Tantskii!",
+      explanation:
+        "The explosive Round 2 shock bar that sent real tension through Silk City Radio, rattled Flawzz live on mic, triggered repeated reloads, and went on to become legendary across grime clash folklore.",
+    },
+    {
+      performer: "GDot",
+      theme: "'Nah Fam, It's Just Music' Haymaker (Round 2)",
+      bar: "You got a strap, but you never use it / You don't help the scene, you confuse it / If I punch you now, you won't do shit—you'll be like, nah fam, it's just music!",
+      explanation:
+        "Arguably GDot's best moment of the entire clash, spinning Flawzz's live frustration straight into a devastating multi-wheel reload.",
+    },
+    {
+      performer: "GDot",
+      theme: "Mixed-Race BDot U Nose Roast (Round 3)",
+      bar: "You're far from a Don Gargan, 'cause a Don Gargan bruv, that's me, not you / Your nose is like 3 foot 2—looking like a mixed-race BDot U!",
+      explanation:
+        "Over Swift's 'M-Sport,' GDot drops a Prizefighter-universe appearance roast that forces another reload even after Big Mikee promised to let the verse run.",
+    },
+    {
+      performer: "GDot",
+      theme: "Deeno, Ben 10 & Primark Reload (Round 3)",
+      bar: "Deeno murked you, you had a dead send, I'm gonna stop your drive—dead end at once! ... Trina calls me over to spread them, so I send your son to watch Ben 10! ... You got locked for stealing from Primark!",
+      explanation:
+        "Stacks local clash history (referencing Deeno) with cheeky punchlines for GDot's final major wheel-up before his closing stumble.",
+    },
+    {
+      performer: "GDot",
+      theme: "Prison Warning & Strika Callback (Round 3)",
+      bar: "Don't get gassed 'cause you went to the pen—it means that you're fucked up, don't go again! ... What I recommend: don't try to defend, just like Strika!",
+      explanation:
+        "After restarting cleanly from his Round 3 stumble, GDot finishes on a strong note referencing his Round 1 tournament victory over Strika.",
+    },
+  ],
+  oddMoments: [
+    "Round 2 boiled over into real off-mic tension when GDot dropped his infamous 'I'll slap your son like, Gwan to ya bed!' line—prompting Flawzz to step in dead serious ('On my granddad's grave, in any other situation that would be so unequal... that's facts bloke, I'll die for mine!').",
+    "Flawzz stopped midway through his second Round 2 verse to confront the son bar live ('You see when you mention my son... I told man the situation about that already'), forcing DJ Big Mikee to calm the studio ('It's a final, you know, you both want it—let's go, levels!').",
+    "At the start of Round 3 over Swift's 'M-Sport,' GDot got wheeled twice inside a minute even after Big Mikee promised to 'let it run,' leading GDot to joke on mic: 'Yo, these man are pressuring me, you know—saying all that I'm snaking man, reloading and all that!'",
+    "In his final 16 of Round 3, GDot stumbled mid-verse and called 'Let me go again,' immediately getting ribbed by the studio ('Yeah mate, man stumbled though ain't he, 'cause man was talking no stumbles') before restarting clean.",
+  ],
+  coolMoments: [
+    "Flawzz's all-time classic Kano closer ('You at your greatest couldn't top me at my worst... G-Spot, you spit for wheel-ups; I'm Kano, I spit to kill!') that directly turned GDot's reload-chasing against him to seal the final.",
+    "GDot weaponising the live Round 2 studio tension immediately into a massive multi-wheel reload ('If I punch you now, you won't do shit—you'll be like, nah fam, it's just music!').",
+    "GDot's infamous Round 2 'I'll slap your son like, Gwan to ya bed!' line—a shock haymaker that rattled the room and lived on in grime clash folklore.",
+    "GDot's hilarious Round 3 Prizefighter-universe appearance punchline ('Your nose is like 3 foot 2—looking like a mixed-race BDot U!').",
+  ],
+  postBattleContext:
+    "The Classic Prizefighter 6 Grand Final capped off one of Birmingham's grittiest Silk City Radio tournament runs, with both GDot and Flawzz returning immediately alongside Sykx, Chucky, Strika, Lady Shocker, and Adon for the Classic Prizefighter 6 Royal Rumble. While GDot's 'I'll slap your son like, Gwan to ya bed!' line went on to live in grime clash folklore, Flawzz carried his victory momentum into the Grime Prizefighter DVD Collection—renewing his classic rivalry against Chucky in a headline one-on-one DVD Clash.",
+};
+
+prizefighterClashData["ozone-season-3-2024-trickyy-vs-jlmz-final"] = {
+  winner: "Trickyy",
+  resultSource: "official",
+  score: "3-0 (Sudden Death Tiebreaker)",
+  host: "DJ Big Mikee (BSR Live)",
+  judges: ["C4", "Firedon", "Hitman"],
+  judgementSummary: {
+    verdict: "Trickyy wins 3-0 in Sudden Death (Official Unanimous Decision)",
+    summary:
+      "In what DJ Big Mikee hailed as 'the closest final ever,' all three judges—C4 and Firedon in the BSR Live studio plus Hitman judging remotely by phone—independently returned the exact same deadlocked scorecard after three regulation rounds: Round 1 to Trickyy (for his skippy flows and polish), Round 2 a draw (balancing Trickyy's cadence against Jlmz's aggression and clarity), and Round 3 to Jlmz (sealed by a bold off-the-dome closing freestyle after both MCs drew criticism for reading off phones). With Big Mikee refusing to break the tie himself, the final went to a war-ready Sudden Death tiebreaker. After Jlmz ran past 16 bars on his reply, Trickyy was granted a levelling final 16 and erupted with a championship-winning verse ('take strides not steps... dry rappers like tongues licking envelopes') to sweep Sudden Death 3-0 across C4, Hitman, and Firedon and claim the Season 3 crown.",
+  },
+  clashSummary:
+    "The Ozone Prizefighter Season 3 (2024) Grand Final matched Burnley's TRICKYY—returning to his second Prizefighter final after finishing runner-up to Deanoh in Season 1—against Chesterfield's giant-killing underdog JLMZ, who had defied Round 1 elimination predictions by defeating Dez and Rygwan. Broadcast live on DJ Big Mikee's Sunday Night Grime Time Show on Birmingham Sounds Radio (BSR Live, sponsored by Cool Runnings Drinks and Midlands Music Scene) directly after an hour-long listening party for guest judge C4's mixtape Between The Lines, the final featured C4 and Firedon judging in-studio with Hitman adjudicating remotely on the phone. Both finalists opened with warm mutual respect before Afrodon, Relapse, and Seven stepped inside to crank up the studio tension.\n\nRound one launched on Trickyy's chosen instrumental at ferocious pace. Trickyy immediately framed his redemption arc, firing 'I come back from the dead just like Schumacher' and declaring he would join Deanoh as only the second MC to capture both the Season Final and Royal Rumble trophies in one night. Jlmz countered fearlessly with raw personal insults, roasting Trickyy for reading off his phone with a 'stuttering flow,' mocking Burnley, and throwing cocaine and Butcher Man jabs. Trickyy triggered the final's first major studio reload on his second 16—dropping razor-sharp skippy punchlines ('I came to bodybag a wasteman BTEC grime MC—well, mission accomplished! ... he looks about 12 in his full Primark outfit that his mum picked... fucking assassination like John Wick!'). Jlmz refused to blink, branding Burnley 'a shit city,' comparing Trickyy's voice to Jimmy Savile, and calling him 'washed up just like half of Season 3.' After Trickyy fired back with 'Rob like Coltrane in broad day, headshot like Cobain in his old face,' Jlmz closed Round 1 with an unforgettable reloaded comic moment—joking that Trickyy 'walked into the set looking at Mikee's arse,' prompting DJ Big Mikee to jump on mic laughing ('Behind me is a wall—no one was looking at my arse at all! Do not try and involve me in the rainbow ting!').\n\nRound two moved onto 'The Anthem'—Darkz's heavy 'Wanted Man' instrumental—and unfolded as a dead-even war. Jlmz struck first, crowning himself 'the Prizefighter president,' poking at Trickyy's opening-round free pass, and firing harsh visual roasts. Trickyy replied with a slick, rhythmic name-flip scheme built entirely around his opponent ('Who's this Jlmz bitch? Got to the final through Jlmz shit... nine 16s send Jlmz home... man saved all his expenses for weeks for the trip down, now that Jlmz broke!'). Jlmz hit back aggressively referencing Relapse and Barzy, before Trickyy delivered playful, crowd-pleasing wordplay ('you ain't no younger just 'cause your mum still does you a packed lunch... harder, better, faster, stronger—I'm a Starboy, you won't get lucky like Daft Punk!'). Jlmz escalated into dark shock territory attacking Trickyy's teeth, crew ('What the fuck is Dog Squad?'), and Butcher Man, while Trickyy closed the round with Jeremy Kyle, Star Wars ('you ain't the father, never be Vader'), Birmingham nods to Firedon and Invasion, and a sharp visual closer ('J knew exactly what time I arrived—with a neck like that, you can see man coming!').\n\nRound three shifted to Jlmz's beat selection and delivered dramatic swings. Jlmz opened hard ('stick to rap, you can't bar on grime... loves games but he can't afford Xbox Live') and even caught studio bystander Afrodon with a cheeky stray ('I'm fucked in the head like Afro's eye!'). Trickyy fired back with a clever multi-layered 'contacts' scheme while insisting Rygwan should have eliminated Jlmz in the semi-final. Jlmz countered by claiming the crown straight to Big Mikee ('old in the scene, yeah you're like a vinyl—I'm telling you, Trickyy ain't winning this final!'), while Trickyy mocked Chesterfield ('you're from fucking Chesterfield so we know you ain't about that talk!'). Jlmz responded with hilarious outside-the-studio banter ('asking for twos on a cig, then he wanted a few draws on my spliff... Family Guy, your girlfriend looks like Meg') and touted his scalps over Dez and Rygwan. Trickyy answered by mocking Jlmz's lack of streaming catalogue and joking he got caught in a trench coat 'robbing all the cheese from the shop'—before Jlmz seized the final seconds of the instrumental to unleash a fearless off-the-dome freestyle ('you're a stupid twat, you ain't got flows, you're a stupid twat—yeah I said that twice 'cause I mean it fam!') that electrified the room.\n\nDeliberations produced a historic deadlock. C4 gave Round 1 narrowly to Trickyy on flow, called Round 2 a draw (noting he deducts points for phone-reading even though Big Mikee confirmed phones are permitted), and awarded Round 3 to Jlmz for his off-the-dome hunger—a draw. Firedon admitted he had written the exact same card (Round 1 Trickyy, Round 2 Draw, Round 3 Jlmz)—another draw. Calling in remotely with zero studio influence, Hitman amazingly returned the identical split, praising Trickyy's flows and Jlmz's directness for a three-way draw. Refusing to play tiebreaker himself, Big Mikee ordered a Sudden Death war-ready 16 each.\n\nTrickyy erupted first in Sudden Death with ruthless grime authority ('Of course it's a masterclass, I drop bombs on the spot... every bar I spit is just dead on a mic—guys like him are gonna be the death of grime!'). Jlmz answered with gritty anti-establishment and road bars ('doing 120 in a 30... the government is corrupt') but spilled well over 16 bars, prompting Big Mikee to grant Trickyy one matching 16 to keep the tiebreaker fair. Trickyy made it count with the defining championship verse of Season 3—spitting with effortless conviction ('I'm world class, they can't even send me pro... take strides not steps and I'm setting goals... dry rappers like tongues licking envelopes!'). All three judges—C4, Hitman, and Firedon—immediately ruled 3-0 for Trickyy, with Firedon praising how Trickyy 'put his heart out in them last 16.' C4 unwrapped and presented Trickyy with the Season 3 Prizefighter trophy live on air, sending Burnley's finest into the Winner of Winners tournament.",
+  performanceAnalysis: [
+    {
+      performer: "Trickyy",
+      overview:
+        "Redeeming his Season 1 Final defeat to Deanoh, Burnley's Trickyy proved why he is one of Ozone Prizefighter's premier 140 BPM technicians. Across three regulation rounds and an unforgettable Sudden Death tiebreaker, Trickyy consistently impressed all three judges with his skippy cadences, versatile pockets, clever conceptual schemes (the 'Jlmz' name run, Daft Punk, Firedon/Invasion, and triple-entendre 'contacts' flip), and championship composure. Although checking his phone in Round 3 and Jlmz's closing freestyle briefly forced overtime, Trickyy shifted into an untouchable gear in Sudden Death—unleashing two blistering war-ready 16s that swept C4, Hitman, and Firedon 3-0.",
+      lyricalThemes:
+        "Season 1 redemption and chasing Deanoh's double-trophy record; Schumacher comeback; BTEC grime MC, Primark outfit, and John Wick; Coltrane and Cobain; 'Jlmz' repetitive name-flip scheme; packed lunch and Daft Punk Starboy wordplay; Jeremy Kyle, Darth Vader, Firedon, and Invasion; 'contacts' / Kontact triple entendre; Chesterfield dismissal and trench-coat cheese shoplifting; Sudden Death masterclass ('death of grime', 'tongues licking envelopes').",
+      keyTechnicalHighlights: [
+        {
+          title: "Championship Sudden Death Closer ('Tongues Licking Envelopes')",
+          description:
+            "Given one levelling 16 after Jlmz ran over time in Sudden Death, Trickyy delivered the finest verse of the night—sweeping C4, Hitman, and Firedon 3-0 with elite poise and similes.",
+        },
+        {
+          title: "Round 1 Reload: BTEC Grime MC, Primark & John Wick",
+          description:
+            "Captured Round 1 on all three scorecards with blistering skippy pace and razor-sharp visual punchlines that instantly elevated the studio energy.",
+        },
+        {
+          title: "Round 2 'Jlmz' Scheme & Daft Punk Wordplay",
+          description:
+            "Showcased his versatility over Darkz's 'Wanted Man,' weaving Jlmz's name through an entire 16 before chaining 'harder, better, faster, stronger / Starboy / get lucky like Daft Punk.'",
+        },
+      ],
+    },
+    {
+      performer: "Jlmz",
+      overview:
+        "Tipped to exit in Round 1 before upsets over Dez and Rygwan carried him to the final, Chesterfield underdog Jlmz pushed a seasoned finalist all the way to a historic three-judge tie. While judges noted Trickyy held the edge in skippy flow variation, all three praised Jlmz's vocal clarity, fearless aggression, and direct personal strikes—from the hilarious Round 1 'Mikee's arse' reload to his sharp outside-the-studio cigarette/spliff banter and Family Guy Meg roast in Round 3. His gutsy Round 3 off-the-dome freestyle won him the third round unanimously and forced Sudden Death, where he finally fell short only after running past 16 bars and facing Trickyy's unstoppable closing verse.",
+      lyricalThemes:
+        "Reading off the phone and stuttering flow; Burnley 'shit city' and Jimmy Savile comparisons; 'looking at Mikee's arse' rainbow banter; Trickyy's opening-round free pass; Relapse and Barzy name-drops; Dog Squad and Butcher Man attacks; Xbox Live and stray shot at Afrodon's eye; 'old like a vinyl'; outside-the-studio cig/spliff begging and Family Guy Meg; Dez and Rygwan giant-killing boast; off-the-dome Round 3 freestyle.",
+      keyTechnicalHighlights: [
+        {
+          title: "Round 3 Off-The-Dome Freestyle Surge",
+          description:
+            "With the final dead even heading into the closing seconds of Round 3, Jlmz ditched written bars to freestyle off the top of his head—winning Round 3 on every judge's scorecard to force Sudden Death.",
+        },
+        {
+          title: "Round 1 'Looking at Mikee's Arse' Studio Reload",
+          description:
+            "Scored one of the clash's funniest moments, dragging host DJ Big Mikee into the crossfire and triggering both a wheel-up and an instant on-mic disclaimer from the decks.",
+        },
+        {
+          title: "Round 3 Directness: Afrodon Stray, Spliff Banter & Family Guy Meg",
+          description:
+            "Landed striking, crystal-clear personal lines in Round 3 that Judge Hitman and C4 specifically highlighted for cutting straight through the studio mix.",
+        },
+      ],
+    },
+  ],
+  notableBars: [
+    {
+      performer: "Trickyy",
+      theme: "Schumacher Comeback & Double-Trophy Ambition (Round 1)",
+      bar: "You can never beat me, nah I come back from the dead just like Schumacher / ... Spit right now then again in the rumble—trophies, it's snow, I'll be taking two after! Only one man done that shit before, but when tonight's done there'll be fucking two after!",
+      explanation:
+        "Sets up his Season 1 redemption narrative immediately, aiming to match Season 1 champion Deanoh by lifting both the Season Final and Rumble trophies in a single night.",
+    },
+    {
+      performer: "Trickyy",
+      theme: "BTEC Grime MC, Primark Outfit & John Wick Reload (Round 1)",
+      bar: "I came to bodybag a wasteman BTEC grime MC—well, mission accomplished! ... Look at him, he looks about 12 in his full Primark outfit that his mum picked! ... You might get killed on radio—fucking assassination like John Wick!",
+      explanation:
+        "Earned the clash's opening studio wheel-up and locked in Round 1 across all three judges' scorecards.",
+    },
+    {
+      performer: "Trickyy",
+      theme: "Coltrane & Cobain Rapid Fire (Round 1)",
+      bar: "Spin man like rotate, this ain't your race, better stick up in your own lane, this ain't your place / Rob like Coltrane in broad day, headshot like Cobain in his old face!",
+      explanation:
+        "Demonstrates the relentless skippy pocket that Judge C4 and Firedon praised throughout the clash.",
+    },
+    {
+      performer: "Trickyy",
+      theme: "The 'Jlmz' Name-Flip Scheme (Round 2)",
+      bar: "Who's this Jlmz bitch? Got to the final through Jlmz shit... Nine 16s send Jlmz home—man saved all his expenses for weeks for the trip down, now that Jlmz broke! ... Birmingham Sounds Radio, what a vibe, tune in, now watch Jlmz die!",
+      explanation:
+        "A playful, sustained name-manipulation scheme over Darkz's 'Wanted Man' mocking Jlmz's journey from Chesterfield.",
+    },
+    {
+      performer: "Trickyy",
+      theme: "Packed Lunch & Daft Punk Starboy Wordplay (Round 2)",
+      bar: "Talk about younger—you ain't no younger just 'cause your mum still does you a packed lunch! ... Harder, better, faster, stronger—I'm a Starboy, you won't get lucky like Daft Punk!",
+      explanation:
+        "Clean multi-reference Daft Punk scheme that pairs youth roasts with effortless 140 BPM rhythm.",
+    },
+    {
+      performer: "Trickyy",
+      theme: "Darth Vader, Firedon, Invasion & Long Neck Closer (Round 2)",
+      bar: "You ain't the father, never be Vader / I'll hit man straight with a Firedon / I'll come to your gaff with a gang, turn it to an Invasion... J knew exactly what time I arrived—with a neck like that, you can see man coming!",
+      explanation:
+        "Weaves in-studio judge Firedon and Birmingham grime lore into a hilarious visual closer that drew a loud studio 'Oooh!'",
+    },
+    {
+      performer: "Trickyy",
+      theme: "Trench-Coat Cheese Shoplifter & Zero Streams (Round 3)",
+      bar: "Couple man told me that you was that guy in a trench coat robbing all the cheese from the shop! / Clash? You've never been seen on one—no music, nobody's streaming none—now Control-Alt and delete this!",
+      explanation:
+        "Pairs surreal Chesterfield banter with a sharp critique of Jlmz's nonexistent recorded catalogue.",
+    },
+    {
+      performer: "Trickyy",
+      theme: "Sudden Death Opener: Death of Grime (Sudden Death)",
+      bar: "Of course it's a masterclass, I drop bombs on the spot, through the aftermath... Every bar I spit is just dead on a mic—guys like him are gonna be the death of grime!",
+      explanation:
+        "Sets an immediate championship tone in the first half of the Sudden Death tiebreaker.",
+    },
+    {
+      performer: "Trickyy",
+      theme: "Championship Clincher: Tongues Licking Envelopes (Sudden Death)",
+      bar: "I'm world class, they can't even send me pro—if you're an amateur, I wouldn't wanna be there when I blow! / Take strides not steps and I'm setting goals, setting the standards and I'm probably upsetting loads—dry rappers like tongues licking envelopes!",
+      explanation:
+        "The decisive final 16 that swept C4, Hitman, and Firedon 3-0 and won Trickyy the Season 3 Prizefighter trophy.",
+    },
+    {
+      performer: "Jlmz",
+      theme: "Phone-Reading & Burnley Trophy Drought (Round 1)",
+      bar: "This guy reads off his phone, so I don't wanna hear this stuttering flow... This guy has gotta go back to Burnley with no trophy in his home!",
+      explanation:
+        "Plants the phone-reading angle early in Round 1—an issue both C4 and Hitman later cited on their scorecards.",
+    },
+    {
+      performer: "Jlmz",
+      theme: "Jimmy Savile & Washed-Up Season 3 Shot (Round 1)",
+      bar: "He's clashing, turned up like a nitty—you're from Burnley, yeah that is a shit city! ... Nah seriously, 'cause you sound like Jimmy Savile to me—stop spitting, you're a shit MC, and you're washed up just like half of Season 3!",
+      explanation:
+        "Brutal vocal and regional insults delivered with the clear, direct projection that impressed all three judges.",
+    },
+    {
+      performer: "Jlmz",
+      theme: "Looking at Mikee's Arse Reload (Round 1)",
+      bar: "A good night out for you's chilling in a gay bar—you walked into the set looking at Mikee's arse! You're gay and you know it!",
+      explanation:
+        "Earned Jlmz a huge Round 1 reload and forced DJ Big Mikee to interrupt on mic to insist his back was against a wall the whole time.",
+    },
+    {
+      performer: "Jlmz",
+      theme: "Prizefighter President & Opening-Round Free Pass (Round 2)",
+      bar: "I'm the Prizefighter president, you're just some guy off the block, yeah you're a resident... My man looks like a dirty tramp, I can see cocaine hanging from your tash—in this season you got a free pass!",
+      explanation:
+        "Opens Round 2 over 'The Anthem' by highlighting Trickyy's opening-round bye while Jlmz had to battle through both Dez and Rygwan.",
+    },
+    {
+      performer: "Jlmz",
+      theme: "Xbox Live & Stray Shot at Afrodon's Eye (Round 3)",
+      bar: "This guy's known for doing petty crimes—loves games but he can't afford Xbox Live! ... I told you man I'm a greasy guy—I'm fucked in the head like Afro's eye!",
+      explanation:
+        "Fearlessly takes a viral-style stray swipe at in-studio Season 3 Rumble opponent Afrodon right in the middle of his Round 3 opener.",
+    },
+    {
+      performer: "Jlmz",
+      theme: "Outside-The-Studio Cig Begging & Family Guy Meg (Round 3)",
+      bar: "Outside he was asking for twos on a cig, then he wanted a few draws on my spliff! This guy is a beg—Family Guy, your girlfriend looks like Meg, she told me that you like to be pegged! ... Beat Dez and Rygwan, yeah big boy, I'm the cream of the crop!",
+      explanation:
+        "Turns real-life pre-show interactions outside BSR into relatable comedy before flexing his underdog path through Dez and Rygwan.",
+    },
+    {
+      performer: "Jlmz",
+      theme: "Off-The-Dome Round 3 Freestyle Closer (Round 3)",
+      bar: "Fuck off! You can't bar like me—I freestyle off the top of the dome and I still spin man off the top like one-two-three! ... You're a stupid twat, you ain't got flows, you're a stupid twat—yeah I said that twice 'cause I mean it fam!",
+      explanation:
+        "The gutsy improvised burst that won Round 3 unanimously across C4, Firedon, and Hitman to force a Sudden Death tiebreaker.",
+    },
+  ],
+  oddMoments: [
+    "After Jlmz joked in Round 1 that Trickyy 'walked into the set looking at Mikee's arse,' DJ Big Mikee jumped straight on the mic to defend himself: 'When these man come, I was on the decks, behind me is a wall—no one was looking at my arse at all! Do not try and involve me in the rainbow ting!'",
+    "All three judges—C4 and Firedon in the studio plus Hitman calling in remotely by phone—independently wrote down the exact same deadlocked scorecard (Round 1 Trickyy, Round 2 Draw, Round 3 Jlmz), producing the first three-judge regulation tie in Prizefighter finals history.",
+    "C4 sparked a quick rules check during deliberations by saying he deducts points for reading off phones, prompting Big Mikee to clarify on air that phone-reading is officially allowed in Prizefighter even though judges may weigh it against delivery.",
+    "During the one-16 Sudden Death tiebreaker, Jlmz ran well over 16 bars, leading Big Mikee to award Trickyy one extra levelling 16—which Trickyy used to deliver the title-clinching verse.",
+  ],
+  coolMoments: [
+    "Trickyy unleashing his championship-winning Sudden Death closer ('I'm world class... take strides not steps... dry rappers like tongues licking envelopes!') to seal a unanimous 3-0 tiebreaker victory.",
+    "Jlmz jumping off the dome in the final moments of Round 3 to swing all three judges and force Sudden Death as the tournament's biggest underdog.",
+    "Guest judge C4—fresh off an hour-long BSR Live listening party for his Between The Lines mixtape—unwrapping and presenting the Season 3 Prizefighter trophy to Trickyy live on camera.",
+    "Remote judge Hitman delivering the exact same round-by-round breakdown over the phone as in-studio judges C4 and Firedon with zero room influence.",
+  ],
+  postBattleContext:
+    "Trickyy finally captured Prizefighter gold after finishing runner-up to Deanoh in Season 1, lifting the Ozone Prizefighter Season 3 Winner's Trophy and securing automatic qualification for the elite Winner of Winners tournament. Immediately following the trophy presentation on the same broadcast, both Trickyy and Jlmz stayed in the BSR Live studio alongside Afrodon and Relapse for the Season 3 Royal Rumble—where Relapse took the Rumble crown to join Trickyy in the Winner of Winners lineup.",
+};
+
+prizefighterClashData["classic-prizefighter-2-2014-2014-trappy-vs-jng-opening-round"] = {
+  winner: "Trappy",
+  resultSource: "official",
+  host: "DJ Big Mikee (Silk City Radio)",
+  judgementSummary: {
+    verdict: "Trappy wins (Official Bracket Result — Advances to Semi-Finals)",
+    summary:
+      "Trappy officially defeated JNG in the opening round of Classic Prizefighter 2 (2014) on DJ Big Mikee's Silk City Radio show to advance into the semi-finals against Mez. Across three fiery, fast-paced grime rounds, JNG brought fearless youth energy, constant attacks on Trappy's street claims and P110 footage, and sharp jabs about Trappy's creps—but Trappy controlled the studio's biggest moments with superior 140 BPM command, spelling out 'J-N-G means Just Not Good' for an early reload, tearing into JNG's Self Success crew, and sealing the clash in Round 3 with a reloaded 'pulled back like your hairline did' punchline and a ruthless roast of JNG's pink polo.",
+  },
+  clashSummary:
+    "Trappy and young Self Success representative JNG opened the Classic Prizefighter 2 (2014) tournament inside the Silk City Radio studio with DJ Big Mikee on the decks. With a semi-final slot against Nottingham standout Mez awaiting the winner, the opening-round clash unfolded as a raw, high-tempo Midlands grime shootout packed with name-flipping hooks, crew politics, visual roasts, and live radio reloads.\n\nTrappy wasted zero time establishing his authority in Round 1, flexing 'my bars are hard and I shine like diamonds, your bars are shit like bits of scrap' before accusing JNG of getting folded in school and waving a butter knife while pretending he held a tool. JNG fired straight back at Trappy's moniker ('Traps ain't magic'), dismissing talk that he was just a warm-up ('heard I'm a warm-up? Don't make me laugh quick!'). Trappy immediately seized control of the room with the clash's first major reload—spelling out 'J-N-G means Just Not Good!' before declaring 'in this clash he'll get spun fast like wheel-ups from Big Mikee' and spelling his own name ('T to the R to the A-P-P-Y') to claim the crown. JNG pushed back aggressively, alleging Trappy had cut the studio wires the previous week to avoid clashing earlier, while Trappy doubled down with funeral imagery ('everybody's now all here to see the funeral of JNG'), joking JNG couldn't even afford a train ticket, and taking direct aim at JNG's Self Success crew as Round 1 wrapped amid heated cross-talk.\n\nRound 2 escalated into relentless back-and-forth trading. Trappy opened by roasting JNG's hairline ('way far back like old man's hair') and chin while insisting JNG never gets mentioned alongside the scene's top youngers. JNG answered with pride and wordplay on both their names ('I'm called JNG, but I still trap so... when you're on the road—listen, you're at home, you don't get no damn P's!'). Trappy flipped the acronym attack right back ('F-U-C-K J-N-G! All of your bars and all of your flows and all of your words that you wrote are dead') and dropped a sharp comedic closer threatening to 'cause chaos at the funeral—when everyone's sad and crying, I'll bring a ring like it's High School Musical!' JNG countered by crediting Big Mikee for giving him the platform and firing back at Trappy's beat-down creps, while Trappy tagged him with Facebook mutual-friend barbs and dismissed his entire catalogue ('Everything that you write is basic, basic—you're just not gonna make it!').\n\nRound 3 brought maximum Silk City energy as both MCs emptied the clip. Trappy came out swinging ('man'll get smoked like rolling a zoot... Mikee, play them beats, it'll be alright!'), roasting JNG for looking like he listens to indie music. JNG jumped straight onto the cue for a quick reload, flexing his youth ('I'm under 18... but just know that I'm actually sick—got no gas, you're fucking with kids!'). When Trappy returned with a reloaded visual attack mocking JNG's 'eyes like frogs and Kenyan dry lips' and asking 'who do you think you are, Dre?', JNG immediately flipped the Kenyan angle back at Trappy, roasting Trappy's hair on his P110 freestyle and insisting 'top youngers, Traps don't get mentioned' before threatening to mute him like a TV star.\n\nTrappy saved his cleanest, most decisive burst for the final stretch of Round 3. Stepping back in with 'T to the R to the A-P-P-Y,' he tore straight into JNG's crew ('If you're in Self Success, just know that you roll with a snitch!') before detonating the clash's closing studio reload: 'Whenever I drop, just know that—get pulled back like your hairline did! Got a flow this big like your mum's pot-lid!' Rubbing salt in the wound on the runback, Trappy mocked JNG for getting no wheel-ups and showing up in a 'pink polo,' sealing the official opening-round win and punching his ticket to face Mez in the Classic Prizefighter 2 semi-finals.",
+  performanceAnalysis: [
+    {
+      performer: "Trappy",
+      overview:
+        "Trappy controlled the Classic Prizefighter 2 opener with poised 140 BPM rhythm, punchy crowd-pleasing hooks, and relentless reload energy. By branding his opponent 'Just Not Good' in Round 1, weaving in playful comedic imagery like 'High School Musical' at a funeral in Round 2, and shutting Round 3 down with his reloaded hairline punchline and pink-polo closer, Trappy consistently kept DJ Big Mikee's Silk City studio on his side to book his semi-final date with Mez.",
+      lyricalThemes:
+        "Butter knife and getting folded in school; 'J-N-G means Just Not Good' acronym flip; 'T-R-A-P-P-Y' branding; funeral of JNG and unable to afford a train ticket; Self Success crew / snitch accusations; hairline receding like old man's hair; High School Musical funeral chaos; basic writing and Facebook mutuals; frog eyes and Kenyan dry lips; 'pulled back like your hairline did' reload and pink polo closer.",
+      keyTechnicalHighlights: [
+        {
+          title: "Round 1 Reload: 'J-N-G Means Just Not Good!'",
+          description:
+            "Trappy hijacked his opponent's acronym early in the opening round, pairing it with a Big Mikee wheel-up shoutout to swing early momentum cleanly in his favour.",
+        },
+        {
+          title: "Round 3 Closer: 'Pulled Back Like Your Hairline Did'",
+          description:
+            "Anchored his decisive closing run by targeting JNG's Self Success crew and landing a massive reloadable hairline simile before roasting JNG's pink polo and lack of wheel-ups.",
+        },
+        {
+          title: "Round 2 High School Musical Funeral Flip",
+          description:
+            "Showed sharp tonal contrast amidst heavy road threats by twisting JNG's funeral angle into a vivid High School Musical punchline.",
+        },
+      ],
+    },
+    {
+      performer: "JNG",
+      overview:
+        "Representing Self Success as an under-18 challenger, JNG refused to be intimidated by Silk City's bright lights and kept the opening round fiercely competitive from start to finish. He answered Trappy's hooks quickly—flipping Trappy's own moniker ('I'm called JNG, but I still trap'), roasting Trappy's P110 hair and beat-down creps, and grabbing a sharp Round 3 reload—though Trappy's stronger punchline framing and bigger studio wheel-ups ultimately proved the difference.",
+      lyricalThemes:
+        "Rejecting the 'warm-up' tag; cutting wires to dodge clashing last week; 'I'm called JNG, but I still trap' name flip; Trappy staying at home with no P's; beat-down creps and Big Mikee's 10pm start time; under-18 prodigy flex; flipping the Kenyan angle; Trappy's P110 freestyle hair; muting Trappy like a TV star.",
+      keyTechnicalHighlights: [
+        {
+          title: "Round 2 Name Flip: 'I'm Called JNG, But I Still Trap'",
+          description:
+            "Cleverly turned Trappy's own artist name against him over Round 2, questioning his opponent's street authenticity and road hustle.",
+        },
+        {
+          title: "Round 3 Under-18 Reload & P110 Hair Rebuttal",
+          description:
+            "Flipped Trappy's 'Kenyan' jab straight back on the next turn and mocked Trappy's hairstyle on his P110 appearance while flaunting his youth.",
+        },
+        {
+          title: "Round 1 Studio Wire-Cutting Allegation",
+          description:
+            "Injected real backstage Silk City drama into the clash by claiming Trappy sabotaged the setup the previous week to delay the matchup.",
+        },
+      ],
+    },
+  ],
+  notableBars: [
+    {
+      performer: "Trappy",
+      theme: "School Folding & Butter Knife Opener (Round 1)",
+      bar: "My bars are hard and I shine like diamonds, your bars are shit like bits of scrap! / You got folded in school, then a man rolled with a butter knife and tried to claim that he was holding the tool!",
+      explanation:
+        "Trappy comes out aggressively in Round 1, puncturing JNG's tough-guy persona with a sharp schoolyard exposure.",
+    },
+    {
+      performer: "Trappy",
+      theme: "'J-N-G Means Just Not Good' Reload (Round 1)",
+      bar: "Yeah, let me spell out his name, look: J-N-G means 'Just Not Good'! ... And in this clash he'll get spun fast like wheel-ups from Big Mikee!",
+      explanation:
+        "Scores the clash's first major studio reload by turning JNG's initials into an instant chantable hook.",
+    },
+    {
+      performer: "Trappy",
+      theme: "Funeral of JNG & Train Ticket Jab (Round 1)",
+      bar: "Everybody's now all here to see the funeral of JNG and that—I'm leaving man six feet deep and that! / Look, I'll use your own face as a ball, let's see how I score when I kick it... say that he can't get a train ticket!",
+      explanation:
+        "Combines aggressive grime imagery with a cheeky money jab aimed at JNG's travel to Silk City.",
+    },
+    {
+      performer: "Trappy",
+      theme: "High School Musical Funeral Chaos (Round 2)",
+      bar: "F-U-C-K J-N-G! All of your bars and all of your flows and all of your words that you wrote are dead! / I'll cause chaos at the funeral—when everyone's sad and crying, I'll bring a ring like it's High School Musical!",
+      explanation:
+        "Extends his funeral motif into an unexpected, memorable pop-culture punchline in Round 2.",
+    },
+    {
+      performer: "Trappy",
+      theme: "Mutual Friends & Basic Writing (Round 2)",
+      bar: "Like I said, we got friends that are mutual, and I heard your mum gets trapped there—I was thinking that's unusual! / Everything that you write is basic, basic—you're just not gonna make it!",
+      explanation:
+        "Blends personal Facebook-era banter with a brisk rhythmic teardown of JNG's writing.",
+    },
+    {
+      performer: "Trappy",
+      theme: "Eyes Like Frogs Reload (Round 3)",
+      bar: "Talking shit with his eyes like frogs and his Kenyan dry lips, man! ... I'ma shut these shoes like lightning—who do you think you are, Dre?",
+      explanation:
+        "Triggers a heated Round 3 wheel-up that immediately sparks JNG's P110 counterattack.",
+    },
+    {
+      performer: "Trappy",
+      theme: "Self Success Snitch & Hairline Reload Closer (Round 3)",
+      bar: "If you're in Self Success, just know that you roll with a snitch! ... Whenever I drop, just know that—get pulled back like your hairline did! Got a flow this big like your mum's pot-lid!",
+      explanation:
+        "Trappy's closing studio wheel-up, marrying crew accusations with a razor-sharp reload/hairline simile.",
+    },
+    {
+      performer: "Trappy",
+      theme: "No Wheel-Ups & Pink Polo Finisher (Round 3)",
+      bar: "You won't get no wheel-ups! Swear down you've got no flow—who's the boss crying in your pink polo?",
+      explanation:
+        "Seals the victory on the runback by roasting JNG's outfit and contrasting their studio reactions.",
+    },
+    {
+      performer: "JNG",
+      theme: "Rejecting the Warm-Up Tag (Round 1)",
+      bar: "Listen, Traps ain't magic... A tour twice a night, you paid for a taxi—heard I'm a warm-up? Don't make me laugh quick!",
+      explanation:
+        "JNG pushes back immediately on his first turn, refusing to play stepping-stone in the opening round.",
+    },
+    {
+      performer: "JNG",
+      theme: "Cutting the Studio Wires Allegation (Round 1)",
+      bar: "Here last week you ran up in the place, cut all the wires—that's why we didn't clash that night!",
+      explanation:
+        "Injects memorable behind-the-scenes Silk City drama into Round 1 by accusing Trappy of dodging their original date.",
+    },
+    {
+      performer: "JNG",
+      theme: "'I'm Called JNG, But I Still Trap' Flip (Round 2)",
+      bar: "He's only Traps, but he don't get no P's... And I'm called JNG, but I still trap so—and when you're on the road, listen, you're at home, you don't get no damn P's!",
+      explanation:
+        "Flips Trappy's name straight back against him to question his road credibility.",
+    },
+    {
+      performer: "JNG",
+      theme: "Beat-Down Creps & Big Mikee's 10pm Start (Round 2)",
+      bar: "Your beat-down creps, I ain't feeling them! ... While I'm at it, Big Mikee said that it starts at ten—you was right now, but I'm up and out of it!",
+      explanation:
+        "Targets Trappy's footwear and timekeeping in a rapid Round 2 counter.",
+    },
+    {
+      performer: "JNG",
+      theme: "Under-18 Prodigy Flex (Round 3)",
+      bar: "Me, a trap fam? That is a myth—like fam, I'm under 18, but just know that I'm actually sick! Got no gas, you're fucking with kids!",
+      explanation:
+        "Turns Trappy's youth jabs into a badge of honour right after grabbing a quick Round 3 reload.",
+    },
+    {
+      performer: "JNG",
+      theme: "P110 Hairline & Top Youngers Rebuttal (Round 3)",
+      bar: "Why the fuck are we clashing this Kenyan? Top youngers, Traps don't get mentioned! ... 'Cause your hair on your P110 is the next thing!",
+      explanation:
+        "Flips Trappy's Kenyan bar right back at him while roasting Trappy's appearance on Birmingham's flagship P110 channel.",
+    },
+  ],
+  oddMoments: [
+    "In Round 1, JNG accused Trappy of running into the studio the previous week and cutting the wires so their clash couldn't happen on its original date.",
+    "Midway through Round 1, cross-talk flared up over JNG's Self Success crew, briefly forcing a 'Hold on, hold on, hold on' reset before launching Round 2.",
+    "Both MCs traded nearly identical 'Kenyan' insults back-to-back in Round 3, with JNG flipping Trappy's 'Kenyan dry lips' reload directly into 'Why the fuck are we clashing this Kenyan?' on the very next verse.",
+  ],
+  coolMoments: [
+    "Trappy hijacking JNG's acronym in Round 1 ('J-N-G means Just Not Good!') for the clash's first clean Silk City wheel-up.",
+    "Trappy's closing Round 3 reload ('Whenever I drop, just know that—get pulled back like your hairline did!') followed immediately by his ruthless 'pink polo' finisher.",
+    "JNG stepping fearlessly into Silk City Radio as an under-18 challenger and turning Trappy's own moniker back on him ('I'm called JNG, but I still trap').",
+  ],
+  postBattleContext:
+    "With this opening-round victory, Trappy advanced to the Classic Prizefighter 2 (2014) Semi-Finals where he squared off against Nottingham's Mez across a classic clash and rematch. Both Trappy and JNG returned later in the tournament alongside Mez, Grimsta, Mennz, Izzie Gibbs, Fumez, and Darez for the stacked Classic Prizefighter 2 Royal Rumble.",
+};
+
+prizefighterClashData["ozone-season-5-dj-edition-2025-wisa-vs-lukie-genna-opening-round"] = {
+  winner: "Wisa",
+  resultSource: "official",
+  score: "3-0 (Unanimous — 3-1 on All Cards)",
+  host: "DJ Big Mikee (BSR Live)",
+  judges: ["Chapo", "Benja", "929"],
+  judgementSummary: {
+    verdict: "Wisa wins 3-0 (Unanimous Decision — 3-1 Across All Three Judges)",
+    summary:
+      "Bristol's Wisa won the inaugural clash of Prizefighter Season 5 (DJ Edition) via a clean unanimous sweep, with all three judges—Chapo (Worcester) and Benja in-studio plus 929 judging remotely by phone—independently scoring it 3 rounds to 1 for Wisa. Every judge returned the exact same round-by-round breakdown: Round 1 to Wisa for pulling out the vinyl 'cheat code' (Nasty Crew's 'Run For Cover' on his own needles); Round 2 to Birmingham's Lukie Genna for hometown Brum anthems (Hazman, DH, Duppy/Wush) topped by a first-ever-play unreleased C4 track produced by Preditah; Round 3 to Wisa because his dubplates (C4/Preditah, Bristol's Backseat, and a reloaded direct war dub) targeted Lukie relentlessly by name, whereas Lukie's bigger-name dubs (C4, Killa P, Jinx) lacked directness; and Round 4 to Wisa for unleashing three self-produced, clash-sampled custom war instrumentals capped by his 'R.I.P. Lukie' closer.",
+  },
+  clashSummary:
+    "History was made on DJ Big Mikee's Sunday Night Grime Time Show on Birmingham Sounds Radio (BSR Live, sponsored by Cool Runnings Drinks and Midlands Music Scene) as Bristol selector WISA and Birmingham newcomer LUKIE GENNA stepped behind the decks for the very first clash of Prizefighter Season 5 (DJ Edition, 2025). Stepping back from the mixer so the DJs could host and control the war themselves, Big Mikee introduced a four-round, tune-for-tune blueprint judged by Chapo and Benja in-studio alongside 929 remotely by phone: Round 1 old-school nostalgic vocals, Round 2 new/unreleased 45s (no dubplates), Round 3 vocal dubplates only ('the money round'), and Round 4 instrumentals. Pre-clash banter immediately set the tone: Wisa joked that Birmingham's rain would hide Lukie's tears on the journey home, while Lukie—openly embracing his underdog status as the least experienced DJ in the bracket—warned Wisa to 'start wearing some nappies' if the rookie upset him.\n\nRound one (Old School Nostalgic Vocals) kicked off with Lukie Genna winning the coin toss and surviving a brief early USB hiccup to start strongly with Ghetts & Dot Rotten's 'Trained to Kill,' Wiley & Maxwell D's 'Burning You,' and the 2005 All-Star 'State Your Name' remix. Wisa opened with 2002 Nasty Crew ('Take 'Em Out—like I'm gonna take Lukie out!') before revealing his secret weapon on his third selection. Having requested a turntable and brought his own needles from Bristol, Wisa held a rare vinyl record up to the camera ('I don't think you can actually find this anywhere online') and dropped Nasty Crew's 'Run For Cover' straight off wax—igniting the very first studio wheel-up of the night and sweeping Round 1 on all three scorecards.\n\nRound two (New, Up-to-Date & Unreleased — No Dubplates) swung straight into Birmingham's favour. Wisa went first with aggressive modern grime cuts ('this ain't no lyrical miracle, this is me telling man shit will get physical'), leaving room for Lukie to unleash what Wisa laughingly dubbed 'Birmingham cheat codes.' Lukie tore through Brum firepower including Hazman's 'Minimum Chatting,' DH, and Duppy/Wush before saving his biggest bomb for last: a completely unreleased, first-ever-play track by his cousin C4, produced by Preditah. Wisa grinned ('How did you get that one—is it 'cause you're his cousin and that?'), and all three judges unanimously awarded Round 2 to Lukie Genna.\n\nRound three ('The Money Round' — Vocal Dubplates Only) delivered pure soundclash drama and decided the momentum of the battle. Wisa opened with ruthless psychological warfare—saluting Preditah and C4 before dropping his own C4 dubplate produced by Preditah, cleverly stitched with samples of Lukie Genna's own voice mocking his mixing ('they've got hard-of-hearing DJs now... Wisa definitely bangs in the dance, Lukie clangs in the dance!'). After a brief sponsor-jingle interruption prompted cries of 'Sabotage!' and a clean restart, Lukie sportingly praised Wisa's creativity before firing straight back with his own custom C4 family dubplate ('What do you mean that you're clashing my cousin? I'll leak your dubplates, even the artwork... even Big Mikee will be throwing a jab!'). Wisa immediately challenged it for failing to mention his name once, then unveiled a savage Bristol diss dubplate from Backseat ('Wisa's a Sith Lord... Lukie Genna got clout from his cuzzy and still never blew... imagine being the worst in the family bruv!'). Lukie answered with heavyweight grime legend Killa P ('Lukie badder than dem from near, badder than dem from far')—which only mentioned Wisa once in the intro—and closed with a Jinx dubplate, while Wisa scored a roaring studio reload with a brutal direct closer ('Oh you mean Wisa tell Luke fuck off! Oh you mean slew Lukie Genna's clout!'). All three judges agreed Lukie had bigger artists, but handed Round 3 unanimously to Wisa for directness.\n\nRound four (Instrumentals) proved an exhibition in clash preparation. Lukie opened with an explosive custom Preditah instrumental dubplate ('for my family, DJ Lukie Genna') that drew an immediate studio crew reload, followed by an unreleased classical-tinged Pax Produce riddim ('Different Concepts—it's like Mozart') and a hometown tribute remix of DJ Big Mikee's 'Dubster' ('you can war on me, but you can't war on the boss!'). Wisa, however, had spent his prep time in the studio crafting three bespoke self-produced war instrumentals built specifically for Lukie—starting with a reloaded 'Quick Draw' ('Second drop, Lukie Genna take off his bucket hat!'), which Lukie teased for sounding like 'farting sounds,' followed by a second clash-sampled war dub ('I am that guy bruv... war is a day in the park'), and culminating in his devastating 'R.I.P. Lukie' finale ('As Ghetts said, at least you got a bad boy send-off!').\n\nBoth selectors embraced warmly after an hour-long opening thriller that convinced Big Mikee the DJ Edition format belonged on the Prizefighter calendar permanently. Chapo, Benja, and remote judge 929 all returned identical 3-1 scorecards in Wisa's favour—praising Lukie's fearless heart, hometown Round 2 sweep, and huge dubplate names, while rewarding Wisa's vinyl mastery, ruthless direct dubs, and self-produced war riddims with a place in the Group 1 Semi-Final.",
+  performanceAnalysis: [
+    {
+      performer: "Wisa",
+      overview:
+        "Bristol selector and producer Wisa set the immediate gold standard for Prizefighter's inaugural DJ Edition, winning Rounds 1, 3, and 4 on every judge's scorecard. Combining five years of soundclash instinct with deep preparation, Wisa checked every box: bringing his own needles and physical vinyl ('Run For Cover') to clinch Round 1, pre-empting Lukie's C4 family connection with a cheeky Preditah/C4 sabotage dub plus Backseat's ruthless diss in Round 3, and unveiling three self-produced, clash-sampled custom war instrumentals to close the show in Round 4.",
+      lyricalThemes:
+        "Bristol vs Birmingham weather banter; 2002 Nasty Crew ('Take 'Em Out') and rare vinyl 'Run For Cover' wheel-up; predicting Lukie's C4 link with his own C4/Preditah dubplate and sampled Lukie mixing roast; Backseat's direct 'Sith Lord / worst in the family' Bristol diss; reloaded direct war dub ('Wisa tell Luke fuck off'); three bespoke self-produced war instrumentals ('Quick Draw', 'bucket hat' sample, and 'R.I.P. Lukie' Ghetts send-off).",
+      keyTechnicalHighlights: [
+        {
+          title: "Round 1 Vinyl 'Cheat Code' — Nasty Crew 'Run For Cover'",
+          description:
+            "Requested a turntable and brought his own needles from Bristol to spin an ultra-rare vinyl cut live on air, earning the night's very first wheel-up and sweeping Round 1 across all three judges.",
+        },
+        {
+          title: "Round 3 Direct Dubplate Masterclass (C4 Flip, Backseat & Reloaded Closer)",
+          description:
+            "Outmanoeuvred Lukie's bigger-name dubs by anticipating his family ties with a Preditah/C4 counter-dub sampling Lukie's own voice, then landing two brutally personal direct dubs that mentioned Lukie repeatedly by name.",
+        },
+        {
+          title: "Round 4 Self-Produced Custom War Riddims ('Quick Draw' & 'R.I.P. Lukie')",
+          description:
+            "Sat down to produce three exclusive grime war instrumentals tailored specifically for Lukie—stitching in iconic clash audio samples to seal unanimous 3-1 scorecards.",
+        },
+      ],
+    },
+    {
+      performer: "Lukie Genna",
+      overview:
+        "Entering as the least experienced DJ in the eight-man bracket with just a year in grime, Birmingham's Lukie Genna won enormous respect from both the studio and judges—taking Round 2 unanimously and making the first-ever DJ clash pure entertainment. Leveraging deep Birmingham roots and family ties to C4 and Preditah, Lukie dropped an unreleased first-play C4/Preditah bomb in Round 2, rolled out heavyweight dubplates from C4, Killa P, and Jinx in Round 3, and scored a massive Round 4 studio reload with a Preditah dubplate special. Only the lack of direct name-drops against Wisa in his Round 3 dubs and choosing a non-war Pax instrumental in Round 4 separated him from an upset.",
+      lyricalThemes:
+        "Rookie underdog bravado ('start wearing some nappies'); old-school Ghetts ('Trained to Kill'), Wiley & Maxwell D ('Burning You'), and 2005 'State Your Name'; Birmingham Round 2 sweep (Hazman 'Minimum Chatting', DH, Duppy/Wush, unreleased C4/Preditah first-play); C4 family warning dubplate, Killa P war dub, and Jinx closer; reloaded Preditah instrumental dubplate, Pax Produce 'Different Concepts', and DJ Big Mikee 'Dubster' tribute remix.",
+      keyTechnicalHighlights: [
+        {
+          title: "Unanimous Round 2 Sweep — Unreleased C4 & Preditah First-Play",
+          description:
+            "Captured Round 2 on all three cards by pairing Brum anthems (Hazman, DH) with a completely unheard C4 track produced by Preditah that left Wisa joking about 'Birmingham cheat codes.'",
+        },
+        {
+          title: "Round 3 Heavyweight Roster — C4 & Killa P Dubplates",
+          description:
+            "Brought massive grime star power to the money round, with Chapo, Benja, and 929 all noting Lukie would have taken Round 3 had the vocals targeted Wisa more directly.",
+        },
+        {
+          title: "Round 4 Reloaded Preditah Dubplate & Big Mikee Tribute",
+          description:
+            "Ignited a roaring studio crew wheel-up with a custom Preditah instrumental dubplate before paying clever hometown homage with a DJ Big Mikee remix ('you can war on me, but you can't war on the boss!').",
+        },
+      ],
+    },
+  ],
+  notableBars: [
+    {
+      performer: "Wisa",
+      theme: "Pre-Clash Weather Banter (Intro)",
+      bar: "The weather in Bristol, it was sunny, isn't it? But Lukie, it's raining here—so no one's seeing you crying on the way home, it's alright, tears are blending!",
+      explanation:
+        "Wisa sets a cheeky, confident clash tone during the pre-battle studio interview before touching the decks.",
+    },
+    {
+      performer: "Wisa",
+      theme: "Vinyl Cheat Code — Nasty Crew 'Run For Cover' (Round 1)",
+      bar: "For this next one, I'll come through with a vinyl—I don't think you can actually find this anywhere online... Run for cover!",
+      explanation:
+        "Holding the record up to camera and spinning it on his own needles earned the first wheel-up of the night and sealed Round 1 across all three judges.",
+    },
+    {
+      performer: "Wisa",
+      theme: "C4 / Preditah Counter-Dub & Sampled Mixing Roast (Round 3)",
+      bar: "Hold tight Preditah, hold tight C4—that tune was cold, so I thought you might do that! ... When I first heard Lukie doing a mix, I thought they've got hard-of-hearing DJs now! Wisa definitely bangs in the dance, Lukie clangs in the dance—Lukie gets no love in the club!",
+      explanation:
+        "A tactical masterstroke opening Round 3: using Lukie's own family's C4/Preditah combination plus sampled Lukie audio to turn Round 2's momentum upside down.",
+    },
+    {
+      performer: "Wisa",
+      theme: "Backseat Bristol Diss Dubplate — 'Worst in the Family' (Round 3)",
+      bar: "Wisa's a Sith Lord, enter the room! I know C4 and Predz are your fam, but that doesn't mean you gotta play with their tunes! ... Lukie Genna got clout from his cuzzy and still never blew... imagine being the worst in the family bruv—playground settings!",
+      explanation:
+        "Backseat's hyper-direct Bristol dubplate stunned the studio and gave Wisa an unassailable edge in Round 3 directness.",
+    },
+    {
+      performer: "Wisa",
+      theme: "Reloaded Direct War Dubplate Closer (Round 3)",
+      bar: "Lukie affi dead! ... Oh you mean Wisa tell Luke fuck off! Oh you mean slew Lukie Genna's clout! ... I think that's like 30 seconds in and it's mentioned the name three times!",
+      explanation:
+        "Triggered an instant studio wheel-up and underscored Wisa's running critique that Lukie's dubs barely mentioned him by name.",
+    },
+    {
+      performer: "Wisa",
+      theme: "Self-Produced 'Quick Draw' & Bucket Hat Sample (Round 4)",
+      bar: "These are three specially made tunes for Lukie—I sat down and made them! ... Shut up, Lukie Genna! I'm doing war... Second drop, Lukie Genna take off his bucket hat!",
+      explanation:
+        "Unveiled Wisa's custom self-produced war riddims, earning a reload and winning praise from 929 for classic old-school war sampling.",
+    },
+    {
+      performer: "Wisa",
+      theme: "'R.I.P. Lukie' & Ghetts Bad Boy Send-Off Closer (Round 4)",
+      bar: "I just want to take a moment to say R.I.P. to another soundboy buried by DJ Wisa... Wait for the drop—R.I.P. Lukie! ... As Ghetts said, at least you got a bad boy send-off!",
+      explanation:
+        "The 'mental' closing war instrumental that Chapo and all three judges cited in awarding Wisa Round 4 and the 3-1 victory.",
+    },
+    {
+      performer: "Lukie Genna",
+      theme: "Underdog Nappies Warning (Intro)",
+      bar: "Because I am the least experienced, if any one of these man get flung by me today, it's peak for them! You better start wearing some nappies bro—you're gonna piss in your pants live on radio!",
+      explanation:
+        "Lukie flips his one-year rookie status into hilarious pre-clash pressure right before the decks go live.",
+    },
+    {
+      performer: "Lukie Genna",
+      theme: "Birmingham Cheat Codes — Hazman 'Minimum Chatting' & Unreleased C4 (Round 2)",
+      bar: "Maximum work, minimum chatting! ... This one here, unreleased—this one here is by C4 himself, of course, it's a family thing out here, produced by Preditah himself—exclusive, first play!",
+      explanation:
+        "Lukie's defining Round 2 knockout punch, sweeping all three judges with Birmingham pride and a world-premiere C4/Preditah cut.",
+    },
+    {
+      performer: "Lukie Genna",
+      theme: "C4 Family Counter-Dubplate (Round 3)",
+      bar: "Yo listen, it's C4—what am I hearing, man are clashing with my cousin fam? Is everyone dumb?! ... And Big Mikee's my DJ, so even he will be throwing a jab! ... I'll leak your dubplates, even the artwork—you better grab that dubplate you made and delete it!",
+      explanation:
+        "A thunderous custom C4 dubplate answering Wisa's Round 3 opener immediately, docked only because it didn't name-drop Wisa directly.",
+    },
+    {
+      performer: "Lukie Genna",
+      theme: "Killa P Soundclash War Dubplate (Round 3)",
+      bar: "Somebody called Wisa... behave yourself, 'cause you know what this bomboclaat bad selector do! ... Lukie badder than dem from near, badder than dem from far... Lukie G madder than di-di-di-dem!",
+      explanation:
+        "Bringing grime legend Killa P onto an exclusive soundclash dubplate brought massive energy to BSR Live, even with just one Wisa mention.",
+    },
+    {
+      performer: "Lukie Genna",
+      theme: "Reloaded Preditah Dubplate Special & Big Mikee Remix (Round 4)",
+      bar: "Mic check 1-2, this is Preditah—this is a dubplate special for my family, DJ Lukie Genna! ... Dubster by DJ Big Mikee Remix—you can war on me, but you can't war on the boss!",
+      explanation:
+        "Opened Round 4 with a studio-reloaded Preditah special and closed his set with a clever Birmingham nod to host DJ Big Mikee.",
+    },
+  ],
+  oddMoments: [
+    "Seconds into the very first clash of Prizefighter DJ Edition, DJ Big Mikee accidentally pulled the wrong USB stick mid-intro, triggering an instant laugh and quick reset before Lukie launched Round 1.",
+    "Midway through Wisa's opening Round 3 C4/Preditah counter-dub, a jingle accidentally cut in over the track—sparking cries of 'Sabotage!' before Big Mikee let Wisa run the dub cleanly from the top.",
+    "After Wisa's reloaded self-produced 'Quick Draw' instrumental in Round 4, Lukie couldn't resist joking on mic: 'Hard tune you know, but I swear through that tune all I heard was some farting sounds bruv!'",
+    "Because the inaugural four-round DJ clash ran a full hour, Big Mikee had to plead on air for an extra 15–20 minutes from the following BSR presenter so Blakey Boy vs Yuri Stevens could still run.",
+  ],
+  coolMoments: [
+    "Wisa requesting a turntable, bringing his own needles from Bristol, holding a rare vinyl up to the camera, and dropping Nasty Crew's 'Run For Cover' for the very first wheel-up of Prizefighter DJ Edition.",
+    "The C4 & Preditah chess match across Rounds 2 and 3—Lukie dropping an unheard C4/Preditah exclusive in Round 2, Wisa immediately countering with his own C4/Preditah dub sampling Lukie's voice to open Round 3, and Lukie firing right back with C4 threatening to 'leak your dubplates, even the artwork!'",
+    "Lukie Genna lighting up the studio in Round 3 with a heavyweight Killa P dubplate and grabbing a booming Round 4 reload with a custom Preditah instrumental dubplate special.",
+    "Wisa closing Round 4 with three bespoke self-produced war instrumentals capped by his 'R.I.P. Lukie' Ghetts send-off, earning unanimous 3-1 verdicts from Chapo, Benja, and 929.",
+  ],
+  postBattleContext:
+    "With this unanimous opening-round victory, Bristol's Wisa marched into the Prizefighter Season 5 (DJ Edition) Group 1 Semi-Final to face the winner of Blakey Boy vs Yuri Stevens. Despite exiting the singles bracket as the tournament's youngest and least experienced DJ, Birmingham's Lukie Genna had the last laugh on Finals Night—returning to storm the Season 5 8-DJ Rumble via sudden-death tiebreaker against Yuri Stevens to bring the Rumble trophy home to Birmingham.",
+};
+
 // Catalogued official bracket results (full clash breakdowns pending transcripts)
 prizefighterClashData["ozone-season-3-2024-jlmz-vs-dez-opening-round"] = {
   winner: "Jlmz",
@@ -3947,22 +5432,10 @@ prizefighterClashData["ozone-season-3-2024-jlmz-vs-dez-opening-round"] = {
   host: "DJ Big Mikee / Ozone Media",
 };
 
-prizefighterClashData["ozone-season-3-2024-trickyy-vs-jlmz-final"] = {
-  winner: "Trickyy",
-  resultSource: "official",
-  host: "DJ Big Mikee (BSR Live)",
-};
-
 prizefighterClashData["ozone-season-4-2025-arkay-vs-zflop-opening-round"] = {
   winner: "Arkay",
   resultSource: "official",
   host: "Ozone Media",
-};
-
-prizefighterClashData["ozone-season-5-dj-edition-2025-wisa-vs-lukie-genna-opening-round"] = {
-  winner: "Wisa",
-  resultSource: "official",
-  host: "DJ Big Mikee (BSR Live)",
 };
 
 prizefighterClashData["ozone-season-5-dj-edition-2025-blakey-boy-vs-yuri-stevens-opening-round"] = {

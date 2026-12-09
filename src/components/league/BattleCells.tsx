@@ -74,6 +74,7 @@ export function BattleSides({
       {sides.map((side, sideIndex) => {
         const isSingleParticipant = side.participants.length === 1;
         const isRightSide = sideIndex > 0;
+        const isFreeForAll = sides.length > 2;
         const separator = side.separator ?? "&";
 
         return (
@@ -97,14 +98,14 @@ export function BattleSides({
               )
             )}
             <span className="inline-flex flex-wrap items-center gap-1.5">
-              {!isRightSide && side.isWinner && (
+              {(!isRightSide || isFreeForAll) && side.isWinner && (
                 <WinnerIndicator label={side.winnerLabel} />
               )}
               {side.participants.map((participant, participantIndex) => {
                 const showWinnerBefore =
-                  Boolean(participant.isWinner) && (!isRightSide || !isSingleParticipant);
+                  Boolean(participant.isWinner) && (isFreeForAll || !isRightSide || !isSingleParticipant);
                 const showWinnerAfter =
-                  Boolean(participant.isWinner) && isRightSide && isSingleParticipant;
+                  Boolean(participant.isWinner) && !isFreeForAll && isRightSide && isSingleParticipant;
 
                 return (
                   <Fragment key={`${participant.name}-${participantIndex}`}>
@@ -127,7 +128,7 @@ export function BattleSides({
                   </Fragment>
                 );
               })}
-              {isRightSide && side.isWinner && (
+              {isRightSide && !isFreeForAll && side.isWinner && (
                 <WinnerIndicator label={side.winnerLabel} />
               )}
             </span>

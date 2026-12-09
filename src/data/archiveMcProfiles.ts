@@ -165,7 +165,10 @@ const catalogueBattles: ArchiveBattle[] = [
     };
   })),
   ...prizefighterBattles.map((battle): ArchiveBattle => {
-    const sides = [battle.side1.split(" / "), battle.side2.split(" / ")];
+    const sides =
+      battle.format === "Multi-MC"
+        ? [...battle.side1.split(" / "), ...battle.side2.split(" / ")].map((name) => [name])
+        : [battle.side1.split(" / "), battle.side2.split(" / ")];
     const winner = battle.winner
       ? sides.flat().find((name) => getArchiveMcId(name) === getArchiveMcId(battle.winner!))
       : undefined;
@@ -180,6 +183,7 @@ const catalogueBattles: ArchiveBattle[] = [
       archiveHref: "/prizefighter",
       battleHref: `/prizefighter/${battle.slug}`,
       videoUrl: battle.videoId ? `https://www.youtube.com/watch?v=${battle.videoId}` : undefined,
+      views: battle.views,
       winner,
       note: battle.judgementSummary?.verdict ?? (winner ? `${getArchiveMcName(winner)} wins` : "Result not recorded"),
     };
@@ -220,7 +224,7 @@ const catalogueBattles: ArchiveBattle[] = [
 export const archiveMcBattles = catalogueBattles.map((battle) => ({
   ...battle,
   views: battle.views ?? (battle.videoUrl
-    ? (archiveVideoViews as Record<string, number>)[new URL(battle.videoUrl).searchParams.get("v") ?? ""]
+    ? (archiveVideoViews as Record<string, number>)[(() => { try { const parsed = new URL(battle.videoUrl!); return parsed.hostname === "youtu.be" ? parsed.pathname.replace(/^\//, "") : (parsed.searchParams.get("v") ?? ""); } catch { return ""; } })()]
     : undefined),
   participants: battle.sides
     ? [...new Set(battle.sides.flat())]
@@ -250,10 +254,10 @@ for (const battle of archiveMcBattles) {
 
       if (winnerIds.includes(id)) {
         profiles.get(id)!.wins += 1;
-        profiles.get(id)!.scoredBattles += 1;
+        profiles.get(id)!.scoredBattles = (profiles.get(id)!.scoredBattles ?? 0) + 1;
       } else {
         profiles.get(id)!.losses += 1;
-        profiles.get(id)!.scoredBattles += 1;
+        profiles.get(id)!.scoredBattles = (profiles.get(id)!.scoredBattles ?? 0) + 1;
       }
     }
   });
@@ -268,6 +272,7 @@ const addMcViews = (mcId: string, views: string | number | null | undefined) => 
 };
 
 for (const battle of pengameBattles) {
+  if (battle.statusNote === "Cancelled" || battle.winner === "cancelled") continue;
   const views = parseViewCount(battle.views);
   if (views > 0) {
     if (battle.mc1) addMcViews(getArchiveMcId(battle.mc1), views);
@@ -278,6 +283,7 @@ for (const battle of pengameBattles) {
 }
 
 for (const battle of gzoneBattles) {
+  if (battle.statusNote === "Cancelled" || battle.winner === "cancelled") continue;
   const views = parseViewCount(battle.views);
   if (views > 0) {
     if (battle.mc1) addMcViews(getArchiveMcId(battle.mc1), views);
@@ -287,7 +293,7 @@ for (const battle of gzoneBattles) {
   }
 }
 
-for (const battle of catalogueBattles) {
+for (const battle of archiveMcBattles) {
   if (battle.views) {
     const participants = battle.sides
       ? [...new Set(battle.sides.flat())]

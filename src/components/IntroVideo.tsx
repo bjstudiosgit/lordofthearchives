@@ -380,12 +380,12 @@ function MilestoneCard({ stop }: { stop: RoadStop }) {
   return (
     <div className="group relative rounded-3xl border border-white/10 bg-zinc-950/90 p-6 sm:p-8 lg:p-9 transition-all duration-300 hover:border-brand/40 hover:bg-zinc-900/80 hover:shadow-[0_15px_50px_rgba(255,215,0,0.08)] overflow-hidden">
       {/* Background Year Watermark (Clear, High-Contrast Typography) */}
-      <div className="absolute right-4 top-2 font-display text-7xl sm:text-8xl lg:text-9xl italic text-white/15 select-none pointer-events-none group-hover:text-brand/30 transition-colors">
+      <div className="absolute right-4 top-2 z-0 font-display text-5xl sm:text-8xl lg:text-9xl italic text-white/[0.06] sm:text-white/12 select-none pointer-events-none group-hover:text-brand/20 transition-colors">
         {stop.year}
       </div>
 
       {/* Milestone Header (Clear Typography, High Contrast, Zero Bubbles) */}
-      <div className="flex flex-wrap items-baseline justify-between gap-x-4 gap-y-2 border-b border-white/10 pb-4 mb-5">
+      <div className="relative z-10 flex flex-wrap items-baseline justify-between gap-x-4 gap-y-2 border-b border-white/10 pb-4 mb-5">
         <div className="flex items-center gap-2.5">
           <span className="font-display text-2xl sm:text-3xl font-bold italic tracking-tight text-brand">
             {stop.year}
@@ -577,31 +577,31 @@ export default function IntroVideo() {
               <Link
                 key={stop.href}
                 href={stop.href}
-                className={`group relative flex min-h-36 flex-col justify-between overflow-hidden bg-zinc-950 p-5 transition-colors focus-visible:outline-2 focus-visible:outline-offset-[-2px] sm:min-h-44 sm:p-6 ${stop.name === "Gzone" ? "hover:bg-orange-950/30 focus-visible:outline-gzone" : "hover:bg-yellow-950/20 focus-visible:outline-brand"}`}
+                className={`group relative flex min-h-32 flex-col justify-between gap-3 overflow-hidden bg-zinc-950 p-3.5 transition-colors focus-visible:outline-2 focus-visible:outline-offset-[-2px] last:col-span-2 sm:min-h-44 sm:gap-4 sm:p-6 sm:last:col-span-1 ${stop.name === "Gzone" ? "hover:bg-orange-950/30 focus-visible:outline-gzone" : "hover:bg-yellow-950/20 focus-visible:outline-brand"}`}
                 aria-label={`Explore ${stop.name} archive`}
               >
                 <span aria-hidden="true" className={`absolute inset-y-0 left-0 w-1 ${stop.name === "PenGame" ? "bg-[#bf212f]" : stop.name === "Gzone" ? "bg-gzone" : "bg-brand"}`} />
-                <span className="flex items-start justify-between gap-2">
-                  <span className="flex flex-col gap-1">
-                    <span className="font-display text-base uppercase italic text-white">{stop.name}</span>
+                <span className="flex items-start justify-between gap-1.5 sm:gap-2">
+                  <span className="flex min-w-0 flex-col gap-0.5 sm:gap-1">
+                    <span className="font-display text-sm uppercase italic leading-tight text-white sm:text-base">{stop.name}</span>
                     <span className="font-mono text-[10px] uppercase tracking-widest text-zinc-500">{stop.name === "Gzone" ? "2024–Ongoing" : stop.name === "PenGame" ? "2020–Ongoing" : stop.name === "Talk Is Cheap" ? "2019–Ongoing" : stop.name === "Prizefighter" ? "2011–Ongoing" : stop.name === "King of the Ronalds" ? "2014–2020" : stop.name === "Clash Money" ? "2015–2016" : stop.name === "Lord of the Mics" ? "2004–2020" : stop.era}</span>
                   </span>
-                  <ArrowUpRight size={18} className={`transition-transform group-hover:-translate-y-0.5 group-hover:translate-x-0.5 ${stop.name === "Gzone" ? "text-gzone" : "text-brand"}`} aria-hidden="true" />
+                  <ArrowUpRight size={16} className={`shrink-0 transition-transform group-hover:-translate-y-0.5 group-hover:translate-x-0.5 sm:h-[18px] sm:w-[18px] ${stop.name === "Gzone" ? "text-gzone" : "text-brand"}`} aria-hidden="true" />
                 </span>
                 {["Don’t Flop", "PenGame", "Gzone", "Lord of the Mics", "Talk Is Cheap", "Prizefighter", "King of the Ronalds", "Clash Money", urbanRoostersName].includes(stop.name) ? (
-                  <span className="flex items-center gap-3">
+                  <span className="flex min-w-0 items-center gap-2 sm:gap-3">
                     <Image
                       src={stop.href === urbanRoostersPath ? "/assets/leagues/urban-roosters-uk-logo.jpg" : stop.name === "Don’t Flop" ? "/assets/leagues/dont-flop-logo.png" : stop.name === "PenGame" ? "/assets/leagues/pengame-logo.png" : stop.name === "Gzone" ? "/assets/leagues/gzone-logo.png" : stop.name === "Lord of the Mics" ? "/assets/leagues/lord-of-the-mics-logo.png" : stop.name === "Talk Is Cheap" ? "/assets/leagues/talk-is-cheap-logo.png" : stop.name === "King of the Ronalds" ? "/assets/leagues/king-of-the-ronalds-logo.png" : stop.name === "Clash Money" ? "/assets/leagues/clash-money-logo.png" : "/assets/leagues/prizefighter-logo.png"}
                       alt={stop.name}
                       width={["Talk Is Cheap", "Prizefighter"].includes(stop.name) || stop.href === "/dont-flop" ? 96 : ["Gzone", "Lord of the Mics", "King of the Ronalds", "Clash Money"].includes(stop.name) ? 80 : 64}
                       height="64"
-                      className={`${["Talk Is Cheap", "Prizefighter"].includes(stop.name) || stop.href === "/dont-flop" ? "h-14 w-24 object-contain sm:h-16 sm:w-28" : ["Gzone", "Lord of the Mics", "King of the Ronalds", "Clash Money"].includes(stop.name) ? "h-16 w-16 object-contain sm:h-20 sm:w-20" : "h-14 w-14 rounded-sm object-cover sm:h-16 sm:w-16"} shadow-[0_0_20px_rgba(255,215,0,0.14)] transition-transform group-hover:scale-105`}
+                      className={`shrink-0 ${["Talk Is Cheap", "Prizefighter"].includes(stop.name) || stop.href === "/dont-flop" ? "h-10 w-16 object-contain sm:h-16 sm:w-28" : ["Gzone", "Lord of the Mics", "King of the Ronalds", "Clash Money"].includes(stop.name) ? "h-11 w-11 object-contain sm:h-20 sm:w-20" : "h-11 w-11 rounded-sm object-cover sm:h-16 sm:w-16"} shadow-[0_0_20px_rgba(255,215,0,0.14)] transition-transform group-hover:scale-105`}
                     />
-                    <span className="flex flex-col">
-                      <span className="font-display text-2xl font-bold italic leading-none text-white sm:text-3xl">
+                    <span className="flex min-w-0 flex-col">
+                      <span className="font-display text-xl font-bold italic leading-none text-white sm:text-3xl">
                         {stop.count.toLocaleString("en-GB")}
                       </span>
-                      <span className="mt-1 font-mono text-[9px] uppercase tracking-[0.18em] text-zinc-400">
+                      <span className="mt-1 font-mono text-[8px] uppercase tracking-[0.12em] text-zinc-400 sm:text-[9px] sm:tracking-[0.18em]">
                         battles added
                       </span>
                     </span>
@@ -642,7 +642,7 @@ export default function IntroVideo() {
               </div>
             ))}
           </div>
-          <p className="mt-6 text-xs text-zinc-500">We track original-upload views as a guide to each clash&apos;s reach. Takedowns, reuploads and other platforms make the figures approximate; — means no figure is recorded.</p>
+
         </div>
       </section>
 

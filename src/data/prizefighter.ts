@@ -114,9 +114,9 @@ export const prizefighterEditions: PrizefighterEdition[] = [
   ]),
   edition("Classic", "Prizefighter 6", "2015", "Playback Visuals YouTube video", [
     ["Lady Shocker", "Sykx", "Opening round"],
-    ["GDot", "Adon", "Opening round"],
-    ["GDot", "Strika", "Clash"],
-    ["Chucky / Flawzz", "Sykx", "3-Way Clash", "Multi-MC"],
+    ["GDot", "Strika", "Opening round"],
+    ["GDot", "Adon", "Semi-final"],
+    ["Chucky / Flawzz", "Sykx", "3-Way Semi-final", "Multi-MC"],
     ["GDot", "Flawzz", "Final"],
     ["GDot / Flawzz / Sykx", "Chucky / Strika / Lady Shocker / Adon", "Royal Rumble", "Multi-MC"],
   ]),

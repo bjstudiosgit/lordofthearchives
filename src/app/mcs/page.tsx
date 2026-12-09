@@ -17,10 +17,13 @@ import {
 type SortField = "views" | "wins" | "losses" | "battles" | "name";
 type SortOrder = "asc" | "desc";
 
+const PAGE_SIZE = 48;
+
 export default function MCIndex() {
   const [searchQuery, setSearchQuery] = useState("");
   const [sortField, setSortField] = useState<SortField>("views");
   const [sortOrder, setSortOrder] = useState<SortOrder>("desc");
+  const [currentPage, setCurrentPage] = useState(1);
 
   const filteredAndSortedMCs = useMemo(() => {
     return allMcs
@@ -65,7 +68,15 @@ export default function MCIndex() {
       });
   }, [searchQuery, sortField, sortOrder]);
 
+  const totalPages = Math.max(1, Math.ceil(filteredAndSortedMCs.length / PAGE_SIZE));
+  const safePage = Math.min(currentPage, totalPages);
+  const paginatedMCs = useMemo(
+    () => filteredAndSortedMCs.slice((safePage - 1) * PAGE_SIZE, safePage * PAGE_SIZE),
+    [filteredAndSortedMCs, safePage],
+  );
+
   const toggleSort = (field: SortField) => {
+    setCurrentPage(1);
     if (sortField === field) {
       setSortOrder(sortOrder === "asc" ? "desc" : "asc");
     } else {
@@ -75,7 +86,7 @@ export default function MCIndex() {
   };
 
   return (
-    <motion.div
+    <motion.main
       initial={{ opacity: 0 }}
       animate={{ opacity: 1 }}
       className="pt-32 pb-24 min-h-screen bg-zinc-950"
@@ -87,7 +98,7 @@ export default function MCIndex() {
             Battle Rap <span className="text-brand">MCs</span>
           </h1>
           <p className="text-zinc-400 mt-3 max-w-2xl text-sm leading-relaxed font-sans">
-            Explore {allMcs.length.toLocaleString("en-GB")} MC profiles across eight battle rap leagues, from established names to emerging talent. Browse battle histories, compare recorded wins and losses, and see total video views. Search by name or use the filters below to find your favourites.
+            Explore {allMcs.length.toLocaleString("en-GB")} MC profiles across nine battle rap leagues, from established names to emerging talent. Browse battle histories, compare recorded wins and losses, and see total video views. Search by name or use the filters below to find your favourites.
           </p>
         </div>
 
@@ -99,7 +110,10 @@ export default function MCIndex() {
               type="text"
               placeholder="Search MCs by name or nickname..."
               value={searchQuery}
-              onChange={(e) => setSearchQuery(e.target.value)}
+              onChange={(e) => {
+                setSearchQuery(e.target.value);
+                setCurrentPage(1);
+              }}
               className="w-full bg-zinc-900/50 border border-white/5 rounded-2xl py-3.5 pl-12 pr-4 text-white placeholder:text-zinc-600 focus:outline-none focus:border-brand/50 transition-colors text-sm"
             />
           </div>
@@ -140,8 +154,8 @@ export default function MCIndex() {
 
         {/* MC Grid */}
         <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-4">
-          {filteredAndSortedMCs.map((mc, index) => {
-            const isUnreviewed = isCatalogueOnlyMc(mc.id);
+          {paginatedMCs.map((mc, index) => {
+            const isUnreviewed = isCatalogueOnlyMc(mc.id) && !mc.scoredBattles;
             const netPoints = (mc.wins * 3) - (mc.losses || 0);
 
             return (
@@ -217,13 +231,48 @@ export default function MCIndex() {
           })}
         </div>
 
+        {filteredAndSortedMCs.length > 0 && totalPages > 1 && (
+          <div className="mt-8 flex flex-wrap items-center justify-between gap-4 border-t border-white/10 pt-6">
+            <p className="font-mono text-xs text-zinc-400">
+              Showing {(safePage - 1) * PAGE_SIZE + 1}–{Math.min(safePage * PAGE_SIZE, filteredAndSortedMCs.length)} of {filteredAndSortedMCs.length.toLocaleString("en-GB")} MCs
+            </p>
+            <div className="flex items-center gap-2">
+              <button
+                type="button"
+                disabled={safePage <= 1}
+                onClick={() => {
+                  setCurrentPage((p) => Math.max(1, p - 1));
+                  window.scrollTo({ top: 0, behavior: "smooth" });
+                }}
+                className="rounded-xl border border-white/10 bg-zinc-900 px-4 py-2 text-xs font-bold uppercase tracking-wider text-zinc-200 transition hover:border-brand/50 hover:text-brand disabled:opacity-40 disabled:pointer-events-none"
+              >
+                Prev
+              </button>
+              <span className="px-2 font-mono text-xs text-zinc-400">
+                {safePage} / {totalPages}
+              </span>
+              <button
+                type="button"
+                disabled={safePage >= totalPages}
+                onClick={() => {
+                  setCurrentPage((p) => Math.min(totalPages, p + 1));
+                  window.scrollTo({ top: 0, behavior: "smooth" });
+                }}
+                className="rounded-xl border border-white/10 bg-zinc-900 px-4 py-2 text-xs font-bold uppercase tracking-wider text-zinc-200 transition hover:border-brand/50 hover:text-brand disabled:opacity-40 disabled:pointer-events-none"
+              >
+                Next
+              </button>
+            </div>
+          </div>
+        )}
+
         {filteredAndSortedMCs.length === 0 && (
           <div className="text-center py-24">
             <p className="text-zinc-500 uppercase tracking-[0.2em] font-bold">No MCs found matching your search.</p>
           </div>
         )}
       </div>
-    </motion.div>
+    </motion.main>
   );
 }
 

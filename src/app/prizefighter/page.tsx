@@ -142,26 +142,45 @@ export default function PrizefighterPage() {
                       const isArchived = Boolean(clashData?.clashSummary?.trim());
                       const winnerId = clashData?.winner ? getArchiveMcId(clashData.winner) : undefined;
 
+                      const allParticipants = [...battle.side1.split(" / "), ...battle.side2.split(" / ")];
+                      const battleLabel =
+                        battle.format === "Multi-MC"
+                          ? allParticipants.map(getArchiveMcName).join(" vs ")
+                          : `${battle.side1} vs ${battle.side2}`;
+                      const battleSides =
+                        battle.format === "Multi-MC"
+                          ? allParticipants.map((name) => ({
+                              participants: [
+                                {
+                                  name: getArchiveMcName(name),
+                                  href: getArchiveMcHref(name),
+                                  isWinner: winnerId === getArchiveMcId(name),
+                                },
+                              ],
+                            }))
+                          : [battle.side1, battle.side2].map((side) => ({
+                              separator: "/",
+                              participants: side.split(" / ").map((name) => ({
+                                name: getArchiveMcName(name),
+                                href: getArchiveMcHref(name),
+                                isWinner: winnerId === getArchiveMcId(name),
+                              })),
+                            }));
+                      const battleSuffix = /rematch/i.test(battle.round) ? "(Rematch)" : undefined;
+
                       return (
                         <BattleArchiveRow key={`${slug}-${index}`} href={battleHref}>
                           <BattleEpisodeCell
                             label={index + 1}
                             href={battleHref}
-                            ariaLabel={`View ${battle.side1} vs ${battle.side2}`}
+                            ariaLabel={`View ${battleLabel}`}
                           />
                           <BattleMatchupCell>
                             <BattleSides
-                              sides={[battle.side1, battle.side2].map((side) => ({
-                                separator: "/",
-                                participants: side.split(" / ").map((name) => ({
-                                  name: getArchiveMcName(name),
-                                  href: getArchiveMcHref(name),
-                                  isWinner: winnerId === getArchiveMcId(name),
-                                })),
-                              }))}
+                              sides={battleSides}
                               battleHref={battleHref}
-                              vsAriaLabel={`View ${battle.side1} vs ${battle.side2}`}
-                              suffix={/rematch/i.test(battle.round) ? "(Rematch)" : undefined}
+                              vsAriaLabel={`View ${battleLabel}`}
+                              suffix={battleSuffix}
                             />
                           </BattleMatchupCell>
                           <BattleDateCell

@@ -1,3 +1,4 @@
+import { Fragment } from "react";
 import type { Metadata } from "next";
 import Link from "next/link";
 import { notFound, permanentRedirect } from "next/navigation";
@@ -16,6 +17,12 @@ const serializeStructuredData = (value: object) =>
   JSON.stringify(value).replace(/</g, "\\u003c");
 
 const displaySide = (side: string) => side.split(" / ").map(getArchiveMcName).join(" / ");
+const getBattleDisplaySides = (battle: { side1: string; side2: string; format: string }) =>
+  battle.format === "Multi-MC"
+    ? [...battle.side1.split(" / "), ...battle.side2.split(" / ")].map(getArchiveMcName)
+    : [displaySide(battle.side1), displaySide(battle.side2)];
+const formatPrizefighterBattleTitle = (battle: { side1: string; side2: string; format: string }) =>
+  getBattleDisplaySides(battle).join(" vs ");
 
 type Props = { params: Promise<{ slug: string }> };
 export const dynamicParams = false;
@@ -32,10 +39,11 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
   const battle = prizefighterBattles.find((item) => item.slug === slug);
   if (!battle) return { title: "Battle not found" };
   const battleUrl = `${SITE_URL}/prizefighter/${slug}`;
-  const title = `${displaySide(battle.side1)} vs ${displaySide(battle.side2)} | Ozone Prizefighter`;
+  const battleTitle = formatPrizefighterBattleTitle(battle);
+  const title = `${battleTitle} | Ozone Prizefighter`;
   const description = battle.clashSummary
-    ? `Clash summary, performance analysis, technical highlights and archived bars for ${displaySide(battle.side1)} vs ${displaySide(battle.side2)} in ${battle.era} Prizefighter ${battle.edition}${battle.year ? ` (${battle.year})` : ""}.`
-    : `${displaySide(battle.side1)} vs ${displaySide(battle.side2)} — ${battle.era} ${battle.edition}${battle.year ? ` (${battle.year})` : ""}. ${battle.round}, ${battle.format}.`;
+    ? `Clash summary, performance analysis, technical highlights and archived bars for ${battleTitle} in ${battle.era} Prizefighter ${battle.edition}${battle.year ? ` (${battle.year})` : ""}.`
+    : `${battleTitle} — ${battle.era} ${battle.edition}${battle.year ? ` (${battle.year})` : ""}. ${battle.round}, ${battle.format}.`;
   const thumbnailUrl = battle.videoId
     ? `https://img.youtube.com/vi/${battle.videoId}/maxresdefault.jpg`
     : `${SITE_URL}/hero-archives-emblem.png`;
@@ -134,7 +142,8 @@ export default async function PrizefighterBattlePage({ params }: Props) {
           : "Awaiting Decision";
 
   const battleUrl = `${SITE_URL}/prizefighter/${slug}`;
-  const battleTitle = `${displaySide(battle.side1)} vs ${displaySide(battle.side2)}`;
+  const displaySides = getBattleDisplaySides(battle);
+  const battleTitle = displaySides.join(" vs ");
   const description = battle.clashSummary
     ? `Clash summary, performance analysis, technical highlights and archived bars for ${battleTitle} in ${battle.era} Prizefighter ${battle.edition}${battle.year ? ` (${battle.year})` : ""}.`
     : `${battleTitle} — ${battle.era} ${battle.edition}${battle.year ? ` (${battle.year})` : ""}. ${battle.round}, ${battle.format}.`;
@@ -213,8 +222,13 @@ export default async function PrizefighterBattlePage({ params }: Props) {
           <div className="space-y-12 lg:col-span-2">
             {/* Battle Header */}
             <div className="text-center">
-              <h1 className="mb-8 font-display text-5xl uppercase italic leading-tight md:text-7xl">
-                {displaySide(battle.side1)} <span className="text-brand">VS</span> {displaySide(battle.side2)}
+              <h1 className="mb-8 font-display text-3xl sm:text-5xl uppercase italic leading-[1.08] pr-1 md:text-7xl">
+                {displaySides.map((name, sideIndex) => (
+                  <Fragment key={`${name}-${sideIndex}`}>
+                    {sideIndex > 0 && <> <span className="text-brand">VS</span> </>}
+                    {name}
+                  </Fragment>
+                ))}
               </h1>
 
               <div className="group relative aspect-video overflow-hidden rounded-3xl border border-white/10 bg-zinc-900">
@@ -253,7 +267,7 @@ export default async function PrizefighterBattlePage({ params }: Props) {
             )}
 
             {/* Battle Result */}
-            <section className="rounded-3xl border border-white/5 bg-zinc-900/50 p-8">
+            <section className="rounded-3xl border border-white/5 bg-zinc-900/50 p-4 sm:p-8">
               <div className="mb-8 text-center">
                 <h2 className="font-display text-2xl uppercase italic text-white">Battle Result</h2>
                 <p className="mt-2 text-sm uppercase tracking-widest text-zinc-400">{resultSubtitle}</p>
@@ -267,23 +281,23 @@ export default async function PrizefighterBattlePage({ params }: Props) {
 
                   {/* MC1 Result */}
                   <div
-                    className={`relative overflow-hidden rounded-2xl border p-6 text-center md:p-8 ${
+                    className={`relative overflow-hidden rounded-2xl border p-4 text-center sm:p-6 md:p-8 ${
                       side1Won
                         ? "border-brand bg-brand/5 ring-2 ring-brand ring-offset-4 ring-offset-zinc-950"
                         : "border-white/5 bg-zinc-900/30"
                     }`}
                   >
-                    <div className="relative z-10 flex items-center justify-center gap-3">
-                      {side1Won && <Trophy size={22} className="shrink-0 text-brand" />}
+                    <div className="relative z-10 flex items-center justify-center gap-2 sm:gap-3">
+                      {side1Won && <Trophy size={18} className="shrink-0 text-brand sm:h-[22px] sm:w-[22px]" />}
                       {side1Profile ? (
                         <Link
                           href={`/mc/${side1Profile.slug}`}
-                          className="inline-block font-display text-2xl uppercase italic transition-colors hover:text-brand md:text-3xl"
+                          className="inline-block font-display text-lg uppercase italic transition-colors hover:text-brand sm:text-2xl md:text-3xl"
                         >
                           {displaySide(battle.side1)}
                         </Link>
                       ) : (
-                        <span className="font-display text-2xl uppercase italic md:text-3xl">
+                        <span className="font-display text-lg uppercase italic sm:text-2xl md:text-3xl">
                           {displaySide(battle.side1)}
                         </span>
                       )}
@@ -292,23 +306,23 @@ export default async function PrizefighterBattlePage({ params }: Props) {
 
                   {/* MC2 Result */}
                   <div
-                    className={`relative overflow-hidden rounded-2xl border p-6 text-center md:p-8 ${
+                    className={`relative overflow-hidden rounded-2xl border p-4 text-center sm:p-6 md:p-8 ${
                       side2Won
                         ? "border-brand bg-brand/5 ring-2 ring-brand ring-offset-4 ring-offset-zinc-950"
                         : "border-white/5 bg-zinc-900/30"
                     }`}
                   >
-                    <div className="relative z-10 flex items-center justify-center gap-3">
-                      {side2Won && <Trophy size={22} className="shrink-0 text-brand" />}
+                    <div className="relative z-10 flex items-center justify-center gap-2 sm:gap-3">
+                      {side2Won && <Trophy size={18} className="shrink-0 text-brand sm:h-[22px] sm:w-[22px]" />}
                       {side2Profile ? (
                         <Link
                           href={`/mc/${side2Profile.slug}`}
-                          className="inline-block font-display text-2xl uppercase italic transition-colors hover:text-brand md:text-3xl"
+                          className="inline-block font-display text-lg uppercase italic transition-colors hover:text-brand sm:text-2xl md:text-3xl"
                         >
                           {displaySide(battle.side2)}
                         </Link>
                       ) : (
-                        <span className="font-display text-2xl uppercase italic md:text-3xl">
+                        <span className="font-display text-lg uppercase italic sm:text-2xl md:text-3xl">
                           {displaySide(battle.side2)}
                         </span>
                       )}
@@ -370,7 +384,7 @@ export default async function PrizefighterBattlePage({ params }: Props) {
                     {orderedPerformanceAnalysis.map((analysis) => (
                       <article
                         key={analysis.performer}
-                        className="rounded-2xl border border-white/5 bg-zinc-950/50 p-6"
+                        className="rounded-2xl border border-white/5 bg-zinc-950/50 p-4 sm:p-6"
                       >
                         <h4 className="mb-4 font-display text-lg uppercase italic text-brand">
                           {getArchiveMcName(analysis.performer)}
@@ -405,7 +419,7 @@ export default async function PrizefighterBattlePage({ params }: Props) {
                       {orderedPerformanceAnalysis.map((analysis) => (
                         <div
                           key={analysis.performer}
-                          className="rounded-2xl border border-white/5 bg-zinc-950/50 p-6"
+                          className="rounded-2xl border border-white/5 bg-zinc-950/50 p-4 sm:p-6"
                         >
                           <h4 className="mb-4 font-display text-lg uppercase italic text-brand">
                             {getArchiveMcName(analysis.performer)}
@@ -433,7 +447,7 @@ export default async function PrizefighterBattlePage({ params }: Props) {
                     {orderedBarEntries.map(([performer, bars]) => (
                       <article
                         key={performer}
-                        className="rounded-2xl border border-white/5 bg-zinc-950/50 p-6"
+                        className="rounded-2xl border border-white/5 bg-zinc-950/50 p-4 sm:p-6"
                       >
                         <h4 className="mb-5 font-display text-lg uppercase italic text-brand">{performer}</h4>
                         <div className="space-y-5">
@@ -462,7 +476,7 @@ export default async function PrizefighterBattlePage({ params }: Props) {
                   (battle.oddMoments && battle.oddMoments.length > 0)) && (
                   <div className="mt-10 border-t border-white/10 pt-8 text-left">
                     <h3 className="mb-6 font-display text-xl uppercase italic text-white">Clash Highlights</h3>
-                    <div className="rounded-2xl border border-white/5 bg-zinc-950/50 p-6">
+                    <div className="rounded-2xl border border-white/5 bg-zinc-950/50 p-4 sm:p-6">
                       <ul className="list-inside list-disc space-y-3 font-light leading-relaxed text-zinc-300">
                         {[...(battle.coolMoments ?? []), ...(battle.oddMoments ?? [])].map((moment, idx) => (
                           <li key={idx} className="pl-2 marker:text-brand">
@@ -477,7 +491,7 @@ export default async function PrizefighterBattlePage({ params }: Props) {
               {hasArchiveData && battle.postBattleContext && (
                 <div className="mt-10 border-t border-white/10 pt-8 text-left">
                   <h3 className="mb-6 font-display text-xl uppercase italic text-white">Post-Battle Context</h3>
-                  <div className="rounded-2xl border border-white/5 bg-zinc-950/50 p-6">
+                  <div className="rounded-2xl border border-white/5 bg-zinc-950/50 p-4 sm:p-6">
                     <p className="whitespace-pre-wrap font-light leading-relaxed text-zinc-300">
                       {battle.postBattleContext}
                     </p>
@@ -488,7 +502,7 @@ export default async function PrizefighterBattlePage({ params }: Props) {
               {hasArchiveData && battle.judgementSummary && (
                 <div className="mt-10 border-t border-white/10 pt-8 text-left">
                   <h3 className="mb-6 font-display text-xl uppercase italic text-white">Judgement Summary</h3>
-                  <div className="rounded-2xl border border-white/5 bg-zinc-950/50 p-6">
+                  <div className="rounded-2xl border border-white/5 bg-zinc-950/50 p-4 sm:p-6">
                     <p className="mb-3 font-bold text-brand">{battle.judgementSummary.verdict}</p>
                     <p className="font-light leading-relaxed text-zinc-300">{battle.judgementSummary.summary}</p>
                   </div>
@@ -499,7 +513,7 @@ export default async function PrizefighterBattlePage({ params }: Props) {
 
           {/* Sidebar */}
           <div className="space-y-8">
-            <div className="rounded-3xl border border-white/5 bg-zinc-900/50 p-8">
+            <div className="rounded-3xl border border-white/5 bg-zinc-900/50 p-5 sm:p-8">
               <h3 className="mb-6 font-display text-xl uppercase italic text-white">Battle Stats</h3>
               <div className="space-y-4">
                 <div className="flex items-center justify-between border-b border-white/5 py-3">
@@ -579,7 +593,7 @@ export default async function PrizefighterBattlePage({ params }: Props) {
                   <ArrowLeft size={14} /> Previous battle
                 </span>
                 <span className="font-display text-lg uppercase italic text-zinc-200">
-                  {displaySide(previous.side1)} vs {displaySide(previous.side2)}
+                  {formatPrizefighterBattleTitle(previous)}
                 </span>
               </Link>
             ) : (
@@ -594,7 +608,7 @@ export default async function PrizefighterBattlePage({ params }: Props) {
                   Next battle <ArrowRight size={14} />
                 </span>
                 <span className="font-display text-lg uppercase italic text-zinc-200">
-                  {displaySide(next.side1)} vs {displaySide(next.side2)}
+                  {formatPrizefighterBattleTitle(next)}
                 </span>
               </Link>
             )}

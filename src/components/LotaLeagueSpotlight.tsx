@@ -22,8 +22,8 @@ export default function LotaLeagueSpotlight() {
 
       <div className="relative mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
         <div className="mb-10">
-          <h2 className="font-display text-4xl italic uppercase leading-none text-white sm:text-5xl lg:text-[3.25rem] xl:text-6xl">
-            Lord of the Archives <span className="text-brand">League Table</span>
+          <h2 className="font-display text-3xl italic uppercase leading-[1.1] pr-1 text-white sm:text-5xl lg:text-[3.25rem] xl:text-6xl">
+            Lord of the Archives{" "}<span className="text-brand">League Table</span>
           </h2>
           <p className="mt-5 max-w-2xl text-sm leading-relaxed text-zinc-400 sm:text-base">
             A unified performance table standardizing verified UK battle rap results. Wins earn three points with a one-point deduction for losses to reward clinical win records, with standings trackable by points, total views, and win ratio. Explore full standings in the <Link href="/lota-league" className="text-zinc-200 underline decoration-white/20 underline-offset-4 hover:text-brand hover:decoration-brand transition-colors">unified LOTA League Table</Link>.
@@ -44,7 +44,11 @@ export default function LotaLeagueSpotlight() {
                 {mc.hasImage && (
                   <img
                     src={mc.image}
-                    srcSet={`${mc.image.replace(/\.webp$/i, "-160.webp")} 160w, ${mc.image.replace(/\.webp$/i, "-400.webp")} 400w, ${mc.image} 800w`}
+                    srcSet={
+                      mc.image.toLowerCase().endsWith(".webp")
+                        ? `${mc.image.replace(/\.webp$/i, "-160.webp")} 160w, ${mc.image.replace(/\.webp$/i, "-400.webp")} 400w, ${mc.image} 800w`
+                        : undefined
+                    }
                     sizes="(min-width: 1280px) 288px, (min-width: 640px) 50vw, 100vw"
                     alt={mc.name}
                     loading="lazy"

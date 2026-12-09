@@ -42,7 +42,7 @@ const leagues = [
   { name: "Don’t Flop", href: "/dont-flop", count: "1,277", logo: "/assets/leagues/dont-flop-logo.png" },
   { name: "PenGame", href: "/pengame", count: "450+", logo: "/assets/leagues/pengame-logo.png" },
   { name: "King of the Ronalds", href: "/king-of-the-ronalds", count: "270+", logo: "/assets/leagues/king-of-the-ronalds-logo.png" },
-  { name: "Prizefighter", href: "/prizefighter", count: "60+", logo: "/assets/leagues/prizefighter-logo.png" },
+  { name: "Prizefighter", href: "/prizefighter", count: "135+", logo: "/assets/leagues/prizefighter-logo.png" },
   { name: "Clash Money", href: "/clash-money", count: "110+", logo: "/assets/leagues/clash-money-logo.png" },
   { name: "Lord of the Mics", href: "/lord-of-the-mics", count: "60+", logo: "/assets/leagues/lord-of-the-mics-logo.png" },
   { name: "Gzone", href: "/gzone", count: "30+", logo: "/assets/leagues/gzone-logo.png" },
@@ -96,6 +96,7 @@ export default function Navbar() {
   };
 
   const isLeagueActive = [
+    "/dont-flop",
     "/pengame",
     "/league",
     "/king-of-the-ronalds",
@@ -104,6 +105,7 @@ export default function Navbar() {
     "/lord-of-the-mics",
     "/gzone",
     "/talk-is-cheap",
+    "/urban-roosters-uk",
   ].some((path) => pathname === path || pathname.startsWith(`${path}/`));
 
   const isVaultActive = [
@@ -160,10 +162,10 @@ export default function Navbar() {
               <Link
                 href="/#hero-archives"
                 onClick={handleScrollToLeagues}
-                className={`flex items-center gap-1.5 rounded-xl px-3.5 py-2 text-xs font-bold uppercase tracking-wider transition-all ${
+                className={`flex items-center gap-1.5 px-3 py-2 text-xs font-bold uppercase tracking-wider transition-colors ${
                   isLeagueActive || leaguesOpen
-                    ? "border border-brand/40 bg-brand/15 text-brand shadow-[0_0_15px_rgba(242,125,38,0.2)]"
-                    : "border border-transparent text-zinc-300 hover:border-white/10 hover:bg-white/5 hover:text-white"
+                    ? "text-brand"
+                    : "text-zinc-300 hover:text-brand"
                 }`}
               >
                 <span>Leagues</span>
@@ -210,10 +212,10 @@ export default function Navbar() {
             {/* 2. LOTA League */}
             <Link
               href="/lota-league"
-              className={`flex items-center gap-1.5 rounded-xl px-3.5 py-2 text-xs font-bold uppercase tracking-wider transition-all ${
+              className={`flex items-center gap-1.5 px-3 py-2 text-xs font-bold uppercase tracking-wider transition-colors ${
                 pathname === "/lota-league"
-                  ? "border border-brand/40 bg-brand/15 text-brand shadow-[0_0_15px_rgba(242,125,38,0.2)]"
-                  : "border border-transparent text-zinc-300 hover:border-white/10 hover:bg-white/5 hover:text-white"
+                  ? "text-brand"
+                  : "text-zinc-300 hover:text-brand"
               }`}
             >
               <Trophy size={14} className="text-brand" />
@@ -223,10 +225,10 @@ export default function Navbar() {
             {/* 3. Artists (MCs) */}
             <Link
               href="/mcs"
-              className={`flex items-center gap-1.5 rounded-xl px-3.5 py-2 text-xs font-bold uppercase tracking-wider transition-all ${
+              className={`flex items-center gap-1.5 px-3 py-2 text-xs font-bold uppercase tracking-wider transition-colors ${
                 pathname === "/mcs" || pathname.startsWith("/mc/")
-                  ? "border border-brand/40 bg-brand/15 text-brand shadow-[0_0_15px_rgba(242,125,38,0.2)]"
-                  : "border border-transparent text-zinc-300 hover:border-white/10 hover:bg-white/5 hover:text-white"
+                  ? "text-brand"
+                  : "text-zinc-300 hover:text-brand"
               }`}
             >
               <Users size={14} className="text-brand" />
@@ -236,10 +238,10 @@ export default function Navbar() {
             {/* 4. News & Guides */}
             <Link
               href="/news"
-              className={`flex items-center gap-1.5 rounded-xl px-3.5 py-2 text-xs font-bold uppercase tracking-wider transition-all ${
+              className={`flex items-center gap-1.5 px-3 py-2 text-xs font-bold uppercase tracking-wider transition-colors ${
                 pathname === "/news" || pathname.startsWith("/news/")
-                  ? "border border-brand/40 bg-brand/15 text-brand shadow-[0_0_15px_rgba(242,125,38,0.2)]"
-                  : "border border-transparent text-zinc-300 hover:border-white/10 hover:bg-white/5 hover:text-white"
+                  ? "text-brand"
+                  : "text-zinc-300 hover:text-brand"
               }`}
             >
               <Newspaper size={14} className="text-brand" />
@@ -255,10 +257,10 @@ export default function Navbar() {
               <button
                 type="button"
                 onClick={() => setVaultOpen(!vaultOpen)}
-                className={`flex items-center gap-1.5 rounded-xl px-3.5 py-2 text-xs font-bold uppercase tracking-wider transition-all ${
+                className={`flex items-center gap-1.5 px-3 py-2 text-xs font-bold uppercase tracking-wider transition-colors ${
                   isVaultActive || vaultOpen
-                    ? "border border-brand/40 bg-brand/15 text-brand shadow-[0_0_15px_rgba(242,125,38,0.2)]"
-                    : "border border-transparent text-zinc-300 hover:border-white/10 hover:bg-white/5 hover:text-white"
+                    ? "text-brand"
+                    : "text-zinc-300 hover:text-brand"
                 }`}
               >
                 <span>Extra</span>
@@ -337,12 +339,21 @@ export default function Navbar() {
       {/* Mobile Drawer */}
       <AnimatePresence>
         {isOpen && (
-          <motion.div
-            initial={{ opacity: 0, y: -15 }}
-            animate={{ opacity: 1, y: 0 }}
-            exit={{ opacity: 0, y: -15 }}
-            className="lg:hidden mt-2 border border-white/10 bg-black/95 rounded-2xl shadow-2xl p-4 max-h-[85vh] overflow-y-auto"
-          >
+          <>
+            <motion.div
+              initial={{ opacity: 0 }}
+              animate={{ opacity: 1 }}
+              exit={{ opacity: 0 }}
+              onClick={() => setIsOpen(false)}
+              aria-hidden="true"
+              className="lg:hidden fixed inset-0 -z-10 bg-black/85 backdrop-blur-md"
+            />
+            <motion.div
+              initial={{ opacity: 0, y: -15 }}
+              animate={{ opacity: 1, y: 0 }}
+              exit={{ opacity: 0, y: -15 }}
+              className="lg:hidden relative mt-2 border border-white/15 bg-zinc-950 rounded-2xl shadow-2xl p-4 max-h-[82vh] overflow-y-auto"
+            >
             <div className="space-y-4">
               {/* Primary Direct Links */}
               <div className="grid grid-cols-3 gap-2">
@@ -433,6 +444,7 @@ export default function Navbar() {
               </div>
             </div>
           </motion.div>
+          </>
         )}
       </AnimatePresence>
     </nav>
