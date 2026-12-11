@@ -183,7 +183,7 @@ const catalogueBattles: ArchiveBattle[] = [
       archiveHref: "/prizefighter",
       battleHref: `/prizefighter/${battle.slug}`,
       videoUrl: battle.videoId ? `https://www.youtube.com/watch?v=${battle.videoId}` : undefined,
-      views: battle.views,
+      views: typeof battle.views === 'string' ? parseViewCount(battle.views) : battle.views,
       winner,
       note: battle.judgementSummary?.verdict ?? (winner ? `${getArchiveMcName(winner)} wins` : "Result not recorded"),
     };

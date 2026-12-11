@@ -1,0 +1,221 @@
+.timeline {
+  position: relative;
+  background: #060607;
+  color: white;
+  padding-block: clamp(40px, 5vw, 80px);
+  border-bottom: 1px solid #ffd70038;
+  --gold: #ffd700;
+}
+.heading, .controls, .banner p, .links, .links a, .match {
+  display: flex;
+  align-items: center;
+}
+.heading {
+  justify-content: space-between;
+  gap: 12px;
+  margin-bottom: clamp(24px, 3vw, 40px);
+}
+.heading h2, .banner h3 {
+  font: 400 clamp(32px, 4.6vw, 62px)/1.1 var(--font-anton), sans-serif;
+  text-transform: uppercase;
+  transform: skewX(-9deg);
+  padding-left: .08em;
+}
+.heading h2 span, .controls b, .banner svg, .links a:first-child { color: var(--gold); }
+.controls { gap: 8px; }
+.controls > span {
+  color: #aaaab0;
+  font: 600 13px ui-monospace, monospace;
+  margin-right: 12px;
+}
+.timeline button { cursor: pointer; }
+.timeline :is(a, button):focus-visible { outline: 2px solid var(--gold); outline-offset: 3px; }
+.controls button {
+  display: grid;
+  place-items: center;
+  width: 42px;
+  height: 42px;
+  border: 1px solid #fff3;
+  border-radius: 50%;
+  transition: color .2s, background .2s;
+}
+.controls button:hover { background: var(--gold); color: black; }
+.layout {
+  display: grid;
+  grid-template-columns: minmax(285px, 29%) minmax(0, 1fr);
+  gap: clamp(28px, 4.5vw, 68px);
+  align-items: start;
+}
+.years {
+  display: grid;
+  position: relative;
+  padding-left: 22px;
+  grid-auto-rows: clamp(55px, 4.9vw, 65px);
+}
+.years::before {
+  content: "";
+  position: absolute;
+  left: 5px;
+  width: 1px;
+  top: 5.55%;
+  bottom: 5.55%;
+  background: #414145;
+}
+.years button {
+  position: relative;
+  display: flex;
+  align-items: center;
+  gap: clamp(10px, 1.3vw, 22px);
+  padding-inline: 17px;
+  background: transparent;
+  color: #c8c8ce;
+  text-align: left;
+  border-bottom: 1px solid #ffffff17;
+  transition: color .2s, background .2s;
+}
+.years button::before {
+  content: "";
+  position: absolute;
+  left: -21px;
+  width: 9px;
+  height: 9px;
+  border-radius: 50%;
+  background: #0c0c0f;
+  border: 2px solid #626269;
+}
+.years button span { font: bold 14px ui-monospace, monospace; color: #aaaab0; }
+.years button strong { font-size: clamp(14px, 1.2vw, 16px); font-weight: 600; }
+.years button svg { margin-left: auto; flex-shrink: 0; visibility: hidden; }
+.years button[aria-selected="false"]:hover, .years button[aria-selected="false"]:hover span { color: white; }
+.years [aria-selected="true"] {
+  color: var(--gold);
+  background: linear-gradient(90deg,#ffd70020,transparent);
+  border-color: #ffd70050;
+}
+.years [aria-selected="true"] span { color: inherit; }
+.years [aria-selected="true"] svg { visibility: visible; }
+.years [aria-selected="true"]::before {
+  background: var(--gold);
+  border-color: var(--gold);
+  box-shadow: 0 0 0 4px #060607, 0 0 0 5px #ffd70085;
+}
+.panel {
+  --inset: clamp(20px, 2.4vw, 36px);
+  border: 1px solid #ffffff26;
+  background: #101012;
+  border-radius: 6px;
+  overflow: hidden;
+}
+.banner {
+  position: relative;
+  isolation: isolate;
+  padding: 26px 29% 26px var(--inset);
+  border-bottom: 1px solid #ffffff1f;
+  background:
+    radial-gradient(ellipse 39% 160% at 89% 42%, color-mix(in srgb, var(--accent) 42%, transparent), transparent),
+    #161618;
+}
+.banner::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  z-index: -1;
+  background:
+    url("/assets/branding/grain.svg"),
+    repeating-radial-gradient(circle at 85% 50%, transparent 0 8px, #ffffff42 9px, transparent 10px 15px);
+  background-blend-mode: overlay;
+  mix-blend-mode: overlay;
+  opacity: .65;
+}
+.banner img {
+  position: absolute;
+  right: 4%;
+  width: 22%;
+  top: 12%;
+  height: 76%;
+  object-fit: contain;
+  filter: drop-shadow(0 6px 10px #0006);
+}
+.panel[id="history-uruk"] .banner img {
+  height: auto;
+  top: 50%;
+  transform: translateY(-50%);
+  border-radius: 50%;
+  width: min(22%, 118px);
+}
+.banner p { gap: 7px; color: #d8d8df; font-size: 13px; }
+.banner p svg { flex-shrink: 0; }
+.banner h3 {
+  margin: 12px 0 16px;
+  font-size: clamp(32px, 3.45vw, 48px);
+  text-wrap: balance;
+}
+.links { gap: 12px 22px; flex-wrap: wrap; font-size: 14px; font-weight: 600; }
+.links a { gap: 6px; }
+.story {
+  margin: 20px var(--inset);
+  font-size: 15px;
+  line-height: 1.65;
+  color: #d4d4da;
+}
+.battles { margin: 0 var(--inset) 14px; }
+.battles li {
+  display: grid;
+  grid-template-columns: 42px 29% 1fr;
+  align-items: center;
+  gap: 14px;
+  min-height: 46px;
+  border-top: 1px solid #fff2;
+  font-size: 13px;
+  color: #bcbcc5;
+}
+.battles time { color: var(--gold); font: bold 13px ui-monospace, monospace; }
+.match {
+  justify-content: space-between;
+  gap: 10px;
+  color: white;
+  font-size: 14px;
+  font-weight: 600;
+  padding-block: 11px;
+}
+.match svg { flex-shrink: 0; color: #9999a2; }
+.panel a:hover, .match:hover svg { color: var(--gold); }
+.panel a:hover { text-decoration: underline; text-underline-offset: 4px; }
+@media (width < 900px) {
+  .layout { grid-template-columns: 1fr; gap: 20px; }
+  .years { grid-auto-rows: 54px; grid-auto-flow: column; grid-auto-columns: 1fr; padding: 0; }
+  .years::before { left: 5.55%; right: 5.55%; top: 40px; bottom: auto; width: auto; height: 1px; }
+  .years button, .years [aria-selected="true"] {
+    justify-content: center;
+    border: none;
+    background: transparent;
+    padding: 0 0 26px;
+    color: var(--gold);
+  }
+  .years button::before { top: 36px; left: calc(50% - 4.5px); }
+  .years button span { font-size: clamp(11px, 2.9vw, 14px); }
+  .years button[aria-selected="true"] span { color: var(--gold); }
+  .years button strong, .years button svg { display: none; }
+}
+@media (width < 600px) {
+  .heading { margin-bottom: 18px; }
+  .heading h2 { font-size: clamp(24px, 7.6vw, 34px); }
+  .controls > span { position: absolute; clip-path: inset(50%); width: 1px; height: 1px; overflow: hidden; }
+  .controls { gap: 6px; }
+  .controls button { width: 36px; height: 36px; }
+  .panel { --inset: 16px; }
+  .banner { padding-block: 20px; }
+  .banner h3 { font-size: clamp(26px, 7.6vw, 34px); }
+  .banner p { font-size: 11px; }
+  .links { font-size: 12px; gap: 10px; }
+  .story { margin-block: 16px; font-size: 14px; }
+  .battles li { grid-template-columns: 36px 1fr; gap: 3px 8px; padding-block: 11px; font-size: 12px; }
+  .battles time { font-size: 12px; }
+  .match { grid-column: 1 / -1; padding-block: 0; }
+}
+@media (prefers-reduced-motion: no-preference) {
+  .panel:not([hidden]) { animation: showLeague .25s ease-out; }
+  @keyframes showLeague {
+    from { opacity: .35; transform: translateY(5px); }
+  }
+}

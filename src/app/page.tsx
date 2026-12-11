@@ -1,21 +1,20 @@
 import type { Metadata } from "next";
 import IntroVideo from "../components/IntroVideo";
-import LotaLeagueSpotlight from "../components/LotaLeagueSpotlight";
-import PeopleChampionSpotlight from "../components/PeopleChampionSpotlight";
+import HomeRankings from "../components/HomeRankings";
+
+const description = "Search UK battle rap and grime clashes by MC, matchup or league. Watch the footage, check results and explore battle histories from 2004 onwards.";
 
 export const metadata: Metadata = {
   title: {
     absolute: "UK Rap Battle Archive | Results, History & Stats | Lord of the Archives",
   },
-  description:
-    "Explore the definitive UK rap battle archive. Search 866 indexed clashes, 540+ MC combat records, verified league tables, and video archives across 7 eras.",
+  description,
   alternates: {
     canonical: "https://www.lordofthearchives.co.uk/",
   },
   openGraph: {
     title: "UK Rap Battle Archive | Results, History & Stats | Lord of the Archives",
-    description:
-      "Explore the definitive UK rap battle archive. Search 866 indexed clashes, 540+ MC combat records, verified league tables, and video archives across 7 eras.",
+    description,
     url: "https://www.lordofthearchives.co.uk/",
     siteName: "Lord of the Archives",
     type: "website",
@@ -31,8 +30,7 @@ export const metadata: Metadata = {
   twitter: {
     card: "summary_large_image",
     title: "UK Rap Battle Archive | Results, History & Stats | Lord of the Archives",
-    description:
-      "Explore the definitive UK rap battle archive. Search 866 indexed clashes, 540+ MC combat records, verified league tables, and video archives across 7 eras.",
+    description,
     images: ["https://www.lordofthearchives.co.uk/hero-archives-emblem.png"],
   },
 };
@@ -45,8 +43,7 @@ const homeSchema = {
       "@id": "https://www.lordofthearchives.co.uk/#collection",
       "url": "https://www.lordofthearchives.co.uk/",
       "name": "UK Rap Battle Archive & Statistics",
-      "description":
-        "The definitive historical record of UK rap battle culture spanning 866 indexed battles, 540+ MC profiles, and official league tables.",
+      "description": description,
       "isPartOf": {
         "@type": "WebSite",
         "@id": "https://www.lordofthearchives.co.uk/#website",
@@ -74,8 +71,7 @@ export default function HomePage() {
         dangerouslySetInnerHTML={{ __html: JSON.stringify(homeSchema) }}
       />
       <IntroVideo />
-      <PeopleChampionSpotlight />
-      <LotaLeagueSpotlight />
+      <HomeRankings />
     </main>
   );
 }
