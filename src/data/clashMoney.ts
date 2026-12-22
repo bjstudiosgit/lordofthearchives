@@ -1,5 +1,8 @@
 import clashMoneyJson from "./clashMoneyData.json";
 import { getArchiveMcHref, getArchiveMcId, getClashMoneyMcHref, getClashMoneyMcId } from "./archiveMcProfiles";
+import { clashMoneyClashData, getClashMoneyClashData, type ClashMoneyClashRecord } from "./clashMoneyClashData";
+
+export * from "./clashMoneyClashData";
 
 export interface ClashMoneyBattle {
   id: string;

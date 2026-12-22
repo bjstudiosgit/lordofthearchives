@@ -16,7 +16,7 @@ import {
   LeagueEventSection,
 } from "../../components/league";
 
-type Entry = { slug: string; title: string; sides: string[][]; date: string; views?: number };
+type Entry = { slug: string; title: string; sides: string[][]; date: string; views?: number; archiveStatus?: "complete" | "in-progress" };
 const pageSize = 40;
 const pageButton =
   "inline-flex items-center gap-1 rounded-xl border border-white/10 bg-zinc-900/40 px-3 py-2 text-sm text-zinc-200 transition-colors hover:border-brand/60 hover:text-brand focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-brand/60 disabled:pointer-events-none disabled:opacity-30 sm:px-4";
@@ -127,7 +127,7 @@ export default function BattleCatalogue({ battles, mcLinks }: { battles: Entry[]
                 title="YouTube publication date"
               />
               <BattleViewsCell label={formatViewCount(battle.views, "\u2014")} />
-              <BattleStatusCell status="Catalogued" />
+              <BattleStatusCell status={battle.archiveStatus === "complete" ? "Archived" : "Catalogued"} />
             </BattleArchiveRow>
           );
         })}

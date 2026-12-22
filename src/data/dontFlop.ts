@@ -1,5 +1,17 @@
 import data from "./dontFlopData.json";
 import views from "./archiveVideoViews.json";
-export const dontFlopBattles = data.map(battle => ({
-  ...battle, views: (views as Record<string, number>)[battle.videoId],
-}));
+import { dontFlopClashData, getDontFlopClashData } from "./dontFlopClashData";
+
+export * from "./dontFlopClashData";
+
+export const dontFlopBattles = data.map((battle) => {
+  const clashRecord = dontFlopClashData[battle.slug];
+  return {
+    ...battle,
+    views: (views as Record<string, number>)[battle.videoId],
+    ...clashRecord,
+    date: clashRecord?.date ?? battle.date,
+  };
+});
+
+export { getDontFlopClashData };

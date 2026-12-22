@@ -5425,41 +5425,4799 @@ prizefighterClashData["ozone-season-5-dj-edition-2025-wisa-vs-lukie-genna-openin
     "With this unanimous opening-round victory, Bristol's Wisa marched into the Prizefighter Season 5 (DJ Edition) Group 1 Semi-Final to face the winner of Blakey Boy vs Yuri Stevens. Despite exiting the singles bracket as the tournament's youngest and least experienced DJ, Birmingham's Lukie Genna had the last laugh on Finals Night—returning to storm the Season 5 8-DJ Rumble via sudden-death tiebreaker against Yuri Stevens to bring the Rumble trophy home to Birmingham.",
 };
 
+prizefighterClashData["classic-prizefighter-6-2015-gdot-vs-strika-opening-round"] = {
+  winner: "GDot",
+  resultSource: "official",
+  host: "DJ Big Mikee (Silk City Radio)",
+  judgementSummary: {
+    verdict: "GDot wins (Official Classic Prizefighter 6 Opening Round Advancement)",
+    summary:
+      "GDot advanced from this three-round Silk City Radio opening clash into the Classic Prizefighter 6 Semi-Final against Adon (and ultimately the Final against Flawzz). Across three rounds of alternating 16-bar exchanges filmed by Playback Visuals, both MCs traded relentless personal angles and drew multiple studio reloads, but GDot's sharper football/name wordplay, tighter rhythmic pockets, and relentless targeting of Strika's real name (Sam), Highlife crew, and girlfriend Jade Hill earned the biggest room reactions of the clash—including a double-reloaded Round 2 FIFA/Chucky/Planet of the Apes verse that left the studio in bits.",
+  },
+  clashSummary:
+    "Classic Prizefighter 6 opened on Silk City Radio with Birmingham MCs GDOT and STRIKA going toe-to-toe across three fierce rounds of back-to-back 16-bar grime warfare hosted by DJ Big Mikee and filmed by Playback Visuals. Both MCs arrived armed with deep personal research—Strika addressing GDot as 'Mr. Smith' and attacking his appearance, voice, and finances, while GDot immediately stripped away his opponent's stage name to target 'Sam,' his girlfriend Jade Hill, his Highlife affiliation, and his boxing background. With Big Mikee keeping the wheel-ups rolling and shoutouts flying out to Jamz on production, DJ Tiaxim, Angry Kid, and listeners locked in at HMP Winson Green, the opening-round clash set an unapologetically raw, no-holds-barred tone for the entire Prizefighter 6 tournament.\n\nRound one exploded from the very first bar. GDot set the pace with tight football-themed name flips ('If you're a Striker, where are your punchlines?... Striker, I offend in the battle / Striker, I defend with the tackle') and dropped Jade Hill's name inside his opening 16. Strika fired straight back with an aggressive 'Oy, oy, Mr. Smith!' opening that earned an instant early studio wheel-up before firing off typewriter, Pied Piper, and Knight Rider bars. GDot immediately snatched the momentum back on his second 16—triggering 'First blood!' and a roaring reload with his 'dead chat / fed chat / You're not a Striker cause you get left back / Now you're caught in a death trap' sequence, pausing to plug his Twitter (@GDot121) before closing with a double-punch football relegation scheme that left the studio in bits. Strika answered with a reloaded round mocking GDot's household and claiming he had 'never seen a bag,' only for GDot to close Round 1 with another reloaded 16 ('Levels!') featuring his savage 'no Listerine / Decorated her face like a Christmas tree' Jade Hill closer. Strika ended the round attacking GDot's lack of tracks and stats alongside a twice-reloaded 'five Tesco bags' shock hook, though a brief stumble at the very end cost him momentum.\n\nRound two raised the temperature even further over a nasty Jamz instrumental. GDot locked straight into the pocket with 'Consistent bars in great form / When I rain on you with a great storm' before launching into a reloaded P Money homage ('I'ma peel this fruit, no tropical / Metaphorical, I'll body you and it's horrible / I'm the one Smith with the eyes of the Oracle / It's rhetorical if you ask, I'm unstoppable / I'll smash your jaw because you're droppable... Striker winning a clash is not logical') that drew nods across the booth ('Okay, okay, I'll give him that'). Strika hit back with a wheel-up of his own, roasting GDot's head shape and calling him a 'retarded Dot Rotten' before dropping Silk City and Big Mikee name-checks. Then came the defining verse of the entire clash: GDot launched into a double-reloaded demolition opening with 'You get murked by your mum on FIFA / A sket, a benefit breeder / Drinking Stella and wearing Fila' and escalating into 'Eager, sucked off Chucky and made him a leader / Planet of the Apes, you're a wannabe Caesar!'—drawing yells of 'Stop it! Man said 3-0 first half!' and even prompting a studio interruption telling Ash to stop gassing him up and keep the camera shots tight. Strika rallied well with an American Dad 'chin like Stan Smith' reload, but GDot immediately wheeled up again with his 'You're not a Striker, you're just Sam / Everyday wanking, eating Spam' verse and 'Your hairline makes you look 38' closer, while Strika slightly stumbled on the handover at the end of his final Round 2 16.\n\nRound three saw Strika open aggressively before finding his strongest rhythm of the clash on his second 16—earning a big 'Sticky!' reload with a self-deprecating nose flip ('I have a big nose, but your face looks like you got a dildo stuck to ya'), a pizza-dough punchline, and a sharp 'sounding like Shorty from BBK / dragged out your whip like GTA' run. GDot briefly paused to adjust to an unusual beat switch ('let me come again, this beat is weird, man'), then locked straight back in for a reload with relentless Sam/Jade/Highlife disses ('You're a youngster, I thought that you wasn't / I thought you was a middle-aged Russian... Jade gave you the clap, no applause / You're the lowlife trying to rep Highlife!'). Strika earned one last wheel-up on a bizarrely funny tortoise-death angle and a Firedon/wire-on flip, before GDot closed the entire clash with poise and control ('I don't wanna hear no talk about views / When I watched your vids all I saw was a bruise / You will still lose when the public choose!'). Big Mikee praised both MCs for bringing 'levels'—with GDot taking the official opening-round victory to advance into the Classic Prizefighter 6 Semi-Final against Adon.",
+  performanceAnalysis: [
+    {
+      performer: "GDot",
+      overview:
+        "GDot delivered a clinical, high-impact Classic Prizefighter performance built on crisp diction, relentless personal angles, and superior beat control. Rather than relying purely on shock value, GDot consistently structured his 16s around tight phonetic patterns, football wordplay on Strika's name, and surgical personal jabs aimed at Sam, Jade Hill, and Highlife. Earning multiple decisive wheel-ups across all three rounds—most memorably his double-reloaded Round 2 FIFA/Chucky/Caesar demolition—GDot showed exactly why he would go on to reach the Prizefighter 6 Final.",
+      lyricalThemes:
+        "Football wordplay on Strika's name ('where are your punchlines', 'offend/defend with the tackle', 'not a Striker cause you get left back', 'relegating'); real-name 'Sam' angles (living with his nan, eating Spam, hairline looking 38, quitting boxing, 'middle-aged Russian'); relentless Jade Hill disses ('no Listerine / Christmas tree', 'Force Anakin', 'clap, no applause'); Matrix 'Mr. Smith / Oracle' flip; Chucky/Planet of the Apes name-drop; 'lowlife trying to rep Highlife' crew flip.",
+      keyTechnicalHighlights: [
+        {
+          title: "Round 1 'Left Back / Death Trap' Football & Grime Wheel-Up",
+          description:
+            "Claimed 'First blood!' with a rapid-fire phonetic run flipping Strika's name into a football position ('You're not a Striker cause you get left back / Now you're caught in a death trap') before closing with a double-punch relegation scheme.",
+        },
+        {
+          title: "Round 2 Matrix 'Smith / Oracle' & Double-Reloaded FIFA/Caesar Demolition",
+          description:
+            "Turned Strika's 'Mr. Smith' angle into a clean Matrix scheme over Jamz's beat, then brought the studio to a standstill ('3-0 first half!') with his FIFA, Chucky, and Planet of the Apes verse.",
+        },
+        {
+          title: "Round 3 Composure & 'Lowlife / Highlife' Closing Precision",
+          description:
+            "Quickly reset on an awkward beat switch and closed the clash cleanly with layered Jade/Sam punchlines, the 'lowlife trying to rep Highlife' flip, and a poised final 16 dismissing Strika's views.",
+        },
+      ],
+    },
+    {
+      performer: "Strika",
+      overview:
+        "Strika brought fearless energy, gritty Birmingham road delivery, and a willingness to go bar-for-bar with one of the tournament's standout finalists. He opened aggressively with an immediate Round 1 reload ('Oy, oy, Mr. Smith!'), landed memorable pop-culture and grime comparisons ('retarded Dot Rotten', 'chin like Stan Smith', 'Shorty from BBK'), and produced his sharpest writing in Round 3. However, a couple of stumbles at the tail end of his Round 1 and Round 2 closer verses—combined with heavier reliance on crude shock imagery—left him trailing GDot's cleaner structure and bigger studio reactions.",
+      lyricalThemes:
+        "Real-name 'Mr. Smith' attacks; grime & pop-culture roasts ('retarded Dot Rotten', 'chin like Stan Smith', 'Shorty from BBK', 'GTA', 'Knight Rider', 'Pied Piper'); attacking GDot's finances, tracks, and stats ('never seen a bag', 'only time you hold dough's when you're making a pizza', 'write bars on a typewriter / PDA'); self-deprecating nose flip; Firedon/wire-on snitch accusation; bizarre tortoise-death personal angle.",
+      keyTechnicalHighlights: [
+        {
+          title: "Instant Round 1 'Mr. Smith' Reload & Household/Stats Angles",
+          description:
+            "Grabbed an early studio wheel-up on his opening bars and kept the pressure high by questioning GDot's track record, finances, and stats.",
+        },
+        {
+          title: "Round 2 Grime & Cartoon Roasts ('Dot Rotten' & 'Stan Smith')",
+          description:
+            "Earned back-to-back reloads with memorable visual insults comparing GDot to 'a retarded Dot Rotten' and giving him 'a chin like Stan Smith.'",
+        },
+        {
+          title: "Round 3 Best Verse — Self-Deprecating Nose Flip & 'Shorty from BBK'",
+          description:
+            "Delivered his sharpest, funniest stretch of the clash in Round 3—pre-empting his own nose ('I have a big nose, but your face looks like you got a dildo stuck to ya') before hitting the pizza-dough and Shorty from BBK/GTA sequence.",
+        },
+      ],
+    },
+  ],
+  notableBars: [
+    {
+      performer: "GDot",
+      theme: "Opening Striker Football Scheme (Round 1)",
+      bar: "All I hear is weak points and dumb lines—if you're a Striker, where are your punchlines? ... You're just a snake that don't rattle, I'm controlling the beef, no cattle / Striker, I offend in the battle, Striker, I defend with the tackle!",
+      explanation:
+        "GDot immediately set his technical standard in the opening 16 with crisp internal rhymes and football-position wordplay on Strika's name.",
+    },
+    {
+      performer: "Strika",
+      theme: "Instant Reload 'Mr. Smith' Opener (Round 1)",
+      bar: "Oy, oy, Mr. Smith! Go kill yourself, go slit your wrist! ... I know you don't like Strika, but you got no phone so you write bars on a typewriter / Coming with a rough squad like Pied Piper!",
+      explanation:
+        "Strika came out swinging with GDot's real surname and gritty grime imagery, earning the clash's first reload within seconds.",
+    },
+    {
+      performer: "GDot",
+      theme: "First Blood 'Left Back / Death Trap' Wheel-Up (Round 1)",
+      bar: "I don't know why you're coming with dead chat / Dead chat, you're a snitch talking fed chat / Head back, catch a fist, won't regret that / You're not a Striker cause you get left back—now you're caught in a death trap!",
+      explanation:
+        "Ignited a huge studio reload ('First blood! Sticky!') with a razor-sharp football double-meaning flipping 'Striker' into 'left back.'",
+    },
+    {
+      performer: "GDot",
+      theme: "Relegating / Elevating Double-Punch Closer (Round 1)",
+      bar: "Mikey, watch how I devastate him / Striker, no, I'm never waiting / When my man unite, I'm relegating / Frontline guy just demonstrating / I'm dedicated to levitating / Striker's high, not elevating!",
+      explanation:
+        "Closed out his reloaded second Round 1 16 with a relentless '-ating' flow and double-punch football relegation wordplay that left the studio in bits.",
+    },
+    {
+      performer: "Strika",
+      theme: "Household, Dad & Homeless Guy Reload (Round 1)",
+      bar: "There was about ten men in your household / Your mum was surprised you couldn't hear the slag / And if your dad hypes up, then I'll spare your dad ... You look like you're a homeless guy—I don't even know this guy!",
+      explanation:
+        "Earned a loud 'Sticky!' studio wheel-up on his second Round 1 16 by attacking GDot's household, family, and appearance.",
+    },
+    {
+      performer: "GDot",
+      theme: "Jade Hill 'Listerine / Christmas Tree' Reload (Round 1)",
+      bar: "Am I gonna murk Strika? Normal / Can't kill me cause man are immortal ... Jade loves my cum, she misses me, that's the reason she's not kissing me / Had my dick in her mouth, no Listerine—decorated her face like a Christmas tree!",
+      explanation:
+        "Drew another massive studio wheel-up ('Levels!') to close Round 1, establishing the Jade Hill personal angle that would haunt Strika all clash.",
+    },
+    {
+      performer: "Strika",
+      theme: "No Tracks / No Stats Attack (Round 1)",
+      bar: "Like yo, you ain't done no work, you ain't got no tracks / So don't come against me when you got no stats ... Don't chat about the money that you're spending when I swear down, you've never seen a bag!",
+      explanation:
+        "Strika attacked GDot's musical output and finances across Round 1 to paint himself as the more established, authentic MC.",
+    },
+    {
+      performer: "Strika",
+      theme: "Five Tesco Bags Shock Hook Reload (Round 1 Closer)",
+      bar: "If you wanna know where the guy's been for the past two years, he's been sucking on his dad's gonads ... Your head ripped your mum wide open, and that's why I'm saying that her pum's the size of five Tesco bags!",
+      explanation:
+        "Strika's crude shock-value hook drew back-to-back studio reloads to close out his final Round 1 exchange.",
+    },
+    {
+      performer: "GDot",
+      theme: "Consistent Bars in Great Form (Round 2 Opener)",
+      bar: "Consistent bars in great form / When I rain on you with a great storm / You pull dick while listening to Jay Sean / Rudeboy, you watch gay porn!",
+      explanation:
+        "GDot set the tempo immediately over Jamz's heavy Round 2 instrumental with crisp pockets and punchy 'great form / great storm' setups.",
+    },
+    {
+      performer: "GDot",
+      theme: "Full 'Peel This Fruit, No Tropical' P Money Homage (Round 2)",
+      bar: "I'ma peel this fruit, no tropical / Metaphorical, I'll body you and it's horrible / I'm the one Smith with the eyes of the Oracle / It's rhetorical if you ask, I'm unstoppable / I'll smash your jaw because you're droppable / Striker beating me in a clash is not probable / Your mum's a whore and it's laughable / Striker winning a clash is not logical!",
+      explanation:
+        "A direct homage to P Money's signature rapid-fire '-ical / -able' grime cadence—seamlessly flipping Strika's 'Mr. Smith' angle into a Matrix Oracle scheme over Jamz's beat for an instant Round 2 reload ('Okay, okay, I'll give him that!').",
+    },
+    {
+      performer: "Strika",
+      theme: "Lord of the Mics / Dot Rotten Reload (Round 2)",
+      bar: "And his face looks a spitting image of a dog's bottom / Said man are running things, but I'm not jogging / So don't think you're the Lord of the Mics, fam—you're looking like you're a retarded Dot Rotten!",
+      explanation:
+        "A punchy grime-scene insult that popped the Silk City booth and earned Strika a clean Round 2 wheel-up.",
+    },
+    {
+      performer: "Strika",
+      theme: "Silk City Gritty / Big Mikee Sticky (Round 2)",
+      bar: "Because you've got no use to Silk City / My guys will come round and straight get gritty, gritty, gritty / Don't think you're bad, fam, now don't get lippy / Like Mikey said, shit'll straight get sticky!",
+      explanation:
+        "Tied the Silk City Radio booth and host DJ Big Mikee's catchphrase straight into his Round 2 road-grime cadence.",
+    },
+    {
+      performer: "GDot",
+      theme: "Double-Reloaded FIFA, Chucky & Caesar Demolition (Round 2)",
+      bar: "You get murked by your mum on FIFA / A sket, a benefit breeder / Drinking Stella and wearing Fila / Giving blowjobs to the heroin dealer ... Begging off man for the feature / Eager, sucked off Chucky and made him a leader / Planet of the Apes, you're a wannabe Caesar!",
+      explanation:
+        "The defining moment of the clash—double-reloaded as the studio erupted ('Stop it! Man said 3-0 first half! I can't move, man, I'm in bits!'), targeting Strika's link to fellow Prizefighter 6 entrant Chucky.",
+    },
+    {
+      performer: "GDot",
+      theme: "Madeleine & Star Wars 'Force, I'm Anakin' Closer (Round 2)",
+      bar: "Try the wrong thing, you're vanishing like Madeleine / Overly having him, got Sam panicking / He loves to cross just like a mannequin / Your girl's not ready for the Force, I'm Anakin!",
+      explanation:
+        "Kept the ruthless momentum going after the double wheel-up with dark punchlines and a slick Star Wars closer aimed at Sam and Jade.",
+    },
+    {
+      performer: "Strika",
+      theme: "Stan Smith Chin Reload (Round 2)",
+      bar: "I fold punchlines so hard that you'd think they were having fights ... You're not bad, you don't slang piff—yeah, you've got a chin like Stan Smith!",
+      explanation:
+        "Strika steadied the ship after GDot's huge Round 2 verse with a sharp American Dad visual roast that earned a 'Woo! Sticky!' reload.",
+    },
+    {
+      performer: "GDot",
+      theme: "Not a Striker, Just Sam / Hairline 38 (Round 2)",
+      bar: "You're not a Striker, you're just Sam / Living with your sket of a nan / Everyday wanking, eating Spam / While your nan goes bingo, trying to lick man ... Young gun, you're not worthy, mate—your hairline makes you look 38!",
+      explanation:
+        "Stripped away Strika's tough persona with comedic real-name imagery, earning another wheel-up before closing Round 2 cleanly.",
+    },
+    {
+      performer: "GDot",
+      theme: "Nan's Coffin & 'In a Bag, No Shopping' (Round 2 Closer)",
+      bar: "That's dirty, mate / You should have knew that from early, mate / You don't trap, not built for the shotting / You're dead, here's your nan's coffin / Sam knows I'm the one who's not stopping / Cause I got it in a bag, no shopping!",
+      explanation:
+        "Punctuated a dominant Round 2 with a clean final sequence declaring the clash already wrapped up.",
+    },
+    {
+      performer: "Strika",
+      theme: "Cheap Turkeys & Robbed for Cider (Round 2)",
+      bar: "At Christmas time you eat cheap turkeys / You're getting dumped in a van, I don't mean purses ... You've got fleas and got mice inside your flat / He's pissed off cause he got robbed and can't get his cider back!",
+      explanation:
+        "Opened his final Round 2 16 with comical broke-life imagery and a sharp 'van / purses' wordplay flip.",
+    },
+    {
+      performer: "Strika",
+      theme: "Spun Like the Decks Where Mikey's At (Round 2 Closer)",
+      bar: "Yeah, it's best you go hide behind the decks where Mikey's at / You're getting spun like the decks where Mikey's at ... Your flow's well off-beat and your timing's wack / And your life's fucked up, get your life on track!",
+      explanation:
+        "Wove host DJ Big Mikee directly into his Round 2 closer while attacking GDot's flow and timing.",
+    },
+    {
+      performer: "Strika",
+      theme: "Passageway & Dead Chicken Shop (Round 3 Opener)",
+      bar: "And don't try saying that you're licking shots / Catch him on the passageway licking cocks / He's got hidden spots and got chickenpox / He gets bummed behind a dead chicken shop!",
+      explanation:
+        "Came out swinging to open Round 3 with gritty street imagery and rapid-fire internal rhymes.",
+    },
+    {
+      performer: "GDot",
+      theme: "Sam Quit Boxing / Fix or Miracle (Round 3)",
+      bar: "To your girl, I'm cold—winter / I got your girl on lock, prison / Sam quit boxing cause he got injured ... Mythical, you'll get bodied, verbal or physical / Pitiful, you're a victim, it's visual / If you win, it's a fix or miracle!",
+      explanation:
+        "Layered personal boxing research into a crisp multi-syllabic closing sequence in Round 3.",
+    },
+    {
+      performer: "Strika",
+      theme: "Nose Flip, Pizza Dough & Shorty from BBK Reload (Round 3)",
+      bar: "I don't know, mate, I have a big nose, but your face looks like you got a dildo stuck to ya ... So don't chat like you really got dough, the only time you hold dough's when you're making a pizza / And I'm sure that you're sounding like Shorty from BBK / What, he'd get a slap to the face, but I CBA / You get dragged out your whip like GTA!",
+      explanation:
+        "Strika's best verse of the entire battle—blending self-aware humour, a clever dough pun, and a spot-on Boy Better Know vocal comparison for a big Round 3 reload.",
+    },
+    {
+      performer: "Strika",
+      theme: "PDA & Spun Like the CDJ (Round 3)",
+      bar: "Get away from the mic, don't spit, you're a creepy gay / And he ain't got no phone, so he has to write bars on his PDA / So don't try to get hype on the mic, you can get spun like the CDJ ... I've come down on Prizefighter with straight-up murder, y'all!",
+      explanation:
+        "Extended his Round 3 rhyme pattern straight past the reload with a callback to GDot having no phone and classic DJ-booth wordplay.",
+    },
+    {
+      performer: "GDot",
+      theme: "Middle-Aged Russian, Clap & Lowlife/Highlife Closer (Round 3)",
+      bar: "You're a youngster, I thought that you wasn't—I thought you was a middle-aged Russian ... Jade gave you the clap, no applause / You're not ruthless when you see my knife / You're the sideman, you're for the sidelife ... You're the lowlife trying to rep Highlife!",
+      explanation:
+        "After briefly resetting on the beat switch, GDot rattled off a reloaded barrage of punchlines capped by a ruthless flip on Strika's Highlife crew.",
+    },
+    {
+      performer: "Strika",
+      theme: "Tortoise Death & Firedon / Wire-On Reload (Round 3)",
+      bar: "When my guy was mortified and he awfully cried when he found out his tortoise died—'But he's dead!' So you gotta get on with your life, mate ... My guy thinks he spits fire, but the only one he spits fire's when your crew is Firedon / He's a fed life, he's got a wire on!",
+      explanation:
+        "Closed his clash with a bizarrely hilarious personal pet angle and a sharp wordplay jab tying Firedon into a snitch accusation.",
+    },
+    {
+      performer: "GDot",
+      theme: "Final 16 Views / Public Choose Closer (Round 3)",
+      bar: "I don't wanna hear no talk about views / When I watched your vids all I saw was a bruise / Don't size me up, you can't walk in my shoes / You will still lose when the public choose!",
+      explanation:
+        "Wrapped up the opening-round clash with composure and authority, punctuating a clear advancement into the Prizefighter 6 Semi-Final.",
+    },
+  ],
+  oddMoments: [
+    "During the chaos of GDot's double-reloaded Round 2 FIFA/Chucky/Caesar verse, someone in the studio had to tell Ash on mic to stop gassing GDot up like a fan, keep his head in the camera, and make sure the Playback Visuals shots stayed tight.",
+    "At the start of Round 3's second exchange, GDot started spitting his 'Sam, lipsing your cousin' bar, immediately stopped himself ('Ah, let me come again—this beat is weird, man'), and then came back cleanly to earn a studio reload.",
+    "In Round 3, Strika unexpectedly brought up GDot crying when his pet tortoise died ('When he found out his tortoise died... so you gotta get on with your life, mate!'), drawing laughs and a final wheel-up.",
+    "Both MCs and DJ Big Mikee briefly lost track of whether GDot was on his second or third 16 in both Round 1 and Round 2 due to the sheer number of studio wheel-ups.",
+  ],
+  coolMoments: [
+    "GDot claiming 'First blood!' in Round 1 with his reloaded 'You're not a Striker cause you get left back / Now you're caught in a death trap' football flip and double-punch relegation scheme.",
+    "GDot opening Round 2 over Jamz's instrumental with 'Consistent bars in great form' into a full reloaded P Money homage ('I'ma peel this fruit, no tropical / Metaphorical, I'll body you and it's horrible / I'm the one Smith with the eyes of the Oracle... Striker winning a clash is not logical').",
+    "The double-reloaded Round 2 FIFA, Chucky, and Planet of the Apes verse that brought the entire Silk City studio to a halt ('Stop it! Man said 3-0 first half!').",
+    "Strika's Round 3 comeback verse—pre-empting his own nose before landing the pizza-dough pun and 'sounding like Shorty from BBK / dragged out your whip like GTA' wheel-up.",
+    "DJ Big Mikee closing the clash with genuine respect for both young MCs ('That was levels, trust me—whatever happens, lads, make sure that you carry on writing').",
+  ],
+  postBattleContext:
+    "With this opening-round victory, GDot advanced to the Classic Prizefighter 6 Semi-Final—where he defeated Adon—before facing Flawzz in the Prizefighter 6 Final. Both GDot and Strika also returned together for the Classic Prizefighter 6 seven-MC Royal Rumble alongside Flawzz, Sykx, Chucky, Lady Shocker, and Adon.",
+};
+
+prizefighterClashData["classic-prizefighter-6-2015-gdot-flawzz-sykx-vs-chucky-strika-lady-shocker-adon-royal-rumble"] = {
+  winner: "Chucky",
+  resultSource: "official",
+  score: "2-1 (Chucky 2, Sykx 1, GDot 0, Flawzz 0)",
+  host: "DJ Big Mikee (Silk City Radio)",
+  judgementSummary: {
+    verdict: "Chucky wins the Classic Prizefighter 6 Royal Rumble (2-1 Over 3 Rounds)",
+    summary:
+      "After falling short in the 3-way semi-final, Birmingham veteran Chucky redeemed himself in style to claim the Classic Prizefighter 6 Royal Rumble trophy on Silk City Radio. Scored across three chaotic, high-energy rounds featuring Chucky, Sykx, GDot, and Flawzz—with stray shots flying at Lady Shocker, Strika, and Adon throughout—Chucky declared mid-clash that he was 'heads-up on everyone today' and backed it up by taking Round 1 (via sudden death) and sealing Round 3 with an explosive 'It's a mess!' closer. Sykx claimed Round 2 on the strength of ruthless personal angles, finishing runner-up on 1 point while tournament finalists GDot and Flawzz finished scoreless.",
+  },
+  clashSummary:
+    "Classic Prizefighter 6 wrapped up on Silk City Radio (filmed by Playback Visuals) with a frantic, no-holds-barred Royal Rumble hosted by DJ Big Mikee. While the clash featured bars aimed across the entire Prizefighter 6 roster—including Lady Shocker, Strika, and Adon—the official three-round scoreboard came down to four MCs trading rapid-fire haymakers in the booth: CHUCKY, SYKX, GDOT, and FLAWZZ. Having admitted on mic that he hadn't been fully on point in earlier clashes, Chucky arrived determined to prove his veteran pedigree ('I'm winning this today, you know... mark my words!'), sparking an all-out Midlands free-for-all where every alliance from earlier in the bracket was thrown out the window.\n\nRound one set a ruthless tone immediately. Chucky came out firing with aggressive cadence and reload-worthy road bars ('When I touch mic, fuck a reload, DJ's gotta reload cause I spit that shit with a flow that's cruddy'), earning a studio pull-up with his 'think you're a vet? Well now that stops—ain't talking food when I shot you a box!' sequence. Flawzz targeted Lady Shocker relentlessly ('Not a Lord of the Mic, you're the Lord of the Strike... wearing a wig down half of his coat'), while Sykx also unloaded on Shocker ('I stepped in shit, now it looks like you got face on my crep—repeated a bar in case she was deaf!') before taking aim at GDot. GDot landed two of the biggest room reactions of the round—first with a reloaded personal attack on Sykx ('That's manslaughter, fam!'), then with a reloaded comedic roast of Chucky ('Chunky Chucky boy... you look like Sean Kingston / Michael Blackson!'). Even so, Chucky's consistency and sudden-death round-winning push earned him the opening point on Big Mikee's scorecard: Chucky 1, with Sykx, GDot, and Flawzz yet to get off the mark.\n\nRound two belonged to Sykx, though every MC landed heavy shots. Flawzz tore into Chucky's old F.O.G. crew ('DNA left and J-Dubs left and only Seven was left—now he's got that SBTV and you can't get 3K views!'), mocked GDot for always turning up late, and compared Strika and Chucky to Planet of the Apes ('looks like Koba'). Chucky fired straight back with a reloaded verse spraying the entire room at once—hitting GDot, Flawzz, and Sykx ('what kind of Muslim eats salami?') before roasting Strika ('you've got a crack pipe, ain't got a lighter / you're not a trap star, more like a buyer'). GDot earned a huge laugh and wheel-up with his cheeky crowd callout ('Any girl listening, take off your bra and your panty—not you Shocker, keep them on!') followed by his 'chubby cheeks make me look 10, your forehead dents make you look 90' flip and direct shots at Troy (Flawzz). Sykx, however, stole Round 2 by going straight for the jugular with unvarnished personal dirt—bringing up someone getting kicked out of Highrise, calling out Johnny Bravo flexing, roasting Bradley ('why do you dress like a German nun?'), and closing with relentless grime pace to level the scoreboard at 1-1.\n\nRound three decided the Royal Rumble crown and delivered pure Prizefighter drama. GDot came out swinging with callbacks to his Final against Flawzz—reviving his infamous 'slap your son like, Gwan to your bed!' line alongside 'begging your baby mum back in a letter' and his Round 1/2 FIFA banter—before aiming shots at Strika and Adon. Sykx countered with dark street imagery ('getting chased by feds every other evening / you man are like Ronan Keating—make songs to the girl, but you ain't beating') and mocked his rivals' claims to fame. Flawzz fired back with punchy personal jabs ('King of the Rumble, call me a lion... word on the curb is in your yard you ain't got no carpet!') and took one last viral swipe at both Shocker ('flat chest and a forehead like Drogba!') and Chucky ('you ain't done a good tune since 2003!'). Then Chucky stepped up to shut the booth down completely. Ripping through an electrifying closing sequence—'the strap won't jam, the strap don't stutter', 'if I punch you now you won't do shit, you'll be like, No fam, it's just music!', 'you'll get socked in the mouth, no Mankind!'—Chucky ended the entire tournament with a relentless, crowd-pleasing 'It's a mess!' hook that left Big Mikee no choice: Round 3 and the Classic Prizefighter 6 Royal Rumble title officially belonged to Chucky (2-1 over Sykx).",
+  performanceAnalysis: [
+    {
+      performer: "Chucky",
+      overview:
+        "Determined to bounce back after exiting the 3-way semi-final, Chucky treated the Royal Rumble like a personal statement ('I'm heads-up on everyone today, mark my words!') and walked away with the trophy. Winning Round 1 via sudden death and dominating Round 3 with the clash's most commanding closer, Chucky balanced grime veteran authority, multi-target awareness (hitting GDot, Flawzz, Sykx, and Strika), and high-energy crowd hooks ('It's a mess!') to finish 2-1 ahead of Sykx.",
+      lyricalThemes:
+        "Grime veteran credibility and road authenticity ('strap won't jam, strap don't stutter', 'it's just music'); multi-MC spray targeting GDot, Flawzz, Sykx ('what kind of Muslim eats salami?'), and Strika ('crack pipe, ain't got a lighter'); WWE 'socked in the mouth, no Mankind' wordplay; relentless 'It's a mess!' Rumble-clinching closer.",
+      keyTechnicalHighlights: [
+        {
+          title: "Round 1 Reload & Sudden-Death Opener Victory",
+          description:
+            "Grabbed an early pull-up with his 'shot you a box' sequence and held his nerve to claim the first point on DJ Big Mikee's scorecard.",
+        },
+        {
+          title: "Round 2 Multi-Target Spray (GDot, Flawzz, Sykx & Strika)",
+          description:
+            "Refused to tunnel-vision on one opponent—landing sharp, reloaded lines on four different MCs inside the same round.",
+        },
+        {
+          title: "Round 3 Rumble-Clinching 'Mankind / It's a Mess!' Closer",
+          description:
+            "Delivered the defining performance of the entire Rumble at the death, riding the beat with ferocious cadence ('No fam, it's just music!') to seal a 2-1 victory.",
+        },
+      ],
+    },
+    {
+      performer: "Sykx",
+      overview:
+        "Sykx finished a strong runner-up (1 point) after stealing Round 2 with the sharpest personal angles in the booth. Bringing fearless grime aggression and heavy projection throughout all three rounds, Sykx landed memorable haymakers on Lady Shocker, GDot, and his rivals' street credibility—most notably his Highrise exposé and 'Ronan Keating' pop-culture flip in Round 3.",
+      lyricalThemes:
+        "Brutal Lady Shocker roasts ('face on my crep', 'born with a body and balls'); exposing personal dirt ('kicked out of Highrise', 'Johnny Bravo', 'German nun'); questioning GDot's hands and Reeboks; street authenticity vs 'Ronan Keating' love-song MCs.",
+      keyTechnicalHighlights: [
+        {
+          title: "Round 1 'Face on My Crep' & Shocker Barrage",
+          description:
+            "Delivered one of the rawest visual punchlines of the opening round, doubling down on the bar 'in case she was deaf.'",
+        },
+        {
+          title: "Round 2 Victory — Highrise Exposé & Personal Precision",
+          description:
+            "Won Round 2 outright by shifting into direct, verifiable personal angles that cut straight through generic rumble bravado.",
+        },
+        {
+          title: "Round 3 'Ronan Keating' & Street Reality Verse",
+          description:
+            "Kept the pressure on Chucky right down to the wire with dark late-night imagery and clever pop-culture ridicule.",
+        },
+      ],
+    },
+    {
+      performer: "GDot",
+      overview:
+        "Despite finishing without a round point on the official scoreboard, GDot generated several of the loudest studio reloads and funniest moments of the entire Rumble. Armed with effortless charisma, sharp personal research on Sykx, Chucky, and Flawzz (Troy), and a crowd-pleasing callback to his legendary 'Gwan to your bed!' Final bar, GDot remained a constant threat across all three rounds.",
+      lyricalThemes:
+        "Reloaded Sykx personal angles ('Eiffel Tower in Paris'); comedic Chucky lookalike roasts ('Sean Kingston', 'Michael Blackson'); viral Shocker intro ('keep them on!') and 'chubby cheeks / forehead dents' flip; Flawzz/Troy 'three-quarters Asian' and 'Gwan to your bed!' Final callback.",
+      keyTechnicalHighlights: [
+        {
+          title: "Round 1 Double Reload — Sykx 'Manslaughter' & Chucky Lookalikes",
+          description:
+            "Lit up the booth twice in Round 1 with savage Sykx personals and hilarious Sean Kingston / Michael Blackson comparisons aimed at Chucky.",
+        },
+        {
+          title: "Round 2 'Not You Shocker, Keep Them On!' & Forehead Dents Flip",
+          description:
+            "Turned a classic grime crowd callout into an instant studio laugh before flipping criticism of his own young looks.",
+        },
+        {
+          title: "Round 3 'Gwan to Your Bed!' & FIFA Callbacks",
+          description:
+            "Tied the entire Prizefighter 6 storyline together by reviving his signature Flawzz Final bar and his Strika FIFA angle inside the Rumble.",
+        },
+      ],
+    },
+    {
+      performer: "Flawzz",
+      overview:
+        "Coming off his Prizefighter 6 Final battle with GDot, Flawzz brought surgical crew history, sharp punchline writing, and relentless comic timing across all three rounds. Though he didn't register a round win on Big Mikee's tally, his F.O.G./SBTV breakdown of Chucky, his 'Lord of the Strike' and 'Drogba' roasts of Shocker, and his 'no carpet' personal disses gave the Rumble some of its sharpest written bars.",
+      lyricalThemes:
+        "Chucky's F.O.G. crew history (DNA, J-Dubs, Seven's SBTV vs Chucky's views, 'no good tune since 2003'); Lady Shocker appearance roasts ('Lord of the Strike', 'Drogba forehead'); GDot lateness joke ('turn up at 7'); 'King of the Rumble, call me a lion' and 'no carpet' personal jabs.",
+      keyTechnicalHighlights: [
+        {
+          title: "Round 1 'Lord of the Strike' Shocker Demolition",
+          description:
+            "Delivered crisp, methodical multi-syllabic punchlines aimed straight at Lady Shocker's look and vocal tone.",
+        },
+        {
+          title: "Round 2 F.O.G. / Seven SBTV History Lesson on Chucky",
+          description:
+            "Dissected Chucky's former crew line by line, contrasting Seven's SBTV rise with Chucky struggling for 3K views.",
+        },
+        {
+          title: "Round 3 'No Carpet', 'Drogba' & '2003' Final Swipes",
+          description:
+            "Closed with memorable, quotable one-liners targeting every remaining rival in the room.",
+        },
+      ],
+    },
+  ],
+  notableBars: [
+    {
+      performer: "Chucky",
+      theme: "Different Lanes & Cruddy Reload Opener (Round 1)",
+      bar: "Boom, me and you are in different lanes / If I see your girl, that's instant brains ... When I touch mic, fuck a reload, DJ's gotta reload cause I spit that shit with a flow that's cruddy!",
+      explanation:
+        "Chucky established his veteran presence early in Round 1 with heavy projection and confident flow control.",
+    },
+    {
+      performer: "Flawzz",
+      theme: "Lord of the Strike — Shocker Breakdown (Round 1)",
+      bar: "This ain't a girl, it's half of a bloke wearing a wig down half of his coat / Hmm, Shocker, you better take note / I'd rather a wank than give you a poke ... Not a Lord of the Mic, you're the Lord of the Strike!",
+      explanation:
+        "Flawzz opened his Rumble account with crisp, punchy rhyme patterns aimed ruthlessly at Lady Shocker.",
+    },
+    {
+      performer: "GDot",
+      theme: "Manslaughter / Eiffel Tower Reload on Sykx (Round 1)",
+      bar: "Sykx said he'd buss a man, that's cool, cah I'm a go harder, fam / Rock one for your baby mother, fam, that's not real like a hologram ... Oh my, oh my, yeah I'm a gallis—my dick's like the Eiffel Tower, it's in Paris!",
+      explanation:
+        "Sparked shouts of 'That's manslaughter, fam!' and a studio wheel-up with razor-sharp personal wordplay aimed at Sykx.",
+    },
+    {
+      performer: "Sykx",
+      theme: "Face on My Crep / Repeated in Case She Was Deaf (Round 1)",
+      bar: "You can get kicked in the lungs simply because you ain't got a chest / And girl, why is your face just a mess? / On my reckless tip, I stepped in shit—now it looks like you got face on my crep / Repeated a bar in case she was deaf, you dog!",
+      explanation:
+        "One of the rawest visual punchlines of the Rumble, delivered with Sykx's trademark aggressive Midlands energy.",
+    },
+    {
+      performer: "Chucky",
+      theme: "Reloaded 'Think You're a Vet / Shot You a Box' (Round 1)",
+      bar: "You will never cut me / Why you going on like you're monkey? / Your baby mum, she want to fuck me ... You're smoking rocks, think you're a vet? Well now that stops—ain't talking food when I shot you a box!",
+      explanation:
+        "Earned Chucky a clean Round 1 studio wheel-up ('Let me go one more time!') on his way to taking the opening point.",
+    },
+    {
+      performer: "GDot",
+      theme: "Sean Kingston & Michael Blackson Roast on Chucky (Round 1)",
+      bar: "Chunky Chucky boy, you're a big black monkey / You let girls sit on your lips, that's funky ... You speak gas, I spit pure wisdom, but you look like Sean Kingston ... Put down the mic and continue with eating pussy / You're looking like Michael Blackson, dog, it ain't even funny!",
+      explanation:
+        "GDot drew a huge reload and laughs across the booth with back-to-back celebrity lookalike punches aimed at Chucky.",
+    },
+    {
+      performer: "Flawzz",
+      theme: "F.O.G. Crew Breakdown & Seven SBTV Bar on Chucky (Round 2)",
+      bar: "How can you say you're the best when DNA left and J-Dubs left and only Seven was left—and that's when Seven left? / Everyone knows that you brought Seven through—now he's got that SBTV and you can't get 3K views!",
+      explanation:
+        "A surgical piece of Birmingham grime history targeting Chucky's old crew F.O.G. and his former protege Seven outgrowing him.",
+    },
+    {
+      performer: "Chucky",
+      theme: "Reloaded Multi-MC Spray & 'Muslim Eats Salami' (Round 2)",
+      bar: "Christmas time, Flawzz had a ham sandwich, GDot's girl gave him pepperoni ... Sykx, you're not bro, you're fudgy—what kind of Muslim eats salami? What kind of Muslim eats pork? I swear you was raised on a farm!",
+      explanation:
+        "After announcing 'I'm winning this today, mark my words!', Chucky earned a Round 2 wheel-up spraying GDot, Flawzz, and Sykx in one breath.",
+    },
+    {
+      performer: "GDot",
+      theme: "Not You Shocker & Forehead Dents Flip (Round 2)",
+      bar: "Any girl listening, take off your bra and your panty, right? Not you Shocker, keep them on! / If my chubby cheeks make me look 10, your forehead dents make you look 90 / Dog shit, you look granny!",
+      explanation:
+        "Turned a classic grime crowd callout into an instant studio laugh and wheel-up before flipping jokes about his own baby-faced look.",
+    },
+    {
+      performer: "Flawzz",
+      theme: "GDot Always Late & Strika/Chucky Koba Angle (Round 2)",
+      bar: "The reason I think GDot is a wasteman is cause he's always late—if you want to do a 3, my man'll turn up at 7 / At least he's not like Sykx or Shocker, them people they turn up never! ... Strika sucks off Chucky on the sofa, Planet of the Apes, looks like Koba!",
+      explanation:
+        "Flawzz roasted GDot's punctuality, poked at rivals' attendance, and revived the Planet of the Apes angle on Chucky and Strika.",
+    },
+    {
+      performer: "Sykx",
+      theme: "Kicked Out of Highrise & Johnny Bravo Personal (Round 2 Winner)",
+      bar: "I could do personals too and every word of it's true / Or we can talk about how you got kicked out of Highrise cause you're a snake and a goof ... MG told you to suck your mum, why didn't you go bust your strap? Man goes on like Johnny Bravo!",
+      explanation:
+        "Sykx's direct, unfiltered personal exposé swung Round 2 cleanly in his favour to tie the Royal Rumble at 1-1.",
+    },
+    {
+      performer: "Sykx",
+      theme: "German Nun & Black Man Time Closer (Round 2)",
+      bar: "I'll be like Bradley, suck your mum—why do you dress like a German nun? ... Crack your chick's head back longer than running on black man time!",
+      explanation:
+        "Sealed Round 2 on DJ Big Mikee's scorecard with sharp comedic imagery and relentless grime cadence.",
+    },
+    {
+      performer: "GDot",
+      theme: "Final Callback — 'Gwan to Your Bed!' & FIFA (Round 3)",
+      bar: "Them times Trina was gwanning with head while you was holding your pad / Makes me wanna slap your son like, 'Gwan to your bed!' ... Yeah, he's wet, but you're more wet—begging your baby mum back in a letter! Before my mum beats me at FIFA, your mum'll get off her arse and cook!",
+      explanation:
+        "GDot brought back his legendary Prizefighter 6 Final punchline against Flawzz and flipped Strika's FIFA angle inside Round 3.",
+    },
+    {
+      performer: "Sykx",
+      theme: "Late-Night Creeping & Ronan Keating (Round 3)",
+      bar: "Surrounded by gunshots and stealing, what do you know about late-night creeping, getting chased by feds every other evening? / You man are like Ronan Keating—make songs to the girl, but you ain't beating!",
+      explanation:
+        "Sykx kept his title bid alive in Round 3 with gritty road imagery paired with a sharp pop-music jab.",
+    },
+    {
+      performer: "Flawzz",
+      theme: "King of the Rumble, No Carpet & Drogba / 2003 Swipes (Round 3)",
+      bar: "Word on the curb is in your yard you ain't got no carpet! ... You're not a trap star, fam, stop lying / King of the Rumble, call me a lion ... Shocker, you need to see a doctor, flat chest and a forehead like Drogba! ... Chucky, blud, you ain't done a good tune since 2003!",
+      explanation:
+        "Flawzz went out swinging with quotable parting shots aimed across the entire Prizefighter 6 lineup.",
+    },
+    {
+      performer: "Chucky",
+      theme: "Rumble-Clinching 'Just Music / Mankind / It's a Mess!' Closer (Round 3)",
+      bar: "I'd rather shoot than put my feet up—the strap won't jam, the strap don't stutter! / If I punch you now, you won't do shit—you'll be like, 'No fam, it's just music!' / You'll get socked in the mouth, no Mankind! / Not feeling the flow? It's a mess! Fuck your bars—it's a mess! You're not hard—it's a mess! Oh my God—it's a mess!",
+      explanation:
+        "The tournament-winning knockout verse—Chucky tore the Silk City booth down to take Round 3 and officially claim the Prizefighter 6 Royal Rumble crown (2-1).",
+    },
+  ],
+  oddMoments: [
+    "In the middle of Round 2, Chucky boldly called his shot directly to DJ Big Mikee on air: 'I'm winning this today, you know! You see all the other clashes, I ain't been on point Mikey—I'm heads-up on everyone today, mark my words!'—and then actually went on to win the Rumble 2-1.",
+    "GDot paused mid-Round 2 to deliver a cheeky radio shoutout—'Any girl listening, take off your bra and your panty, right? Not you Shocker, keep them on!'—sending the studio into laughter.",
+    "GDot revived his iconic Prizefighter 6 Final line ('slap your son like, Gwan to your bed!') right in the opening stretch of Round 3 against Flawzz.",
+    "Despite all seven Prizefighter 6 names being tangled in the clash bars, DJ Big Mikee's official round-by-round tally tracked the four active booth contenders: Chucky (2), Sykx (1), GDot (0), and Flawzz (0).",
+  ],
+  coolMoments: [
+    "Chucky delivering his electrifying Round 3 'No fam, it's just music! / Socked in the mouth, no Mankind! / It's a mess!' finale to clinch the Classic Prizefighter 6 Royal Rumble trophy 2-1.",
+    "Sykx flipping Round 2 in his favour with raw, unfiltered personal angles (Highrise, Johnny Bravo, German nun) to tie the Rumble 1-1 heading into the decider.",
+    "GDot drawing back-to-back Round 1 reloads—first on Sykx ('That's manslaughter, fam!') and then with his hilarious Sean Kingston and Michael Blackson roasts of Chucky.",
+    "Flawzz dissecting Chucky's entire F.O.G. crew history (DNA, J-Dubs, and Seven's SBTV rise) in Round 2 before firing off 'forehead like Drogba' and 'no good tune since 2003' in Round 3.",
+  ],
+  postBattleContext:
+    "With this 2-1 Royal Rumble victory over Sykx, GDot, and Flawzz, Chucky walked away from Classic Prizefighter 6 with silverware after bowing out in the 3-way semi-final—mirroring the classic Prizefighter tradition of a semi-finalist redeeming their run in the Rumble. Alongside Flawzz's Final win over GDot, this Playback Visuals Rumble closed the chapter on one of the most fiercely contested Classic Prizefighter editions on Silk City Radio.",
+};
+
 // Catalogued official bracket results (full clash breakdowns pending transcripts)
 prizefighterClashData["ozone-season-3-2024-jlmz-vs-dez-opening-round"] = {
   winner: "Jlmz",
   resultSource: "official",
-  host: "DJ Big Mikee / Ozone Media",
+  host: "DJ Big Mikee / Ozone Media (S40TV)",
+  judges: ["Firedon", "Haz", "Flawzz"],
+  judgementSummary: {
+    verdict: "Jlmz wins (Advances to Season 3 Semi-Final)",
+    summary:
+      "Chesterfield underdog Jlmz upset Dez in the opening round of Ozone Prizefighter Season 3 (2024), launching the giant-killing tournament run that carried him past Rygwan all the way to the Season 3 Grand Final. In a gritty, no-holds-barred three-round studio war judged by Firedon, Haz, and Flawzz, Dez came out swinging with sharp nameplay ('Jlmz more like JLS'), aggressive shock bars, and a reloaded Round 3 'can't cook / burned that rice' stretch, but Jlmz's relentless vocal projection, rapid-fire visual roasts ('BTEC Professor Green', 'Mikie with a wig on', 'Shrek and Fiona', 'counts for 500 people'), and blistering 'nothing but facts' closer carried him through to the semi-finals.",
+  },
+  clashSummary:
+    "Ozone Prizefighter Season 3 (2024) opened in fiery fashion as Chesterfield underdog JLMZ collided with DEZ in a fierce three-round 140 BPM clash broadcast via BSR Live / S40TV, sponsored by Cool Runnings Drinks and Midlands Music Scene, with Firedon, Haz, and Flawzz on judging duty. Few tipped Jlmz to survive the opening round, but he immediately set out to prove he belonged on the Prizefighter stage.\n\nRound one exploded straight out of the gate. Dez opened on the front foot with sharp nameplay ('Jlmz more like JLS... dissect this insect'), mocking Jlmz's home, face, and past clashes ('you spat with Tantskii, still not known—when will you get it in, you will not blow!') before firing at Jlmz's girlfriend ('weighs like 25 stone'). Jlmz fired straight back with fearless aggression—calling Dez out for going off-beat, dropping his real name ('boy Josh, you ain't the man... tell Ellie she better cook my scran'), mocking his chain ('you got a blinking chain, you ain't earning'), and landing one of the round's biggest laugh lines: 'Mikee told me you're allowed a few in person—your bird's gonna be outside looking 'cause you could only bring one or two persons, and she counts for about 500 people!' Jlmz kept pressing ('you are a pigeon, I am an eagle'), while Dez closed the opener with dark shock bars ('you can't even walk in the park after dark... you ain't Escobar') to earn studio applause.\n\nRound two moved onto 'The Anthem,' giving both MCs a written showcase over a classic grime rhythm. Dez leaned into harsh personal insults—branding Jlmz a 'BTEC version of Professor Green' and 'pound-shop Mr. Bean,' mocking him for trying to chat up girls outside McDonald's, joking he stinks like 'cheddar and chive,' and escalating into heavy shock lines ('swimming in Speedos... ain't got G-code'). Jlmz answered with raw energy and punchy directness—calling Dez out as having 'twigs for arms and legs,' mocking his music ('heard my CD then I press next'), bragging 'man just passed it, you're just a learner,' and throwing ruthless personal jabs ('how does it feel to be fucking dyslexic?') that had the host calling the exchange 'techie' and warning the judges to pay close attention.\n\nRound three decided a razor-tight war. Jlmz stepped up first and tore through the studio with hilarious visual haymakers—'Your mum looks like Mikee with a wig on,' 'you and your girl like Shrek and Fiona,' 'you and your family play striptease poker,' and 'I've just heard that your bird's already left so Ozone needs to give you a lift.' Dez refused to go down quietly, triggering a big room reaction and reload with his ruthless 'your mum can't cook, managed to burn that rice... you look like you've got a plastic eye' sequence and accusing Jlmz of needing help writing his bars ('who helps you write?'). With seven minutes left on the clock, Jlmz seized the final turn of the clash and emptied the clip—mocking Dez for taking out a loan for a fridge ('I guess a fat guy needs to eat dough'), accusing him of needing help with his lyrics, and closing with an explosive 'nothing but facts' hook ('your dad went for milk and he never came back... nothing but facts, off the dome you spit not a tap—one phone call and a man get slapped!'). Jlmz took the official decision to advance to the Season 3 Semi-Final against Rygwan.",
+  performanceAnalysis: [
+    {
+      performer: "Jlmz",
+      overview:
+        "Jlmz announced himself to the Prizefighter audience with an unapologetically aggressive, high-energy opening-round upset. Combining crisp projection, laugh-out-loud visual roasts ('500 people', 'Mikee with a wig on', 'Shrek and Fiona'), real-name personal research ('Josh' and 'Ellie'), and a commanding Round 3 'nothing but facts' closer, he laid the blueprint for his Cinderella run to the Season 3 Final.",
+      lyricalThemes:
+        "Dez's off-beat delivery and real-name personal shots ('Josh', 'Ellie'); 'counts for 500 people' girlfriend roast; pigeon vs eagle contrast; 'twigs for arms and legs'; 'mum looks like Mikee with a wig on'; Shrek and Fiona; fridge loan; 'nothing but facts' Round 3 closer.",
+      keyTechnicalHighlights: [
+        {
+          title: "Round 1 '500 People' & 'Josh / Ellie' Personal Barrage",
+          description:
+            "Combined sharp crowd-pleasing comedy with real-name research to immediately neutralize Dez's strong start.",
+        },
+        {
+          title: "Round 3 Visual Comedy ('Mikee With a Wig On' & 'Shrek and Fiona')",
+          description:
+            "Opened the deciding round with back-to-back studio laugh lines that kept the judging panel locked in.",
+        },
+        {
+          title: "Closing 'Nothing But Facts' Finale",
+          description:
+            "Closed the clash on a relentless, high-tempo 'that's facts / that's cap' hook that sealed the opening-round victory.",
+        },
+      ],
+    },
+    {
+      performer: "Dez",
+      overview:
+        "Dez brought sharp grime cadence, biting nameplay ('Jlmz more like JLS'), and fearless shock humour across all three rounds. His Tantskii history angle in Round 1, 'BTEC Professor Green' opener in Round 2, and reloaded 'burn that rice / plastic eye' verse in Round 3 pushed Jlmz all the way to the wire.",
+      lyricalThemes:
+        "'Jlmz more like JLS' nameplay; Tantskii clash history ('still not known, you will not blow'); 'walk in the park after dark' and Escobar bars; 'BTEC Professor Green' and McDonald's roasts; cheddar and chive; reloaded 'burn that rice' and ghostwriting accusations.",
+      keyTechnicalHighlights: [
+        {
+          title: "Round 1 'JLS' Nameplay & Tantskii History Angle",
+          description:
+            "Opened the clash with crisp multi-syllabic wordplay ('intersect and dissect this insect') and targeted Jlmz's lack of buzz after facing Tantskii.",
+        },
+        {
+          title: "Round 2 'BTEC Professor Green' & 'Cheddar and Chive' Roasts",
+          description:
+            "Delivered rapid-fire personal insults over 'The Anthem' with strong bounce and pocket.",
+        },
+        {
+          title: "Round 3 Reloaded 'Burn That Rice' Comeback",
+          description:
+            "Triggered a studio wheel-up in the final round before pressing Jlmz with ghostwriting and 'riding bikes' wordplay.",
+        },
+      ],
+    },
+  ],
+  notableBars: [
+    {
+      performer: "Jlmz",
+      theme: "Off-Beat Callout",
+      bar: "Mikee heard you and nearly fell asleep / Don't chat shit saying I can't spit on beat when all of your tunes you keep going off beat!",
+      explanation:
+        "Jlmz opens his Round 1 reply by turning Dez's technical critiques straight back on his own timing.",
+    },
+    {
+      performer: "Jlmz",
+      theme: "Personal Research",
+      bar: "Boy Josh, you ain't the man... Tell Ellie she better cook my scran / Give me a week, I'll become your stepdad—do your chores or you're getting slapped!",
+      explanation:
+        "Drops real names ('Josh' and 'Ellie') in Round 1 to make the clash immediately personal.",
+    },
+    {
+      performer: "Jlmz",
+      theme: "Crowd-Pleasing Haymaker",
+      bar: "Mikee told me you're allowed a few in person / Your bird's gonna be outside looking 'cause you could only bring one or two persons—and she counts for about 500 people!",
+      explanation:
+        "One of the biggest laugh lines of the opening round, flipping studio guest limits into a brutal girlfriend roast.",
+    },
+    {
+      performer: "Jlmz",
+      theme: "Bravado & Contrast",
+      bar: "This clash ain't gonna be equal, need to stand away 'cause your breath is lethal / Mikee's got me clashing some weasel... You are a pigeon, I am an eagle!",
+      explanation:
+        "Clean multi-syllabic grime flow closing out Jlmz's Round 1 dominance.",
+    },
+    {
+      performer: "Jlmz",
+      theme: "Round 2 Dismissal",
+      bar: "Man's got twigs for arms and legs... Heard his CD then I press next / Man just passed it, you're just a learner!",
+      explanation:
+        "Keeps Round 2 sharp and direct over 'The Anthem,' contrasting his own progression against Dez.",
+    },
+    {
+      performer: "Jlmz",
+      theme: "Round 3 Visual Comedy",
+      bar: "Your mum looks like Mikee with a wig on... You and your girl like Shrek and Fiona / You and your family play striptease poker!",
+      explanation:
+        "Jlmz opens Round 3 with hilarious studio-specific imagery referencing host DJ Big Mikee.",
+    },
+    {
+      performer: "Jlmz",
+      theme: "Studio Banter",
+      bar: "I've just heard that your bird's already left, so Ozone needs to give you a lift!",
+      explanation:
+        "Cheeky Round 3 punchline mocking Dez's ride home from the Ozone Media studio.",
+    },
+    {
+      performer: "Jlmz",
+      theme: "Round 3 Closer",
+      bar: "Bought a new fridge, but you had to get a loan—I guess a fat guy needs to eat dough... Your dad went for milk and he never came back / So I guess this clash is myth over facts—nothing but facts!",
+      explanation:
+        "Empties the clip in the closing minute with crisp 'facts vs cap' punchlines that sealed his spot in the semi-finals.",
+    },
+    {
+      performer: "Dez",
+      theme: "Round 1 Nameplay Opener",
+      bar: "Jlmz more like JLS / If he's on the pull watch me intersect and dissect this insect that wanna try disrespect!",
+      explanation:
+        "Dez opens the clash with dense internal rhymes and an instant name flip on Jlmz.",
+    },
+    {
+      performer: "Dez",
+      theme: "Scene History",
+      bar: "You spat with Tantskii, still not known / When will you get it in, you will not blow!",
+      explanation:
+        "Targets Jlmz's prior clash exposure, arguing he still hasn't broken through.",
+    },
+    {
+      performer: "Dez",
+      theme: "Dark Grime Closer",
+      bar: "You can't even walk in the park after dark / Don't chat shit like a dog with bark 'cause you will get sparked... You ain't Escobar!",
+      explanation:
+        "Closes Round 1 with menacing grime cadence and street bravado.",
+    },
+    {
+      performer: "Dez",
+      theme: "Round 2 Lookalike Opener",
+      bar: "A pound-shop version of Mr. Bean, a BTEC version of Professor Green... The type to try get gal outside of Maccy D's!",
+      explanation:
+        "Hits Jlmz immediately over 'The Anthem' with rapid-fire UK pop-culture comparisons.",
+    },
+    {
+      performer: "Dez",
+      theme: "Personal Insults",
+      bar: "You're that irrelevant, I told Mikee to let you speak... The way you stink like cheddar and chive, I'm telling you I'm gonna spin this muppet!",
+      explanation:
+        "Keeps the comedic insults flying in Round 2 with strong studio projection.",
+    },
+    {
+      performer: "Dez",
+      theme: "Shock Hook",
+      bar: "Jlmz, yeah, you're a pedo and you go swimming in Speedos / Don't try to boss, you ain't got G-code!",
+      explanation:
+        "Escalates into dark Prizefighter shock territory midway through Round 2.",
+    },
+    {
+      performer: "Dez",
+      theme: "Reloaded Round 3 Verse",
+      bar: "Your mum can't cook, managed to burn that rice / You're on road saying you're on that spice... Real talk dawg, you look like you've got a plastic eye!",
+      explanation:
+        "Triggered a big studio reaction and wheel-up right in the heart of Round 3.",
+    },
+    {
+      performer: "Dez",
+      theme: "Ghostwriting & Wordplay",
+      bar: "Obviously he's got writers for the clash—who helps you write? ... While your girl's on road and she's getting paid, so you can see you both love riding bikes!",
+      explanation:
+        "Attacks Jlmz's credibility with ghostwriting accusations and a cheeky closing punchline.",
+    },
+  ],
+  coolMoments: [
+    "Dez's Round 3 'burn that rice' verse drew a loud studio wheel-up.",
+    "Jlmz's upset victory kicked off a legendary Season 3 underdog run past Dez and Rygwan all the way to a Sudden Death Grand Final against Trickyy.",
+  ],
+  postBattleContext:
+    "With this opening-round victory over Dez, Chesterfield's Jlmz advanced to face Rygwan in the Season 3 Semi-Final before pushing Trickyy to a historic Sudden Death tiebreaker in the Grand Final.",
 };
 
 prizefighterClashData["ozone-season-4-2025-arkay-vs-zflop-opening-round"] = {
   winner: "Arkay",
   resultSource: "official",
-  host: "Ozone Media",
+  score: "Arkay advances (Zflop no-show / solo 3-round showcase)",
+  host: "DJ Big Mikee / Ozone Media",
+  judgementSummary: {
+    verdict: "Arkay wins & advances to face 7wxve (Zflop No-Show)",
+    summary:
+      "London's Arkay advanced cleanly to face Sheffield's 7wxve in the next round of Ozone Prizefighter Season 4 (2025) after Zflop failed to turn up on the night ('because you never turn up, there you just bluffed'). Refusing to waste his preparation, Arkay stepped up and shelled all three rounds solo on camera—delivering razor-sharp punchlines, effortless pocket control, and direct warning shots aimed straight at 7wxve and the rest of the Season 4 bracket.",
+  },
+  clashSummary:
+    "The opening-round Ozone Prizefighter Season 4 (2025) matchup between London's ARKAY and ZFLOP turned into a ruthless solo showcase after Zflop failed to show up on the night. Rather than taking a quiet bye, Arkay stepped up to the microphone across all three rounds to empty his written material—using the platform to dismantle Zflop's absence and put future opponent 7wxve (who was already listening in ahead of their meeting in two weeks' time) firmly on notice.\n\nRound one saw Arkay come out with icy precision, promising Zflop could 'get spun on the intro... before you hear Sounds of the Sir or before you hear Predator.' He tore into Zflop's image and habits with a relentless run of punchlines—'you look like you skip breakfast and dinner, bet you had heroin for lunch,' 'me vs you is a mismatch, it don't make sense like spelling with numbers,' and 'half of the things you said don't make sense like trying to eat a bowl of soup with a fork.' Spotting that 7wxve was listening in, Arkay ramped up the comedy, comparing Zflop to 'Sid from Toy Story' and closing the opener with a sharp addiction angle ('you're not battling me, you're battling addiction... Boots pharmacy where you line up at the place to go get your prescription').\n\nRound two kept the tempo high as Arkay leaned into crisp delivery and playful arrogance—warning 'before you send, just make sure the dishes are done and the cooker gleams,' flexing his pen ('two steps ahead, wearing no forum'), and dropping an authoritative control sequence ('in this clash I'm controlling elements... have you ever been two places at once? Inside, but a man's still outstanding!'). He closed Round 2 by turning straight toward the rest of the tournament bracket: 'This ain't even for you, it's for the MCs that I might buck in the stages later—hi, I'm Arkay, it's nice to meet you, I'll make sure you won't get spun by a stranger!'\n\nRound three sealed the statement performance. Arkay boasted about getting 'a reload casually' while DJs screamed 'tackle me,' rolled through a booming 'setting the standard while raising the ceiling' hook, called out Zflop's no-show directly ('I don't want to hear Zed talking bad, let alone hear Zed talking crud... because you never turn up, there you just bluffed'), and closed his final 16 in Pro Evolution Masters League mode—stamping his ticket into a blockbuster clash against 7wxve two weeks later.",
+  performanceAnalysis: [
+    {
+      performer: "Arkay",
+      overview:
+        "Even without an opponent standing across from him, London's Arkay turned a walkover into a gripping three-round statement. Combining razor-sharp similes ('spelling with numbers', 'soup with a fork'), crisp pocket control, and clever crowd-awareness aimed at 7wxve, he proved why he was one of Season 4's most dangerous technicians.",
+      lyricalThemes:
+        "Spun on the intro before Predator; heroin-for-lunch & Boots pharmacy addiction angles; mismatch similes ('spelling with numbers', 'bowl of soup with a fork'); Sid from Toy Story; 'controlling elements' & 'inside but still outstanding'; warning shots to 7wxve ('won't get spun by a stranger'); Pro Evolution Masters League closer.",
+      keyTechnicalHighlights: [
+        {
+          title: "Round 1 Mismatch Similes & Addiction Angle",
+          description:
+            "Chained 'spelling with numbers', 'eating soup with a fork', and 'you're not battling me, you're battling addiction' into a clinical opening round.",
+        },
+        {
+          title: "Round 2 'Inside / Outstanding' & Direct Warning to 7wxve",
+          description:
+            "Pivoted effortlessly from roasting Zflop into putting 7wxve and the entire Season 4 bracket on notice.",
+        },
+        {
+          title: "Round 3 No-Show Callout & Masters League Closer",
+          description:
+            "Called out Zflop's bluff directly and finished strong on 'setting the standard while raising the ceiling' and Pro Evolution wordplay.",
+        },
+      ],
+    },
+    {
+      performer: "Zflop",
+      overview:
+        "Zflop failed to appear for his Season 4 opening-round clash, forfeiting his place in the bracket by no-show and leaving Arkay to shell all three rounds unopposed.",
+      lyricalThemes: "Did not compete (no-show forfeit).",
+    },
+  ],
+  notableBars: [
+    {
+      performer: "Arkay",
+      theme: "Intro Threat",
+      bar: "I'm deadening y'all—you can get spun on the intro, you can get spun before you hear 'Sounds of the Sir' or before you hear 'Predator!'",
+      explanation:
+        "Arkay sets his London grime authority immediately, invoking two of the genre's most iconic producer tags.",
+    },
+    {
+      performer: "Arkay",
+      theme: "Wordplay",
+      bar: "I'm showing you your flaws and they're not laminated... zero percent skill that you demonstrated!",
+      explanation:
+        "A crisp 'flaws / floors laminated' homophone early in Round 1.",
+    },
+    {
+      performer: "Arkay",
+      theme: "Addiction Roast",
+      bar: "You look like you skip breakfast and dinner, bet you had heroin for lunch!",
+      explanation:
+        "Blunt, memorable visual roast that drew instant studio reactions.",
+    },
+    {
+      performer: "Arkay",
+      theme: "Mismatch Simile",
+      bar: "Me vs you is a mismatch—it don't make sense like spelling with numbers!",
+      explanation:
+        "Clean, quotable punchline underlining the gulf in skill between the two.",
+    },
+    {
+      performer: "Arkay",
+      theme: "Mismatch Simile",
+      bar: "Half of the things you said don't make sense, like trying to eat a bowl of soup with a fork!",
+      explanation:
+        "Follows straight up with a second sharp everyday-logic punchline.",
+    },
+    {
+      performer: "Arkay",
+      theme: "Lookalike Roast",
+      bar: "Seven's listening, this is his opponent—got me clashing Sid from Toy Story!",
+      explanation:
+        "Plays directly to 7wxve listening in while mocking Zflop's appearance.",
+    },
+    {
+      performer: "Arkay",
+      theme: "Addiction Closer",
+      bar: "His story's blatant fiction—you're not battling me, you're battling addiction / Boots pharmacy where you line up at the place to go get your prescription!",
+      explanation:
+        "Caps Round 1 with a razor-sharp 'battling me vs battling addiction' flip.",
+    },
+    {
+      performer: "Arkay",
+      theme: "Round 2 Domestic Roast",
+      bar: "Your girl looks like Booker T, be afraid of her / Before you send, just make sure the dishes are done and the cooker gleams!",
+      explanation:
+        "Opens Round 2 with sharp comedic timing and a WWE Booker T comparison.",
+    },
+    {
+      performer: "Arkay",
+      theme: "Flow Flex",
+      bar: "My flow's great, yeah my flow's awesome / Your flow just consists of boredom—two steps ahead, wearing no forum!",
+      explanation:
+        "Contrasts his own pocket against Zflop's flatness with crisp delivery.",
+    },
+    {
+      performer: "Arkay",
+      theme: "Wordplay & Control",
+      bar: "You're just irrelevant, you need some development / In this clash I'm controlling elements—watch how I show man this stormy weather!",
+      explanation:
+        "A tight multi-syllabic pocket that earned a clean runback in Round 2.",
+    },
+    {
+      performer: "Arkay",
+      theme: "Double Entendre",
+      bar: "Have you ever been two places at once? Inside, but a man's still outstanding!",
+      explanation:
+        "One of Arkay's cleverest technical bars of the night, flipping 'inside' and 'out-standing.'",
+    },
+    {
+      performer: "Arkay",
+      theme: "Bracket Warning (to 7wxve)",
+      bar: "This ain't even for you, it's for the MCs that I might buck in the stages later / Hi, I'm Arkay, it's nice to meet you—I'll make sure you won't get spun by a stranger!",
+      explanation:
+        "Direct warning shot aimed straight at 7wxve ahead of their upcoming Season 4 clash.",
+    },
+    {
+      performer: "Arkay",
+      theme: "Round 3 Hook",
+      bar: "Better than me? Yeah Zed is dreaming / Who's setting the standard while raising the ceiling? / I heard you got punchlines, but they're unappealing!",
+      explanation:
+        "Commanding Round 3 cadence flexing his technical superiority.",
+    },
+    {
+      performer: "Arkay",
+      theme: "No-Show Callout",
+      bar: "I don't want to hear Zed talking bad, let alone hear Zed talking crud / Fam I know you're panicking because you never turn up—there you just bluffed!",
+      explanation:
+        "Directly addresses Zflop's no-show in the final round.",
+    },
+    {
+      performer: "Arkay",
+      theme: "Masters League Closer",
+      bar: "I'm in the Masters League like Pro Evolution / You wouldn't last a week, you know your craft is weak—like what's your solution? / 360 rotation that's turning!",
+      explanation:
+        "Closes his solo three-round showcase on a slick gaming reference and high-tempo grime pocket.",
+    },
+  ],
+  coolMoments: [
+    "Despite Zflop's no-show, Arkay shelled all three rounds solo and used Round 2 to fire direct warning shots at 7wxve ahead of their meeting two weeks later.",
+  ],
+};
+
+prizefighterClashData["ozone-season-2-2024-blxtz-vs-7wxve-opening-round"] = {
+  winner: "Blxtz",
+  resultSource: "official",
+  score: "Blxtz wins 2-0 on in-studio judges (Rematch also ordered)",
+  host: "DJ Big Mikee (BSR Live)",
+  judges: ["Haz", "Breezer", "Darkz"],
+  judgementSummary: {
+    verdict: "Blxtz wins on in-studio judges' cards (Haz & Breezer; Rematch ordered)",
+    summary:
+      "Both in-studio judges—Haz and Breezer—selected Blxtz to take the clash on vocal dominance, aggression, and cleaner delivery across the three rounds. Although 7wxve racked up more studio wheel-ups (3 to Blxtz's 1) and remote judge Darkz had it 1-1 before losing Round 3 audio—prompting DJ Big Mikee to also order a full rematch in three weeks with ZK's £500 bounty rolling over—Blxtz takes the recorded verdict on the strength of the in-studio judges' cards.",
+  },
+  clashSummary:
+    "Ozone Prizefighter Season 2 (2024) opened with instant fireworks as Burnley's BLXTZ (Trickyy's Dog Squad brother) collided with Sheffield's 7WXVE in a high-stakes opening-round war broadcast on BSR Live, sponsored by Cool Runnings Drinks and Midlands Music Scene. Adding even more fuel to the fire, ZK had called in live on air to put a £500 cash bounty on the clash if 7wxve managed to spin Blxtz. With Haz and Breezer judging in-studio and Darkz listening remotely, the clash turned into a classic battle of projection and delivery vs pure punchlines and wheel-ups.\n\nRound one saw Blxtz come out swinging with ferocious Dog Squad projection. Opening with 'I climbed to the top like a jungle gym... way too tricky but I'm not Ashley,' Blxtz fired relentless shock bars and grime swagger ('Henry VIII', 'Dog till I die', 'you lost the clash with Swiftzz and Khalid Beats—your girl wants another one, DJ Khaled!'), before earning a studio reload with his Oxfam / Gok Wan / Jobcentre pocket ('get sent back to your cardboard box pad, go pick up your new clothes from Oxfam'). He closed Round 1 declaring himself 'the winner of Season 2' with 'Control-Alt-Deleting you, up-down-left-right cheat code.' 7wxve answered with sharp, quiet venom—immediately earning a reload with his brutal 'Mikee told him to come with 16s, but he only dates under-16s!' punchline before keeping his foot on the gas despite a quieter mic presence.\n\nRound two cranked the tension up even further. Blxtz mocked 7wxve's catalogue ('searched online, you ain't got one song... hold tight all the Sheff town dons, but my bro really you are not one'), dropped '50 Cent' and 'period pad' shock bars, and called out 7wxve's name and mask ('wearing a mask when you send for a guy, now it's real life and it ain't a game'). 7wxve fired straight back with the funniest, hardest wheel-up of the round—'Simon weighs like three stone man, pedo tash, drives down schools in his pedo van... you know the rules like your Beavo fam!'—proving his pen could stop the room cold even at lower volume. Before Round 3, DJ Big Mikee even had both MCs remove their headphones and swap microphones live on air to prove the mic levels were fair and that it came down purely to vocal projection.\n\nRound three delivered a breathless finish. Blxtz came out at 'full volume, rolling loud—no volume, you're quiet like a mouse,' calling 7wxve a 'cameraman' with 'four times more streams on my last album,' dropping 'Of Mice and Men' wordplay ('cap to your back like George and Lennie'), and dismissing him as 'Phineas, where's Ferb?' 7wxve refused to blink, detonating the room again with another reloaded haymaker ('Simon only likes men, or girls that are born after the year 2010!') and a slick 'That's me / That's you' contrast ('roll to the clash for the win, that's me—get sent home with an L, that's you').\n\nDeliberations produced an unforgettable stalemate. Haz sided with Blxtz on aggression and dominance while telling 7wxve his bars were genuinely sick and urged him to project louder; Breezer scored Round 1 Blxtz and Round 3 7wxve, leaning Blxtz on delivery while noting 7wxve said more; and Darkz phoned in at 1-1 after losing Round 3 audio. Weighing Blxtz's superior delivery against 7wxve's higher wheel-up count, Big Mikee declared that neither MC deserved to be eliminated—ordering a full rematch in three weeks with ZK's £500 bounty rolling over.",
+  performanceAnalysis: [
+    {
+      performer: "Blxtz",
+      overview:
+        "Blxtz showcased commanding Dog Squad stage presence, booming vocal projection, and relentless 140 BPM cadence across all three rounds. Winning Round 1 decisively on both in-studio cards and earning props for his delivery, Oxfam/Jobcentre reload, and 'George and Lennie' / 'DJ Khaled' wordplay, he proved why judges leaned his way on pure mic dominance.",
+      lyricalThemes:
+        "Dog Squad / Burnley pride ('way too tricky but I'm not Ashley'); DJ Khaled & Khalid Beats clash history; Oxfam / Gok Wan / Jobcentre reload; 'Control-Alt-Delete' cheat code; calling out 7wxve's quiet volume, lack of songs, and mask; cameraman / 180K streams; George and Lennie; Phineas & Ferb.",
+      keyTechnicalHighlights: [
+        {
+          title: "Round 1 Dominance & Oxfam / Jobcentre Reload",
+          description:
+            "Controlled the opening round from start to finish with booming delivery and a reloaded cardboard-box / Oxfam / Jobcentre pocket.",
+        },
+        {
+          title: "Microphone Swap Composure",
+          description:
+            "Swapped mics with 7wxve before Round 3 and still overpowered the room ('full volume and I'm rolling loud, no volume you're quiet like a mouse').",
+        },
+        {
+          title: "Round 3 'George and Lennie' & Cameraman Angles",
+          description:
+            "Landed sharp literary wordplay ('cap to your back like George and Lennie') and mocked 7wxve's streaming numbers and cameraman background.",
+        },
+      ],
+    },
+    {
+      performer: "7wxve",
+      overview:
+        "Sheffield's 7wxve stunned the studio with his lethal, understated pen—out-reloading Blxtz despite a noticeably quieter vocal delivery. Every judge praised his writing, with his 'only dates under-16s', 'Beavo', and 'born after 2010' wheel-ups earning him Round 3 on Breezer's card and forcing an official rematch.",
+      lyricalThemes:
+        "Deadpan shock punchlines ('Mikee told him to come with 16s, only dates under-16s'); Simon real-name roasts ('three stone', 'Beavo', 'born after 2010'); 'That's me / That's you' contrast; quiet killer cadence.",
+      keyTechnicalHighlights: [
+        {
+          title: "Higher Wheel-Up Count Against a Louder Opponent",
+          description:
+            "Consistently stopped the beat with surgical punchlines even when judges urged him to project louder on the mic.",
+        },
+        {
+          title: "Round 1 'Under-16s' & Round 2 'Beavo' Reloads",
+          description:
+            "Flipped Big Mikee's 16-bar rule into an instant classic wheel-up and followed up with a viral 'Beavo' roast in Round 2.",
+        },
+        {
+          title: "Round 3 'Born After 2010' Reload",
+          description:
+            "Swung the final round back into deadlock with another massive studio wheel-up that forced the rematch.",
+        },
+      ],
+    },
+  ],
+  notableBars: [
+    {
+      performer: "Blxtz",
+      theme: "Round 1 Opener",
+      bar: "I climbed to the top like a jungle gym... I flow so madly, way too tricky—but I'm not Ashley!",
+      explanation:
+        "Opens Round 1 at full speed with a cheeky nod to his Dog Squad brother Trickyy's real name.",
+    },
+    {
+      performer: "Blxtz",
+      theme: "Wordplay & History",
+      bar: "You lost the clash with Swiftzz and Khalid Beats—your girl wants another one, DJ Khaled!",
+      explanation:
+        "Crisp Round 1 punchline linking 7wxve's prior battle loss to DJ Khaled's famous catchphrase.",
+    },
+    {
+      performer: "Blxtz",
+      theme: "Reloaded Round 1 Pocket",
+      bar: "Get sent back to your cardboard box pad, go pick up your new clothes from Oxfam / Batty man in your scene like Gok Wan... Catch man at the Jobcentre, we all know he's no mob member!",
+      explanation:
+        "Blxtz's standout Round 1 sequence, drawing a loud studio wheel-up.",
+    },
+    {
+      performer: "Blxtz",
+      theme: "Season 2 Bravado",
+      bar: "You're looking at the winner of Season 2... Control-Alt and Deleting you, up-down-left-right cheat code!",
+      explanation:
+        "Confident Round 1 closer flexing his gaming wordplay and championship intent.",
+    },
+    {
+      performer: "Blxtz",
+      theme: "Round 2 Catalogue Attack",
+      bar: "I searched online, you ain't got one song—Mikee, where did you find this mong? Hold tight all the Sheff town dons, but my bro really you are not one!",
+      explanation:
+        "Targets 7wxve's lack of released music while paying respect to Sheffield's established MCs.",
+    },
+    {
+      performer: "Blxtz",
+      theme: "Mask Callout",
+      bar: "Man doesn't have one music vid to his name... Wearing a mask when you send for a guy, but now it's real life and it ain't a game!",
+      explanation:
+        "Calls out 7wxve's online persona face-to-face inside the BSR studio.",
+    },
+    {
+      performer: "Blxtz",
+      theme: "Volume & Literary Wordplay",
+      bar: "Full volume and I'm rolling loud—no volume, you're quiet like a mouse... Your boys might say that you're sick to your face, but they cap to your back like George and Lennie!",
+      explanation:
+        "Weaponizes the mic-volume debate and drops a sharp Of Mice and Men punchline in Round 3.",
+    },
+    {
+      performer: "Blxtz",
+      theme: "Round 3 Roasts",
+      bar: "Why you writing raps? You're a cameraman! ... 180K, I had four times more streams on my last album lad... You look like Phineas, blud—where's Ferb?!",
+      explanation:
+        "Stacks streaming numbers, cameraman jabs, and a Phineas & Ferb closer in Round 3.",
+    },
+    {
+      performer: "7wxve",
+      theme: "Round 1 Reloaded Haymaker",
+      bar: "Mikee told him to come with 16s—but he only dates under-16s!",
+      explanation:
+        "Instant studio wheel-up flipping Prizefighter's 16-bar format into a ruthless shock punchline.",
+    },
+    {
+      performer: "7wxve",
+      theme: "Round 1 Grime Pocket",
+      bar: "I run tracks like an athlete... I'm the black sheep, pussy MCs can't match me!",
+      explanation:
+        "Shows clean, relaxed 140 BPM rhythm right before his Round 1 reload.",
+    },
+    {
+      performer: "7wxve",
+      theme: "Round 2 Reloaded 'Beavo' Roast",
+      bar: "Simon weighs like three stone man, pedo tash with Speedos, drives down schools in his pedo van... You know the rules like you're Beavo fam!",
+      explanation:
+        "Triggered another loud wheel-up in Round 2 with topical UK internet comedy.",
+    },
+    {
+      performer: "7wxve",
+      theme: "Visual Roasts",
+      bar: "Lift up your top bro, man I can't see no abs / And your teeth so black, man get greased so fast they have to reload that!",
+      explanation:
+        "Sharp, deadpan Round 2 personal roasts delivered straight into Blxtz's face.",
+    },
+    {
+      performer: "7wxve",
+      theme: "Round 3 'That's Me / That's You'",
+      bar: "Roll to the clash for the win, that's me / Get sent home with an L, that's you / Shut down shows and raves, that's me / Shine in your own front room, that's you!",
+      explanation:
+        "Classic grime contrast scheme building momentum in Round 3.",
+    },
+    {
+      performer: "7wxve",
+      theme: "Round 3 Reloaded Haymaker",
+      bar: "Simon only likes men—or girls that are born after the year 2010!",
+      explanation:
+        "Detonated the room for yet another wheel-up in Round 3, helping 7wxve edge the final round on Breezer's card.",
+    },
+    {
+      performer: "7wxve",
+      theme: "Round 3 Rebuttal Energy",
+      bar: "You might as well quit now dawg, that's fact / Just got spun and you can't come back!",
+      explanation:
+        "Confident Round 3 pocket showing 7wxve refused to be bullied by Blxtz's volume.",
+    },
+    {
+      performer: "7wxve",
+      theme: "Wordplay",
+      bar: "I'm on job and I write non-stop, but this guy's gonna flop—I'm putting a guy in a box and I'm writing him off!",
+      explanation:
+        "Crisp 'write non-stop / writing him off' wordplay closing out his final-round surge.",
+    },
+  ],
+  coolMoments: [
+    "ZK called in live on air to put a £500 cash bounty on the clash if 7wxve could spin Blxtz—which rolled straight over into the rematch.",
+    "DJ Big Mikee had both MCs take off their headphones and swap microphones before Round 3 to settle any audio/volume doubts live on air.",
+    "Neither MC was eliminated—Big Mikee ordered a full rematch in three weeks where both could reuse and expand their bars.",
+  ],
+  oddMoments: [
+    "Remote judge Darkz lost stream audio during Round 3 while holding a 1-1 scorecard, sealing the case for an official rematch.",
+  ],
+};
+
+prizefighterClashData["ozone-season-1-2024-cash-vs-flowzz-opening-round"] = {
+  winner: "Cash",
+  resultSource: "official",
+  score: "3-0 Unanimous Decision",
+  host: "DJ Big Mikee (BSR Live)",
+  judges: ["Trappy", "Judge 2", "Judge 3"],
+  judgementSummary: {
+    verdict: "Cash wins 3-0 (Unanimous — Advances to Season 1 Semi-Final vs Trickyy)",
+    summary:
+      "Young MC Cash swept all three judges unanimously (3-0) in the opening round of Ozone Prizefighter Season 1 (2024) to book a semi-final clash against Burnley's Trickyy. Lead judge Trappy praised Cash's confidence, beat awareness, off-head preparation, prop work, and memorable punchlines across all three rounds, while crediting FlowzZ's skippy 'scumbag / bum bag' pocket and composure—noting FlowzZ was held back by reading from his phone, shorter rounds, and lacking standout haymakers.",
+  },
+  clashSummary:
+    "Ozone Prizefighter Season 1 (2024) saw young contender CASH square off against FLOWZZ in a lively three-round opening-round clash on BSR Live, with Trappy leading the three-judge panel and a semi-final spot against Burnley's Trickyy on the line.\n\nRound one immediately highlighted the contrast between Cash's commanding preparation and FlowzZ's shaky opening timing. Cash came out firing on beat with relentless confidence—promising to 'smoke my man out the studio,' dropping 'when I touch mic fam, it's a war crime,' mocking FlowzZ's girlfriend ('looks like my foot my guy, in my nightmares on a Krueger vibe'), and even whipping out a photo prop live in the studio ('I swear your girlfriend's been hugging your tits—I'm not gonna lie blud, I'll show you the pic!'). He followed with 'milking cows in the countryside,' 'spent his kids' DLA sniffing off my ting,' and a sharp Dyson / Tyson vacuum rhyme run. FlowzZ started slightly off-beat but refused to get rattled—finding his stride with a slick, skippy pocket ('walk in a rave, I'll squeeze man down just like lemonade, then roll up a spliff of the fine lemon haze... Cash be a scumbag, look like a pagan wearing a bum bag') and funny jabs mocking Cash's age ('don't come with all your naughty lines when all your mandem look about 40').\n\nRound two widened the gap. Cash stayed completely off-head with clean, effective cadence—firing 'I'm the full game blud, yours is a demo,' clowning FlowzZ's claim of getting a reload ('you heard it twice, it's not a reload, you're pussy, that's why you held it twice'), and locking into a crowd-pleasing 'Rayman / C-A-S-H' multi-syllabic pocket ('critical damage on the aim and spray man, everybody in the room I'm gonna slay man'). FlowzZ kept spitting cleanly off his phone ('if I was a PC, Windows 9, you've been needing an update for some time'), dropping a 'Bakerloo line' cocaine pun and a Star Wars flip ('Cash be a Jedi and the force is mine'), though judges later noted that reading from a phone against an off-head opponent hurt his visual impact.\n\nRound three sealed a clean sweep for Cash. FlowzZ opened with gritty energy and short bursts ('look like you're mixed with a pit and a Staff'), while Cash closed with dominant authority—repping South West ('from the south, when the pen comes out better duck real low'), mocking FlowzZ's shorter verses, and firing 'my tunes get played out real loud fam, your tunes get turned down... slap that snapback straight off your head.' All three judges returned a unanimous 3-0 verdict for Cash—with Trappy praising Cash's confidence, beat awareness, and photo prop (while advising him not to repeat great bars unnecessarily), and encouraging FlowzZ to tighten his beat timing, ditch the phone, write fuller 16s, and add memorable haymakers. Cash marched on to face Trickyy in the Season 1 Semi-Final.",
+  performanceAnalysis: [
+    {
+      performer: "Cash",
+      overview:
+        "Cash put on a poised, confident opening-round masterclass to sweep all three judges 3-0. Completely off-head, locked into every instrumental, and armed with sharp comedic timing, a studio photo prop, and memorable punchlines, he controlled all three rounds from first bar to last.",
+      lyricalThemes:
+        "War-crime mic bravado; Freddie Krueger & studio photo prop girlfriend roasts; countryside cow-milking & DLA / Dyson drug jabs; 'full game vs demo'; 'Rayman / C-A-S-H' multi-syllabic pocket; South West pride & snapback closer.",
+      keyTechnicalHighlights: [
+        {
+          title: "Round 1 Studio Photo Prop & Beat Command",
+          description:
+            "Caught the beat immediately and pulled out a picture prop mid-verse—earning direct praise from Judge Trappy.",
+        },
+        {
+          title: "Off-Head Preparation & 'Rayman' Multi-Scheme",
+          description:
+            "Delivered full-length verses without touching a phone, chaining tight internal rhymes in Round 2.",
+        },
+        {
+          title: "Unanimous 3-0 Sweep",
+          description:
+            "Controlled Round 3 with stronger punchlines and fuller bar counts to advance cleanly to the semi-finals.",
+        },
+      ],
+    },
+    {
+      performer: "FlowzZ",
+      overview:
+        "Despite starting slightly off-beat in Round 1, FlowzZ showed real poise by refusing to get rattled and finding a slick, skippy grime flow—highlighted by his 'lemonade / lemon haze / scumbag / bum bag' pocket and clever older-mandem jabs. However, reading from his phone, spitting shorter verses, and lacking knockout haymakers cost him all three rounds.",
+      lyricalThemes:
+        "Lemonade / lemon haze & scumbag / bum bag skippy flow; Cash's age & 'older mandem' comedy; Windows 9 update wordplay; Bakerloo line & Star Wars Jedi flips.",
+      keyTechnicalHighlights: [
+        {
+          title: "Round 1 'Scumbag / Bum Bag' Recovery Pocket",
+          description:
+            "Shook off a rocky opening to drop a skippy, crowd-pleasing rhyme run specifically praised by Judge Trappy.",
+        },
+        {
+          title: "Funny 'Older Mandem' Angle",
+          description:
+            "Landed sharp comedic lines poking fun at Cash's age and crew.",
+        },
+      ],
+    },
+  ],
+  notableBars: [
+    {
+      performer: "Cash",
+      theme: "Round 1 Opener",
+      bar: "I'm gonna smoke my man out the studio, send him home from the BSR... I murder careers and I'll do my time—when I touch mic fam, it's a war crime!",
+      explanation:
+        "Sets an aggressive, confident tone right from the first beat drop.",
+    },
+    {
+      performer: "Cash",
+      theme: "Girlfriend Roast",
+      bar: "I'd be pissed too if your girl was mine... Can't hold pipe 'cause she yammed all the pies!",
+      explanation:
+        "Quick early Round 1 comedy jab setting up his extended girlfriend angle.",
+    },
+    {
+      performer: "Cash",
+      theme: "Girlfriend Roast",
+      bar: "No, it ain't all about looks my guy—but your girlfriend looks like my foot my guy, in my nightmares on a Krueger vibe!",
+      explanation:
+        "Classic deadpan comedy opening his personal attacks in Round 1.",
+    },
+    {
+      performer: "Cash",
+      theme: "Countryside & DLA Bars",
+      bar: "Acting bad on the mic, but when you get home you'll be milking cows in the countryside... He spent his kids' DLA sniffing off my ting!",
+      explanation:
+        "Sharp UK lifestyle roasts keeping the studio laughing in Round 1.",
+    },
+    {
+      performer: "Cash",
+      theme: "Photo Prop Moment",
+      bar: "I swear your girlfriend's been hugging your tits—I'm not gonna lie blud, I'll show you the pic!",
+      explanation:
+        "Pulled out an actual photo prop live on camera, praised by Judge Trappy as serious preparation.",
+    },
+    {
+      performer: "Cash",
+      theme: "Dyson / YouTuber Pocket",
+      bar: "Tyson, sniff up the pack, man's coming like a Dyson... Look like a YouTuber on benefits!",
+      explanation:
+        "Crisp Round 1 delivery combining smooth internal rhymes with modern visual insults.",
+    },
+    {
+      performer: "Cash",
+      theme: "Headie One Wordplay",
+      bar: "Your girl holds pipe right up in her belly, told her to stop bothering my celly—it's a sticky one still, man I pulled out Headie!",
+      explanation:
+        "Clean UK drill reference flipping Headie One's catchphrase into a slick Round 1 punchline.",
+    },
+    {
+      performer: "Cash",
+      theme: "Instagram Callout",
+      bar: "Don't talk that hot man lacking on Instagram—acting bad, looking all smacked out... Little posh prick, think you can step it up—told him once that my hands are a weapon!",
+      explanation:
+        "Closes his opening stretch with direct street confrontation and crisp cadence.",
+    },
+    {
+      performer: "Cash",
+      theme: "Round 2 Wordplay",
+      bar: "I'm the full game blud, yours is a demo... You heard it twice, it's not a reload—you're pussy, that's why you held it twice!",
+      explanation:
+        "Clean gaming metaphor and a sharp flip mocking FlowzZ's reload claim.",
+    },
+    {
+      performer: "Cash",
+      theme: "Round 2 Multi-Syllabic Pocket",
+      bar: "Flaming and crushing like a Rayman... Critical damage on the aim and spray man, everybody in the room I'm gonna slay man—C-A-S-H, you know my name fam!",
+      explanation:
+        "High-energy Round 2 pocket spelling out his name cleanly at 140 BPM.",
+    },
+    {
+      performer: "Cash",
+      theme: "Round 3 South West Pride",
+      bar: "I'm from the South, when the pen comes out better duck real low or you might get blown / If you want beef just know that I got loads—you get cooked like a pound of ground!",
+      explanation:
+        "Confident Round 3 authority pairing South West representation with a clean beef/ground-meat punch.",
+    },
+    {
+      performer: "Cash",
+      theme: "Round 3 Closer",
+      bar: "My tunes get played out real loud fam, your tunes get turned down... You won't do shit if I slap that snapback straight off your hat!",
+      explanation:
+        "Authoritative Round 3 closer sealing his unanimous 3-0 victory.",
+    },
+    {
+      performer: "FlowzZ",
+      theme: "Round 1 Skippy Recovery",
+      bar: "Heads get turned when I walk in a rave, I'll squeeze man down just like lemonade, then roll up a spliff of the fine lemon haze!",
+      explanation:
+        "Smooth, skippy grime cadence that brought FlowzZ right back into Round 1.",
+    },
+    {
+      performer: "FlowzZ",
+      theme: "Trappy-Praised Scheme",
+      bar: "Cash be a scumbag, look like a pagan wearing a bum bag... One bag, one man, don't need to jump man!",
+      explanation:
+        "Explicitly singled out by Judge Trappy as a 'serious' flow scheme.",
+    },
+    {
+      performer: "FlowzZ",
+      theme: "Dark Shock Comedy",
+      bar: "Hope you left your fat girlfriend at home, 'cause you can't leave disabled kids on their own—if that was my dog I wouldn't throw it a bone!",
+      explanation:
+        "Blunt shock humour firing right back at Cash's girlfriend angles in Round 1.",
+    },
+    {
+      performer: "FlowzZ",
+      theme: "Age & Older Mandem Comedy",
+      bar: "Don't come with all your naughty lines 'cause you're the one who looks like a naughty guy—18 or 28, when all your mandem look about 40!",
+      explanation:
+        "Funny, well-observed Round 1 angle poking fun at Cash's crew.",
+    },
+    {
+      performer: "FlowzZ",
+      theme: "Round 2 Wrestling Jab",
+      bar: "Come for knockouts, no grappling—this stupid prick is a wrestling guy / My man thinks that he's gonna blow, but I heard better music come from the 80s!",
+      explanation:
+        "Direct Round 2 dismissal keeping his competitive edge.",
+    },
+    {
+      performer: "FlowzZ",
+      theme: "Desktop Wordplay",
+      bar: "Set her up on a table like a desktop... Bad boots, new boat, still getting stepped on!",
+      explanation:
+        "Tight internal rhymes keeping his Round 2 bounce alive.",
+    },
+    {
+      performer: "FlowzZ",
+      theme: "Cocoa Butter & Fed Roast",
+      bar: "Never seen cocoa butter in his life... He's not that guy, can't lie, you look like a fed on the sly!",
+      explanation:
+        "Playful visual jabs transitioning into his tech wordplay.",
+    },
+    {
+      performer: "FlowzZ",
+      theme: "Tech Wordplay",
+      bar: "If I was a PC, Windows 9—you've been needing an update for some time!",
+      explanation:
+        "Clever retro-computing jab during Round 2.",
+    },
+    {
+      performer: "FlowzZ",
+      theme: "Bakerloo Line Wordplay",
+      bar: "He's snorting lines, he's touching brown like the Bakerloo line!",
+      explanation:
+        "Slick London Underground colour-coded double entendre.",
+    },
+    {
+      performer: "FlowzZ",
+      theme: "Star Wars Flip",
+      bar: "Don't quit your day job forcing rhymes, 'cause I'm a Jedi and the force is mine!",
+      explanation:
+        "Crisp 'forcing rhymes / Force is mine' wordplay.",
+    },
+    {
+      performer: "FlowzZ",
+      theme: "Comedic Breather",
+      bar: "Wait, let me take a breather—looks like your mum had sex with a beaver... She's a packet of crisps nobody eats!",
+      explanation:
+        "Absurd British humour closing out his Round 2 burst.",
+    },
+    {
+      performer: "FlowzZ",
+      theme: "Round 3 Gritty Jab",
+      bar: "Go get a bath—look like you're mixed with a Pit and a Staff!",
+      explanation:
+        "Punchy dog-breed visual roast opening Round 3.",
+    },
+  ],
+  coolMoments: [
+    "Cash pulled out an actual photo prop live in the studio during Round 1.",
+    "Judge Trappy gave detailed, constructive feedback to both MCs—praising Cash's beat awareness and FlowzZ's 'scumbag / bum bag' pocket.",
+  ],
+};
+
+prizefighterClashData["ozone-season-1-2024-deanoh-vs-ricko-opening-round"] = {
+  winner: "Deanoh",
+  resultSource: "official",
+  score: "Deanoh wins (Firedon & Hitman both picked Deanoh by a whisker)",
+  host: "DJ Big Mikee (BSR Live)",
+  judges: ["Firedon", "Hitman", "Darkz"],
+  judgementSummary: {
+    verdict: "Deanoh wins by a whisker (Firedon & Hitman — Final-Level Opening Round)",
+    summary:
+      "Unanimously hailed by DJ Big Mikee and Judge Firedon as 'final-level—that should have been a semi-final or a final,' East Midlands powerhouse Deanoh edged Blackpool's Ricko by the thinnest of margins to open his Season 1 championship run. Both Firedon (citing a witty line that had him laughing by himself in the corner) and Hitman (praising Deanoh's funny punchlines and delivery) awarded the win to Deanoh, while saluting Ricko as a massive threat for the Season 1 Rumble—with Big Mikee comparing the early draw to his own classic clash with J3.",
+  },
+  clashSummary:
+    "Ozone Prizefighter Season 1 (2024) served up a final-calibre thriller in the very first round as East Midlands MC DEANOH met Blackpool's RICKO in a heated rematch with real history behind it. From the opening instrumental, both MCs traded blistering 140 BPM flows, brutal personal insults, and razor-sharp comedy at a pace so relentless that DJ Big Mikee admitted he held back multiple reloads just to let them keep shelling.\n\nRound one exploded immediately. Ricko opened repping Blackpool and Preston, declaring 'another rematch, no chance' and promising to make it 'sticky like trifle' before firing directly at Deanoh's past exit ('last time this pussy seen me, spat 16 and he run out the building... hands were shaking, borderline crying') and mocking his weight ('the only thing high is your BMI... walks up the stairs and he struggles for breath'). Deanoh fired straight back with savage Blackpool comedy—calling Ricko 'skinny guy built like a skewer,' mocking his streaming catalogue ('don't know how to release on streaming in 2024, have you heard of Google or YouTube?'), and picturing Ricko's nan down the Blackpool strip 'with a kiss-me-quick hat and joggers in a boob tube—my dick connects to her lips like Bluetooth!'\n\nRound two over 'The Anthem' delivered reload after reload. Deanoh opened aggressively ('Northman learnt from me and the war I taught him'), before Ricko stopped the room cold with a hilarious reloaded sequence: 'he's stinking, screaming, puddles of sweating—he's looking like Peter Kay after a set! Yeah man I'm skinny, rather be skinny and see my own cock... come to the seaside, doughnuts are cheaper!' Deanoh immediately fired back and earned his own wheel-up with a ruthless visual barrage—'he looks like a homeless geezer called Darren... your dad looks like Stavros Flatley... some of her teeth are black, some yellow, some missing!'—before rolling through video-game contrasts ('I'm a PS5, he's a PS3, I'm an Xbox One, he's a 360') and clowning Blackpool ('how am I clashing with Little T's dad?! Looking like a broke Joe Rogan... English Don!').\n\nRound three went straight down to the wire. Ricko opened tearing into Deanoh's East Midlands background ('Premier League to the Conference... only thing slow though, your metabolism'), calling him out for 'bed sheets for curtains, Rustlers boxes all over his room,' and flexing his 3.5 million BGMedia views ('3.5 mil on BG bro, where you sat and watched it with your stinky hoe!'). Deanoh answered with an unforgettable reloaded 'work in the morning' opener ('I'll finish this quick, I've got work in the morning—you look like you smoke work in the morning! ... You're skinny and you still can't see your foreskin... your mum bought you a sex doll from Wish!'), dropped the single biggest laugh line of the clash ('only reason I'm fat: every time I fucked your mum, she made me roast dinner!'), and closed with dark Blackpool seaside imagery ('throw you off the Blackpool Tower... smash her head off the 2p machines').\n\nWhen the beat stopped, Firedon and Big Mikee immediately agreed the battle belonged in a final. Firedon gave it to Deanoh 'only by a minute amount' after a witty punchline left him laughing by himself in the corner, and remote judge Hitman also sided with Deanoh for his funny punchlines and delivery—sealing Deanoh's spot in the semi-finals while Big Mikee praised Ricko as a huge Rumble danger.",
+  performanceAnalysis: [
+    {
+      performer: "Deanoh",
+      overview:
+        "Deanoh launched his eventual Season 1 championship run by surviving his toughest test of the tournament. Matching Ricko's blistering pace with laugh-out-loud punchlines ('homeless geezer called Darren', 'Little T's dad', 'smoke work in the morning', 'every time I fucked your mum she made me roast dinner'), he won over both Firedon and Hitman by a whisker.",
+      lyricalThemes:
+        "Blackpool seaside roasts (Blackpool Tower, 2p machines, kiss-me-quick hat, Little T's dad); Bluetooth nan punchline; 'homeless geezer called Darren' & Stavros Flatley; PS5 vs PS3; 'broke Joe Rogan'; 'work in the morning / smoke work in the morning'; roast-dinner weight flip.",
+      keyTechnicalHighlights: [
+        {
+          title: "Round 2 'Darren' & 'Stavros Flatley' Reload",
+          description:
+            "Answered Ricko's Peter Kay wheel-up immediately with a reloaded visual roast that swung momentum back in his favour.",
+        },
+        {
+          title: "Round 3 'Smoke Work in the Morning' & Roast-Dinner Flip",
+          description:
+            "Flipped Ricko's weight attacks into the funniest bar of the clash ('every time I fucked your mum, she made me roast dinner') alongside his reloaded opener.",
+        },
+        {
+          title: "Championship Composure in a Final-Level War",
+          description:
+            "Held his nerve against a seasoned Blackpool clasher in a battle every judge agreed belonged in the final.",
+        },
+      ],
+    },
+    {
+      performer: "Ricko",
+      overview:
+        "Blackpool's Ricko pushed the eventual Season 1 champion to the absolute brink with relentless 140 BPM speed, sharp BMI/metabolism roasts, his reloaded 'Peter Kay after a set' sequence, and massive BGMedia pedigree (3.5 million views). Both Big Mikee and Firedon noted that against almost anyone else on the bracket, Ricko would have walked through.",
+      lyricalThemes:
+        "Previous clash history ('spat 16 and ran out the building'); BMI, stairs, and metabolism roasts; reloaded 'Peter Kay after a set' & 'rather be skinny and see my own cock'; Rustlers boxes & Premier League to Conference; 3.5 million BGMedia views.",
+      keyTechnicalHighlights: [
+        {
+          title: "Round 2 'Peter Kay After a Set' Reload",
+          description:
+            "Stopped the room with a brilliantly delivered comedy sequence flipping Deanoh's skinny jokes right back onto his weight.",
+        },
+        {
+          title: "Round 3 BGMedia Pedigree & 'That's Me / That's You'",
+          description:
+            "Paired 3.5M BGMedia views with a rapid-fire 'shell all the time, that's me / eat all the time, that's you' contrast.",
+        },
+      ],
+    },
+  ],
+  notableBars: [
+    {
+      performer: "Deanoh",
+      theme: "Round 1 Blackpool & Bluetooth Punch",
+      bar: "I've seen your nan down the Blackpool strip with a kiss-me-quick hat and joggers in a boob tube / My dick connects to her lips like Bluetooth!",
+      explanation:
+        "Hilarious seaside visual roast closing out Deanoh's Round 1 reply.",
+    },
+    {
+      performer: "Deanoh",
+      theme: "Streaming Diss",
+      bar: "Don't know how to release on streaming in 2024—have you heard of Google or YouTube?!",
+      explanation:
+        "Mocks Ricko's release game in Round 1.",
+    },
+    {
+      performer: "Deanoh",
+      theme: "Round 2 Reloaded Visual Roast",
+      bar: "He looks like a homeless geezer called Darren... Your dad looks like Stavros Flatley... Some of her teeth are black, some are yellow, some are missing!",
+      explanation:
+        "Triggered an immediate studio reload in Round 2 right after Ricko's Peter Kay wheel-up.",
+    },
+    {
+      performer: "Deanoh",
+      theme: "Gaming Contrast",
+      bar: "I'm a PS5, he's a PS3 / I'm an Xbox One, he's a 360!",
+      explanation:
+        "Crisp generational contrast delivered cleanly over 'The Anthem.'",
+    },
+    {
+      performer: "Deanoh",
+      theme: "Blackpool Comedy",
+      bar: "Blackpool's sad—how am I clashing with Little T's dad?! ... Ten years' time and you're struggling coping, looking like a broke Joe Rogan!",
+      explanation:
+        "Taps straight into Blackpool grime folklore (Little T / BGMedia) and modern pop-culture comedy.",
+    },
+    {
+      performer: "Deanoh",
+      theme: "Round 3 Reloaded Opener",
+      bar: "I'll finish this quick, I've got work in the morning—you look like you smoke work in the morning! ... You're broke, can't afford a lift back, it's a long way home, you better start walking!",
+      explanation:
+        "Sharp double meaning on 'work' (day job vs crack) that earned a Round 3 wheel-up.",
+    },
+    {
+      performer: "Deanoh",
+      theme: "Self-Aware Weight Flip",
+      bar: "Only reason I'm fat: every time I fucked your mum, she made me roast dinner!",
+      explanation:
+        "The single biggest laugh line of the clash, flipping Ricko's three-round weight angle in one bar.",
+    },
+    {
+      performer: "Deanoh",
+      theme: "Blackpool Arcade Closer",
+      bar: "I'll throw you off the Blackpool Tower, bury your body in the beach / Roll to the arcade that your mum works at and smash her head off the 2p machines!",
+      explanation:
+        "Hyper-specific Blackpool seaside imagery closing out a classic Round 3.",
+    },
+    {
+      performer: "Ricko",
+      theme: "Round 1 History Opener",
+      bar: "Last time this pussy seen me, spat 16 and he ran out the building... When Reign told you you got spun by me, your hands were shaking, borderline crying!",
+      explanation:
+        "Opens Round 1 by immediately bringing up their previous clash history.",
+    },
+    {
+      performer: "Ricko",
+      theme: "BMI & Stairs Roast",
+      bar: "The only thing high is your BMI... Walks up the stairs and he struggles for breath—we've not even started, he's making a sweat!",
+      explanation:
+        "Punchy, high-speed weight roasts setting up Ricko's Round 2 reload.",
+    },
+    {
+      performer: "Ricko",
+      theme: "Round 2 Reloaded Comedy",
+      bar: "He's stinking, screaming, puddles of sweating—he's looking like Peter Kay after a set! / Yeah man I'm skinny, rather be skinny and see my own cock... Come to the seaside, doughnuts are cheaper!",
+      explanation:
+        "Ricko's standout moment of the entire clash, earning a loud studio wheel-up ('it deserves that!').",
+    },
+    {
+      performer: "Ricko",
+      theme: "League Contrast",
+      bar: "Better than me? Come on now, that's nonsense / Without the grime I really won't function—it's like the Premier League to the Conference!",
+      explanation:
+        "Clean football-tier metaphor flexing his grime credentials.",
+    },
+    {
+      performer: "Ricko",
+      theme: "Lifestyle Roast",
+      bar: "You're eating nothing but processed food, bed sheets for curtains, Rustlers boxes all over his room / Only thing slow though: your metabolism!",
+      explanation:
+        "Vivid, hilarious Round 3 lifestyle imagery.",
+    },
+    {
+      performer: "Ricko",
+      theme: "BGMedia Pedigree",
+      bar: "3.5 mil on BG bro, where you sat and watched it with your stinky hoe!",
+      explanation:
+        "Flexes his viral 3.5-million-view BGMedia background over Deanoh.",
+    },
+    {
+      performer: "Ricko",
+      theme: "Round 3 Contrast Hook",
+      bar: "Real grime MC on mic, that's me / Another baggy bum on the mic, that's you / Shell, shell, shell all the time, that's me / Eat, eat, eat all the time, that's you!",
+      explanation:
+        "High-tempo Round 3 contrast keeping the studio bouncing.",
+    },
+    {
+      performer: "Ricko",
+      theme: "Wish & Sex Doll Flip",
+      bar: "Since we last clashed I've levelled up mad, you're still doing the same old shit... Your mum bought you a sex doll from Wish!",
+      explanation:
+        "Blunt comedic timing that kept Round 3 razor-close right to the bell.",
+    },
+  ],
+  coolMoments: [
+    "Both MCs traded back-to-back studio reloads in Round 2 (Ricko's 'Peter Kay after a set' vs Deanoh's 'homeless geezer called Darren / Stavros Flatley').",
+    "DJ Big Mikee and Judge Firedon both called it a final-level clash—Mikee even compared it to his own classic battle with J3 and wished for a rematch.",
+  ],
+};
+
+prizefighterClashData["ozone-season-1-2024-deanoh-vs-swiftzz-semi-final"] = {
+  winner: "Deanoh",
+  resultSource: "official",
+  score: "3-0 Unanimous Decision (Hazman, Firedon 3-0 & Hitman 3-0)",
+  host: "DJ Big Mikee (BSR Live)",
+  judges: ["Hazman", "Firedon", "Hitman"],
+  judgementSummary: {
+    verdict: "Deanoh wins 3-0 (Unanimous — Advances to Season 1 Grand Final)",
+    summary:
+      "East Midlands MC Deanoh swept all three judges unanimously (Hazman, Firedon 3-0, and remote judge Hitman 3-0) in the Ozone Prizefighter Season 1 (2024) Semi-Final against Bournemouth's Swiftzz to punch his ticket to the Season 1 Grand Final against Trickyy. All three judges praised Swiftzz's cold bars and Bournemouth representation, but agreed Deanoh's cleaner preparation, superior cadence, and unforgettable comedic haymakers ('sold the family pet', 'white but his dad's a Rasta', 'stealing cameras and trading them in at CeX', and 'page 56 on Pornhub') sealed a clean 3-0 sweep.",
+  },
+  clashSummary:
+    "The Ozone Prizefighter Season 1 (2024) Semi-Final matched East Midlands favourite DEANOH against Bournemouth's SWIFTZZ—only the second MC from Bournemouth to travel up to Prizefighter in roughly a decade—with a place in the Season 1 Grand Final on the line and legends Hazman (Invasion / LOTM), Firedon, and Hitman judging.\n\nRound one exploded with brutal comedy from both sides. Swiftzz opened targeting Deanoh's weight and look ('take off his hat and he looks like ISIS... Augustus Gloop... how's he fat with a Poundland diet? Two flights of stairs literally killed him!'), earning a quick reload with his 'Weight Watchers' and 'Jackass / Steve-O' stretch. Deanoh immediately hijacked the room with one of the darkest, funniest reloads of Season 1: 'You and your family live in a hostel—to buy food you had to sell your dog!' ('Man said sold the family pet!'). He kept hammering home personal details ('last name's Gregory... Craig Bellamy... you're a prizefighter, I'm a prize winner—true say man's going home with a trophy'), before detonating Round 2's opening with another massive wheel-up: 'Wanna know how I know he's adopted? He's white, but his dad's a Rasta!' (a line Hitman highlighted directly on his scorecard).\n\nRound two saw Deanoh pull further ahead with surgical comedic research. After Swiftzz fired back with 'Flirta D from Wish.com,' football wordplay ('best in my age, Bellingham... kicks one ball and collapses, Eriksen'), and 'Ten Hag training the manager,' Deanoh dropped two back-to-back reloaded haymakers: accusing Swiftzz of 'stealing cameras and trading them in at CeX' (telling him 'get your hands off the webcam!') and mocking him for getting home at 10am after his last clash because he 'can't afford a hotel.' Swiftzz kept swinging with sharp British punchlines ('mum's so fat that Splash attack actually done damage', 'Frosty Jack's', 'Universal Credit hardship'), keeping the clash thoroughly entertaining despite a few delivery stumbles.\n\nRound three turned into a wild sprint to the finish. Swiftzz came out firing with 'McDonald's legs, open 24/7,' 'Michelin Man,' 'Fat Controller off Thomas & Friends,' and seaside tongue-twisters. Deanoh briefly stumbled mid-round after getting a bit too excited, then recovered brilliantly to drop two killer reloaded moments—'I'll slap off your aviators and chain your dad to the radiator' and the clinching closer that Firedon cited on his card: 'While I'm sending for London, shelling down wardrobes, you were on page 56 on Pornhub! ... You get your glasses from the looky-looky man!' All three judges—Hazman, Firedon (3-0), and Hitman (3-0)—sent Deanoh through unanimously to the Season 1 Grand Final while saluting Swiftzz for putting Bournemouth on the map.",
+  performanceAnalysis: [
+    {
+      performer: "Deanoh",
+      overview:
+        "Deanoh delivered a commanding semi-final masterclass to sweep Hazman, Firedon, and Hitman 3-0. Mixing razor-sharp preparation with some of the funniest, most outrageous reloads of Season 1 ('sold the family pet', 'white but his dad's a Rasta', 'trading cameras at CeX', and 'page 56 on Pornhub'), he looked every inch the eventual Season 1 champion.",
+      lyricalThemes:
+        "'Sold your dog' hostel angle; 'last name's Gregory / Craig Bellamy'; 'white but his dad's a Rasta'; stealing cameras & trading them in at CeX; can't afford a hotel; Christopher / Wonderland theme park; 'aviators / radiator'; 'page 56 on Pornhub' & 'looky-looky man.'",
+      keyTechnicalHighlights: [
+        {
+          title: "Round 1 'Sold the Family Pet' & 'Dad's a Rasta' Reloads",
+          description:
+            "Stopped the studio twice with fearless, laugh-out-loud personal comedy that immediately tipped the judges' pads.",
+        },
+        {
+          title: "Round 2 CeX Camera & Hotel Angle",
+          description:
+            "Landed hyper-specific personal shots ('get your hands off the webcam!') with crisp cadence and crowd control.",
+        },
+        {
+          title: "Round 3 'Page 56 on Pornhub' Recovery Closer",
+          description:
+            "Shook off a brief Round 3 stumble to seal a 3-0 sweep with the punchline Firedon specifically credited on air.",
+        },
+      ],
+    },
+    {
+      performer: "Swiftzz",
+      overview:
+        "Travelling all the way from Bournemouth, Swiftzz earned huge respect from the judges and host for his fearless bars and creative punchlines ('Poundland diet', 'two flights of stairs', 'Bellingham / Eriksen', 'Splash attack actually done damage', 'McDonald's legs open 24/7'). Only slightly looser delivery and preparation time separated him from Deanoh on the night.",
+      lyricalThemes:
+        "Augustus Gloop, Poundland diet & two flights of stairs; Flirta D from Wish.com; Bellingham & Eriksen football wordplay; Ten Hag; Frosty Jack's & Pokémon Splash attack; McDonald's legs 24/7 & Fat Controller.",
+      keyTechnicalHighlights: [
+        {
+          title: "Round 1 'Poundland Diet & Two Flights of Stairs' Reload",
+          description:
+            "Earned a loud studio reload with rapid-fire weight roasts and Gryffindor/Slytherin wordplay.",
+        },
+        {
+          title: "Round 2 Football & Pokémon Wordplay",
+          description:
+            "Chained Bellingham, Christian Eriksen, Erik ten Hag, and a hilarious Pokémon 'Splash attack actually done damage' punchline.",
+        },
+      ],
+    },
+  ],
+  notableBars: [
+    {
+      performer: "Deanoh",
+      theme: "Round 1 Reloaded Haymaker",
+      bar: "You and your family live in a hostel—to buy food, you had to sell your dog! ... You're on Prizefighter like you're the coldest—get your priorities straight!",
+      explanation:
+        "Triggered an instant studio wheel-up ('Man said sold the family pet!') and swung Round 1 decisively to Deanoh.",
+    },
+    {
+      performer: "Deanoh",
+      theme: "Promo & No-Show Jab",
+      bar: "I've got a single coming out soon, I'm murking this pussyhole with the promo / Surprise, it ain't a no-show—should have been a no-show!",
+      explanation:
+        "Treats his semi-final opponent as light promotional warm-up for his next single.",
+    },
+    {
+      performer: "Deanoh",
+      theme: "Real-Name & Football Scheme",
+      bar: "Real top gangster, last name's Gregory! ... Only guy in your team, you're Craig Bellamy / You're a prizefighter, I'm a prize winner—true say man's going home with a trophy!",
+      explanation:
+        "Smooth, confident Round 1 pocket blending personal research with football wordplay.",
+    },
+    {
+      performer: "Deanoh",
+      theme: "Catalogue Dismissal",
+      bar: "I would come with bars dissing your music, but guess what fam—you ain't got none! / I was a class clown, you were a dunce!",
+      explanation:
+        "Clean Round 1 dismissal mocking Swiftzz's lack of released tracks.",
+    },
+    {
+      performer: "Deanoh",
+      theme: "Reloaded Comedy Classic",
+      bar: "Wanna know how I know he's adopted? He's white, but his dad's a Rasta!",
+      explanation:
+        "Singled out directly on Judge Hitman's scorecard as the standout line that sealed the round.",
+    },
+    {
+      performer: "Deanoh",
+      theme: "Shock Humour",
+      bar: "Your mum looks like a heavy Royal Sally... If you show her the slightest attention, she'll suck you off behind the Asda!",
+      explanation:
+        "Relentless British shock comedy during Deanoh's reloaded Round 2 opener.",
+    },
+    {
+      performer: "Deanoh",
+      theme: "Round 2 Reloaded CeX Angle",
+      bar: "This little dozer is stealing cameras and trading them in at CeX... Oi, get your hands off the webcam!",
+      explanation:
+        "Hilarious, hyper-specific studio angle that earned another clean wheel-up in Round 2.",
+    },
+    {
+      performer: "Deanoh",
+      theme: "Travel & Hotel Roast",
+      bar: "After your last clash you got home at 10am—I hear that bro, that you can't afford a hotel!",
+      explanation:
+        "Sharp, grounded personal jab mocking Swiftzz's overnight journey back to Bournemouth.",
+    },
+    {
+      performer: "Deanoh",
+      theme: "Personal Sting",
+      bar: "We all know that them kids ain't yours... If I were you, I would take back that ring—sorry, didn't wanna do this to you, but well, you know, the truth stinks!",
+      explanation:
+        "Ruthless personal sting closing out his reloaded Round 2 sequence.",
+    },
+    {
+      performer: "Deanoh",
+      theme: "Real-Name & Day-Job Jab",
+      bar: "Christopher, stop going on like a gangster—I know you work at Wonderland theme park!",
+      explanation:
+        "Personal research poking fun at Swiftzz's real name and day job in Round 3.",
+    },
+    {
+      performer: "Deanoh",
+      theme: "Round 3 Reloaded Threat",
+      bar: "You're a waistband raver—I'll slap off your aviators and then chain your dad to the radiator!",
+      explanation:
+        "Drew an instant two-bar wheel-up in the final round.",
+    },
+    {
+      performer: "Deanoh",
+      theme: "Round 3 Clinching Closer",
+      bar: "While I'm sending for London, shelling down wardrobes, you were on page 56 on Pornhub! ... You get your glasses from the looky-looky man!",
+      explanation:
+        "Explicitly cited by Judge Firedon as the closer that turned a close Round 3 into a 3-0 sweep.",
+    },
+    {
+      performer: "Swiftzz",
+      theme: "Round 1 Opener",
+      bar: "Fingers so fat you can't see what he's typing... Take off his hat and he looks like he's ISIS... Augustus Gloop!",
+      explanation:
+        "Swiftzz opened the semi-final swinging fearlessly at Deanoh's appearance.",
+    },
+    {
+      performer: "Swiftzz",
+      theme: "Followers & Dole Wordplay",
+      bar: "My man thinks he's a big MC, but he's got a hundred followers—fam that's funny! ... I'm fully on the grind, he's fully on the dole!",
+      explanation:
+        "Sharp Round 1 contrast pairing social-media numbers with a clean grind/dole flip.",
+    },
+    {
+      performer: "Swiftzz",
+      theme: "Round 1 Reloaded Weight Roasts",
+      bar: "How's he fat with a Poundland diet? How's this fat prick get in this building—two flights of stairs literally killed him! Got no cash 'cause Weight Watchers billed him!",
+      explanation:
+        "Earned a loud Round 1 wheel-up with relentless comedic punches.",
+    },
+    {
+      performer: "Swiftzz",
+      theme: "Harry Potter Wordplay",
+      bar: "Your mum is the real Jackass, Steve-O... I'll grab my own Gryffindors while I Slytherin!",
+      explanation:
+        "Clever pop-culture wordplay tucked into his reloaded Round 1 stretch.",
+    },
+    {
+      performer: "Swiftzz",
+      theme: "Car & Domino's Roasts",
+      bar: "Made a clash one-sided, sitting in whips and the car's lopsided / Orders Domino's family sizes—go to your dentist, your teeth need whitening!",
+      explanation:
+        "Punchy, rhythmic multi-syllabic weight and appearance roasts.",
+    },
+    {
+      performer: "Swiftzz",
+      theme: "Round 2 Football Scheme",
+      bar: "This is Flirta D from Wish.com... I am the best in my age, Bellingham / Kicks one ball and this prick collapses—you can call him Eriksen!",
+      explanation:
+        "Slick, topical football wordplay opening Round 2.",
+    },
+    {
+      performer: "Swiftzz",
+      theme: "Ten Hag & Stamina Jab",
+      bar: "This fat boy know he ain't got stamina—looks like Ten Hag training the manager!",
+      explanation:
+        "Topical Premier League lookalike bar landing cleanly in Round 2.",
+    },
+    {
+      performer: "Swiftzz",
+      theme: "Pokémon Punchline",
+      bar: "Your mum's so fat that Splash attack actually done damage!",
+      explanation:
+        "Hilarious geek-culture flip on Magikarp's famously useless Pokémon move.",
+    },
+    {
+      performer: "Swiftzz",
+      theme: "UK Lifestyle Roasts",
+      bar: "Buys Frosty Jack's and him and the boys half it... Claiming UC and UC hardship... Your mum still wears Reebok Classics!",
+      explanation:
+        "Punchy British street comedy keeping Round 2 lively.",
+    },
+    {
+      performer: "Swiftzz",
+      theme: "Round 3 McDonald's Punchline",
+      bar: "Watch him get sour like 24 lemons / Your mum's got them McDonald's legs—the ones that are open 24/7!",
+      explanation:
+        "Clean, memorable Round 3 opener.",
+    },
+    {
+      performer: "Swiftzz",
+      theme: "TikTok Shop & Natural Disaster",
+      bar: "Call him ED, his cock will flop—you get your guns from the TikTok Shop! ... Your bars coming like a fart in the wind, when I spray it's like a natural disaster!",
+      explanation:
+        "Modern TikTok Shop mockery paired with crisp Round 3 grime contrast.",
+    },
+    {
+      performer: "Swiftzz",
+      theme: "Round 3 Thomas & Friends Roast",
+      bar: "This guy looks like the Michelin Man... Fat Controller off of Thomas & Friends!",
+      explanation:
+        "Classic visual comedy keeping the Bournemouth crowd represented right to the bell.",
+    },
+  ],
+  coolMoments: [
+    "Deanoh rattled off multiple iconic Season 1 reloads ('sold the family pet', 'white but his dad's a Rasta', 'stealing cameras at CeX', and 'page 56 on Pornhub').",
+    "Big Mikee saluted Swiftzz for travelling all the way from Bournemouth—only the second Bournemouth MC on Prizefighter in roughly a decade.",
+  ],
+};
+
+prizefighterClashData["ozone-season-2-2024-shelton-vs-7wxve-semi-final"] = {
+  winner: "7wxve",
+  resultSource: "official",
+  score: "4-0 Unanimous Decision (Firedon 2-1, Sox, Judge 3 & Judge 4)",
+  host: "DJ Big Mikee (BSR Live)",
+  judges: ["Firedon", "Sox", "Judge 3", "Judge 4"],
+  judgementSummary: {
+    verdict: "7wxve wins 4-0 (Unanimous — Advances to Season 2 Grand Final)",
+    summary:
+      "Sheffield's 7wxve booked his place in the Ozone Prizefighter Season 2 (2024) Grand Final with a 4-0 unanimous victory over Shelton—sweeping Firedon (2-1), grime veteran Sox, and both remaining judges. While every judge praised Shelton's crisp skippy delivery and strong opening round, 7wxve's deadpan comedic haymakers ('tried to rig this clash by getting your girl to link up with Firedon—bet you thought I was gonna say Hazman', 'I don't speak nonce'), multiple wheel-ups, and an overwhelming 48-bar Round 3 closing assault sealed a decisive semi-final win.",
+  },
+  clashSummary:
+    "The Ozone Prizefighter Season 2 (2024) Semi-Final pitted skippy Birmingham technician SHELTON against Sheffield's sharp-tongued underdog 7WXVE on BSR Live, with a spot in the Season 2 Grand Final on the line and Firedon and Invasion legend Sox leading the four-judge panel.\n\nRound one opened at fierce 140 BPM pace. Shelton came out with crisp projection and rapid-fire skippy cadence, calling 7wxve a 'cameraman' with 'a court case from stalking gash,' firing 'I came here with the metal on me like the Tin Man,' and mocking his YouTube presence ('hating on YouTube, it'll be hot all day'). 7wxve answered with sharp shock comedy and cutting personal shots—'Sean's dick made his mum's pubes have a skin fade,' 'relegated like West Brom,' 'slapped by bossman in Best-One,' and Mortal Kombat wordplay ('punch your heart out your ribcage—Fatality!'). DJ Big Mikee noted there were reloads in the opening round but deliberately let both MCs keep flowing back-to-back.\n\nRound two over 'The Anthem' swung the momentum decisively toward 7wxve. 7wxve went straight for the jugular with dark comedy ('taught Little T how to be racist, taught Sophie Aspin how to take dick, R. Kelly is your favourite playlist') and triggered back-to-back studio wheel-ups: first with his blunt 'I can't understand him, I don't speak nonce' flip, and then with the biggest laugh line of the entire clash—'You tried to rig this clash by getting your girl to link up with Firedon—I bet you thought I was gonna say Hazman!' Shelton fought back with his own reloaded verse ('what's with the poo-tash? How did he get through the last round and still lose that?') and a sharp Blackpool/Little Nicky roast, though judges noted Shelton stumbled slightly while a phone/prop moment failed to land as cleanly as intended.\n\nRound three over Predator's 'Circles 2024' turned into a relentless war of attrition. Shelton opened strong with 'basic slash like wedding cake' and earned a wheel-up with 'rats in his yard... seven wave can't ride on my wave, I'm a shark... top bins,' before cutting across 7wxve's turn. That interruption lit a fuse under 7wxve, who answered with a merciless, marathon closing shell-out—firing 'his favourite piano key is A-minor,' 'brought Ricko in as a ghostwriter,' and spraying straight across the rest of the Season 2 bracket ('Who the fuck's that ZK? ... Stretch and Grhymz' heads are like the Twin Towers, I'ma tear them down when I turn Bin Laden... tell Pipez he can come outside!').\n\nAll four judges sent 7wxve through unanimously: Firedon gave Round 1 to Shelton and Rounds 2 and 3 to 7wxve (2-1); Sox scored Round 1 a draw, Round 2 to Shelton, and gave Round 3 decisively to 7wxve for refusing to fold and shelling 48 bars back after being cut off; and Judges 3 and 4 backed 7wxve's higher reload count and Twin Towers closer to seal the 4-0 sweep into the Season 2 Final.",
+  performanceAnalysis: [
+    {
+      performer: "7wxve",
+      overview:
+        "Fresh off his Season 2 opening-round battle with Blxtz, Sheffield's 7wxve leveled up in the semi-final—pairing his razor-sharp comedic pen with newfound studio aggression. His 'Firedon / Hazman' fake-out reload, 'don't speak nonce' flip, 'A-minor' punchline, and relentless Round 3 closing avalanche won over all four judges unanimously.",
+      lyricalThemes:
+        "West Brom relegation & Best-One bossman; Mortal Kombat Fatality; R. Kelly / Little T / Sophie Aspin shock bars; 'don't speak nonce' reload; 'Firedon / Hazman' judge fake-out; 'A-minor' piano wordplay; Twin Towers & Season 2 bracket spray (ZK, Stretch, Grhymz, Pipez).",
+      keyTechnicalHighlights: [
+        {
+          title: "Round 2 'Firedon / Hazman' Judge Fake-Out Reload",
+          description:
+            "Pulled off the funniest studio bait-and-switch of the clash right in front of Judge Firedon, drawing an instant wheel-up.",
+        },
+        {
+          title: "Round 3 Marathon 48-Bar Closing Assault",
+          description:
+            "After Shelton interrupted his flow, 7wxve refused to back down—unleashing an unstoppable closing run that won Sox's decisive vote.",
+        },
+        {
+          title: "Bracket-Wide Warning Shots",
+          description:
+            "Closed his semi-final win by putting Stretch DCM, ZK, and Pipez on notice ahead of the Season 2 Final.",
+        },
+      ],
+    },
+    {
+      performer: "Shelton",
+      overview:
+        "Shelton earned universal praise from every judge for his crisp, skippy 140 BPM delivery and strong Round 1 presence. His Round 2 'how did he get through the last round and still lose that?' reload and Round 3 'rats in his yard / shark' wheel-up kept the clash fiercely competitive before stumbles and 7wxve's Round 3 onslaught turned the tide.",
+      lyricalThemes:
+        "Cameraman & Tin Man metal bars; 'how did he get through the last round and still lose that?' Blxtz callback; 'rats in his yard / ride on my wave, I'm a shark'; high-speed skippy grime cadence.",
+      keyTechnicalHighlights: [
+        {
+          title: "Round 1 Skippy Delivery & Opening Edge",
+          description:
+            "Edged Round 1 on Firedon's and Judge 3's cards with commanding projection and tight grime pockets.",
+        },
+        {
+          title: "Round 2 Blxtz Callback & Round 3 'Rats in His Yard' Reloads",
+          description:
+            "Landed two loud studio wheel-ups mocking 7wxve's previous clash and flipping his stage name ('can't ride on my wave, I'm a shark').",
+        },
+      ],
+    },
+  ],
+  notableBars: [
+    {
+      performer: "7wxve",
+      theme: "Round 1 Skin Fade & Gym Roast",
+      bar: "Sean's dick made his mum's pubes have a skin fade / Sean looks like he's never been laid... Looks like he's never hit gym day!",
+      explanation:
+        "Sharp Round 1 personal roasts delivered with deadpan Sheffield timing.",
+    },
+    {
+      performer: "7wxve",
+      theme: "Round 1 Football & Shop Comedy",
+      bar: "You're getting relegated like West Brom / You get slapped by bossman in Best-One!",
+      explanation:
+        "Crisp British street comedy landing cleanly in Round 1.",
+    },
+    {
+      performer: "7wxve",
+      theme: "Round 1 Surprise Turn-Up",
+      bar: "Shelton, it's not your turn blud—I'm surprised that Shelton's turned up!",
+      explanation:
+        "Mocks Shelton's reliability right as he steps in during Round 1.",
+    },
+    {
+      performer: "7wxve",
+      theme: "Round 1 Mortal Kombat Wordplay",
+      bar: "I'll punch your heart out your ribcage—Fatality! ... Now I'm feeling charged up like battery!",
+      explanation:
+        "Crisp Round 1 grime cadence closing out his opening salvo.",
+    },
+    {
+      performer: "7wxve",
+      theme: "Round 1 Allergy & Consent",
+      bar: "I'll feed Nicole these locks till she chokes like she's got a nut allergy / Them teeth have cavities!",
+      explanation:
+        "Keeps the personal pressure high in Round 1 with clean internal rhymes.",
+    },
+    {
+      performer: "7wxve",
+      theme: "Round 1 Socks Wordplay",
+      bar: "She wants me inside, but man they ain't socks / Spin man out of his socks—aim with a dot-dot so you flop lots!",
+      explanation:
+        "Clean Round 1 closer showcasing 7wxve's compact rhyme schemes.",
+    },
+    {
+      performer: "7wxve",
+      theme: "Round 2 Playboy & Shock Opener",
+      bar: "Shelton, your brother's a gay boy and your mother is a boy—first trans model for Playboy!",
+      explanation:
+        "Opens Round 2 over 'The Anthem' with unfiltered shock humour.",
+    },
+    {
+      performer: "7wxve",
+      theme: "Round 2 BGMedia & R. Kelly",
+      bar: "You taught Little T how to be racist, you taught Sophie Aspin how to take dick / R. Kelly is your favourite playlist!",
+      explanation:
+        "Taps straight into viral UK grime folklore and dark pop-culture comedy.",
+    },
+    {
+      performer: "7wxve",
+      theme: "Round 2 Reloaded Flip",
+      bar: "Nah, he ain't said a good word once—I can't understand him, I don't speak nonce!",
+      explanation:
+        "Blunt, deadpan punchline that stopped the room for a Round 2 wheel-up.",
+    },
+    {
+      performer: "7wxve",
+      theme: "Round 2 Judge Fake-Out Reload",
+      bar: "You tried to rig this clash by getting your girl to link up with Firedon—I bet you thought I was gonna say Hazman! But Hazman, he wouldn't smash that!",
+      explanation:
+        "The single funniest moment of the semi-final, baiting the whole studio right in front of Judge Firedon.",
+    },
+    {
+      performer: "7wxve",
+      theme: "Round 2 Asda & Afghan Dan",
+      bar: "He tried blaming Grhymz when it was him that was stealing in Asda / Your girl had a gangbang with Afghan Dan and the rest of his bredrins!",
+      explanation:
+        "Local grime-scene name-drops keeping the Round 2 momentum rolling.",
+    },
+    {
+      performer: "7wxve",
+      theme: "Round 3 Afrodon & Match.com",
+      bar: "You spend hours a day on Match.com... Next kid is coming out light-skin 'cause she's been fucked by that Afrodon!",
+      explanation:
+        "Playful Prizefighter roster callback during his marathon Round 3 run.",
+    },
+    {
+      performer: "7wxve",
+      theme: "Round 3 Piano Wordplay",
+      bar: "Shelton couldn't last three rounds... You brought Ricko in as a ghostwriter / His favourite piano key is A-minor!",
+      explanation:
+        "Clever musical double entendre landing cleanly in Round 3.",
+    },
+    {
+      performer: "7wxve",
+      theme: "Round 3 Twin Towers Closer",
+      bar: "Stretch and Grhymz' heads are like the Twin Towers—I'ma tear them down when I turn Bin Laden!",
+      explanation:
+        "Specifically singled out by Judge 3 as a hilarious highlight of 7wxve's dominant final round.",
+    },
+    {
+      performer: "7wxve",
+      theme: "Round 3 Bracket-Wide Spray",
+      bar: "Who the fuck's that ZK? ... Tell Pipez he can come outside 'cause I've been scrapping—he's called Pipez 'cause he likes to watch man give his girl pipe!",
+      explanation:
+        "Caps his 48-bar Round 3 takeover by firing shots at the entire Season 2 roster.",
+    },
+    {
+      performer: "Shelton",
+      theme: "Round 1 Opener",
+      bar: "You're the walking dead, look like you're on smack... Seven Wave's talking trash, you got a court case from stalking gash!",
+      explanation:
+        "High-tempo opening assault setting Shelton's aggressive Round 1 pace.",
+    },
+    {
+      performer: "Shelton",
+      theme: "Round 1 Cameraman & Tin Man",
+      bar: "Please don't act grime—my G, you're a cameraman! ... His dad works as a bin man, I came here with the metal on me like the Tin Man!",
+      explanation:
+        "Strong Round 1 projection pairing personal jabs with crisp Wizard of Oz wordplay.",
+    },
+    {
+      performer: "Shelton",
+      theme: "Round 1 Proof & Receipts",
+      bar: "Before you lie and say that you don't know my man, I've got the pictures to prove that it's facts—if I'm lying, swear on your mum that it's cap!",
+      explanation:
+        "Direct studio confrontation pressing 7wxve in Round 1.",
+    },
+    {
+      performer: "Shelton",
+      theme: "Round 1 Mortal Kombat & Wordplay",
+      bar: "Punchlines hitting him hard like a grammar crash... Call me Shang Tsung 'cause I'm so clean—you wear fake gold chains with no sheen!",
+      explanation:
+        "Skippy, energetic Round 1 pocket that earned Shelton the opening round on Firedon's card.",
+    },
+    {
+      performer: "Shelton",
+      theme: "Round 1 YouTube & Ribcage",
+      bar: "You don't shot, you don't shift weight... Hating on YouTube, it'll be hot all day—bleeding out in the hallway!",
+      explanation:
+        "Keeps his skippy Birmingham bounce locked in through Round 1.",
+    },
+    {
+      performer: "Shelton",
+      theme: "Round 2 Reloaded Blxtz Callback",
+      bar: "Keyboard warrior watching attacks in a group chat... Move back, what's with the poo-tash? How did he get through the last round and still lose that?!",
+      explanation:
+        "Earned a loud studio wheel-up mocking 7wxve's opening-round clash with Blxtz.",
+    },
+    {
+      performer: "Shelton",
+      theme: "Round 2 Steel City Dismissal",
+      bar: "You're an easy clash—to Steel City you're getting sent back! Punch through his lungs and I watch him collapse!",
+      explanation:
+        "Clean geographical dismissal sending 7wxve back to Sheffield.",
+    },
+    {
+      performer: "Shelton",
+      theme: "Round 2 Bag of P's Contrast",
+      bar: "He needs a better strategy, he's getting screwed like academies / I got a bag of P's, he's got a bag of speed!",
+      explanation:
+        "Clean Round 2 contrast showcasing Shelton's sharp grime cadence.",
+    },
+    {
+      performer: "Shelton",
+      theme: "Round 2 Lookalike Roasts",
+      bar: "You're a Sheffield hillbilly, Silly Billy—you look like Little Nicky! ... Eyes all pinked up, little wasteman getting stringed up!",
+      explanation:
+        "High-speed internal rhymes keeping the pressure on 7wxve.",
+    },
+    {
+      performer: "Shelton",
+      theme: "Round 2 Minor Wordplay",
+      bar: "Minor, he only links with a minor—and he thinks that's minor!",
+      explanation:
+        "Compact double meaning on 'minor' closing out Shelton's second round.",
+    },
+    {
+      performer: "Shelton",
+      theme: "Round 3 Fan & Breath Roast",
+      bar: "You ain't a clash MC, you're a fan... Your breath smells like dog cheese!",
+      explanation:
+        "Opens Round 3 aggressively over Predator's 'Circles 2024.'",
+    },
+    {
+      performer: "Shelton",
+      theme: "Round 3 Wedding Cake & Train Bar",
+      bar: "Basic slash like wedding cake... He's getting a train home, I might derail it!",
+      explanation:
+        "Punchy Round 3 travel threat delivered at full speed.",
+    },
+    {
+      performer: "Shelton",
+      theme: "Round 3 Zero Vids Dismissal",
+      bar: "You got zero vids, that's zero views—even your boys know you're going to lose!",
+      explanation:
+        "Targets 7wxve's lack of online releases during the final round.",
+    },
+    {
+      performer: "Shelton",
+      theme: "Round 3 Reloaded Shark Flip",
+      bar: "Here's a little rat, he's got rats in his yard / Seven Wave can't ride on my wave, I'm a shark!",
+      explanation:
+        "Drew a loud studio wheel-up flipping 7wxve's own stage name.",
+    },
+    {
+      performer: "Shelton",
+      theme: "Round 3 Boxing Closer",
+      bar: "He's getting it worse than Grhymz... He gets top bins, wouldn't last one round if this was boxing!",
+      explanation:
+        "Confident football and boxing bravado closing out Shelton's semi-final effort.",
+    },
+  ],
+  coolMoments: [
+    "7wxve's Round 2 'Firedon / Hazman' judge fake-out had the entire studio erupting.",
+    "After Shelton interrupted his Round 3 turn, 7wxve snapped back with a relentless 48-bar closing avalanche that convinced Sox to award him the clash.",
+  ],
+};
+
+prizefighterClashData["ozone-season-2-2024-stretch-dcm-vs-pipez-opening-round"] = {
+  winner: "Stretch DCM",
+  resultSource: "official",
+  score: "3-0 Unanimous Decision (Hitman 3-0, Firedon 3-0 & Darkz 3-0)",
+  host: "DJ Big Mikee (BSR Live)",
+  judges: ["Hitman", "Firedon", "Darkz"],
+  judgementSummary: {
+    verdict: "Stretch DCM wins 3-0 (Unanimous Whitewash — Advances to Season 2 Semi-Final)",
+    summary:
+      "Tournament favourite Stretch DCM delivered one of the most lopsided 3-0 whitewashes in Ozone Prizefighter history against Pipez—sweeping Hitman, Firedon, and Darkz across every single round. Hitman called the demolition 'horrific,' while Firedon praised Stretch DCM's relentless, creative nameplay across all three rounds ('stealing copper pipes', 'ketamine on his Weetabix', 'handicap match', 'Screwfix and warehouse supplies', and 'men in kilts squeezing bagpipes') while giving Pipez credit for his Round 1 'pedos in Speedos' effort.",
+  },
+  clashSummary:
+    "Ozone Prizefighter Season 2 (2024) tournament favourite STRETCH DCM made his opening-round statement in ruthless fashion against PIPEZ on BSR Live, with Hitman, Firedon, and Darkz judging. From his very first bar, Stretch DCM turned Pipez's stage name into an endless three-round comedy clinic.\n\nRound one set the tone immediately. Stretch DCM opened dissecting his opponent's moniker—'only time I wanna hear from a guy named Pipez is when I need some plumbing done in my house... I came up clean and he came up stealing copper pipes from properties'—before earning a studio reload with a hilarious 'selection of pipes' bit ('one for a weekday, one for a special occasion, and one he's gonna need tonight') and a second reload for his viral 'Searched his name online—what did I find? Scottish guys and vids about plumbing! Hold tight Big Smokez' skinny little cousin!' Pipez came out swinging with real effort ('sit your ass down, I'm taking the crown... word on the road's that you're a pedo, not allowed by schools in a Speedo'—a line Firedon later credited), but Stretch DCM's polish and crowd control already had the room in his palm.\n\nRound two widened the chasm. Stretch DCM mocked Pipez's TikTok and YouTube ('go on your YouTube and then subscribe—psych! Dislike, report!'), roasted his appearance ('you look like a Neanderthal, I can tell by your head shape... must have put ketamine on his Weetabix'), and detonated the studio with a reloaded 'handicap match' sequence ('Stretch vs Pipez, certified vs tries... handicap match, I can see it in his eyes that he's got a few chromosomes less than you and I—blue badge holder! Tonight he's gonna sleep like a baby, 'cause the only way he wins this is in his dreams!'). Pipez answered with street aggression and high-tempo grime bars ('wash an MC, you'll call me a Tide'), but couldn't slow Stretch DCM's momentum.\n\nRound three was pure victory-lap theatre. Stretch DCM opened with WWE wrestling bravado ('Round 1 gave man a People's Elbow, Swanton Bomb straight into Round 2, Round 3 now man's already dead—try rise like the Undertaker and I'll kill man again... shank him with the blunt end of my pen, pull it out, write two more bars and shank him again!'), rolled through a reloaded plumbing breakdown ('my flow is corrosive, Pipez is corroded... call the gas engineer, we need a new boiler, then call the plumber 'cause you need to flush them shit bars into the toilet!'), and closed with a double-reloaded masterpiece: 'I went on Google, typed in Pipez—Screwfix and warehouse supplies! Went on YouTube, typed in Pipez—men in kilts squeezing bagpipes! Said he's from Brum, that's sounding sus—at least he ain't gotta walk back with his L too far!' All three judges—Hitman, Firedon, and Darkz—handed Stretch DCM a clean 3-0 sweep into his blockbuster semi-final against ZK.",
+  performanceAnalysis: [
+    {
+      performer: "Stretch DCM",
+      overview:
+        "Stretch DCM lived up to his tournament-favourite billing with a clinical, laugh-out-loud 3-0 demolition. His endless creative flips on the name 'Pipez'—from plumbing and Screwfix to bagpipes and corrosive boilers—combined with razor-sharp delivery and effortless crowd command produced one of Prizefighter's cleanest sweeps.",
+      lyricalThemes:
+        "Plumbing & stealing copper pipes; 'Searched his name online' (Scottish guys, Screwfix, bagpipes); YouTube 'dislike, report'; ketamine on Weetabix; reloaded 'handicap match / blue badge holder'; WWE Undertaker & 'trapped man's soul in my pen'; corrosive boiler & plumber closer.",
+      keyTechnicalHighlights: [
+        {
+          title: "Signature 'Searched His Name Online' Running Gag",
+          description:
+            "Launched the iconic 'Searched his name online—what did I find?' motif that became a running theme throughout Season 2 (later remixed by both ZK and 7wxve).",
+        },
+        {
+          title: "Round 2 'Handicap Match' & Round 3 'Boiler / Bagpipes' Reloads",
+          description:
+            "Racked up studio wheel-ups in every single round, peaking with his double-reloaded Screwfix / bagpipes closer.",
+        },
+        {
+          title: "WWE & Pen-Shanking Imagery",
+          description:
+            "Combined People's Elbow, Swanton Bomb, and Undertaker references with 'shank him with the blunt end of my pen, write two more bars and shank him again.'",
+        },
+      ],
+    },
+    {
+      performer: "Pipez",
+      overview:
+        "Drawn directly against the tournament favourite in Round 1, Pipez refused to back down and brought energetic grime flows and direct shock lines—earning credit from Judge Firedon for his Round 1 'pedos in Speedos' bar—even though Stretch DCM's superior pen and comedy proved overwhelming.",
+      lyricalThemes:
+        "Taking the crown; 'pedos in Speedos' Round 1 shock line; cruise-ship / sink-the-ship roast; Tide washing-powder wordplay; claymore jaw-punch aggression.",
+      keyTechnicalHighlights: [
+        {
+          title: "Round 1 'Pedos in Speedos' Punchline",
+          description:
+            "Explicitly praised by Judge Firedon as Pipez's funniest, cleanest moment of the clash.",
+        },
+        {
+          title: "Fearless Effort Against the Favourite",
+          description:
+            "Stood toe-to-toe for all three rounds against the eventual Season 2 champion without choking or folding.",
+        },
+      ],
+    },
+  ],
+  notableBars: [
+    {
+      performer: "Stretch DCM",
+      theme: "Round 1 Plumbing Opener",
+      bar: "Only time I wanna hear from a guy named Pipez is when I need some plumbing done in my house... I came up clean and he came up stealing copper pipes from properties!",
+      explanation:
+        "Immediate, surgical nameplay setting the comedic theme for all three rounds.",
+    },
+    {
+      performer: "Stretch DCM",
+      theme: "Round 1 Van & Pipe Hayes",
+      bar: "If I booked him for a job I wouldn't let him in—rush him before he gets the tools out his van, 'cause he stays smoking pipes in the park!",
+      explanation:
+        "Extends his Round 1 tradesman roast with crisp delivery.",
+    },
+    {
+      performer: "Stretch DCM",
+      theme: "Round 1 Reloaded Selection of Pipes",
+      bar: "Pipez might pass if it be alright, then show you his selection of pipes—he's got one for a weekday, one for a special occasion, and one he's gonna need tonight!",
+      explanation:
+        "Crisp comedic timing that drew an early Round 1 wheel-up.",
+    },
+    {
+      performer: "Stretch DCM",
+      theme: "Round 1 Wrench & Pliers",
+      bar: "Fix Pipez—not the irrigation type, it's more on sight to his face with wrench and pliers!",
+      explanation:
+        "Flips plumbing tools straight into street menace.",
+    },
+    {
+      performer: "Stretch DCM",
+      theme: "Round 1 Signature 'Searched Online' Reload",
+      bar: "Searched his name online—what did I find? Scottish guys and vids about plumbing! ... Hold tight Big Smokez' skinny little cousin!",
+      explanation:
+        "Born right here—the 'Searched his name online' hook that went viral across Season 2.",
+    },
+    {
+      performer: "Stretch DCM",
+      theme: "Round 1 Blueface & Captain",
+      bar: "He's got the same flow as Blueface... Right now he's trying to war with the captain—before the clash we all knew I outmatched him!",
+      explanation:
+        "Mocks Pipez's off-beat rhythm with a topical hip-hop comparison.",
+    },
+    {
+      performer: "Stretch DCM",
+      theme: "Round 2 YouTube & Discord",
+      bar: "Tell me you're sorry 'fore I crash your Discord / Go on your YouTube and then subscribe—psych! Dislike, report! Bury man, jump out his grave then moonwalk!",
+      explanation:
+        "Relentless deadpan internet comedy opening Round 2.",
+    },
+    {
+      performer: "Stretch DCM",
+      theme: "Round 2 Neanderthal & Weetabix",
+      bar: "You look like a Neanderthal, I can tell by your head shape... He must have put ketamine on his Weetabix!",
+      explanation:
+        "Visual insults and surreal humour keeping the studio roaring in Round 2.",
+    },
+    {
+      performer: "Stretch DCM",
+      theme: "Round 2 BBC Introducing Flip",
+      bar: "Folks know she prefers BBC—you ain't been on radio or BBC Introducing! Your worst nightmare—hi, hello, yeah, that's me!",
+      explanation:
+        "Smooth double meaning on BBC Introducing.",
+    },
+    {
+      performer: "Stretch DCM",
+      theme: "Round 2 Reloaded 'Handicap Match'",
+      bar: "Stretch vs Pipez, certified vs tries... Handicap match, I can see it in his eyes that he's got a few chromosomes less than you and I—blue badge holder!",
+      explanation:
+        "Triggered a massive Round 2 reload—explicitly praised by Judge Firedon.",
+    },
+    {
+      performer: "Stretch DCM",
+      theme: "Round 2 Sleep Closer",
+      bar: "Seeing Jesus again in the flesh is more likely... Tonight he's gonna sleep like a baby, 'cause the only way he wins this is in his dreams!",
+      explanation:
+        "Clean, quotable punchline capping off a dominant Round 2.",
+    },
+    {
+      performer: "Stretch DCM",
+      theme: "Round 3 WWE & Pen Scheme",
+      bar: "Round 1 gave man a People's Elbow, Swanton Bomb straight into Round 2, Round 3 now man's already dead—try rise like the Undertaker and I'll kill man again / Shank him with the blunt end of my pen, pull it out, write two more bars and shank him again!",
+      explanation:
+        "Pure championship-level battle writing blending wrestling imagery with ruthless grime menace.",
+    },
+    {
+      performer: "Stretch DCM",
+      theme: "Round 3 Reloaded Boiler Scheme",
+      bar: "My flow is corrosive, Pipez is corroded—couldn't handle the pressure, now it's flowing all out / Call the gas engineer, we need a new boiler, then call the plumber 'cause you need to flush them shit bars into the toilet!",
+      explanation:
+        "Extended plumbing metaphor delivered at full speed for another studio reload.",
+    },
+    {
+      performer: "Stretch DCM",
+      theme: "Round 3 Google Spliff Flip",
+      bar: "Typed his name on Google, just found things that I could smoke with—ironic, 'cause I'm gonna put him into a spliff!",
+      explanation:
+        "Compact ironical nameplay keeping the comedy flowing in Round 3.",
+    },
+    {
+      performer: "Stretch DCM",
+      theme: "Round 3 Double-Reloaded Closer (Screwfix & Bagpipes)",
+      bar: "I went on Google, typed in Pipez—Screwfix and warehouse supplies! Went on YouTube, typed in Pipez—men in kilts squeezing bagpipes! ... Said he's from Brum, at least he ain't gotta walk back with his L too far!",
+      explanation:
+        "Brought the house down twice to seal a 3-0 whitewash across every judge.",
+    },
+    {
+      performer: "Pipez",
+      theme: "Round 1 Bravado Opener",
+      bar: "Sit your ass down, I don't wanna hear this shit from this clown—I'm taking man out, I'm taking the crown!",
+      explanation:
+        "Confident, energetic opening reply refusing to be intimidated by the favourite.",
+    },
+    {
+      performer: "Pipez",
+      theme: "Round 1 Bin Men Wordplay",
+      bar: "If you want the cash, I'll take out the trash then dump it just like the bin men!",
+      explanation:
+        "Punchy internal rhyme early in Round 1.",
+    },
+    {
+      performer: "Pipez",
+      theme: "Round 1 Murder for Free",
+      bar: "Get a new bed please, just leave—man I got places to be, like murdering this prick for free!",
+      explanation:
+        "Direct studio confidence firing back at Stretch.",
+    },
+    {
+      performer: "Pipez",
+      theme: "Round 1 TV & Beanie Roasts",
+      bar: "She's dirty, easy, fat and greedy—pussy's worn out like a beanie, gets turned on more than a TV!",
+      explanation:
+        "Classic gritty grime punchlines in Round 1.",
+    },
+    {
+      performer: "Pipez",
+      theme: "Round 1 Firedon-Praised Shock Bar",
+      bar: "Word on the road's that you're a pedo—you're not allowed by schools, man get seen outside in a Speedo!",
+      explanation:
+        "Highlighted directly by Judge Firedon as Pipez's best laugh line of the battle.",
+    },
+    {
+      performer: "Pipez",
+      theme: "Round 1 Reload & Back to the Future",
+      bar: "If you try to send shots, you're done—my man forgot to reload! Make you wanna go back to the future!",
+      explanation:
+        "Playful gun-bar / grime-reload double meaning closing Round 1.",
+    },
+    {
+      performer: "Pipez",
+      theme: "Round 1 Wiley Pity",
+      bar: "You're crooked looking, that's nitty—'cause Wiley gave your man pity, stop begging!",
+      explanation:
+        "Targets Stretch DCM's past Wiley interactions at the close of Round 1.",
+    },
+    {
+      performer: "Pipez",
+      theme: "Round 2 Breath & Crowd Reaction",
+      bar: "Your breath is making me woozy, I might pass out and lose G—that's the only way you're getting fluky! Everyone's skanking to my flow, when you step in everyone starts to go!",
+      explanation:
+        "Direct comedic flip opening Pipez's second round.",
+    },
+    {
+      performer: "Pipez",
+      theme: "Round 2 Rover & Corrie",
+      bar: "Over the Rover, poke her, choke her—have her split out like a four-leaf clover / Rovers come to your block like Corrie!",
+      explanation:
+        "Clever British TV link ('Rovers Return' / Coronation Street).",
+    },
+    {
+      performer: "Pipez",
+      theme: "Round 2 Cruise Ship Roast",
+      bar: "Earthquake every time she trips—if you take that bitch on a cruise, ayo, she'll sink the ship!",
+      explanation:
+        "Classic exaggerated punchline in Round 2.",
+    },
+    {
+      performer: "Pipez",
+      theme: "Round 2 Mobile Phone & Chrome",
+      bar: "Get shot down just like I'm blocking a mobile phone / Roll to your girl's house, bust shots just like gaming on Chrome!",
+      explanation:
+        "Tech-flavoured street bars mid-Round 2.",
+    },
+    {
+      performer: "Pipez",
+      theme: "Round 2 Tide Wordplay",
+      bar: "Think you're bad to roll, but you jump like Toad... Watch out, man, if I come with a flow I'll wash an MC—you'll call me a Tide!",
+      explanation:
+        "Crisp laundry-detergent double entendre closing Round 2.",
+    },
+    {
+      performer: "Pipez",
+      theme: "Round 3 Claymore Opener",
+      bar: "Ready for the war, man I got the bombs—Claymore! Uppercut straight to the jaw—how you gonna spit when you're out on the floor?!",
+      explanation:
+        "Kept his aggression high right into Round 3 despite facing a runaway favourite.",
+    },
+    {
+      performer: "Pipez",
+      theme: "Round 3 Mexico & Matchstick",
+      bar: "You don't wanna see me let it go—smuggle you out like Mexico / My strike is so quick just like a matchstick!",
+      explanation:
+        "Energetic internal rhymes during Round 3.",
+    },
+    {
+      performer: "Pipez",
+      theme: "Round 3 Kenny & German Car Closer",
+      bar: "Run back to your teddy—in a clash get killed like Kenny! ... Drag man out of the German car, jump in the whip then roll off star!",
+      explanation:
+        "Closes his opening-round effort with South Park wordplay and gritty grime cadence.",
+    },
+  ],
+  coolMoments: [
+    "Stretch DCM debuted his 'Searched his name online—what did I find?' motif here, which became the signature running gag of Season 2.",
+    "Stretch DCM's Round 3 Screwfix & bagpipes closer drew back-to-back studio reloads ('I can't breathe!').",
+  ],
+};
+
+prizefighterClashData["ozone-season-2-2024-stretch-dcm-vs-zk-semi-final"] = {
+  winner: "Stretch DCM",
+  resultSource: "official",
+  score: "3-0 Unanimous Decision (Hazman, Firedon 2-1 & Vital)",
+  host: "DJ Big Mikee (BSR Live)",
+  judges: ["Hazman", "Firedon", "Vital"],
+  judgementSummary: {
+    verdict: "Stretch DCM wins 3-0 (Unanimous — Advances to Season 2 Final vs 7wxve)",
+    summary:
+      "Hailed by host DJ Big Mikee and the entire panel as 'easily a final,' Birmingham's Stretch DCM edged Grimsby's ZK by a razor-thin 3-0 unanimous verdict (Hazman, Firedon 2-1, and Vital) to set up the Season 2 Grand Final against 7wxve. All three judges credited ZK with hilarious, crowd-pleasing comedy—including his CeeLo Green opener, 'Ivan Toney' lookalike, 'searched his name online' remix, and 'Pontins' holiday reload—while awarding the clash to Stretch DCM for his heavier haymakers, superior disrespect, and unforgettable Round 3 closer ('Loss after loss after loss... three wins and then more losses!').",
+  },
+  clashSummary:
+    "The marquee Semi-Final of Ozone Prizefighter Season 2 (2024) lived up to every ounce of hype as Birmingham favourite STRETCH DCM clashed with Grimsby's sharp-witted veteran ZK on BSR Live, with Hazman, Firedon, and Vital adjudicating. With around 20 people crammed into the studio pressuring DJ Big Mikee for reloads from Round 1, both MCs delivered final-level fire.\n\nRound one was an instant classic. ZK came out swinging with relentless comedy—calling Stretch DCM 'an offcut of CeeLo Green,' mocking his cupboards ('last week's beans'), dropping 'Keith Lemon' and 'David Seaman' lines, flexing his JDZ views ('my JDZ got 8K views, your JDZ got 1K'), and clowning Stretch as 'Ivan Toney.' Stretch DCM fired right back with surgical personal research—unmasking 'Zack Robinson,' mocking him as 'the type of guy in Popworld on a Wednesday night' who eats 'gammon and mash 'cause he can't cook rice,' dropping a cold Biblical flip ('my first name's Daniel—I'm the Dan that the lions in the den couldn't handle... gouge out his eyes and put the I in grime'), and bringing the room down with his C4 backstage bar ('why you trying to take pics with C4?') and a viral clothing roast ('last time he went shopping was at JJB—him and his dad got matching Le Coq Sportif!'). Hazman called Round 1 a dead draw while Firedon edged it to ZK for making him laugh more.\n\nRound two over 'The Anthem' saw Stretch DCM take control with sheer disrespect and heavyweight punchlines. Opening on ZK's Grimsby background and Umbro tracksuits, Stretch dropped the lethal 'four kids, not related to none' reload ('Good bars now, he ain't got not one / Sick jeans now, he ain't got not one / Four kids, but not related to none!'), mocked ZK for 'selling his backside for a Big John's,' and kept shelling past 16 with 'dash lemonade in his dad's eyes'—earning huge respect from Firedon for refusing to stop. ZK fought back brilliantly by remixing Stretch's own signature Pipez bar ('Searched his name online—what did I find? Vergations and big butt plugs! That's not a beard on your face, that's bum fluff!'), mocking Stretch's 1K-view Wiley send, and dropping a sharp 'taste of your own medicine' bar. Both Hazman and Firedon edged a razor-close Round 2 to Stretch DCM.\n\nRound three delivered wall-to-wall fireworks. ZK immediately stopped the studio cold with a hilarious holiday reload: 'Said he went on holiday, but he went Pontins!' (sparking a funny live debate with Big Mikee defending Pontins!), before firing 'Spend your full wage on buying V-Bucks,' 'Stretch DCM... CDM... anal daily at 3pm,' 'extra from Top Boy,' and 'why you got a face like you're stepping on Lego?' Stretch DCM answered with two massive reloaded sequences: first flipping ZK's name into 'I'm a grime artist, he's a Pride fighter... in Grimsby he goes by Zendaya Knowles,' and then delivering the knockout closer of the entire semi-final—'Searched his name online, filtered out weapons, and I saw a little white guy had 15 clashes and mostly losses... I did my research, what did I find? Loss after loss after loss after loss after loss—three wins and then more losses! I'm playing 3D chess, he's more on noughts and crosses... five-hour round trip to drive back with nish!'\n\nAll three judges—Hazman, Firedon (2-1), and Vital—agreed it could have been the final and praised ZK's humour, but unanimously sent Stretch DCM through on the strength of his heavier Round 2 and Round 3 knockout punches.",
+  performanceAnalysis: [
+    {
+      performer: "Stretch DCM",
+      overview:
+        "Tested to the absolute limit by ZK's sharp humour, Stretch DCM proved why he was Season 2's man to beat. Combining devastating personal research ('Zack Robinson', 'JJB / Le Coq Sportif', 'four kids not related to none'), fearless Round 2 disrespect, and an all-time Round 3 closing reload ('loss after loss... three wins and then more losses'), he swept all three judges in a classic.",
+      lyricalThemes:
+        "Zack Robinson unmasking; Popworld & packet rice; Daniel in the lion's den & 'put the I in grime'; C4 photos & JJB / Le Coq Sportif; 'four kids not related to none' reload; 'Pride fighter / Zendaya Knowles'; 'loss after loss / 3D chess / five-hour round trip' closer.",
+      keyTechnicalHighlights: [
+        {
+          title: "Round 1 'JJB / Le Coq Sportif' & C4 Photo Bars",
+          description:
+            "Matched ZK's hilarious start with crisp Birmingham specificity and wardrobe roasts singled out by Judge Hazman.",
+        },
+        {
+          title: "Round 2 'Four Kids, Not Related to None' Reload",
+          description:
+            "Controlled the studio and refused to stop after 16—earning Firedon's explicit respect and tipping Round 2.",
+        },
+        {
+          title: "Round 3 'Loss After Loss' Knockout Closer",
+          description:
+            "Every single judge cited his '15 clashes and mostly losses—three wins and then more losses' two-stage punchline as the clincher.",
+        },
+      ],
+    },
+    {
+      performer: "ZK",
+      overview:
+        "Grimsby's ZK delivered one of the funniest, most entertaining performances of Season 2—winning Round 1 on Firedon's card and pushing Stretch DCM to the wire. From 'offcut of CeeLo Green' and 'Ivan Toney' to remixing Stretch's own 'searched his name online' motif and dropping the viral 'went Pontins' reload, ZK earned massive respect from every judge.",
+      lyricalThemes:
+        "CeeLo Green & Ivan Toney lookalikes; 8K vs 1K JDZ views; remixing Stretch's 'searched his name online' bar; 'went Pontins' holiday reload; V-Bucks, CDM, Top Boy extra & stepping on Lego.",
+      keyTechnicalHighlights: [
+        {
+          title: "Round 1 Comedy Blitz (CeeLo Green, Ivan Toney & JDZ Views)",
+          description:
+            "Won Round 1 on Firedon's scorecard and forced a draw on Hazman's with relentless comedic timing.",
+        },
+        {
+          title: "Round 2 'Searched His Name Online' Remix",
+          description:
+            "Turned Stretch's own viral Pipez motif straight back on him, drawing praise from Hazman.",
+        },
+        {
+          title: "Round 3 'Went Pontins' Holiday Reload",
+          description:
+            "Stopped the whole room laughing with one of the most quotable comedic lines of Season 2.",
+        },
+      ],
+    },
+  ],
+  notableBars: [
+    {
+      performer: "Stretch DCM",
+      theme: "Round 1 Nameplay & Popworld",
+      bar: "ZK, I've seen bigger jacks—it's ironic that you're named after one, 'cause you are a weapon, definitely not a loaded one / Zack Robinson, type of guy in Popworld on a Wednesday night!",
+      explanation:
+        "Clever weapon/knife wordplay paired with sharp personal unmasking in Round 1.",
+    },
+    {
+      performer: "Stretch DCM",
+      theme: "Round 1 Packet Rice & Jerk Chicken",
+      bar: "He eats gammon and mash 'cause he can't cook rice—not unless it's the packet type... Tried jerk for the first time and started bobbing and weaving!",
+      explanation:
+        "Hilarious UK food comedy drawing early studio laughs in Round 1.",
+    },
+    {
+      performer: "Stretch DCM",
+      theme: "Round 1 Biblical Wordplay",
+      bar: "I'm the Dan that the lions in the den couldn't handle / My first name's Daniel, last name Murkman... Gouge out his eyes and put the 'I' in grime, so I'm the last thing he'll ever see!",
+      explanation:
+        "Cold, technical double-entendre pocket showcasing Stretch DCM's lyrical pen.",
+    },
+    {
+      performer: "Stretch DCM",
+      theme: "Round 1 Birmingham Hospitals & Rio Ferdinand",
+      bar: "Kick to his face like old-school Rio Ferdinand... Till it's B18, A&E, then Heartlands—could've been QE!",
+      explanation:
+        "Hyper-local Birmingham hospital name-drops delivered with ferocious street energy.",
+    },
+    {
+      performer: "Stretch DCM",
+      theme: "Round 1 Flashbang & Piercing",
+      bar: "Right hand flashbang, now he's unsleeping—eyebrow swollen, looking like he just got a piercing!",
+      explanation:
+        "Vivid combat imagery building into his Round 1 wardrobe closer.",
+    },
+    {
+      performer: "Stretch DCM",
+      theme: "Round 1 Wardrobe Roast (JJB / C4)",
+      bar: "Why you trying to take pics with C4? ... You ain't buying anything from JD—last time he went shopping was at JJB, so him and his dad got matching Le Coq Sportif!",
+      explanation:
+        "Specifically praised by Judge Hazman as one of the standout lines of Round 1.",
+    },
+    {
+      performer: "Stretch DCM",
+      theme: "Round 2 Grimsby & Choke Rope",
+      bar: "In Grimsby ZK's more unknown, him and his dad both wear Umbro... Done this before so he knows the ropes—same one he used to wrap around his neck when he choked!",
+      explanation:
+        "Sharp double meaning on 'knows the ropes' opening Round 2.",
+    },
+    {
+      performer: "Stretch DCM",
+      theme: "Round 2 Reloaded Haymaker",
+      bar: "Selling his backside for a Big John's... Good bars now, he ain't got not one / Sick jeans now, he ain't got not one / Four kids, but not related to none!",
+      explanation:
+        "Triggered a huge Round 2 reload and swung the middle round to Stretch DCM on every scorecard.",
+    },
+    {
+      performer: "Stretch DCM",
+      theme: "Round 2 Disrespect & Lemonade",
+      bar: "Heard his flows, thought they were alright—I lied, I thought they were all shite... Dash lemonade in his dad's eyes!",
+      explanation:
+        "Blunt, fearless Round 2 energy specifically shouted out by Hazman.",
+    },
+    {
+      performer: "Stretch DCM",
+      theme: "Round 2 Gulag & Bruce Forsyth",
+      bar: "No Gulag when I send man for thanks... Can't see my man winning in my foresight—dead man, I've sorted him like Bruce Forsyth!",
+      explanation:
+        "Crisp Call of Duty and British TV wordplay during his extended Round 2 shell-out.",
+    },
+    {
+      performer: "Stretch DCM",
+      theme: "Round 2 Tai Chi & Caravan",
+      bar: "He sent for Wiley, wanks over Miley... I'm a lyrical black belt—Tai Chi! Has two drags of a joint, 'Oi geez, crikey!'",
+      explanation:
+        "Playful, bouncy grime pocket keeping the studio laughing.",
+    },
+    {
+      performer: "Stretch DCM",
+      theme: "Round 3 Reloaded Flip",
+      bar: "I'm a grime artist, he's a Pride fighter... In Grimsby he's not known as ZK, he goes by Zendaya Knowles!",
+      explanation:
+        "Clean 'Prizefighter / Pride fighter' flip that earned a Round 3 wheel-up.",
+    },
+    {
+      performer: "Stretch DCM",
+      theme: "Round 3 Prince Andrew & Sunday League",
+      bar: "He plays Sunday League, but poorly—thinks he's Bellingham... Don't sweat at all, Prince Andrew / I've got this in the bag, he's got a beer and a fag and a gram too!",
+      explanation:
+        "Topical UK comedy paired with effortless Round 3 cadence.",
+    },
+    {
+      performer: "Stretch DCM",
+      theme: "Round 3 Knockout Closer (Part 1)",
+      bar: "Searched his name online, filtered out weapons—and I saw a little white guy had 15 clashes and mostly losses / Never liked ZKs, I prefer samurais—couldn't pierce my armour even with the sharpest knife!",
+      explanation:
+        "Reclaimed his own 'searched online' motif to dismantle ZK's battle record.",
+    },
+    {
+      performer: "Stretch DCM",
+      theme: "Round 3 Knockout Closer (Part 2)",
+      bar: "I did my research, what did I find? Loss after loss after loss after loss after loss—three wins and then more losses! I'm playing 3D chess, he's more on noughts and crosses... Five-hour round trip to drive back with nish!",
+      explanation:
+        "The defining reload of the semi-final, cited by all three judges as the decisive knockout.",
+    },
+    {
+      performer: "ZK",
+      theme: "Round 1 Comedy Opener",
+      bar: "You look like an offcut of CeeLo Green—all you've got in the cupboard is custard creams / In your gaff nobody cooks or cleans, on the side there's last week's beans!",
+      explanation:
+        "ZK came out firing with rapid-fire British visual comedy that won Round 1 on Firedon's card.",
+    },
+    {
+      performer: "ZK",
+      theme: "Round 1 Keith Lemon & David Seaman",
+      bar: "Who's this lemon? Should've sent Seven... Your mum's got a haircut like Keith Lemon / Why's your mum looking like David Seaman?!",
+      explanation:
+        "Relentless British celebrity lookalike jabs right out of the gate.",
+    },
+    {
+      performer: "ZK",
+      theme: "Round 1 Semi-Final & DJ Semtex",
+      bar: "Clash one victory, onto the semis—and you like looking at youngers with semis... 16 for 16, knew that he'd get stretched—I drop bombs, no DJ Semtex!",
+      explanation:
+        "Double meaning on 'semis' paired with clean Stretch nameplay.",
+    },
+    {
+      performer: "ZK",
+      theme: "Round 1 JDZ Views & Maguire",
+      bar: "My JDZ got 8K views, your JDZ got 1K... You're coming like Maguire the way that you're defending!",
+      explanation:
+        "Sharp stats contrast paired with a hilarious football defending roast.",
+    },
+    {
+      performer: "ZK",
+      theme: "Round 1 Ivan Toney Lookalike",
+      bar: "You were on the market in a fake Stoney / That's not Stretch—why am I clashing with Ivan Toney?!",
+      explanation:
+        "Instant-laugh Premier League lookalike bar that lit up the BSR room.",
+    },
+    {
+      performer: "ZK",
+      theme: "Round 2 'Searched Online' Remix",
+      bar: "Searched his name online—what did I find? Vergations and big butt plugs! That's not a beard on your face, that's bum fluff!",
+      explanation:
+        "Cleverly flipped Stretch's own Pipez viral line right back at him in Round 2.",
+    },
+    {
+      performer: "ZK",
+      theme: "Round 2 Pipez Callback",
+      bar: "Name like Stretch, makes sense of a skeleton... You beat the fragile Pipez in the first round, so you can have a taste of your own medicine!",
+      explanation:
+        "Directly tied Stretch's opening-round win into a crisp Round 2 angle.",
+    },
+    {
+      performer: "ZK",
+      theme: "Round 2 DistroKid & Local Shops",
+      bar: "I'm a clash MC, you're a DistroKid... Pictures are up in the local shops saying 'please see this guy, stay away!'",
+      explanation:
+        "Sharp grime-vs-streaming contrast followed by blunt shock humour.",
+    },
+    {
+      performer: "ZK",
+      theme: "Round 2 Hi-Vis & Steel Toe Cap",
+      bar: "I'm getting work on, but I ain't got a hi-vis / I got a steel toe cap and a kick to his pelvis!",
+      explanation:
+        "Punchy, aggressive street cadence mid-Round 2.",
+    },
+    {
+      performer: "ZK",
+      theme: "Round 2 Wiley Send & Jason Statham",
+      bar: "You sent for Wiley—1K views, beg! ... In your bedroom you blow up the gay porn—pictures of Jason Statham!",
+      explanation:
+        "Mocks Stretch's past Wiley send with deadpan delivery.",
+    },
+    {
+      performer: "ZK",
+      theme: "Round 3 Reloaded 'Pontins' Bar",
+      bar: "Said he went on holiday, but he went Pontins! You don't get high when you're blazing one-skins!",
+      explanation:
+        "Brought the entire studio to a halt laughing—even sparking a hilarious on-air debate over Pontins holidays.",
+    },
+    {
+      performer: "ZK",
+      theme: "Round 3 Justin Bieber & Adidas Fila",
+      bar: "Say you do grime and you rep Brum, but your first male crush was Justin Bieber / Swag like a kid, wears Adidas Fila!",
+      explanation:
+        "Playful wardrobe and pop-culture jabs opening Round 3.",
+    },
+    {
+      performer: "ZK",
+      theme: "Round 3 V-Bucks & CDM Wordplay",
+      bar: "You spend your full wage on buying V-Bucks / Stretch DCM—you like balls, no football, CDM!",
+      explanation:
+        "Creative acronym flipping ('DCM / CDM') and gaming comedy.",
+    },
+    {
+      performer: "ZK",
+      theme: "Round 3 Top Boy Extra & Epstein",
+      bar: "Why am I clashing an extra from Top Boy?! ... Mikee's got me clashing with Jeffrey Epstein!",
+      explanation:
+        "Keeps the visual comedy and shock punchlines landing hard in Round 3.",
+    },
+    {
+      performer: "ZK",
+      theme: "Round 3 Visual Closer (Freddo & Lego)",
+      bar: "Skinny head shaped like a 10p Freddo... Why you got a face like you're stepping on Lego?! Why you got a face like you're stepping on a plug?!",
+      explanation:
+        "Relatable British visual comedy keeping Round 3 razor-tight right to the end.",
+    },
+  ],
+  coolMoments: [
+    "ZK's Round 3 'Said he went on holiday, but he went Pontins!' reload triggered a hilarious studio argument with DJ Big Mikee defending Pontins.",
+    "Stretch DCM's Round 3 'loss after loss... three wins and then more losses' double-punchline closer won over all three judges in a battle hailed as final-level.",
+  ],
+};
+
+prizefighterClashData["ozone-season-2-2024-stretch-dcm-vs-7wxve-final"] = {
+  winner: "Stretch DCM",
+  resultSource: "official",
+  score: "4-0 Unanimous Decision (Haz, Firedon 3-0, C4 & Hitman 3-0)",
+  host: "DJ Big Mikee (BSR Live)",
+  judges: ["Haz", "Firedon", "C4", "Hitman"],
+  judgementSummary: {
+    verdict: "Stretch DCM wins 4-0 (Unanimous — Ozone Prizefighter Season 2 Champion)",
+    summary:
+      "Birmingham's Stretch DCM captured the Ozone Prizefighter Season 2 (2024) championship trophy with a commanding 4-0 unanimous sweep over Sheffield underdog 7wxve across Haz, Firedon (3-0), C4, and remote judge Hitman (3-0). Every judge praised 7wxve's witty pen—singling out his 'yoga and workouts' remix, '18+ show so his girlfriend has to wait outside', 'Adam Johnson / Benjamin Mendy', and '2009' punchlines—while agreeing that Stretch DCM's A1 delivery, championship preparation, and relentless personal haymakers ('four sisters and a brother all different races', '£3.99 subscribe', and 'level so high it's stratospheric') proved unstoppable.",
+  },
+  clashSummary:
+    "The Ozone Prizefighter Season 2 (2024) Grand Final brought Birmingham's unstoppable favourite STRETCH DCM face-to-face with Sheffield's giant-killing underdog 7WXVE on BSR Live, with an elite four-judge panel of Haz, Firedon, C4, and remote judge Hitman deciding who would lift the Season 2 trophy ahead of the night's 8-man Royal Rumble.\n\nRound one opened with clever callbacks and an immediate contrast in studio presence. 7wxve came out remixing Stretch's own signature Season 2 motif—'When I searched his name online, what did I find? Yoga and workouts! If you want to speed that shit up, this plan ain't gonna work out!'—earning a quick wheel-up before dropping his funniest Round 1 punchline ('Mikee's show is 18+, so his girlfriend has to wait outside!'). However, judges immediately noted that 7wxve was reading from his phone at a quieter volume, and Stretch DCM capitalized with A1 projection—dropping 'breaking down so bad not even Iron Man could fix it,' 'I hope you miss your train so you've gotta wait in the station till morning,' and 'I'll slap Seven one, two, three, four, five, six times and wave!'\n\nRound two was where Stretch DCM truly went into championship overdrive. Firedon later summed it up bluntly: 'Round two, he lost his absolute mind.' Stretch opened with a reloaded personal bombshell—'Four sisters and a brother, all different races, none the same colour... imagine big Stretch losing to Taron Mitchell!'—before landing a devastating, extended 'Searched his name online' demolition ('Searched his name online, didn't find anything... he ain't even got one tune on a playlist... kills MCs like Cain did Abel... Facebook poke his mum right now, by midnight I'll be his new stepdad!'). Stretch even ran past 16 with sheer adrenaline before Big Mikee reigned him in. 7wxve fired back with sharp comedic strikes—'Adam Johnson mixed with a bit of Benjamin Mendy,' 'got a rat that lives in his hat like Remy,' and 'Gary Glitter with kids'—yet couldn't match Stretch's room-shaking presence.\n\nRound three over a brand-new Filthy Gears instrumental delivered a worthy finale. 7wxve finally turned his volume up, taking direct shots at Mayday ('went to Japan with Mayday and slept in the same bed... gay men sharing a vape pen'), triggering a loud wheel-up with 'Stretchy only likes guys or girls that are born after the year 2009,' and landing crisp punchlines ('his hairline needs a lineup', 'caught staring over school gates, I seen it on Crimewatch—this clash should be on Crimewatch!'). Stretch DCM answered with total precision—roasting Taron's basketball college background, dropping the '£3.99 and you can subscribe' bar that Firedon said deserved an instant reload, 'intelligence chasing him but he ran far from it,' 'me and this fish are seven oceans apart,' and closing out the championship on a fierce, technical final verse ('setting stone like Medusa... flow quality increasing revenue... level so high it's stratospheric!').\n\nAll four judges crowned Stretch DCM unanimously: Haz hailed Stretch's flow as 'too much,' Firedon scored it 3-0 while saluting 7wxve's best bars, C4 praised Stretch's A1 delivery and advised 7wxve to rehearse off-phone to unlock his sick writing, and remote judge Hitman returned an identical 3-0 for Stretch DCM—officially crowning Birmingham's Stretch DCM as the Ozone Prizefighter Season 2 Champion.",
+  performanceAnalysis: [
+    {
+      performer: "Stretch DCM",
+      overview:
+        "Stretch DCM completed one of the most dominant tournament runs in Ozone Prizefighter history—sweeping Pipez 3-0, surviving ZK 3-0 in a classic semi-final, and dismantling 7wxve 4-0 in the Grand Final. Combining A1 vocal projection, complete off-head preparation, devastating personal research ('Taron Mitchell', 'four sisters and a brother', '£3.99 subscribe'), and elite technical pockets ('stratospheric'), he left zero doubt about the Season 2 crown.",
+      lyricalThemes:
+        "Missing the train home; 'slap Seven 1-2-3-4-5-6 times and wave'; 'four sisters and a brother all different races'; Taron Mitchell real-name unmasking; 'Cain did Abel' & 'Facebook poke his mum'; '£3.99 subscribe' & college basketball; 'seven oceans apart'; Medusa & 'stratospheric' championship closer.",
+      keyTechnicalHighlights: [
+        {
+          title: "Round 2 Championship Explosion",
+          description:
+            "Detonated the studio with 'four sisters and a brother all different races' and his extended 'Searched his name online / Cain did Abel / Facebook poke his mum' onslaught.",
+        },
+        {
+          title: "A1 Delivery & Off-Head Authority",
+          description:
+            "Praised by C4, Haz, Firedon, and Hitman for commanding every instrumental with conviction while 7wxve read from his phone.",
+        },
+        {
+          title: "Round 3 '£3.99 Subscribe' & 'Stratospheric' Finale",
+          description:
+            "Answered 7wxve's louder third round with sharp personal bars and a clinical closing verse to lock in a 4-0 sweep.",
+        },
+      ],
+    },
+    {
+      performer: "7wxve",
+      overview:
+        "Reaching the Season 2 Grand Final as Sheffield's quiet underdog, 7wxve earned huge respect from DJ Big Mikee and all four judges for his witty, creative pen—landing memorable lines in every round ('yoga and workouts', '18+ show', 'Remy in his hat', 'Japan with Mayday', 'born after 2009', and 'Crimewatch'). Every judge agreed that reading off his phone and quieter projection in Rounds 1 and 2 were the only things separating his writing from title-winning impact.",
+      lyricalThemes:
+        "'Yoga and workouts' remix of Stretch's motif; 'Mikee's show is 18+, girlfriend waits outside'; Adam Johnson / Benjamin Mendy & Remy (Ratatouille); Mayday Japan trip & vape pen; 'born after 2009' reload; hairline lineup & Crimewatch flip.",
+      keyTechnicalHighlights: [
+        {
+          title: "Round 1 'Yoga and Workouts' & '18+ Show' Openers",
+          description:
+            "Cleverly remixed Stretch's own viral motif for a Round 1 wheel-up and drew loud laughs with his 'girlfriend has to wait outside' punchline.",
+        },
+        {
+          title: "Round 3 Volume Surge ('Born After 2009' & 'Crimewatch')",
+          description:
+            "Turned up his projection in the final round, earning a big reload and drawing praise from C4 and Firedon for his Mayday and Crimewatch bars.",
+        },
+      ],
+    },
+  ],
+  notableBars: [
+    {
+      performer: "Stretch DCM",
+      theme: "Round 1 Iron Man & Sidemen",
+      bar: "Watch as the tide starts switching—wrap man up like Christmas gifting / Breaking down so bad, not even Iron Man could fix it—Sidemen video victim!",
+      explanation:
+        "Crisp Round 1 projection combining Marvel and YouTube wordplay.",
+    },
+    {
+      performer: "Stretch DCM",
+      theme: "Round 1 Train Station",
+      bar: "His bars are appalling—I hope you miss your train, so you've gotta wait in the station till morning!",
+      explanation:
+        "Cold, relatable travel banter mocking 7wxve's trip down from Sheffield.",
+    },
+    {
+      performer: "Stretch DCM",
+      theme: "Round 1 Judge Bribe Joke",
+      bar: "When you talk all I hear is noises... If the judges say you win again, they're frass—how much did you put into Mikee's bank?!",
+      explanation:
+        "Cheeky studio banter questioning how 7wxve made it all the way to the Final.",
+    },
+    {
+      performer: "Stretch DCM",
+      theme: "Round 1 Counting Nameplay",
+      bar: "I'll slap Seven one, two, three, four, five, six times—and wave! ... Go back to Sheffield, continue begging!",
+      explanation:
+        "Clean counting flip on 7wxve's stage name.",
+    },
+    {
+      performer: "Stretch DCM",
+      theme: "Round 2 Reloaded Bombshell",
+      bar: "Four sisters and a brother—all different races, none the same colour! ... Imagine big Stretch losing to Taron Mitchell!",
+      explanation:
+        "Singled out by Judge C4 as a 'mad bar' that sparked Stretch's explosive Round 2 takeover.",
+    },
+    {
+      performer: "Stretch DCM",
+      theme: "Round 2 'Searched Online' Demolition",
+      bar: "Searched his name online, didn't find anything... He ain't even got one tune on a playlist! ... Kill MCs like Cain did Abel!",
+      explanation:
+        "Reclaimed his signature Season 2 motif to expose 7wxve's lack of released catalogue.",
+    },
+    {
+      performer: "Stretch DCM",
+      theme: "Round 2 Psychosis & Diagnosis",
+      bar: "Afrodon sells you food, you smoke it—my man's delusional, he's got psychosis / He needs to jump out of the clash and go get a diagnosis!",
+      explanation:
+        "Relentless Round 2 pocket keeping the pressure dialed up to 10.",
+    },
+    {
+      performer: "Stretch DCM",
+      theme: "Round 2 Facebook Poke & Stepdad",
+      bar: "Turn off his Wi-Fi, he'd be hopeless... Facebook poke his mum right now, by midnight I'll be his new stepdad!",
+      explanation:
+        "Hilarious, ruthless Round 2 punchline that had the studio roaring.",
+    },
+    {
+      performer: "Stretch DCM",
+      theme: "Round 2 Ashtray & Afrodon's Brother",
+      bar: "He comes to the clash with Afrodon's brother—stole the ashtray, smoked off all the nubs together!",
+      explanation:
+        "Sharp outside-the-studio storytelling capping his extended Round 2 blitz.",
+    },
+    {
+      performer: "Stretch DCM",
+      theme: "Round 3 Firedon-Praised Bar",
+      bar: "I found his sister online—£3.99 and you can subscribe! I saw the previews, I wouldn't waste your time!",
+      explanation:
+        "Judge Firedon specifically said this bar deserved a studio reload in Round 3.",
+    },
+    {
+      performer: "Stretch DCM",
+      theme: "Round 3 College Basketball",
+      bar: "Taron ain't got prospects in life, he just plays basketball at his old college—got no cash, no skills, no knowledge!",
+      explanation:
+        "Personal research praised directly by Judge C4.",
+    },
+    {
+      performer: "Stretch DCM",
+      theme: "Round 3 Intelligence & Seven Oceans",
+      bar: "Intelligence chasing him, but he ran far from it... Me and this fish are seven oceans apart—if I wanted to listen to shit, I'd fart!",
+      explanation:
+        "Witty, quotable Round 3 punchlines keeping the crowd firmly on his side.",
+    },
+    {
+      performer: "Stretch DCM",
+      theme: "Round 3 Pepe's Hat & Top Boy",
+      bar: "With his Pepe's hat, his brain's fried... Look like a frog and Jason from Top Boy!",
+      explanation:
+        "Direct visual mockery of 7wxve's trademark cap.",
+    },
+    {
+      performer: "Stretch DCM",
+      theme: "Round 3 Medusa & Revenue",
+      bar: "Setting stone like Medusa... Always been a grafter, flow quality increasing revenue—watch how I kill him often then bury and make an example out of you!",
+      explanation:
+        "Technical craft and composure on a brand-new Filthy Gears instrumental.",
+    },
+    {
+      performer: "Stretch DCM",
+      theme: "Round 3 Stratospheric Closer",
+      bar: "Can't see Stretch losing in this loft—flow switch on, then wig get lift off... Put him on display—level so high it's stratospheric!",
+      explanation:
+        "Clinical, championship-level closing verse sealing Stretch DCM's 4-0 Season 2 title.",
+    },
+    {
+      performer: "7wxve",
+      theme: "Round 1 Reloaded Motif Remix",
+      bar: "When I searched his name online, what did I find? Yoga and workouts! If you want to speed that shit up, this plan ain't gonna work out!",
+      explanation:
+        "Cleverly remixed Stretch's own viral line right at the start of the Final for an instant wheel-up.",
+    },
+    {
+      performer: "7wxve",
+      theme: "Round 1 Nonce Lineup & Sibling",
+      bar: "When will Mikee stop lining me up with these nonces? ... MCs that I rate, Stretch ain't one of them—you'll have another sibling soon 'cause I fucked your mum again!",
+      explanation:
+        "Deadpan opening round confidence against the undefeated favourite.",
+    },
+    {
+      performer: "7wxve",
+      theme: "Round 1 Judge Favourite (18+ Show)",
+      bar: "Mikee's show is 18+, so his girlfriend has to wait outside!",
+      explanation:
+        "Highlighted by both Firedon and C4 as one of the funniest punchlines of Round 1.",
+    },
+    {
+      performer: "7wxve",
+      theme: "Round 1 Handbag & Snapchat",
+      bar: "Came to the clash with a handbag... Your girl sends you nudes on Snapchat—dead ting, so I won't double-tap that!",
+      explanation:
+        "Crisp social-media double entendre in Round 1.",
+    },
+    {
+      performer: "7wxve",
+      theme: "Round 2 Football & Ratatouille",
+      bar: "You act like Adam Johnson mixed with a bit of Benjamin Mendy... He's got a rat that lives in his hat like Remy!",
+      explanation:
+        "Sharp football shock humour paired with a hilarious Ratatouille visual.",
+    },
+    {
+      performer: "7wxve",
+      theme: "Round 2 ZK Self-Aware Callback",
+      bar: "Looks at young girls and gets a semi—fuck, ZK said that already!",
+      explanation:
+        "Hilarious self-aware mid-bar acknowledgement of Stretch's semi-final against ZK.",
+    },
+    {
+      performer: "7wxve",
+      theme: "Round 2 Sheffield Pride",
+      bar: "Now you can't step to the City of Steel—Stretch can't afford new clothes, he has to steal, he has to beg for a wheel!",
+      explanation:
+        "Confident Sheffield representation firing back at Stretch's Round 2 onslaught.",
+    },
+    {
+      performer: "7wxve",
+      theme: "Round 2 Elephant Man & P1 Caps",
+      bar: "He's like Gary Glitter with kids, blud you're shitter than Grhymz / Him and that Elephant Man must be twins... After this clash your dad will be P1 Caps!",
+      explanation:
+        "Dense Round 2 insults closing out his middle round.",
+    },
+    {
+      performer: "7wxve",
+      theme: "Round 3 Mayday Opener",
+      bar: "Don't think you're sick 'cause you're chilling with Mayday—you and Mayday, you'll both get banged out! Birmingham City vs Sheffield United now!",
+      explanation:
+        "Opens Round 3 louder with football-derby framing and bold side-shots at Mayday.",
+    },
+    {
+      performer: "7wxve",
+      theme: "Round 3 Reloaded Haymaker (2009)",
+      bar: "Spun him already, I'ma clown him, it's light—Stretchy only likes guys or girls that are born after the year 2009!",
+      explanation:
+        "Triggered a loud Round 3 reload as 7wxve finally brought full studio volume.",
+    },
+    {
+      performer: "7wxve",
+      theme: "Round 3 Japan & Vape Pen",
+      bar: "Stretch looks like the Fresh Prince... You went to Japan with Mayday and slept in the same bed—gay men sharing a vape pen!",
+      explanation:
+        "Hilarious Mayday callback specifically noted by Judge Firedon.",
+    },
+    {
+      performer: "7wxve",
+      theme: "Round 3 Wiley Attention",
+      bar: "Wanted attention off Wiley—Stretch win a trophy, that is unlikely!",
+      explanation:
+        "Targets Stretch's past Wiley send with crisp internal rhyme.",
+    },
+    {
+      performer: "7wxve",
+      theme: "Round 3 Escorts & ZK Callback",
+      bar: "Zack's got four kids and Stretch likes sleeping with all of them... You bought escorts and then you fall for them!",
+      explanation:
+        "Flips Stretch's own famous ZK Round 2 line straight back at him.",
+    },
+    {
+      performer: "7wxve",
+      theme: "Round 3 Lineup Wordplay",
+      bar: "Your whole name is a lie blud... Underdog when I'm the best on the lineup—his hairline needs a lineup!",
+      explanation:
+        "Crisp double meaning on 'lineup' praised by C4.",
+    },
+    {
+      performer: "7wxve",
+      theme: "Round 3 Crimewatch Closer",
+      bar: "Stretch got caught staring over school gates, I seen it on Crimewatch / This clash should be on Crimewatch, the way that I murder the guy off!",
+      explanation:
+        "Praised by C4 as a standout Round 3 punchline closing out 7wxve's impressive Season 2 run.",
+    },
+  ],
+  coolMoments: [
+    "Stretch DCM completed an unbeaten Season 2 run (Pipez 3-0, ZK 3-0, 7wxve 4-0) to lift the Ozone Prizefighter Season 2 trophy.",
+    "7wxve remixed Stretch DCM's signature 'Searched his name online' motif in Round 1 for an instant wheel-up, earning praise from C4 for how viral the bar had become across the season.",
+    "Both finalists stayed straight in the studio after the trophy presentation for the Season 2 8-man Royal Rumble.",
+  ],
+};
+
+prizefighterClashData["ozone-season-1-2024-swiftzz-vs-big-smokez-opening-round"] = {
+  winner: "Swiftzz",
+  resultSource: "official",
+  score: "Swiftzz wins (Firedon 2-1, Hitman 3-0)",
+  host: "DJ Big Mikee (BSR Live)",
+  judges: ["Firedon", "Hitman", "Darkz"],
+  judgementSummary: {
+    verdict: "Swiftzz wins (Advances to Season 1 Semi-Final vs Deanoh)",
+    summary:
+      "Bournemouth's Swiftzz defeated late-replacement Big Smokez (who stepped in on just four days' notice after Smiler was pulled) to advance to the Ozone Prizefighter Season 1 (2024) Semi-Final. Firedon scored the clash 2-1 to Swiftzz (giving Round 2 to Big Smokez and praising his effort with props), while remote judge Hitman returned a 3-0 sweep for Swiftzz—citing Swiftzz's cleaner preparation, stumble-free Round 3, and sharper comedic punches ('GTA character', 'Christopher Wallace vs Wallace and Gromit', 'snitch at the station to get half of the sentence').",
+  },
+  clashSummary:
+    "The opening round of Ozone Prizefighter Season 1 (2024) matched Bournemouth's SWIFTZZ against Birmingham's BIG SMOKEZ on BSR Live—with Big Smokez earning huge credit from DJ Big Mikee and the audience for stepping in on just four days' notice after Smiler was removed from the bracket. With Firedon judging in-studio and Hitman and Darkz adjudicating remotely, the clash unfolded as a classic test of sharp preparation against fearless short-notice grit.\n\nRound one opened at full throttle. Big Smokez came out swinging with a reloaded 'grime scene saddle / Jimmy Savile' opener ('sorry bro, you wasted your travels... your mum looks like a guy called Darryl—if you wanna leave right now, I'll get Big Mikee to cover your travels'), mocking Swiftzz's name ('there's better man out with the name'), calling him 'Kruger's cousin,' and taunting his seaside postcode. Swiftzz answered with clean, composed venom—firing 'made his mic stink,' 'put six holes in his head, bowling,' 'you're the type of guy to snitch at the station just to get half of the sentence,' and 'your dad sells Avon.' Firedon gave Round 1 to Swiftzz on cleaner execution.\n\nRound two brought Big Smokez's strongest stretch of the night. Leaning into an extended Pokémon wordplay scheme ('Weedle / Beedrill / Mewtwo / Charmander / Squirtle / Snorlax / Kakuna') and aggressive Birmingham territorial bars ('snitching all the time... keep yourself out of Brum, 'cause man round here are known for more than shaving'), Big Smokez won Round 2 on Firedon's scorecard even while juggling props on four days' notice. Swiftzz kept his foot on the gas with sharp personal comedy—mocking Big Smokez for living in his mum's home, calling him 'Devilman with a bad throat,' and dropping 'he named himself after a GTA character... you say you're big in the game like Christopher Wallace, but you're more on the grime vibe like Wallace and Gromit!'\n\nRound three sealed the victory for Swiftzz. While Big Smokez suffered a few stumbles trying to juggle his short-notice verses and props ('forgot it's a town... make you stress like you just started menopause'), Swiftzz stayed completely clean and stumble-free—stacking 'Jabba the Hutt, fucking Peter Griffin,' 'drill his bird—DeWalt,' and crisp closing punches to lock down the final round. Firedon awarded Swiftzz a 2-1 win while praising Big Smokez's heart on four days' notice, and Hitman confirmed a 3-0 verdict for Swiftzz—sending Bournemouth's finest into the Season 1 Semi-Final against the winner of Deanoh vs Ricko.",
+  performanceAnalysis: [
+    {
+      performer: "Swiftzz",
+      overview:
+        "Travelling up from Bournemouth, Swiftzz looked sharp, poised, and thoroughly prepared—never stumbling once in Round 3 and packing every round with clever pop-culture punches ('GTA character', 'Christopher Wallace vs Wallace and Gromit', 'DeWalt', 'half of the sentence').",
+      lyricalThemes:
+        "Snitching for half the sentence; dad sells Avon; Devilman with a bad throat; GTA character name roast; Christopher Wallace vs Wallace & Gromit; Jabba the Hutt & Peter Griffin; DeWalt drill wordplay.",
+      keyTechnicalHighlights: [
+        {
+          title: "Round 2 'Christopher Wallace vs Wallace & Gromit' & GTA Flip",
+          description:
+            "Combined clever Biggie Smalls / British animation wordplay with an instant roast of Big Smokez's stage name.",
+        },
+        {
+          title: "Stumble-Free Round 3 Preparation",
+          description:
+            "Explicitly praised by Firedon for staying crisp and error-free in the deciding round.",
+        },
+      ],
+    },
+    {
+      performer: "Big Smokez",
+      overview:
+        "Stepping in on just four days' notice to save the matchup after Smiler's exit, Big Smokez earned massive studio respect—winning Round 2 on Firedon's scorecard with a creative Pokémon multi-scheme, a reloaded Round 1 travel roast, and gritty Birmingham pride before late-round stumbles caught up with him.",
+      lyricalThemes:
+        "Reloaded 'wasted your travels / Darryl' opener; Kevin real-name roasts & Brexit flip; extended Round 2 Pokémon scheme (Beedrill, Mewtwo, Squirtle, Snorlax); Birmingham vs Bournemouth town banter; menopause wordplay.",
+      keyTechnicalHighlights: [
+        {
+          title: "Round 1 Reloaded Travel Opener",
+          description:
+            "Started fast with 'wasted your travels... your mum looks like a guy called Darryl' to grab early momentum.",
+        },
+        {
+          title: "Round 2 Pokémon Multi-Scheme",
+          description:
+            "Chained Weedle, Beedrill, Mewtwo, Charmander, Squirtle, Snorlax, and Kakuna to take Round 2 on Firedon's card.",
+        },
+      ],
+    },
+  ],
+  notableBars: [
+    {
+      performer: "Swiftzz",
+      theme: "Round 1 Mic & Quilling Opener",
+      bar: "Ugh, he made his mic stink—this kid ain't as good as he thinks / Dropped a few bars and his brain's gone missing, put six holes in his head!",
+      explanation:
+        "Clean, confident opening bars setting Swiftzz's pace immediately.",
+    },
+    {
+      performer: "Swiftzz",
+      theme: "Round 1 Snitch Wordplay",
+      bar: "Kev, you're a prick—end of the sentence / You're the type of guy to snitch at the station just to get half of the sentence!",
+      explanation:
+        "Crisp double meaning on 'sentence' (grammar vs prison time).",
+    },
+    {
+      performer: "Swiftzz",
+      theme: "Round 1 Dumpster & Benson",
+      bar: "Looks like he bums for a Benson... This guy looks like he eats out dumpsters!",
+      explanation:
+        "Punchy visual comedy landing early in Round 1.",
+    },
+    {
+      performer: "Swiftzz",
+      theme: "Round 1 Duppy & Stay",
+      bar: "All about duppy and leave—fuck that, I'd rather duppy and stay! One kill shot just fucks up his brain!",
+      explanation:
+        "Confident grime bravado showing Swiftzz came to dominate.",
+    },
+    {
+      performer: "Swiftzz",
+      theme: "Round 1 Avon Closer",
+      bar: "Claiming you're a G don't make you a play don—and your dad sells Avon!",
+      explanation:
+        "Classic British street punchline closing his opening round.",
+    },
+    {
+      performer: "Swiftzz",
+      theme: "Round 2 Living at Home",
+      bar: "Acts like he's a big man, still living in his mum's home—I swear you're old and grown, got no change, got no dough!",
+      explanation:
+        "Direct lifestyle angle opening Round 2.",
+    },
+    {
+      performer: "Swiftzz",
+      theme: "Round 2 Seagull & Devilman",
+      bar: "You're a seagull looking all feeble... Devilman with a bad throat, you ain't shit G—you need to breathe before you try coming at me, you fat prick, go have a cup of tea!",
+      explanation:
+        "Playful grime-legend comparison paired with deadpan British humour.",
+    },
+    {
+      performer: "Swiftzz",
+      theme: "Round 2 Postcode Pride",
+      bar: "Smiler was a no-show—you came here to lose, I came here to win and rep for my postcode!",
+      explanation:
+        "Nods directly to the late bracket change while repping Bournemouth proudly.",
+    },
+    {
+      performer: "Swiftzz",
+      theme: "Round 2 GTA Nameplay",
+      bar: "Clash with Big Smokez, no it ain't no amateur—he named himself after a GTA character! It's a crash course, you better sit as a passenger!",
+      explanation:
+        "One of the cleanest name flips of the clash.",
+    },
+    {
+      performer: "Swiftzz",
+      theme: "Round 2 EA Sports Wordplay",
+      bar: "Say you're big in the game like EA... You're recorded, that's your profession, and still won't get no replay!",
+      explanation:
+        "Clever gaming double entendre linking EA Sports to studio reloads.",
+    },
+    {
+      performer: "Swiftzz",
+      theme: "Round 2 Biggie vs Wallace & Gromit",
+      bar: "You say that you're big in the game like Christopher Wallace—but you're more on the grime vibe like Wallace and Gromit!",
+      explanation:
+        "Hilarious contrast flipping The Notorious B.I.G. straight into classic British claymation.",
+    },
+    {
+      performer: "Swiftzz",
+      theme: "Round 3 Jabba & Peter Griffin",
+      bar: "Crack rock gatherer... You look like Jabba the Hutt, fucking Peter Griffin!",
+      explanation:
+        "Sharp visual roasts opening a clean, stumble-free Round 3.",
+    },
+    {
+      performer: "Swiftzz",
+      theme: "Round 3 DeWalt Closer",
+      bar: "And you say that I'm here by default—and I'll drill his bird, DeWalt!",
+      explanation:
+        "Compact 'default / DeWalt' wordplay closing out his final verse.",
+    },
+    {
+      performer: "Swiftzz",
+      theme: "Round 3 Town Banter Flip",
+      bar: "I'm a beast—after the clash this guy be calling the police!",
+      explanation:
+        "Clean street aggression keeping full control of Round 3.",
+    },
+    {
+      performer: "Swiftzz",
+      theme: "Round 3 Unblemished Execution",
+      bar: "No one's got your back and you got no stats—got no P's and he's got no cash!",
+      explanation:
+        "Crisp closer sealing Firedon's 2-1 and Hitman's 3-0 verdicts.",
+    },
+    {
+      performer: "Big Smokez",
+      theme: "Round 1 Reloaded Opener",
+      bar: "Sorry bro, you wasted your travels... Your mum looks like a guy called Darryl—if you wanna leave right now, I'll get Big Mikee to cover your travels!",
+      explanation:
+        "Drew an immediate early reload mocking Swiftzz's long journey from Bournemouth.",
+    },
+    {
+      performer: "Big Smokez",
+      theme: "Round 1 Flannel & Apparel",
+      bar: "Call your BM the grime scene saddle... Come here in your dead apparel—oi, this guy's wetter than flannel!",
+      explanation:
+        "Rhythmic internal rhymes opening his short-notice debut.",
+    },
+    {
+      performer: "Big Smokez",
+      theme: "Round 1 Name Dismissal",
+      bar: "Why would you come with the name called Swiftzz? There's better man out with the name—I still don't know who he is!",
+      explanation:
+        "Playful nod to established grime MCs sharing the name.",
+    },
+    {
+      performer: "Big Smokez",
+      theme: "Round 1 Seaside Roast",
+      bar: "Only know he lives by the seaside—you see 'cause he's a prick, smells like Bournemouth piss!",
+      explanation:
+        "Geographical jab targeting Swiftzz's south-coast roots.",
+    },
+    {
+      performer: "Big Smokez",
+      theme: "Round 1 Brexit & Telegram",
+      bar: "Me versus Kevin, hold your breath in... Bounce like Brexit / All this talk gassing on Telegram!",
+      explanation:
+        "Blunt personal and group-chat banter closing Round 1.",
+    },
+    {
+      performer: "Big Smokez",
+      theme: "Round 2 Usher & Beard Perm",
+      bar: "Can't see you in no vids, but I still managed to get some research... No Usher, but I'm making it burn—looking like his beard has a perm!",
+      explanation:
+        "Strong opening to his Firedon-winning Round 2.",
+    },
+    {
+      performer: "Big Smokez",
+      theme: "Round 2 Pokémon Scheme (Part 1)",
+      bar: "She said the sex was legendary just like a Lugia... She was like 'get out your Weedle'—I used my Beedrill!",
+      explanation:
+        "Kicks off an inventive extended Pokémon scheme that won over the studio.",
+    },
+    {
+      performer: "Big Smokez",
+      theme: "Round 2 Pokémon Scheme (Part 2)",
+      bar: "She was like 'have you got a Mew?' Yeah I got a Mewtwo... Charmander might bite you... Oi Kevin, get out your Squirtle fam!",
+      explanation:
+        "Keeps the nostalgia flowing cleanly at 140 BPM.",
+    },
+    {
+      performer: "Big Smokez",
+      theme: "Round 2 Snorlax & Kakuna",
+      bar: "Bare dead, coming from his head like a Snorlax—blow up this tune, bazooka, hold on, he's a Kakuna!",
+      explanation:
+        "Caps his Pokémon multi-scheme in Round 2.",
+    },
+    {
+      performer: "Big Smokez",
+      theme: "Round 2 Brum Warning",
+      bar: "Swiftzz is the type of geezer to speak to Babylon in a station... So keep yourself out of Brum, 'cause man round here are known for more than shaving!",
+      explanation:
+        "Gritty Birmingham territorial bravado securing Round 2 on Firedon's card.",
+    },
+    {
+      performer: "Big Smokez",
+      theme: "Round 2 School & Forfeit",
+      bar: "If you were bad at school I know you got beaten when you got home... This is a clash—Kevin, forfeit!",
+      explanation:
+        "Aggressive direct confrontation.",
+    },
+    {
+      performer: "Big Smokez",
+      theme: "Round 3 Town vs City Correction",
+      bar: "Can't come round Brum when you're not even the best MC in your city—actually, forgot it's a town!",
+      explanation:
+        "Cheeky mid-bar correction roasting Bournemouth.",
+    },
+    {
+      performer: "Big Smokez",
+      theme: "Round 3 Menopause Wordplay",
+      bar: "I'm sick with the metaphors—I make you stress like you just started menopause!",
+      explanation:
+        "Clever internal rhyme during his final verse.",
+    },
+    {
+      performer: "Big Smokez",
+      theme: "Round 3 Lyrical Military",
+      bar: "I don't mean knives, I mean lyrically—I don't use shanks, no, I'm not in the military!",
+      explanation:
+        "Clean distinction keeping the clash strictly lyrical.",
+    },
+    {
+      performer: "Big Smokez",
+      theme: "Round 3 Four-Day Grit",
+      bar: "I'm a big boss, Big Smokey... Anyone sending, I'm having him!",
+      explanation:
+        "Earning props from DJ Big Mikee and Firedon for stepping up on just four days' notice.",
+    },
+  ],
+  coolMoments: [
+    "Big Smokez stepped in on just four days' notice to replace Smiler and still took Round 2 on Firedon's scorecard with an inventive Pokémon scheme.",
+    "Swiftzz kept his Round 3 completely stumble-free to book a Season 1 Semi-Final clash against Deanoh.",
+  ],
+};
+
+prizefighterClashData["ozone-season-2-2024-zk-vs-big-smokez-opening-round"] = {
+  winner: "ZK",
+  resultSource: "official",
+  score: "3-0 Unanimous Decision (Darkz 3-0, Firedon 3-0 & Hitman 3-0)",
+  host: "DJ Big Mikee (BSR Live)",
+  judges: ["Darkz", "Firedon", "Hitman"],
+  judgementSummary: {
+    verdict: "ZK wins 3-0 (Unanimous Whitewash — Advances to Season 2 Semi-Final vs Stretch DCM)",
+    summary:
+      "Grimsby's ZK delivered a hilarious, clinical 3-0 unanimous demolition over Birmingham's Big Smokez across Darkz, Firedon, and Hitman to book his Season 2 Semi-Final against Stretch DCM. While Firedon and Hitman both praised Big Smokez's noticeable improvement since Season 1, every judge agreed ZK was 'a problem' with the complete Prizefighter formula—naming his 'Harvey Price', 'girlfriend's tonsils', 'GTA Big Smoke / 8-man Transit', and 'look in the mirror and beatbox' punchlines among the funniest bars of the entire season.",
+  },
+  clashSummary:
+    "Ozone Prizefighter Season 2 (2024) saw Grimsby's sharp-tongued veteran ZK return to face Birmingham's BIG SMOKEZ on BSR Live, with Firedon in-studio and Darkz and Hitman judging remotely. Though Big Smokez arrived noticeably sharper than his Season 1 short-notice debut, ZK turned the opening round into an instant comedy showcase.\n\nRound one exploded with ZK's trademark wit. After Big Smokez opened aggressively ('I spin MCs, drop like a miracle... no bakery, but his whole family are inbred'), ZK hijacked the entire room with two back-to-back reloads—first tearing into Big Smokez's group-chat antics ('all weekend he's been smoking smart whips... hotspot your home off a dongle... I'll have my tongue down your girlfriend's tonsils'), and then landing the night's biggest laugh line: 'Tell my boys I'm concerned for my health—Mikee's put me in a clash with Harvey Price!' He closed Round 1 with 'spent all his pennies on Viva Street' and 'I know you're hungry to clash, that don't mean on the way down eat the street!'\n\nRound two over 'The Anthem' kept the studio crying with laughter. ZK opened with a reloaded '15 wars deep and it's your debut... when his fat girlfriend wakes up, first thing she says is fuck sake, fuck it, I'll make do,' mocked Big Smokez's Season 1 Rumble clip ('that's when you put it on mute, then smash up the screen for listening to you'), and detonated the room again with 'Put you in the back of the boot—true say you won't fit, I need an eight-man Transit! You think you're Big Smoke off GTA—can't see his cock, looks down, says wow I can see today!'—while even firing early strays at 7wxve ('looks like he ain't washed in seven days'). Big Smokez fired back with his best Round 2 energy ('Grimsby, that's where he's from... making £100 a week and he thinks he's making a killing... Frosty Jack's he be sipping'), earning a reload of his own.\n\nRound three sealed a 3-0 sweep that Hitman called 'one of the biggest bodies on Prizefighter this season.' ZK mocked Big Smokez's JDZ appearance ('JDZ named you \\'Is That The Boy?\\''), then dropped the bar that had Firedon dying in the corner for ages: 'You sound like C-Dot, flow like C-Dot... you look in the mirror and beatbox! Rely on ten-bits, you need to detox / Got too many fleas, you need to flea-tox / And I know why you're fat—'cause you can't stop running on an all-you-can-eat box!' He capped the demolition with 'five-man deep in a bright pink Micra,' 'your favourite film, that's Camp Rock,' and 'clap-Wish version of Ali G... no smokes, but ZK's got them double-A batteries.' All three judges—Darkz (3-0), Firedon (3-0), and Hitman (3-0)—swept the clash to ZK, sending him straight into a blockbuster semi-final against Stretch DCM.",
+  performanceAnalysis: [
+    {
+      performer: "ZK",
+      overview:
+        "ZK put on a masterclass in Prizefighter comedy and delivery, sweeping all three judges 3-0 with wall-to-wall laugh lines ('Harvey Price', 'girlfriend's tonsils', '8-man Transit', 'GTA Big Smoke', 'look in the mirror and beatbox', 'all-you-can-eat box'). Hitman hailed him as having 'the formula' and being one to watch for the entire season.",
+      lyricalThemes:
+        "Smart whips & dongle hotspot; 'Harvey Price' reload; Viva Street & 'eat the street'; '15 wars deep vs debut' & 'fuck it, I'll make do'; 8-man Transit & GTA Big Smoke; C-Dot catting & 'look in the mirror and beatbox'; 'all-you-can-eat box'; bright pink Micra; Wish version of Ali G.",
+      keyTechnicalHighlights: [
+        {
+          title: "Round 1 'Tonsils' & 'Harvey Price' Double Reload",
+          description:
+            "Took complete control of the room in Round 1 with two instant classics cited by both Firedon and Hitman.",
+        },
+        {
+          title: "Round 2 '8-Man Transit' & GTA Big Smoke Reload",
+          description:
+            "Combined ruthless weight comedy with early warning shots aimed at 7wxve.",
+        },
+        {
+          title: "Round 3 'Look in the Mirror and Beatbox' Clinic",
+          description:
+            "Chained C-Dot, G-spot, beatbox, detox, flea-tox, Reebok, and 'all-you-can-eat box' into a reloaded Round 3 knockout.",
+        },
+      ],
+    },
+    {
+      performer: "Big Smokez",
+      overview:
+        "Both Firedon and Hitman went out of their way to credit Big Smokez for visibly improving since Season 1. He landed clever wordplay ('no bakery, whole family are inbred', 'Virgil van Dijk trim', 'Grimsby / £100 a week' reload) and refused to fold even while taking heavy comedic fire from an in-form ZK.",
+      lyricalThemes:
+        "'No bakery, whole family are inbred'; Virgil van Dijk & Pike fishing bars; reloaded Grimsby / £100-a-week & Frosty Jack's verse; '7wxve needs seven takes'; 'Zack the Boy' & Camp Rock / tightrope bars.",
+      keyTechnicalHighlights: [
+        {
+          title: "Round 2 Grimsby / £100-a-Week Reload",
+          description:
+            "Earned a genuine studio wheel-up mocking Grimsby and ZK's lifestyle.",
+        },
+        {
+          title: "Visible Growth Since Season 1",
+          description:
+            "Improved cadence, projection, and crowd confidence praised directly by Judge Firedon.",
+        },
+      ],
+    },
+  ],
+  notableBars: [
+    {
+      performer: "ZK",
+      theme: "Round 1 Reloaded Group-Chat Roast",
+      bar: "This prick's got no brain cells left in his head—all weekend he's been smoking smart whips / Hotspot your home off a dongle / Carry on chatting shit on the mic, I'll have my tongue down your girlfriend's tonsils!",
+      explanation:
+        "Triggered ZK's first Round 1 reload and was shouted out directly by Judge Firedon.",
+    },
+    {
+      performer: "ZK",
+      theme: "Round 1 Reloaded 'Harvey Price' Haymaker",
+      bar: "Tell my boys I'm concerned for my health—Mikee's put me in a clash with Harvey Price!",
+      explanation:
+        "One of the loudest laugh lines of Season 2, cited by both Firedon and Hitman.",
+    },
+    {
+      performer: "ZK",
+      theme: "Round 1 Sideburns & Grimsby Celebration",
+      bar: "See him in the corner smoking a tight burn, looking like a fool with them stupid sideburns / Win the clash, fly back to Grimsby, celebrate that with a JD coconut ice!",
+      explanation:
+        "Effortless Round 1 bounce and Grimsby charisma.",
+    },
+    {
+      performer: "ZK",
+      theme: "Round 1 Viva Street & Eat The Street",
+      bar: "Eight-man tourney coming like FIFA Street—he looks Greek, spent all his pennies on Viva Street / I know that you're hungry to clash, that don't mean on the way down eat the street!",
+      explanation:
+        "Rapid-fire street wordplay closing out a dominant opening round.",
+    },
+    {
+      performer: "ZK",
+      theme: "Round 2 Reloaded Experience Gap",
+      bar: "15 wars deep and it's your debut—I don't think that Mikee can save you / When his fat girlfriend wakes up, first thing she says: 'fuck sake, fuck it, I'll make do!'",
+      explanation:
+        "Hilarious Round 2 reload over 'The Anthem.'",
+    },
+    {
+      performer: "ZK",
+      theme: "Round 2 Group Chat & Malaga",
+      bar: "In the group chat you're moving boogie—sat in your fake hat in Malaga smoking a doobie / Keep your fat head up and don't go home moody!",
+      explanation:
+        "Playful group-chat exposure keeping the studio laughing.",
+    },
+    {
+      performer: "ZK",
+      theme: "Round 2 Reloaded Rumble Mute",
+      bar: "Your little bit in the Rumble bangs last time—that's when you put it on mute, then smash up the screen for listening to you!",
+      explanation:
+        "Specifically praised by Firedon for mocking Big Smokez's Season 1 Rumble appearance.",
+    },
+    {
+      performer: "ZK",
+      theme: "Round 2 Reloaded 8-Man Transit & GTA",
+      bar: "Put you in the back of the boot—true say you won't fit, I need an eight-man Transit! / You think you're Big Smoke off GTA—can't see his cock, looks down, says 'wow, I can see today!'",
+      explanation:
+        "Another massive Round 2 reload cited directly by Firedon.",
+    },
+    {
+      performer: "ZK",
+      theme: "Round 2 Stray at 7wxve",
+      bar: "Who the fuck's this 7wxve? Looks like he ain't washed in seven days / On YouTube comments he was getting brave—wait for the Rumble, head top's getting blazed!",
+      explanation:
+        "Foreshadowed the Season 2 Rumble tension with a sharp stray at 7wxve.",
+    },
+    {
+      performer: "ZK",
+      theme: "Round 3 JDZ 'Is That The Boy?'",
+      bar: "He made a comeback and JDZ named you 'Is That The Boy?' / If I had a haircut like that, I'd be well annoyed!",
+      explanation:
+        "Brilliant real-world JDZ Media reference opening Round 3.",
+    },
+    {
+      performer: "ZK",
+      theme: "Round 3 Reloaded Beatbox & Detox Scheme",
+      bar: "You sound like C-Dot, flow like C-Dot... You look in the mirror and beatbox! / Rely on ten-bits, you need to detox / Got too many fleas, you need to flea-tox!",
+      explanation:
+        "Had Firedon 'dying in the corner for ages' and earned huge praise from Hitman.",
+    },
+    {
+      performer: "ZK",
+      theme: "Round 3 All-You-Can-Eat Box",
+      bar: "And I know why you're fat—'cause you can't stop running on an all-you-can-eat box!",
+      explanation:
+        "The knockout punchline capping ZK's legendary '-ox' rhyme scheme.",
+    },
+    {
+      performer: "ZK",
+      theme: "Round 3 Grindr & Pink Micra",
+      bar: "Blxtz told me that he's seen you on Grindr—five-man deep in a bright pink Micra / See your fake Gucci hat, says 'Made in China!'",
+      explanation:
+        "Vivid visual comedy keeping Round 3 completely one-sided.",
+    },
+    {
+      performer: "ZK",
+      theme: "Round 3 Camp Rock & Matt Hancock",
+      bar: "Your favourite film, that's Camp Rock—belly hanging out when he's wearing a tank top / Claim that you're road when your dad's Matt Hancock!",
+      explanation:
+        "Relentless pop-culture and political comedy late in Round 3.",
+    },
+    {
+      performer: "ZK",
+      theme: "Round 3 Ali G & Double-A Batteries Closer",
+      bar: "You're a clap-Wish version of Ali G... It's like you're running off fumes—no smokes, but ZK's got them double-A batteries!",
+      explanation:
+        "Crisp closer sealing ZK's 3-0 unanimous sweep into the semi-finals.",
+    },
+    {
+      performer: "Big Smokez",
+      theme: "Round 1 Opener",
+      bar: "I spin MCs, drop like a miracle—you better than me? Nah, that's never bro / ZK not on my level though!",
+      explanation:
+        "Came out confident and louder than his Season 1 debut.",
+    },
+    {
+      performer: "Big Smokez",
+      theme: "Round 1 Ten Years & Fasting",
+      bar: "Been doing this for ten years, that is a madness—came like a dumb bear, years of fasting!",
+      explanation:
+        "Energetic Round 1 flow mocking ZK's skinny frame.",
+    },
+    {
+      performer: "Big Smokez",
+      theme: "Round 1 Bakery Wordplay",
+      bar: "No bakery, but his whole family are inbred!",
+      explanation:
+        "Sharp, compact pun early in Round 1.",
+    },
+    {
+      performer: "Big Smokez",
+      theme: "Round 1 Virgil van Dijk & Fishing",
+      bar: "His mum's got a trim like Virgil van Dijk's... Bedroom's bad, got rats and mice—when he goes fishing he gets violated by pikes!",
+      explanation:
+        "Playful football and Grimsby fishing imagery closing Round 1.",
+    },
+    {
+      performer: "Big Smokez",
+      theme: "Round 2 Reloaded Grimsby Verse",
+      bar: "Grimsby, that's where he's from—can't do the crappy accent, it's so long... Making £100 a week and he thinks he's making a killing!",
+      explanation:
+        "Earned a clean studio reload in Round 2.",
+    },
+    {
+      performer: "Big Smokez",
+      theme: "Round 2 Frosty Jack's & Whitey",
+      bar: "This man pulling a whitey... Jaws are rattling, nostrils sniffling—Frosty Jack's he be sipping!",
+      explanation:
+        "Keeps his reloaded Round 2 energy rolling at full pace.",
+    },
+    {
+      performer: "Big Smokez",
+      theme: "Round 2 Trey Songz & Pumpy",
+      bar: "You get naked and listen to Trey Songz—fake guy, you ain't got no day ones / You're a little handgun and I'm a pumpy!",
+      explanation:
+        "Classic grime gun-size contrast.",
+    },
+    {
+      performer: "Big Smokez",
+      theme: "Round 2 Video Shoot Story",
+      bar: "Jay told me at the video shoot—you shut off and Sam left him on his own!",
+      explanation:
+        "Behind-the-scenes scene banter during Round 2.",
+    },
+    {
+      performer: "Big Smokez",
+      theme: "Round 2 Seven Takes",
+      bar: "You can't spit a 16, you need like seven takes! ... Be back by nine, then you cry saying 'I just wanted to play out today!'",
+      explanation:
+        "Playful curfew roast closing his second round.",
+    },
+    {
+      performer: "Big Smokez",
+      theme: "Round 3 School Run in PJs",
+      bar: "Thinking you're yardie 'cause you drink Wray's / Your girl does the school run in her PJs!",
+      explanation:
+        "Relatable British street comedy opening Round 3.",
+    },
+    {
+      performer: "Big Smokez",
+      theme: "Round 3 Chippy & Zinger",
+      bar: "Shut your mouth, you're just a diva—can't even afford chippy, robbing money out the kitty!",
+      explanation:
+        "Direct lifestyle jabs in Round 3.",
+    },
+    {
+      performer: "Big Smokez",
+      theme: "Round 3 Tightrope & Psycho",
+      bar: "Look at the size of your actual beak... You came with psycho, now I'm about to cycle—rest low 'cause you get caught on a tightrope!",
+      explanation:
+        "Keeps swinging hard into the final stretch.",
+    },
+    {
+      performer: "Big Smokez",
+      theme: "Round 3 Roaches & Choking",
+      bar: "Smoking weed down to the roaches... Big Smokez, I'm about to two-toke him!",
+      explanation:
+        "Clever smoking wordplay playing off his own stage name.",
+    },
+    {
+      performer: "Big Smokez",
+      theme: "Round 3 Bench & Trent",
+      bar: "Don't talk like I can't handle a stench—you can get left on the bench, get sent back red, but it ain't no Trent!",
+      explanation:
+        "Football wordplay closing out his most improved Prizefighter performance.",
+    },
+    {
+      performer: "Big Smokez",
+      theme: "Round 1 FOS & East Warning",
+      bar: "Don't get gassed, you're worse than FOS—you're from the East, but I can send your jaw sideways!",
+      explanation:
+        "Early Round 1 grime bravado showing his boosted studio confidence.",
+    },
+  ],
+  coolMoments: [
+    "ZK's Round 3 'look in the mirror and beatbox' scheme left Judge Firedon laughing in the corner throughout deliberations.",
+    "Both Firedon and Hitman paused to give Big Smokez genuine props for how much he had improved since Season 1.",
+  ],
+};
+
+prizefighterClashData["ozone-season-2-2024-zk-7wxve-big-smokez-vs-stretch-dcm-grhymz-rumble"] = {
+  winner: "ZK",
+  resultSource: "official",
+  score: "ZK wins 6-5 (Comback from 5-2 down — 4-0 Round 3 sweep)",
+  host: "DJ Big Mikee (BSR Live)",
+  judges: ["C4", "Hazman", "Firedon", "Hitman"],
+  judgementSummary: {
+    verdict: "ZK wins 6-5 (Ozone Prizefighter Season 2 Rumble Champion — Historic Comeback)",
+    summary:
+      "In the wildest comeback in Prizefighter Rumble history, Grimsby's ZK overturned a 5-2 deficit heading into the final round to edge newly crowned Season 2 champion Stretch DCM 6-5 and lift the Season 2 Royal Rumble trophy! Stretch DCM swept Round 1 4-0 (C4, Firedon, Hazman, Hitman) and led 5-2 after Round 2 (C4 to Stretch, Hazman to Grhymz, Firedon & Hitman to ZK), before ZK exploded in Round 3 to sweep all four judges—including remote judge Hitman's dramatic 5-5 tie-breaking vote—prompting C4 to present ZK with the Rumble trophy live on air.",
+  },
+  clashSummary:
+    "Directly following Stretch DCM's 4-0 Season 2 Grand Final triumph over 7wxve, the Ozone Prizefighter Season 2 (2024) Royal Rumble threw five hungry MCs—ZK, 7WXVE, BIG SMOKEZ, STRETCH DCM, and GRHYMZ—into an all-out, three-round war on BSR Live for the second trophy of the night. With four judges (C4, Hazman, Firedon, and remote judge Hitman) each awarding one point per round, the Rumble produced the most dramatic final-round turnaround in Prizefighter history.\n\nRound one belonged completely to freshly crowned champion Stretch DCM. Big Smokez opened firing ('only thing you're bussing is wank'), Grhymz came out swinging at Big Smokez ('built like a van, he's a transit... calls himself Big Sandra on the weekend... what the fuck has he been eating?'), and 7wxve dropped crisp visual shots ('Shelton's not shelly, more like smelly... life-sized telly... call you Big Smeggy'). However, several MCs asked to restart bars early on—prompting C4 to step in and enforce a strict 'no restarts, straight flow' rule—while Stretch DCM delivered a ruthless, polished verse tearing into Grhymz ('on the sex offenders list... holler Adam Deacon... I see more strength in my nephew and nieces!') to sweep all four judges' points and race to a commanding 4-0 lead.\n\nRound two sparked chaos and laid the groundwork for ZK's comeback. 7wxve rolled through a hilarious 'and I know for a fact' roster sweep hitting every single MC in the building ('Smokez doesn't have friends... Pipez' name is a lie... ZK's head's wham... BFG is Stretch!'). ZK fired back with razor-sharp comedy across the room ('Why's Blxtz stood there looking all shy, won't take off his hat 'cause he looks like Stifler... Smokez' gaff has rats and mice, Stretch's gaff has cats and lice... why you got about five rings in a clash, we get it you've got a bit of money mate, Christ!... Seven ain't got his phone, he'll fumble—looking like Mowgli straight from the jungle, I seen you on TikTok with Mr. Tumble!'). Grhymz unleashed an outrageous dog-roughness and Marilyn Manson stretch that earned him Hazman's point, while Stretch DCM closed Round 2 with a vicious Grhymz takedown ('your name spells Grims not Grhymz... Indian, listens to Jamie T... Jon Snow / White Walker') that won C4's point to move to 5. Firedon and Hitman both gave Round 2 to ZK—leaving the scoreboard at **Stretch DCM 5, ZK 2, Grhymz 1** with only one round left.\n\nRound three delivered pure Prizefighter magic. Needing a clean 4-0 sweep just to win outright, ZK went nuclear—eviscerating 7wxve ('why you look like Eleven, walks around town wearing double denim... sat in your room on Far Cry 3, bet you thought I was gonna say Tekken!'), exposing 7wxve's private Telegram alliance message ('you sent me a private message on Telegram: can we team to form an alliance?'), mocking 7wxve's hoodie and internet trolling ('without his phone he ain't got one verse... go post that in the comment section'), and declaring 'truthfully now it's Stretch and me!' Stretch DCM answered with a fierce medical-'-genic' scheme ('psychogenic... hallucinogenic... spermatogenic... not photogenic') and dark street bars, while 7wxve flipped Stretch's own 'searched your name online' motif ('Stretch Armstrong toys... mum doing sexercise!').\n\nJudges' voting turned into pure theatre: C4 gave Round 3 to ZK (5–3), Hazman gave Round 3 to ZK (5–4), and Firedon gave Round 3 to ZK to tie the entire Rumble at **5–5**! Calling remote judge Hitman live on air with the trophy on the line, Hitman didn't hesitate—'I can't even lie, ZK was duppying off in that round!'—sealing a historic **6–5 comeback victory** as C4 presented Grimsby's ZK with the Season 2 Royal Rumble trophy.",
+  performanceAnalysis: [
+    {
+      performer: "ZK",
+      overview:
+        "Trailing 5-2 heading into the final round, Grimsby's ZK pulled off the greatest comeback in Prizefighter Rumble history—sweeping all four judges in Round 3 (C4, Hazman, Firedon, and deciding vote Hitman) to win 6-5. His relentless, hilarious shots across every MC ('five rings in a clash', 'Mowgli / Mr. Tumble', 'Eleven in double denim', 'Far Cry 3 / Tekken', and exposing 7wxve's Telegram alliance DM) earned him the Season 2 Rumble trophy.",
+      lyricalThemes:
+        "Stifler / Blxtz hat roast; 'five rings in a clash'; Grinder & Asda; Mowgli & Mr. Tumble (7wxve); Eleven in double denim & Far Cry 3 (not Tekken); exposing 7wxve's Telegram alliance DM; 'without his phone he ain't got one verse.'",
+      keyTechnicalHighlights: [
+        {
+          title: "Historic Round 3 4-0 Clean Sweep (5-2 to 6-5)",
+          description:
+            "Swept C4, Hazman, Firedon, and Hitman in the final round to steal the Rumble trophy from newly crowned champion Stretch DCM.",
+        },
+        {
+          title: "Telegram Alliance DM Expose & 'Far Cry 3' Fake-Out",
+          description:
+            "Combined laugh-out-loud pop-culture timing with real behind-the-scenes receipts against 7wxve.",
+        },
+      ],
+    },
+    {
+      performer: "Stretch DCM",
+      overview:
+        "Fresh off winning the Season 2 Grand Final 4-0, Stretch DCM came within a single judge's vote of pulling off the rare double—sweeping Round 1 4-0 and taking a 5-2 lead after Round 2 with brutal Grhymz roasts ('Indian, listens to Jamie T', 'spells Grims not Grhymz', 'Jon Snow / White Walker') and an ambitious Round 3 '-genic' scheme.",
+      lyricalThemes:
+        "Adam Deacon & nephew/nieces; Grhymz spelling & 'Indian listens to Jamie T'; Jon Snow / White Walker; Round 3 multi-syllabic '-genic' medical scheme.",
+      keyTechnicalHighlights: [
+        {
+          title: "Round 1 Unanimous 4-0 Sweep",
+          description:
+            "Showed championship poise right after his Final win, sweeping all four judges while other MCs struggled with restarts.",
+        },
+        {
+          title: "Round 2 Grhymz Demolition & Round 3 '-genic' Scheme",
+          description:
+            "Built a 5-2 lead and pushed ZK to the final phone call of the night.",
+        },
+      ],
+    },
+    {
+      performer: "Grhymz",
+      overview:
+        "Grhymz brought eccentric, high-energy comedy and fearless street banter—earning Hazman's Round 2 point with his 'Big Sandra', 'dog rougher than you (R-U-double-F)', and 'Marilyn Manson / Tito Jackson' verses.",
+      lyricalThemes:
+        "Big Smokez 'Transit van / Big Sandra'; 'dog rougher than you (R-U-F-F)'; Horatio CSI, Marilyn Manson & Tito Jackson.",
+      keyTechnicalHighlights: [
+        {
+          title: "Round 2 Point from Hazman",
+          description:
+            "Stood out in a stacked five-man room with creative, left-field wordplay and relentless energy.",
+        },
+      ],
+    },
+    {
+      performer: "7wxve",
+      overview:
+        "Fresh off the Season 2 Final, 7wxve kept firing witty crowd-pleasers—rolling through his 'and I know for a fact' roster checklist in Round 2 and flipping Stretch DCM's 'searched your name online' motif into 'Stretch Armstrong toys' in Round 3.",
+      lyricalThemes:
+        "Big Smokez 'life-sized telly / Big Smeggy'; Round 2 'and I know for a fact' roster sweep; Round 3 'Stretch Armstrong toys / sexercise' flip.",
+      keyTechnicalHighlights: [
+        {
+          title: "Round 2 'And I Know For a Fact' Roster Sweep",
+          description:
+            "Hit Smokez, Pipez, Shelton, ZK, Blxtz, and Stretch in rapid-fire succession.",
+        },
+      ],
+    },
+    {
+      performer: "Big Smokez",
+      overview:
+        "Big Smokez brought booming energy to open the Rumble ('only thing you're bussing is wank') and earned praise from Hazman for his steady improvement across the season.",
+      lyricalThemes:
+        "Elevate Worldwide intro; 'only thing you're bussing is wank'; gas mask & '10 years of plaque'; Grimsby/RGG strays.",
+      keyTechnicalHighlights: [
+        {
+          title: "High-Energy Rumble Opener",
+          description:
+            "Set the lively tone immediately and kept shelling through all three rounds.",
+        },
+      ],
+    },
+  ],
+  notableBars: [
+    {
+      performer: "ZK",
+      theme: "Round 2 Stifler & Blxtz Roast",
+      bar: "Why's Blxtz stood there looking all shy? Won't take off his hat 'cause he looks like Stifler!",
+      explanation:
+        "Instant laugh line targeting studio spectator Blxtz during Round 2.",
+    },
+    {
+      performer: "ZK",
+      theme: "Round 2 Five Rings & Cats/Lice",
+      bar: "Smokez' gaff has rats and mice, Stretch's gaff has cats and lice / Why you got about five rings in a clash—we get it, you've got a bit of money mate, Christ!",
+      explanation:
+        "Brilliant observational comedy mocking Stretch DCM's jewellery live in the booth.",
+    },
+    {
+      performer: "ZK",
+      theme: "Round 2 Grindr & Asda",
+      bar: "I'm gonna break him down like weed in a grinder—his favourite app is Grindr, buys his clothes from Asda and says it's designer!",
+      explanation:
+        "Crisp double meaning on 'grinder' keeping Round 2 moving.",
+    },
+    {
+      performer: "ZK",
+      theme: "Round 2 Mowgli & Mr. Tumble",
+      bar: "Seven ain't got his phone, he'll fumble—looking like Mowgli straight from the jungle / Speaking of kids, I know that you're weird—I seen you on TikTok with Mr. Tumble!",
+      explanation:
+        "Hilarious, ruthless Round 2 punchlines that earned ZK both Firedon's and Hitman's points.",
+    },
+    {
+      performer: "ZK",
+      theme: "Round 2 Onions & Bunions",
+      bar: "Why does it smell like onions? Big Stretch in the place has bunions—you get naked at family functions!",
+      explanation:
+        "Playful, bouncy grime comedy directed straight at the Season 2 champion.",
+    },
+    {
+      performer: "ZK",
+      theme: "Round 3 Eleven & Far Cry 3 Fake-Out",
+      bar: "Seven, I know that you're strange, but please tell me why you look like Eleven? Walks around town wearing double denim... Sat in your room on Far Cry 3—I bet you thought I was gonna say Tekken!",
+      explanation:
+        "Classic rhyme-scheme subversion opening ZK's championship-winning Round 3 sweep.",
+    },
+    {
+      performer: "ZK",
+      theme: "Round 3 Telegram Alliance Expose",
+      bar: "You sent me a private message on Telegram: 'Can we team to form an alliance?'—but you don't rate me? Tell me I'm lying, you've embarrassed yourself without even trying!",
+      explanation:
+        "Devastating real-life receipts exposing 7wxve live on air during the deciding round.",
+    },
+    {
+      performer: "ZK",
+      theme: "Round 3 No Phone, No Verse",
+      bar: "All over my Insta—weird! YouTube—weird! Hates on me, but he ain't got a vid to his name—absurd! Without his phone, he ain't got one verse! Truthfully now it's Stretch and me!",
+      explanation:
+        "Ruthlessly separated himself and Stretch from the rest of the field.",
+    },
+    {
+      performer: "ZK",
+      theme: "Round 3 Hoodie & Comment Section Closer",
+      bar: "I know why he's always got his hood up—'cause his mum would slap him in the face if she knew what the Wi-Fi got used for... Go post that in the comment section!",
+      explanation:
+        "Capped his 4-0 Round 3 sweep to win the Rumble 6-5 on Hitman's deciding vote.",
+    },
+    {
+      performer: "Stretch DCM",
+      theme: "Round 1 Adam Deacon & Strength",
+      bar: "Not bad in his hood—any other hood, go find some other hood, holler Adam Deacon! / Little bro, I see more strength in my nephew and nieces!",
+      explanation:
+        "Clean Round 1 authority sweeping all four judges 4-0.",
+    },
+    {
+      performer: "Stretch DCM",
+      theme: "Round 1 Hostel & Sanka",
+      bar: "I smoke ganja—leave this pussyhole dead like Sanka / In the hostel, that's where he lives!",
+      explanation:
+        "Gritty Cool Runnings reference during his spotless opening round.",
+    },
+    {
+      performer: "Stretch DCM",
+      theme: "Round 2 Bam Bam Bigelow & Peter Crouch",
+      bar: "Go brush your yellow teeth, looking like Peter Crouch... Got a head like Bam Bam Bigelow—quit your day job, you can't be a gigolo!",
+      explanation:
+        "Sharp visual comedy tearing into Grhymz in Round 2.",
+    },
+    {
+      performer: "Stretch DCM",
+      theme: "Round 2 Jamie T & Spelling Roast",
+      bar: "I couldn't like you even if you paid me P—he's Indian, listens to Jamie T! ... He can't spell properly—your name spells Grims, not Grhymz G!",
+      explanation:
+        "Hilarious, hyper-specific Grhymz takedown winning C4's Round 2 point.",
+    },
+    {
+      performer: "Stretch DCM",
+      theme: "Round 2 Godfather & Wiley",
+      bar: "I know you were pissed in the group chat when you first seen me—ask Wiley, even the Godfather couldn't spin me!",
+      explanation:
+        "Confident grime-scene flexing mid-Rumble.",
+    },
+    {
+      performer: "Stretch DCM",
+      theme: "Round 2 Jon Snow & White Walker",
+      bar: "He came in on a high, he's gonna leave on a low / If they think he's cold, then I'm Jon Snow—he's a White Walker 'cause he sniffs snow!",
+      explanation:
+        "Slick Game of Thrones double entendre capping Round 2.",
+    },
+    {
+      performer: "Stretch DCM",
+      theme: "Round 3 '-genic' Medical Scheme",
+      bar: "Mental health nutcase, psychogenic... Drugs and hallucinogenics... Now I know for a fact you're not photogenic!",
+      explanation:
+        "Ambitious multi-syllabic Round 3 technical scheme.",
+    },
+    {
+      performer: "Stretch DCM",
+      theme: "Round 3 Appendix & Suicide",
+      bar: "So many bars, check the appendix... Come against Stretch and your life gets ended!",
+      explanation:
+        "Dark, relentless closer that left him just one vote shy of the Season 2 double.",
+    },
+    {
+      performer: "Grhymz",
+      theme: "Round 1 Transit Van & Big Sandra",
+      bar: "Built like a van, he's a Transit—and we all know that he don't do no sprinting / Calls himself Big Sandra on the weekend!",
+      explanation:
+        "Hilarious Round 1 shots aimed straight at Big Smokez.",
+    },
+    {
+      performer: "Grhymz",
+      theme: "Round 1 Inhaler & Greedy Demon",
+      bar: "Go get help and an inhaler—how you sound like you struggle with breathing, and writing, and reading?! Save something for everyone else, you greedy little demon!",
+      explanation:
+        "High-energy comedic delivery keeping the studio lively.",
+    },
+    {
+      performer: "Grhymz",
+      theme: "Round 2 Dog Rougher Than You",
+      bar: "I've got a dog rougher than you blud—his mouth's rough, that's R-U-double-F! When he licks his things, he reminds me of you!",
+      explanation:
+        "Inventive, quirky Round 2 comedy that helped win Hazman's point.",
+    },
+    {
+      performer: "Grhymz",
+      theme: "Round 2 Horatio CSI & Marilyn Manson",
+      bar: "Horatio CSI, don't need clues for this South Malaysian weirdo—you Marilyn Manson, Tito Jackson!",
+      explanation:
+        "Wild pop-culture string showcasing Grhymz's unpredictable pen.",
+    },
+    {
+      performer: "Grhymz",
+      theme: "Round 2 Predictable & Remixable",
+      bar: "Even your voice is so predictable, all your bars are so remixable—you're so despicable!",
+      explanation:
+        "Crisp multi-syllabic pocket during his point-winning Round 2.",
+    },
+    {
+      performer: "7wxve",
+      theme: "Round 1 Life-Sized Telly & Big Smeggy",
+      bar: "Shelton's not shelly, more like smelly... Why do you look like a life-sized telly? Face shaped square like a Frosted Shreddie / You don't get girls, they call you Big Smeggy!",
+      explanation:
+        "Sharp visual insults firing across the room in Round 1.",
+    },
+    {
+      performer: "7wxve",
+      theme: "Round 2 'And I Know For a Fact' Sweep",
+      bar: "Smokez doesn't have friends, and I know for a fact / Pipez, his name is a lie, and I know for a fact / ZK's head's wham, and I know for a fact / BFG is Stretch, and I know for a fact!",
+      explanation:
+        "Punchy repetitive hook taking shots at the entire Season 2 cast.",
+    },
+    {
+      performer: "7wxve",
+      theme: "Round 2 Mayday's Ginger Mouth",
+      bar: "Anytime I spit with chest... Big Mikee spin the deck—and I know for a fact you like Mayday's meat!",
+      explanation:
+        "Cheeky continuation of his Final side-shots at Stretch and Mayday.",
+    },
+    {
+      performer: "7wxve",
+      theme: "Round 3 Stretch Armstrong & Sexercise",
+      bar: "I searched your name online, what did I find? Just bare Stretch Armstrong toys! ... Typed in Stretch on Google, all I seen was your mum doing sexercise!",
+      explanation:
+        "Clever Round 3 remix of Stretch's own signature Season 2 motif.",
+    },
+    {
+      performer: "Big Smokez",
+      theme: "Round 1 Rumble Opener",
+      bar: "Talk about bussing straps—only thing you're bussing is wank! Stop with the gas, sit back, relax!",
+      explanation:
+        "Booming opening lines kicking off the Season 2 Royal Rumble.",
+    },
+    {
+      performer: "Big Smokez",
+      theme: "Round 1 Spit in My Eye",
+      bar: "Don't come close when you're spitting to I—last round you got spit in my eye! Think that you're sick 'cause you go to the gym!",
+      explanation:
+        "Direct studio banter firing back at the room.",
+    },
+    {
+      performer: "Big Smokez",
+      theme: "Round 2 Gas Mask & 10 Years of Plaque",
+      bar: "Someone get me a gas mask, 'cause everything that comes out your mouth is gas—looking like they got ten years of plaque!",
+      explanation:
+        "Energetic Round 2 grime cadence.",
+    },
+    {
+      performer: "Big Smokez",
+      theme: "Round 2 Grown Man & Medication",
+      bar: "You act like a kid, not a grown man... Go take your medication, stop talking to kids outside of the station!",
+      explanation:
+        "Direct aggression keeping his presence felt throughout the five-man war.",
+    },
+  ],
+  coolMoments: [
+    "ZK pulled off a historic comeback from 5-2 down after two rounds, sweeping Round 3 4-0 across C4, Hazman, Firedon, and deciding vote Hitman to win 6-5.",
+    "C4 stepped in after Round 1 to ban bar restarts so the Rumble would keep moving at full intensity.",
+    "C4 presented Grimsby's ZK with the Season 2 Rumble trophy live on air alongside Season 2 champion Stretch DCM.",
+  ],
 };
 
 prizefighterClashData["ozone-season-5-dj-edition-2025-blakey-boy-vs-yuri-stevens-opening-round"] = {
   winner: "Blakey Boy",
   resultSource: "official",
+  score: "3-0 (3-1 on all three scorecards)",
   host: "DJ Big Mikee (BSR Live)",
+  judges: ["Chapo", "Benja", "929"],
+  judgementSummary: {
+    verdict: "Blakey Boy wins 3-0 (Unanimous — 3-1 across all three judges)",
+    summary:
+      "Bolton's Blakey Boy (Treehouse) defeated Yuri Stevens by unanimous decision—with Chapo, Benja, and remote judge 929 all scoring the four-round DJ clash identically at 3-1 to Blakey Boy. Yuri Stevens impressed every judge in Round 2 with heavy new-school selections (K Dot, Trudge Brown, and Killa P), but Blakey Boy won Round 1 with deeper old-school grime choices, edged Round 3 with more direct, cohesive dubplates (Treehouse, K Rico, and Grims produced by Blizzard), and slammed the door shut in Round 4 by countering Yuri's Spartan with a Predator remix before closing on Blizzard's exclusive Battle Stations 1.",
+  },
+  clashSummary:
+    "The second opening-round clash of Prizefighter Season 5's historic first-ever 8-DJ Edition pitted tournament favourite Blakey Boy—representing Bolton and the Treehouse / 0161 collective—against Belarus-born, Southeast London-raised underdog Yuri Stevens on DJ Big Mikee's Sunday Night Grime Time Show on Birmingham Sounds Radio. With Group 1 winner Wisa already waiting in the semi-finals and judges Chapo, Benja, and remote phone judge 929 scoring every round tune-for-tune, the battle followed the four-round format: old-school nostalgic vocals, new/unreleased vocals (no dubplates), vocal dubplates only, and instrumentals.\n\nRound one (Old-School Nostalgic Vocals) saw Blakey Boy come out firing immediately, declaring 'Yuri Stevens, your head top's coming off, lad' before dropping Newham Generals' classic 'Frontline.' Yuri answered with More Fire Crew's 'Oi!'—leaning into big rave nostalgia—while Blakey kept the selection rooted in raw grime war energy with Skepta ('Doin' It Again') and Flowdan ('Java the Bug'), which even prompted a live studio 'VAR check' that confirmed its 2007 release date as onside. All three judges gave Round 1 to Blakey Boy for deeper, more clash-ready grime selections.\n\nRound two (New, Up-to-Date & Unreleased Vocals) swung momentum squarely toward Yuri Stevens. Blakey represented northern grime proudly with a Treehouse P1 Caps freestyle, Niffs' 'Knocks at the Door,' and LRD's 'Bring 8 Bars Back' (0161). Yuri countered with an explosive trio of modern heavyweights—K Dot, Trudge Brown ('Not As Brown Like The Film,' which nearly drew a studio reload with its Leonidas front-kick and Old Bailey bars), and Killa P ('None of Them Can't Tell the Killa Man Nothing'). Despite praising Niffs, all three judges awarded a razor-close Round 2 to Yuri Stevens to level the clash.\n\nRound three (Vocal Dubplates Only) was the decisive money round. Yuri opened with a 24-hour turnaround dubplate from Lockstar—only for Blakey to immediately grill him on air for not even knowing Lockstar's crew (Breach Gang) and point out that the dub wasn't direct. Yuri bounced back with two hard-hitting directs: a fierce dub mocking Blakey's 'retirement like Tyson Fury,' 'sniffs way too much gear,' and 'showman jacket,' followed by a Stretch DCM dubplate ('Blakey looks scared, Lukey looks weird... my pronouns are shower man / grime'). Blakey answered with ruthless Manchester precision: a 0161 Treehouse crew dubplate ('champion setting, Blakey's ruthless'), a wicked K Rico dubplate featuring a John Travolta bar that judge Chapo singled out, and a show-stopping Grims dubplate produced by Blizzard ('Prize Fighter DJ champ Blakey... 6-foot king... Ctrl+Alt+Delete'). All three judges gave Round 3 to Blakey Boy.\n\nRound four (Instrumentals) delivered the highlight moment of the entire clash. Yuri opened with the iconic 'Spartan' ('What is your profession?'), but Blakey read it instantly, threw out his planned pick, and countered straight back with a Predator remix—chopping the tune live on the decks ('I've got about four different versions of your bare heads'). Yuri dropped Rude Kid's 'UFO' and even handed Blakey a roll of gaffer tape ('you've been chatting bare, cover your mouth') before playing Plastician, but Blakey brushed off the prop, dropped SDLR's 'Slaughterhouse,' and ended the clash with an exclusive Blizzard dubplate instrumental ('Battle Stations 1'). Chapo, Benja, and 929 all returned unanimous 3-1 scorecards for Blakey Boy, sending Bolton's finest into the Group 1 Semi-Final against Wisa while Yuri Stevens dropped into the Season 5 8-DJ Rumble.",
+  performanceAnalysis: [
+    {
+      performer: "Blakey Boy",
+      overview:
+        "Blakey Boy lived up to his tournament-favourite billing with authoritative grime knowledge, sharp crowd charisma, and elite live counter-action. He won three of the four rounds on every single judge's scorecard, proving he could balance deep 2000s grime heritage, loyal 0161 northern representation, direct Manchester dubplates, and on-the-fly deck adjustments.",
+      lyricalThemes:
+        "Old-school grime classics (Newham Generals, Skepta, Flowdan); 0161 / Treehouse northern representation (P1 Caps, Niffs, LRD); direct dubplate warfare (Treehouse, K Rico, Grims / Blizzard); live Spartan counter-action and exclusive Battle Stations 1 closer.",
+      keyTechnicalHighlights: [
+        {
+          title: "Round 1 Clash-Ready Grime Selection & VAR Check",
+          description:
+            "Opened with Newham Generals' 'Frontline' and closed with Flowdan's 'Java the Bug' (verified onside from 2007), out-clashing Yuri's more rave-leaning old-school picks.",
+        },
+        {
+          title: "Round 3 Direct Dubplate Sweep (Treehouse, K Rico & Grims)",
+          description:
+            "Called out Yuri's indirect Lockstar dub on air before unleashing three targeted Manchester dubplates capped by Grims over Blizzard.",
+        },
+        {
+          title: "Round 4 Live Spartan Counter-Action & Battle Stations 1",
+          description:
+            "Pivoted on the spot to counter Yuri's 'Spartan' with a Predator remix—live-chopping the track—before shutting down the studio with Blizzard's exclusive 'Battle Stations 1.'",
+        },
+      ],
+    },
+    {
+      performer: "Yuri Stevens",
+      overview:
+        "Entering as the self-proclaimed 'Leicester City' underdog, Yuri Stevens pushed the tournament favourite far closer than expected. He swept Round 2 unanimously across all three judges with heavyweight new-school vocals, landed stinging direct dubplates in Round 3 (including Stretch DCM and a Tyson Fury send), and brought theatrical flair with his Round 4 gaffer-tape prop.",
+      lyricalThemes:
+        "Underdog Leicester City mindset; rave-leaning old-school vocals (More Fire Crew); explosive modern grime selections (K Dot, Trudge Brown, Killa P); 24-hour Lockstar dubplate, Tyson Fury / showman jacket direct, and Stretch DCM dubplate; Spartan, UFO, and Plastician instrumentals.",
+      keyTechnicalHighlights: [
+        {
+          title: "Round 2 Unanimous Sweep (K Dot, Trudge Brown & Killa P)",
+          description:
+            "Took Round 2 on every single judge's scorecard, with Trudge Brown's 'Not As Brown Like The Film' drawing huge studio reactions.",
+        },
+        {
+          title: "Round 3 Direct Sends (Tyson Fury & Stretch DCM)",
+          description:
+            "Recovered from his indirect Lockstar opener with biting directs mocking Blakey's look and energy, highlighted by Stretch DCM's 'my pronouns are shower man / grime' dub.",
+        },
+        {
+          title: "Round 4 Showmanship & Gaffer Tape Prop",
+          description:
+            "Handed Blakey gaffer tape to 'cover his mouth' before dropping Plastician, keeping the studio crowd engaged to the very last track.",
+        },
+      ],
+    },
+  ],
+  notableBars: [
+    {
+      performer: "Blakey Boy",
+      theme: "Round 1 Opener (Newham Generals — Frontline)",
+      bar: "Yuri Stevens, your head top's coming off, lad... You'll get what you're deserving, my shit's like sci-fi, coming through your hi-fi, I'm too ill so why try?",
+      explanation:
+        "Blakey sets an aggressive clash tone from the first second, pairing direct studio trash talk with Newham Generals' classic 'Frontline.'",
+    },
+    {
+      performer: "Blakey Boy",
+      theme: "Round 1 Selection (Skepta — Doin' It Again)",
+      bar: "Anybody get rude, I clench my fist and chin them / To get a mash, to get a clash, they're trash, I'll bin them / I don't want a lyrical swing, I will physically swing them.",
+      explanation:
+        "Blakey keeps Round 1 grounded in pure grime clash energy with Skepta's uncompromising classic.",
+    },
+    {
+      performer: "Blakey Boy",
+      theme: "Round 2 Homegrown Selection (Treehouse P1 Caps)",
+      bar: "Take a back seat, same way they took a vaccine / You're not the hardest just because you told us, don't be saying you're the best—show us!",
+      explanation:
+        "Repping Bolton and the Treehouse camp with homegrown northern bars tailored for a live clash setting.",
+    },
+    {
+      performer: "Blakey Boy",
+      theme: "Round 2 Selection (LRD — Bring 8 Bars Back)",
+      bar: "0161, O-L-D in case you want to know where I'm from my G... When I combine one-liners, I leave a man's top like a bonsai tree / They throw stones, every one of them I catch that, throw it up and serve it—game, set and match that!",
+      explanation:
+        "High-tempo Manchester 0161 representation that kept Round 2 razor-close on all three judges' pads.",
+    },
+    {
+      performer: "Blakey Boy",
+      theme: "Round 3 Live Callout",
+      bar: "Yuri, I've got a question for you—what crew is he from, Lockstar? You don't even know—Breach Gang! He never sent for me, lad!",
+      explanation:
+        "Blakey's sharpest mic-work moment of the clash, exposing Yuri's opening dubplate as both indirect and unfamiliar to Yuri himself—a point judge 929 cited directly.",
+    },
+    {
+      performer: "Blakey Boy",
+      theme: "Round 3 Dubplate (Treehouse 0161)",
+      bar: "Which one of them? Blakey's spinning every one of them / Don't know none of them, clankers on the rookies / It's the Treehouse team, champion setting—Blakey's ruthless!",
+      explanation:
+        "Blakey's opening vocal dubplate stamped immediate Manchester authority on Round 3.",
+    },
+    {
+      performer: "Blakey Boy",
+      theme: "Round 3 Dubplate Closer (Grims prod. Blizzard)",
+      bar: "Prize Fighter DJ champ Blakey, perfect blends on the decks Blakey / Top five speakers, watch out for Blakey / Control-Alt-Delete 'cause the software push is not using Logic... Watch out Wisa, Hadz and Rough—we don't know them guys!",
+      explanation:
+        "A show-stopping Grims dubplate over Blizzard production that swept Round 3 and even sent early warnings to the rest of the tournament bracket.",
+    },
+    {
+      performer: "Blakey Boy",
+      theme: "Round 4 Live Counter & Closer",
+      bar: "Change my mind—he's drawn for Spartan, I'm gonna draw for a Predator remix... I've got about four different versions of your bare heads! ... Blizzard, Battle Stations 1—exclusive dubplate special, take off his head top for the last time!",
+      explanation:
+        "Blakey's spontaneous Spartan counter-action and exclusive Blizzard instrumental closer sealed his unanimous 3-1 victory.",
+    },
+    {
+      performer: "Yuri Stevens",
+      theme: "Pre-Clash Mindset",
+      bar: "I'm gonna do like a little Leicester City Premier League run, try and get the upset.",
+      explanation:
+        "Yuri embraced his underdog tag against tournament favourite Blakey Boy with relaxed confidence before touching the decks.",
+    },
+    {
+      performer: "Yuri Stevens",
+      theme: "Round 1 Classic (More Fire Crew — Oi!)",
+      bar: "Oi! Who's that boy there? ... What's the scene, that Lethal B boy have a day... Ozzie B, Neeko—big machine!",
+      explanation:
+        "Yuri opened his nostalgic round with one of UK grime's biggest anthems, though judges felt it leaned more rave than clash.",
+    },
+    {
+      performer: "Yuri Stevens",
+      theme: "Round 2 Heavyweight (Trudge Brown)",
+      bar: "Apache Vieira, here with the Leonidas front kick from the Spartan era right to the torso area... Folding them up like I'm folding a chair up... It's Trudge Brown, not 'As Brown' like the film—I wouldn't ever back down!",
+      explanation:
+        "The standout vocal track of Round 2, nearly earning a studio reload and helping Yuri sweep the round across all three judges.",
+    },
+    {
+      performer: "Yuri Stevens",
+      theme: "Round 2 Closer (Killa P)",
+      bar: "None of them can't tell the killa man nothing / I don't care if your best friend murder your cousin / Six shots, then we give them half a dozen!",
+      explanation:
+        "Yuri closed Round 2 with dark, menacing Killa P vocals that locked in his unanimous Round 2 win.",
+    },
+    {
+      performer: "Yuri Stevens",
+      theme: "Round 3 Dubplate (Lockstar)",
+      bar: "Twisting turns like Rubik's, you can get chopped like Q-tips / Won't stop till he's got plaques on plaques, tracks on tracks, stacks on stacks / Yuri only one program, he's a top boy artist!",
+      explanation:
+        "Recorded in a 24-hour turnaround by Lockstar; judges praised the cold bars even though the lack of direct sends cost Yuri points.",
+    },
+    {
+      performer: "Yuri Stevens",
+      theme: "Round 3 Direct Dubplate",
+      bar: "Blakey, it's retirement like Tyson Fury, you better put this on your story... My man sniffs way too much gear... Blake sniffs cocaine straight out the packet, treat it like a one potato and jacket!",
+      explanation:
+        "Yuri's nastiest direct vocal dubplate of the clash, earning direct praise from Judge Chapo for the Tyson Fury bar.",
+    },
+    {
+      performer: "Yuri Stevens",
+      theme: "Round 3 Dubplate (Stretch DCM)",
+      bar: "In a war no one's life gets spared—Hadz and Writz look weird, Blakey looks scared, Lukey looks weird... It's 2025, my pronouns are shower man / grime!",
+      explanation:
+        "A high-impact Stretch DCM dubplate spraying at the entire DJ tournament roster with sharp modern wordplay.",
+    },
+    {
+      performer: "Yuri Stevens",
+      theme: "Round 4 Prop & Instrumental",
+      bar: "I might have to hit you with a Spartan kick, bro—what is your profession? ... Blakey, you've been chatting bare, I brought some gaffer tape, you need to cover your mouth!",
+      explanation:
+        "Yuri brought genuine clash theatre to Round 4 with 'Spartan' and a roll of gaffer tape handed across the decks.",
+    },
+  ],
+  coolMoments: [
+    "Live 'VAR check' in Round 1 verifying Flowdan's 'Java the Bug' as a 2007 release—ruled onside by the judges.",
+    "Blakey Boy changing his Round 4 instrumental on the fly to counter Yuri's 'Spartan' with a live-chopped Predator remix.",
+    "Yuri Stevens handing Blakey Boy a roll of gaffer tape across the booth during Round 4.",
+    "Unanimous 3-1 scorecards from all three judges (Chapo, Benja, and 929) followed by warm sportsmanship between both DJs.",
+  ],
+  oddMoments: [
+    "Blakey Boy caught Yuri Stevens off guard in Round 3 by asking which crew Lockstar belonged to (Breach Gang) after Yuri played Lockstar's indirect dubplate.",
+  ],
+};
+
+prizefighterClashData["classic-elite-2016-chucky-vs-firedon-elite-taster"] = {
+  winner: "Firedon",
+  resultSource: "lota",
+  score: "Unjudged Elite Taster (LOTA Result)",
+  host: "DJ Big Mikee / Ozone Media",
+  judgementSummary: {
+    verdict: "Firedon wins (LOTA Archive Judgement — Unjudged Elite Taster)",
+    summary:
+      "Staged as an unjudged Prizefighter 3 Elite Taster with Firedon stepping in on just a couple of days' notice, this rapid-fire 140 BPM studio clash delivered non-stop grime hostility before ending in a bonus 'normal bars' shell-out. While Chucky impressed with relentless projection, sharp Richard Pryor wordplay, and personal ED/Lima angles, Firedon takes the LOTA verdict on the strength of the clash's most devastating comedic haymakers ('when did you meet Stormzy?', '200 views as usual', ShoeZone/Target, and his WWE wrestling scheme) and commanding 0121 presence.",
+  },
+  clashSummary:
+    "Chucky and Birmingham veteran Firedon collided in a fiery Prizefighter 3 Elite Taster for Ozone Media—an unjudged, high-tempo 140 BPM preview clash that saw Firedon step into the ring on just a couple of days' notice. From the first drop, both MCs traded relentless personal insults, grime-scene history, and razor-sharp punchlines before capping the session with an impromptu 'normal bars' shell-out requested by the host.\n\nChucky opened aggressively on the front foot, tearing into Firedon's hairline, lifestyle, and wife before bringing up Firedon's past battle record ('lost one clash, been buried by loads... got slapped on camera... pussed out when you seen DJ 3'). He settled into a punchy 140 pocket with his sharpest nameplay of the opener—'I don't wanna hear man talk about fire, it's a joke man like Richard Pryor... only the weed that you smoke is fire'—followed by Finding Nemo, Vigo, and spicy B.O. roasts. Firedon answered with instant street menace, brushing off Chucky's 'cat-cat' talk ('got slapped and ran quick... no action, just lip chatter') and dubbing himself 'Father of grime and the father of your kids.'\n\nFiredon seized control in the middle stretch with a blistering mix of technical schemes and ruthless personal comedy. He mocked Chucky's claim to be raking in loot ('your marj is giving beck to get food—couple of eggs, tin of beans and one juice'), rolled through a nostalgic WWE wrestling scheme (Billy Kidman, DDT, Goldust, Road Dogg, Ass Man, and Aslan), and roasted Chucky's online numbers ('turned up to his own funeral... got 200 views as usual—got 400 views, that's dead though'). Firedon then landed the loudest personal haymakers of the entire clash: calling Chucky '29 going on 40,' dropping 'I seen a picture with you and your gal—I was like yo, when did you meet Stormzy?', accusing him of letting G-Dot slide inside his mum, and roasting his wardrobe ('buy creps from ShoeZone... claim it's suede but it look like carpet, look like Nikes but the brand name's Target') while stamping '0121, that's my town.'\n\nChucky refused to fold, answering with gritty energy and heavy personal counter-shots. He hit Firedon with an age and erectile-dysfunction angle ('You're like 45 and that's deep, you can't get a hard-on that's peak... suffering from ED, that's erectile dysfunction'), mocked his face ('head like Chip, eyebrows like Youngen'), flexed his pen with Plan B and Charmed wizard wordplay, and closed his clash rounds with a direct real-name drop ('Your girl told me that your real name's Lima... watching Blue Peter'). Once the host called time and saluted Firedon for preparing on a few days' notice, both MCs stayed on the mic for a celebratory 'normal bars' back-to-back—trading Street Fighter, Mick Jagger, Don Gorgon, soundboy platter, and Furby bars to cap an electric Elite taster.",
+  performanceAnalysis: [
+    {
+      performer: "Firedon",
+      overview:
+        "Stepping in on just a couple of days' notice, Firedon delivered a vintage Birmingham grime performance packed with dark humour, effortless pocket control, and crowd-pleasing personal angles. His 'when did you meet Stormzy?' haymaker, 200-views dismissal, ShoeZone/Target wardrobe roast, and WWE wrestling scheme gave him the most memorable moments of the clash.",
+      lyricalThemes:
+        "Cat-cat / ran-away street exposure; 'Father of grime' authority; WWE Attitude Era wrestling scheme (Billy Kidman, DDT, Goldust, Road Dogg, Ass Man); 200-view freestyle roast; Stormzy lookalike girlfriend jab; ShoeZone and Target creps; 0121 Birmingham pride.",
+      keyTechnicalHighlights: [
+        {
+          title: "WWE Wrestling Multi-Scheme",
+          description:
+            "Chained Billy Kidman, DDT, Goldust, Road Dogg, and Ass Man seamlessly at 140 BPM without losing bounce or clarity.",
+        },
+        {
+          title: "'When Did You Meet Stormzy?' & 200-Views Roasts",
+          description:
+            "Landed back-to-back comedic haymakers attacking Chucky's girlfriend, online relevance, and ShoeZone/Target footwear.",
+        },
+        {
+          title: "Short-Notice Composure & Bonus Shell-Out",
+          description:
+            "Prepared in just a couple of days yet controlled the room's energy from start to finish, including the post-clash normal bars.",
+        },
+      ],
+    },
+    {
+      performer: "Chucky",
+      overview:
+        "Chucky brought relentless vocal aggression, tight grime cadences, and clever nameplay throughout the taster. His Richard Pryor 'fire' flip in the opening exchange and his closing ED / Lima personal bars ensured Firedon never had an easy round.",
+      lyricalThemes:
+        "Richard Pryor / 'only the weed you smoke is fire' nameplay; DJ 3 and slapped-on-camera history; Finding Nemo and Vigo visual roasts; 45-year-old erectile dysfunction (ED) angle; Chip/Youngen lookalike jab; real-name 'Lima' and Blue Peter closer.",
+      keyTechnicalHighlights: [
+        {
+          title: "Richard Pryor 'Fire' Nameplay",
+          description:
+            "Turned Firedon's own stage name into a crisp double punchline—'joke man like Richard Pryor... only the weed that you smoke is fire.'",
+        },
+        {
+          title: "45-Year-Old ED & Real-Name Counter-Attack",
+          description:
+            "Answered Firedon's brutal personal stretch with sharp age, erectile-dysfunction, and 'real name's Lima' angles.",
+        },
+        {
+          title: "High-Tempo Post-Clash Shelling",
+          description:
+            "Kept full intensity into the bonus 'normal bars' round with Street Fighter, Mick Jagger, and Don Gorgon flows.",
+        },
+      ],
+    },
+  ],
+  notableBars: [
+    {
+      performer: "Firedon",
+      theme: "Street Dismissal",
+      bar: "I don't wanna hear no cat-cat / When it was on, didn't hear no cat-cat / You talked shit, got slapped and ran quick—no action, just lip chatter!",
+      explanation:
+        "Firedon opens his reply with a rhythmic hook mocking Chucky's tough talk and accusing him of running when things got real.",
+    },
+    {
+      performer: "Firedon",
+      theme: "Grime Authority",
+      bar: "Father of grime and the father of your kids / Poor boy get a chop to your ribs!",
+      explanation:
+        "Classic aggressive grime bravado establishing Firedon's veteran stature over Chucky.",
+    },
+    {
+      performer: "Firedon",
+      theme: "Poverty & Food Roast",
+      bar: "Claiming you're out here raking loot / But your marj is giving beck to get food / Nah fam, she ain't a fiend—I mean a couple of eggs, tin of beans and one juice!",
+      explanation:
+        "Twists a street 'fiend' setup into a hilariously specific corner-shop grocery list.",
+    },
+    {
+      performer: "Firedon",
+      theme: "WWE Wrestling Scheme",
+      bar: "If I hit man I'll shoot the star, get pressed—Billy Kidman / Head gone, hocus pocus, a DDT make a man lose focus / I'm mean with the wrestling scheme—I bet your favourite's Goldust, I'm a Road Dogg, you're an Ass Man!",
+      explanation:
+        "A tight Attitude Era wrestling scheme delivered cleanly at full grime tempo.",
+    },
+    {
+      performer: "Firedon",
+      theme: "YouTube Views Roast",
+      bar: "This man turned up to his own funeral... Can't even find this prick on Google / Got a new freestyle out—got 200 views as usual! Got 400 views, that's dead though!",
+      explanation:
+        "Clowns Chucky's online relevance with deadpan comedic timing.",
+    },
+    {
+      performer: "Firedon",
+      theme: "Girlfriend Haymaker",
+      bar: "You're like 29 going on 40 / I seen a picture with you and your gal—I was like yo, when did you meet Stormzy?!",
+      explanation:
+        "The single biggest laugh line of the entire clash, drawing instant room reactions.",
+    },
+    {
+      performer: "Firedon",
+      theme: "Wardrobe Roast",
+      bar: "I know you buy creps from ShoeZone... Buy your kids creps from market, claim it's suede but it look like carpet / Look like Nikes, but the brand name's Target!",
+      explanation:
+        "Relentless footwear roasting that keeps the comedic pressure on Chucky.",
+    },
+    {
+      performer: "Firedon",
+      theme: "0121 Veteran Claim",
+      bar: "You've been spitting for 25 years fam, and you ain't made it... Nobody's competing with my sound—0121, that's my town, don't mess with us, it's on sight now!",
+      explanation:
+        "Stamps Birmingham's 0121 dialling code onto the clash while dismissing Chucky's career longevity.",
+    },
+    {
+      performer: "Chucky",
+      theme: "Scene History",
+      bar: "Lost one clash, been buried by loads / Suspect fiend and known to smoke mamba / Plus you got slapped on camera... Pussed out when you seen DJ 3!",
+      explanation:
+        "Chucky opens by digging directly into Firedon's past clash losses and real-life grime-scene incidents.",
+    },
+    {
+      performer: "Chucky",
+      theme: "Nameplay",
+      bar: "I don't wanna hear man talk about fire / It's a joke man, like Richard Pryor / I don't wanna hear about guns you fire—only the weed that you smoke is fire!",
+      explanation:
+        "Chucky's cleanest name-flip of the battle, turning Firedon's moniker into a double punchline.",
+    },
+    {
+      performer: "Chucky",
+      theme: "Visual Roasts",
+      bar: "It's a wet fish like Finding Nemo... Hair all over chest like Vigo / You smoke spice, you smell like B.O.!",
+      explanation:
+        "Rapid-fire pop-culture and appearance roasts keeping his opening round moving at full speed.",
+    },
+    {
+      performer: "Chucky",
+      theme: "Architect & Two-Face",
+      bar: "Two-Face, leave you black and blue, truly Two-Face... Now man's marked for death / A threat, I draw you out home—I'm an architect!",
+      explanation:
+        "A slick 'draw you out / architect' double entendre tucked into his darker street bars.",
+    },
+    {
+      performer: "Chucky",
+      theme: "Age & ED Angle",
+      bar: "You're like 45 and that's deep / You can't get a hard-on, that's peak / That's why your girlfriend left last week / Fam, I heard you're suffering from ED—that's erectile dysfunction!",
+      explanation:
+        "Chucky fires back at Firedon's personal attacks with a blunt age and erectile-dysfunction sequence.",
+    },
+    {
+      performer: "Chucky",
+      theme: "Lookalike & Yard Attack",
+      bar: "Head like Chip, eyebrows like Youngen / You're a mini granddad with a drug problem / Came to his own backyard and I slumped him!",
+      explanation:
+        "Punches back with UK grime lookalike jabs and territorial bravado.",
+    },
+    {
+      performer: "Chucky",
+      theme: "Technical Pen & Real-Name Closer",
+      bar: "I'm too cold when I write my rap blizzards, in any episode I'm a wizard—Charmed... Your girl told me that your real name's Lima, eating her ass watching Blue Peter!",
+      explanation:
+        "Combines 'Charmed' wizard wordplay with a direct real-name drop to close his clash material.",
+    },
+    {
+      performer: "Chucky",
+      theme: "Bonus Normal Bars",
+      bar: "Street Fighter, no Sagat... Mick Jagger, in grime I'm the dadda... I'll kill your favourite MCs—now I got a soundboy platter!",
+      explanation:
+        "High-speed grime shelling during the post-clash 'normal bars' encore.",
+    },
+  ],
+  coolMoments: [
+    "Firedon stepped up for the Elite taster on just a couple of days' notice and still delivered multiple standout comedic haymakers.",
+    "After the clash wrapped, the host asked both MCs for 'normal bars' and Chucky and Firedon went back-to-back in a high-energy grime shell-out.",
+  ],
+};
+
+prizefighterClashData["ozone-season-1-2024-deanoh-trickyy-vs-big-smokez-rgg-tech-rumble"] = {
+  winner: "RGG Tech",
+  resultSource: "official",
+  score: "Won on judges' round points (3-0 Round 1, 3-3 after Round 2, clinched Round 3)",
+  host: "DJ Big Mikee (BSR Live)",
+  judges: ["C4", "Firedon", "Hazman"],
+  judgementSummary: {
+    verdict: "RGG Tech wins (Ozone Prizefighter Season 1 Rumble Champion)",
+    summary:
+      "RGG Tech claimed the Ozone Prizefighter Season 1 Royal Rumble trophy over Season 1 Grand Final champion Deanoh, finalist Trickyy, and Big Smokez. Under the judges' points system (C4, Firedon, and Hazman awarding one point per round), RGG Tech swept Round 1 cleanly 3-0 after refusing to leave the mic and shelling entirely off-head without reading from a phone. Deanoh stormed back to sweep Round 2 3-0 and tie the scores at 3-3, before RGG Tech edged a fierce Round 3 to lift the Rumble trophy alongside Season 1 champion Deanoh.",
+  },
+  clashSummary:
+    "Immediately following Deanoh's Season 1 Grand Final victory, the Ozone Prizefighter Season 1 (2024) Royal Rumble threw four of the tournament's loudest personalities—Deanoh, Trickyy, Big Smokez, and RGG Tech—into a chaotic three-round, 15-minute 140 BPM free-for-all on BSR Live. With judges C4, Firedon, and Hazman each awarding one point per round to the standout MC, every bar counted as the four MCs traded direct shots at each other and fired strays across the wider Season 1 roster (Cash, Rico, Swiftzz, and Flo).\n\nRound one belonged completely to RGG Tech. Big Smokez opened taking shots at Chris Tanswell and Flo ('Only thing mad about you is your breath, only thing big about you is your head... like Flo's girlfriend, it's a sticky one still'), before RGG Tech hijacked the entire studio. Refusing to give up the mic, RGG Tech sprayed systematically across the room—roasting Deanoh's weight ('We know Deanoh, you eat everything—share your plate with Trickyy, that guy looks like he's on ketamine'), dismissing Cash ('got school in the morning, let me eliminate man so he can get back for his bedtime'), unmasking Trickyy ('going on like a bad man, shut your mouth, your real name's Ashley'), and mocking Big Smokez ('you look like a forklift driver... 20 stone'). Even when the host initially hesitated over reloads due to the 15-minute clock, RGG Tech forced wheel-ups anyway with 'I'm a top striker in this, Michael Owen... Deanoh's an MC and sumo wrestler, that's why he tries blending with Japanese flowing' and 'Fake Nikes on a guy's feet, £19.90!' All three judges—C4 (praising him for not reading off his phone), Firedon (saluting his hunger to keep shelling), and Hazman—handed Round 1 to RGG Tech for a 3-0 lead.\n\nRound two sparked an immediate comeback from newly crowned Season 1 champion Deanoh. With six minutes left on the clock over an F-Flex beat, Deanoh went straight for the jugular—dropping outrageous shock comedy about Trickyy ('Trickyy gets pegged and his girl stays strapped up'), attacking Big Smokez ('you're the family pet that's been sold'), and targeting RGG Tech directly ('RGG got broke-down teeth, that's why he wears that mask to cover that shit up... You're a Spice Girl on a beat'), capped by a hilarious granddad moment that had the judging panel cracking up. Even with judges tempted to split the round, all three points went to Deanoh, knotting the Rumble at a tense 3-3 heading into the final round.\n\nRound three turned into an all-out war for the Rumble trophy. RGG Tech came straight back at the room with relentless grime aggression—calling out a rival who 'spat 16 then he ran out the building,' firing at Swiftzz ('came through like a traveller, had to wait in London for his connection'), mocking Big Smokez ('hitting from old GTA'), daring RGG haters to 'put that burner up in my face,' and dropping a wild stray ('Rico's mum looks like Hulk in a thong'). Trickyy fired back across every name in the building ('Rico's pussy, Deanoh's lumpin', Smokez is coming like Humpty Dumpty... Swizz's mum looks like she plays rugby... Cash is a chichi'), while Deanoh pressed on for the double. When the final bell sounded, the judges awarded the Rumble crown to RGG Tech—sending him to pose on camera with his Rumble trophy right next to Season 1 champion Deanoh before Bonzi and Vader stepped up next.",
+  performanceAnalysis: [
+    {
+      performer: "RGG Tech",
+      overview:
+        "RGG Tech won the Season 1 Rumble through sheer hunger, stamina, and off-head mic command. Sweeping Round 1 3-0 without once checking a phone, forcing reloads against the 15-minute clock, and matching Deanoh's Round 2 rally with a ferocious Round 3, he proved he was built for multi-MC war.",
+      lyricalThemes:
+        "Deanoh sumo-wrestler / weight roasts; Trickyy ketamine & 'real name's Ashley' unmasking; Big Smokez forklift-driver & GTA jabs; Cash bedtime & schoolboy bars; Michael Owen top striker; £19.90 fake Nikes; Rico's mum Hulk in a thong.",
+      keyTechnicalHighlights: [
+        {
+          title: "Round 1 Mic Hijack & Off-Head Sweep (3-0)",
+          description:
+            "Refused to let the mic go and shelled entirely from memory—earning explicit praise from C4, Firedon, and Hazman for pure battle hunger.",
+        },
+        {
+          title: "Michael Owen, Sumo Wrestler & £19.90 Fake Nikes Reloads",
+          description:
+            "Forced studio wheel-ups despite the 15-minute time limit with razor-sharp comedic punches aimed at every MC in the room.",
+        },
+        {
+          title: "Round 3 Championship Closer",
+          description:
+            "Answered Deanoh's 3-3 comeback by spraying relentlessly across the entire Season 1 cast to seal the Rumble trophy.",
+        },
+      ],
+    },
+    {
+      performer: "Deanoh",
+      overview:
+        "Fresh off winning the Season 1 Grand Final trophy, Deanoh nearly pulled off the historic double in a single night. After RGG Tech's 3-0 opening blitz, Deanoh rallied brilliantly in Round 2 with fearless shock humour, sharp mask-and-teeth jabs at RGG Tech, and a hilarious granddad bar that swept all three judges to tie the score 3-3.",
+      lyricalThemes:
+        "Trickyy pegging shock bars; RGG Tech mask covering broke-down teeth & Spice Girl on a beat; Big Smokez 'family pet' roast; Round 2 granddad punchline.",
+      keyTechnicalHighlights: [
+        {
+          title: "Round 2 Unanimous Comeback (3-0)",
+          description:
+            "Swung the entire room back in his favour with his RGG Tech mask/teeth roast and the granddad moment that tied the Rumble at 3-3.",
+        },
+        {
+          title: "Double-Trophy Endurance",
+          description:
+            "Stepped straight from winning the Season 1 Final into the 4-man Rumble without losing vocal projection or comedic timing.",
+        },
+      ],
+    },
+    {
+      performer: "Trickyy",
+      overview:
+        "Also coming straight off the Season 1 Final, Trickyy brought gritty energy and rapid-fire roster name-drops in Round 3—firing clean shots at Deanoh, Big Smokez, Swiftzz, Cash, and Rico—though RGG Tech and Deanoh dominated the judges' round points.",
+      lyricalThemes:
+        "Humpty Dumpty Big Smokez roast; Swiftzz's mum playing rugby; Cash and Rico strays; gritty street conviction.",
+      keyTechnicalHighlights: [
+        {
+          title: "Round 3 Roster Spray",
+          description:
+            "Compressed rapid-fire disses for Rico, Deanoh, Big Smokez, Swiftzz, and Cash into a single skippy final-round pocket.",
+        },
+      ],
+    },
+    {
+      performer: "Big Smokez",
+      overview:
+        "Big Smokez opened the Rumble with confident comedic lines targeting Chris Tanswell and Flo, and absorbed heavy weight/forklift-driver fire from the rest of the room while keeping the studio atmosphere lively.",
+      lyricalThemes:
+        "Chris Tanswell breath/head roasts; Flo's girlfriend 'sticky one still' pun; Rumble war-ready bravado.",
+      keyTechnicalHighlights: [
+        {
+          title: "Opening 'Sticky One Still' Punchline",
+          description:
+            "Set the comedic tone of the Rumble immediately with his Chris Tanswell and Flo's girlfriend opener.",
+        },
+      ],
+    },
+  ],
+  notableBars: [
+    {
+      performer: "RGG Tech",
+      theme: "Double Roast (Deanoh & Trickyy)",
+      bar: "We know Deanoh, you eat everything / Share your plate with Trickyy though—that guy looks like he's on ketamine!",
+      explanation:
+        "Hits both Season 1 finalists in a single two-bar contrast right at the start of his Round 1 takeover.",
+    },
+    {
+      performer: "RGG Tech",
+      theme: "Schoolboy Dismissal (Cash)",
+      bar: "True say Cash has got school in the morning / Let me eliminate man so he can get back for his bedtime!",
+      explanation:
+        "Dismisses young Season 1 semi-finalist Cash with effortless comedic timing.",
+    },
+    {
+      performer: "RGG Tech",
+      theme: "Real-Name Unmasking (Trickyy)",
+      bar: "Tricksta's still going on like a bad man / Shut your mouth—your real name's Ashley!",
+      explanation:
+        "Bluntly deflates Trickyy's tough-talk persona with a clean real-name drop.",
+    },
+    {
+      performer: "RGG Tech",
+      theme: "Visual Roast (Big Smokez)",
+      bar: "Big Smokez, you look like a forklift driver... How many stones, like 20 huh? This guy's gut's eating his belly button!",
+      explanation:
+        "Ruthless visual imagery targeting Big Smokez during RGG Tech's Round 1 spree.",
+    },
+    {
+      performer: "RGG Tech",
+      theme: "Reloaded Punchline (Deanoh)",
+      bar: "Reading off phones, you're all amateurs / I'm a top striker in this—Michael Owen! ... Deanoh's an MC and sumo wrestler, that's why he tries blending with Japanese flowing!",
+      explanation:
+        "Triggered a studio reload and directly reinforced C4's praise for RGG Tech spitting off-head without a phone.",
+    },
+    {
+      performer: "RGG Tech",
+      theme: "Reloaded Footwear Roast",
+      bar: "Try me my G, you ain't in my league / Fake Nikes on a guy's feet—£19.90!",
+      explanation:
+        "Drew immediate laughter and another reload in Round 1 ('My man said he's wearing fake Nikes—stop it!').",
+    },
+    {
+      performer: "RGG Tech",
+      theme: "Round 3 Closer & Strays",
+      bar: "Last time this pussy seen me, spat 16 then he ran out the building... Swizz came through like a traveller, had to wait in London for his connection... Rico's mum looks like Hulk in a thong!",
+      explanation:
+        "Kept the pressure on across the whole Season 1 roster in Round 3 to lock up the Rumble trophy.",
+    },
+    {
+      performer: "Deanoh",
+      theme: "Round 2 Shock Bar (Trickyy)",
+      bar: "Trickyy gets pegged and his girl stays strapped up... He lies on the bed and opens his legs!",
+      explanation:
+        "Kickstarted Deanoh's ferocious Round 2 rally with unfiltered shock humour.",
+    },
+    {
+      performer: "Deanoh",
+      theme: "Direct Attack (Big Smokez)",
+      bar: "You're the family pet that's been sold... While you run to hide, I'll bundle lies, abide till I'm satisfied and sacrifice a guy with a Stanley knife!",
+      explanation:
+        "Paired dark street menace with slick internal rhymes in Round 2.",
+    },
+    {
+      performer: "Deanoh",
+      theme: "Mask & Teeth Roast (RGG Tech)",
+      bar: "RGG got broke-down teeth, that's why he wears that mask to cover that shit up—it's peak, he needs a dentist! ... You're a Spice Girl on a beat!",
+      explanation:
+        "Targeted RGG Tech's trademark mask directly, helping Deanoh sweep Round 2 3-0.",
+    },
+    {
+      performer: "Deanoh",
+      theme: "Round 2 Standout Moment",
+      bar: "He had the moment—Deanoh with the granddad bar!",
+      explanation:
+        "Singled out by the judges during deliberations as the clinching moment that tied the Rumble at 3-3.",
+    },
+    {
+      performer: "Trickyy",
+      theme: "Round 3 Roster Spray",
+      bar: "Trust me, Trickyy's poppin' / Rico's pussy, Deanoh's lumpin' / Smokez is coming like Humpty Dumpty / Swizz's mum looks like she plays rugby!",
+      explanation:
+        "Rapid-fire final-round sequence firing shots at four different Season 1 MCs in four bars.",
+    },
+    {
+      performer: "Trickyy",
+      theme: "Round 3 Energy",
+      bar: "Cash is a chichi... Who's really with it when I'm flowing on a mad one? No one—only you man are some lapdogs!",
+      explanation:
+        "Kept his skippy Burnley bounce going deep into the final round despite coming straight off the Season 1 Final.",
+    },
+    {
+      performer: "Trickyy",
+      theme: "Rumble Bravado",
+      bar: "You dance on the edge of the roof / In this scene, I will blow very soon!",
+      explanation:
+        "Foreshadowed his later Season 3 Prizefighter title run with confident closing energy.",
+    },
+    {
+      performer: "Big Smokez",
+      theme: "Opening Roast",
+      bar: "Only thing mad about you is your breath / Only thing big about you is your head / Only thing good about your clash with Big Smokez is that afterwards you both left!",
+      explanation:
+        "Big Smokez opened the Season 1 Rumble swinging with crisp parallel punchlines.",
+    },
+    {
+      performer: "Big Smokez",
+      theme: "Wordplay Opener",
+      bar: "Chris thinks that his life is in check, but like his girl it's one big mess... This clash here is like Flo's girlfriend—why? Because it's a sticky one still!",
+      explanation:
+        "Landed a classic UK slang punchline right at the start of Round 1.",
+    },
+  ],
+  coolMoments: [
+    "RGG Tech refused to hand over the mic in Round 1 and shelled entirely off-head without a phone—sweeping all three judges 3-0.",
+    "Deanoh answered with a 3-0 Round 2 sweep straight after winning the Season 1 Grand Final to tie the Rumble at 3-3.",
+    "Both Season 1 champion Deanoh and Rumble champion RGG Tech posed together on camera with their trophies at the end of the broadcast.",
+  ],
+  oddMoments: [
+    "The host initially resisted giving reloads because of the strict 15-minute Rumble clock, before relenting when RGG Tech's Round 1 bars blew the room up.",
+  ],
+  postBattleContext:
+    "With Deanoh lifting the Season 1 Grand Final trophy and RGG Tech claiming the Season 1 Rumble trophy, both champions posed together on camera before Bonzi and Vader stepped up for the next clash on the broadcast.",
 };
 
 prizefighterClashData["ozone-season-5-dj-edition-2025-writz-vs-dj-hadz-opening-round"] = {
   winner: "DJ Hadz",
   resultSource: "official",
+  score: "2-1 Split Decision (Chapo 3-1 Hadz, Benja 3-1 Hadz, 929 Writz)",
   host: "DJ Big Mikee (BSR Live)",
+  judges: ["Chapo", "Benja", "929"],
+  judgementSummary: {
+    verdict: "DJ Hadz wins 2-1 (Split Decision — Advances to Group 2 Semi-Final)",
+    summary:
+      "DJ Hadz pulled off a major Group 2 upset over Brighton/London MC-producer Writz via a razor-thin 2-1 split decision. Remote judge 929 narrowly edged it to Writz on track-by-track points after Writz swept Round 1 and tactically jacked Hadz's Krucial/Kruz Leone track in Round 2, but in-studio judges Chapo and Benja both scored the clash 3-1 to DJ Hadz—citing Writz's Round 2 VAR rule violation (playing 2018 D Double E 'Flatmate' past the 3-year cutoff), Hadz's direct vocal dubplates in Round 3 (Flirta D, Grims, and Trickyy over Louis B) compared to Writz's indirect dubs, and Hadz's heavyweight Round 4 instrumentals (Joker, Staffy, and Bigfoot).",
+  },
+  clashSummary:
+    "Group 2 of the inaugural Ozone Prizefighter Season 5 DJ Edition (2025) opened on DJ Big Mikee's Sunday Night Grime Time Show (BSR Live) with a fascinating clash of styles: veteran 10-year 140 BPM selector DJ HADZ against Brighton/London MC-turned-producer WRITZ, who openly admitted he had only been on decks for a year but came armed with self-produced war rhythms and fearless arrogance ('Hadz is dead'). With Chapo and Benja judging in-studio and 929 judging remotely at home, the clash quickly became the most politically charged battle of the opening round.\n\nRound one (Old-School Nostalgic Vocals) belonged to Writz. After an early deck mix-up saw Hadz go first with Mitchell Brothers & Kano's 2005 classic 'Routine Check,' Writz mocked it as 'Channel U albums' and dropped an early grime cut before Hadz responded with Tempa T's 2009 anthem 'Next Hype.' Writz seized the round with a killer 2004/05 Wiley 'Saw It Coming' reload—taunting Hadz for briefly stepping away to grab his drink ('He's running away!')—and capped a 3-for-3 sweep by spontaneously counter-acting Hadz's Ghetts 'Top 3 Selected' with another Ghetts Freedom of Speech classic.\n\nRound two (New, Up-to-Date & Unreleased Vocals) erupted into pure Prizefighter VAR drama. Writz opened strong with Merky Ace, and Hadz fired back with a Birmingham/Wolverhampton anthem ('Contingency' — 01902). Writz then dropped D Double E's 'Flatmate'—only for Big Mikee to halt the room and enforce the strict three-year cutoff ('It's from 2018, we're in 2025... offside!'), awarding Hadz the point by default. Writz immediately retaliated tactically, dropping Footsie & Strategy's 'Trafficking' before stealing Kruz Leone's 'They Must Have Thought That' right out of Hadz's bag before Hadz could play it ('That's a jack-up before it started!'). Hadz stayed composed and closed with Drone & Snowy's 'All I Know,' taking Round 2 on the in-studio scorecards due to the VAR fault.\n\nRound three (Vocal Dubplates Only) decided the clash. Writz flexed his own production chops with three ferocious custom beats voiced by Grim Sickers ('100 bags a day for the dub... DJ Ritz, producer Ritz'), Joe Fire ('Writz USB's jam-packed'), and a third custom dub—yet not a single one mentioned Hadz's name directly. Hadz hammered that weakness home immediately, dropping a 48-hour turnaround Flirta D Eskimo refix produced by Staffy ('Sounds of the DJ Hadz'), a Grims dubplate produced by Darksum ('DJ H-A-D to the Z'), and a devastating direct closer from Manchester Prizefighter champion Trickyy over Louis B ('Don't think Writz can win this clash... make man disappear like magic tricks... 0161!'). Both Chapo and Benja pointed out that if Writz's studio dubs had been direct—or if he had jumped in the booth himself as an MC—he would have swept the round; instead, Hadz's direct dubs took Round 3.\n\nRound four (Instrumentals) turned into a producer showcase vs selector knowledge. Writz came out swinging with three self-produced war dubs cooked up on Monday—sampling Hadz's Instagram clips, Big Mikee's own BSR voice drops (prompting Mikee to laugh 'I'm gonna start charging for this shit!'), and even digging up an old 2019 college refix from Hadz's Instagram. Hadz answered with pure sound-system weight: Joker's 'S-Wave,' Staffy's exclusive 'NG5 Riddim,' and Jacob aka Bigfoot's classic 10-year-old 'War.' Remote judge 929 called it 2-2 on rounds and gave Writz the narrow edge on individual track points, but Chapo (3-1 Hadz) and Benja (3-1 Hadz) both sent DJ Hadz through to the Group 2 Semi-Final while warning everyone that Writz would be a nightmare in the 8-DJ Rumble.",
+  performanceAnalysis: [
+    {
+      performer: "DJ Hadz",
+      overview:
+        "DJ Hadz stayed calm under relentless studio trash talk, an early deck mix-up, and a tactical track-steal to upset one of the tournament's most dangerous producers. By respecting the rules in Round 2, bringing direct vocal dubplates in Round 3 (capped by Trickyy over Louis B), and deploying massive sound-system instrumentals in Round 4, Hadz won over both in-studio judges 3-1.",
+      lyricalThemes:
+        "Classic grime anthems (Mitchell Brothers & Kano, Tempa T, Ghetts); Midlands & modern rave weapons (Contingency, Footsie & Strategy, Drone & Snowy); direct vocal dubplates (Flirta D / Staffy, Grims, Trickyy / Louis B); sound-system instrumentals (Joker, Staffy, Bigfoot).",
+      keyTechnicalHighlights: [
+        {
+          title: "Round 3 Direct Dubplate Execution (Flirta D, Grims & Trickyy)",
+          description:
+            "Capitalized ruthlessly on Writz's generic dubs by bringing direct sends—clinching the round with Trickyy's Louis B dubplate naming Writz directly.",
+        },
+        {
+          title: "Composure Under Pressure & VAR Discipline",
+          description:
+            "Kept every Round 2 tune inside the 3-year cutoff and bounced back smoothly even after Writz stole Kruz Leone from his setlist.",
+        },
+        {
+          title: "Round 4 Sound-System Weight",
+          description:
+            "Countered Writz's custom Instagram-sample war dubs with massive system-shaking instrumentals from Joker, Staffy, and Bigfoot.",
+        },
+      ],
+    },
+    {
+      performer: "Writz",
+      overview:
+        "Despite having only DJed for around a year, Brighton/London MC-producer Writz lit up the studio with fearless confidence, deep 2004/05 grime knowledge, and jaw-dropping self-produced beats that had both judges urging him to enter BeatBoss. He swept Round 1 unanimously and won over remote judge 929, falling short only because of his Round 2 2018 VAR penalty and his decision to keep all three Round 3 dubplates indirect.",
+      lyricalThemes:
+        "Old-school grime depth & spontaneous Ghetts counter-action; tactical Kruz Leone track-jacking; self-produced Grim Sickers and Joe Fire dubplates; custom Instagram-sample & Big Mikee war dubs.",
+      keyTechnicalHighlights: [
+        {
+          title: "Round 1 Unanimous 3-for-3 Sweep",
+          description:
+            "Earned the night's first reload with 2004/05 Wiley ('Saw It Coming') and pulled an unplanned Ghetts counter-action straight out of his USB.",
+        },
+        {
+          title: "Tactical Kruz Leone 'Jack-Up' in Round 2",
+          description:
+            "Played 'They Must Have Thought That' right before Hadz could drop it, earning props from Big Mikee for sharp clash instincts.",
+        },
+        {
+          title: "Round 4 Self-Produced War Dubs",
+          description:
+            "Sampled Hadz's own Instagram sets, Big Mikee's radio drops, and Hadz's 2019 college refix into three custom beats built in a single week.",
+        },
+      ],
+    },
+  ],
+  notableBars: [
+    {
+      performer: "DJ Hadz",
+      theme: "Round 1 Classic (Mitchell Brothers ft. Kano)",
+      bar: "What you mean, routine check? I didn't take this route to be checked / Sounds like you routinely check any youts in jeans and creps!",
+      explanation:
+        "Hadz opened Group 2 with 2005 grime storytelling classic 'Routine Check' featuring Kano.",
+    },
+    {
+      performer: "DJ Hadz",
+      theme: "Round 1 Anthem (Tempa T — Next Hype)",
+      bar: "Clear! All the things in the house—clear! All the CD racks, won't get none of your CDs back / Drag off your curtain rail from the wall, kick off your HDTV from the stand!",
+      explanation:
+        "Brought explosive 2009 grime energy to the studio with Tempa T's iconic 'Next Hype.'",
+    },
+    {
+      performer: "DJ Hadz",
+      theme: "Round 2 Midlands Selection (01902)",
+      bar: "We don't need a contingency plan, we just need the consistency man / All I need is three 16s like Steve Austin—01902, big up yourself!",
+      explanation:
+        "Represented the Midlands strongly in Round 2 with a 2022 banger that stayed cleanly inside the 3-year rule.",
+    },
+    {
+      performer: "DJ Hadz",
+      theme: "Round 2 Street Banger (Footsie & Strategy)",
+      bar: "Do it up close or do it at range / Do it on the main road, do it on stage... Phoned up Strat, said I need some sticks—he said you can get six in Salford!",
+      explanation:
+        "Followed up the VAR penalty with brand-new Footsie & Strategy heat ('Trafficking').",
+    },
+    {
+      performer: "DJ Hadz",
+      theme: "Round 2 Closer (Drone ft. Snowy)",
+      bar: "All I know is I wouldn't have clashed / All I know is I kept it true—try clash me, you effed it still!",
+      explanation:
+        "Closed Round 2 cleanly with a rave-tested 2023 Snowy vocal.",
+    },
+    {
+      performer: "DJ Hadz",
+      theme: "Round 3 Dubplate (Flirta D — Eskimo Refix)",
+      bar: "It's the sounds of the DJ Hadz! Been in my voice since secondary school, cooler, coolest—it's the incredible DJ Hadz!",
+      explanation:
+        "A 48-hour turnaround Eskimo refix from Staffy & Flirta D that immediately got the studio bouncing.",
+    },
+    {
+      performer: "DJ Hadz",
+      theme: "Round 3 Dubplate (Grims prod. Darksum)",
+      bar: "G-R-I-M to the E-K-I-N-G / DJ H-A-D to the Z—I know for a fact it's my slogan G on decks!",
+      explanation:
+        "A punchy Grims dubplate produced by Darksum keeping Hadz's name front and centre.",
+    },
+    {
+      performer: "DJ Hadz",
+      theme: "Round 3 Direct Closer (Trickyy prod. Louis B)",
+      bar: "Don't think Writz can win this clash... Make man disappear like magic tricks / I swear down Writz, he's never keeping up with Hadz's mix—0161!",
+      explanation:
+        "The decisive dubplate of the clash—Trickyy directly naming Writz over Louis B production to clinch Round 3 and the 2-1 victory.",
+    },
+    {
+      performer: "Writz",
+      theme: "Pre-Clash Bravado",
+      bar: "Hadz is dead—gone! ... Stick to MCing? Exactly, I'm the MC and you're still getting worked!",
+      explanation:
+        "Writz brought fearless MC arrogance to the DJ booth from the very first mic check.",
+    },
+    {
+      performer: "Writz",
+      theme: "Round 1 Reload (Wiley — Saw It Coming)",
+      bar: "Revenge is on the horizon, status is rising / I'm still moving 3,000 units with my eyes closed on white labels... He's running away! He's running away!",
+      explanation:
+        "Earned the first reload of the night with 2004/05 Wiley while ruthlessly clowning Hadz for stepping away to grab his drink.",
+    },
+    {
+      performer: "Writz",
+      theme: "Round 1 Spontaneous Counter (Ghetts)",
+      bar: "You want to draw for Freedom of Speech? That wasn't on my list, this one—let's smoke him!",
+      explanation:
+        "Pulled an unplanned Ghetts counter-action straight out of his USB to sweep Round 1 3-for-3.",
+    },
+    {
+      performer: "Writz",
+      theme: "Round 2 VAR Controversy (D Double E — Flatmate)",
+      bar: "I will come to your yard, to your flat mate / Lick down you and your flat mate / Aye Danny, what you gonna do about that mate?",
+      explanation:
+        "A monster D Double E tune that sadly triggered a VAR offside penalty for being released in 2018 (past the 3-year cutoff).",
+    },
+    {
+      performer: "Writz",
+      theme: "Round 2 Tactical Jack-Up (Kruz Leone)",
+      bar: "I stole his tune—that's a jack-up before it started! ... Heavy step, that's a tiptoe gang / Pump and dump like it's crypto, clean as a whistle, I'll squeeze off a missile!",
+      explanation:
+        "Beat Hadz to the punch by dropping 'They Must Have Thought That' first, earning huge props from DJ Big Mikee.",
+    },
+    {
+      performer: "Writz",
+      theme: "Round 3 Dubplate (Grim Sickers on Writz Beat)",
+      bar: "100 bags a day for the dub... Chainsaws around the neck piece, hideous scenes / DJ Writz, producer Writz, MC Writz—I'm scoring like Haaland!",
+      explanation:
+        "Massive Grim Sickers vocal over Writz's own production—though judges docked it for not mentioning Hadz.",
+    },
+    {
+      performer: "Writz",
+      theme: "Round 3 Dubplate (Joe Fire on Writz Beat)",
+      bar: "Writz USB's jam-packed / Man can't fuck with Writz on the decks / DJs test, might spin them like wax—Writz only drops rhythms that slap!",
+      explanation:
+        "Another killer self-produced dubplate that Chapo said would have been unstoppable if aimed directly at Hadz.",
+    },
+    {
+      performer: "Writz",
+      theme: "Round 4 Self-Produced War Dubs",
+      bar: "I cooked these on Monday... I found a 2019 dead refix on his Instagram... Pack up your little dubplates, put them in a suitcase and go away with that rubbish!",
+      explanation:
+        "Writz turned Hadz's own Instagram clips and Big Mikee's radio drops into three custom war dubs that made him an instant Rumble favourite.",
+    },
+  ],
+  coolMoments: [
+    "Writz pulled off a spontaneous Ghetts Freedom of Speech counter-action in Round 1 and a tactical Kruz Leone track-jack in Round 2.",
+    "Writz sampled DJ Big Mikee's own BSR voice drops and Hadz's 2019 college Instagram refix into custom Round 4 war dubs.",
+    "Immediately after winning, DJ Hadz didn't even stick around to celebrate—he headed straight to the studio to start prepping for his semi-final.",
+  ],
+  oddMoments: [
+    "Round 2's first major VAR offside penalty of the tournament after Writz played 2018 D Double E ('Flatmate') in the 3-year cutoff round, prompting Big Mikee to joke about checking IDs at the club door.",
+    "Both judges noted Writz never voiced his own dubplate despite being an MC—Writz joked he was saving it for the semi-finals or Rumble.",
+  ],
 };
 
 prizefighterClashData["ozone-season-5-dj-edition-2025-h-breaks-vs-dj-hump-opening-round"] = {
   winner: "H:Breaks",
   resultSource: "official",
+  score: "2-1 Split Decision (Tiebreaker decided by 929)",
   host: "DJ Big Mikee (BSR Live)",
+  judges: ["Chapo", "Benja", "929"],
+  judgementSummary: {
+    verdict: "H:Breaks wins 2-1 (Split Decision — Decided by Remote Judge 929)",
+    summary:
+      "Hailed by host DJ Big Mikee and every judge as 'the tightest clash of the tournament—that could have been a final,' Birmingham's H:Breaks (Sigil Radio) edged past his real-life friend DJ Hump via a razor-thin 2-1 split decision. With the two in-studio judges split 1-1, remote judge 929 broke the deadlock for H:Breaks—citing H:Breaks' historic Birmingham beef counter in Round 1 (SHM & NODB countering Slash), his 3-for-3 Midlands representation in Round 2 (JJ/Nottingham, Kazzy/Coventry, and unreleased Mayday & Kola B), his show-stopping Fiasco dubplate in Round 3, and exclusive Gala & Grizzla war rhythms in Round 4.",
+  },
+  clashSummary:
+    "The second Group 2 opening-round clash of Prizefighter Season 5 DJ Edition (2025) delivered an instant classic as real-life friends H:BREAKS (Birmingham / Sigil Radio) and DJ HUMP (Derby-born, Birmingham-based) put friendship strictly on hold ('For the next hour, I don't even know this guy') for a spot against DJ Hadz in the semi-finals. Across four breathless rounds with zero VAR penalties, the pair traded deep Birmingham grime history, Midlands exclusives, personal dubplate torture, and rare instrumentals.\n\nRound one (Old-School Nostalgic Vocals) set a blistering standard. Hump came out aggressive with P Money's 2008 classic 'What Did He Say?' before pulling out a physical 2004 Run The Road Vol. 1 CD live on camera to drop Jammer's 'Destruction VIP' featuring Wiley and D Double E, and closing with a classic Slash tune. H:Breaks matched him blow for blow with deep roots—opening with 2003 Crazy Titch ('I Can See You'), digging into OG Birmingham history with SHM ('Smiley Soldiers / B10'), and delivering a masterstroke counter-action by answering Hump's Slash track with an NODB Birmingham classic (tapping straight into historic local beef that judge 929 specifically highlighted).\n\nRound two (New, Up-to-Date & Unreleased Vocals) showcased elite Midlands networking. H:Breaks opened with a brand-new Nottingham J-John production (which Hump admitted he had been about to play himself!), followed with an unreleased Coventry exclusive from Kazzy, and capped the sweep with an unreleased Mayday & Kola B banger that had judges jealous. Hump refused to blink, dropping Teddy ft. Kruz Leone ('Can't Stay With Them'), Sir Spyro's 'Sonny Listen,' and salvaging a last-second USB glitch with Spooky's 'Grime Scene Saviours' remake.\n\nRound three (Vocal Dubplates Only) was branded by Big Mikee as 'the tightest round in this whole DJ clash.' Hump seized the opening moment immediately—flipping H:Breaks' Round 2 Kola B track by dropping a direct Kola B dubplate over Hump's own six-month-old production ('You hit the decks and the dance goes dead!'), leaving H:Breaks openly admitting 'that one hurt.' H:Breaks fired back with a ruthless J-Walks dubplate ('Turn a current DJ to an ashbin... Champions League'). Hump kept pouring it on with a same-morning King Kai dubplate over Distinct's 'Birdie Dub' ('One for your head, Breaks, one for your knee') and a hilarious, brutal Mayday 'War Torture Riddim' dubplate that roasted H:Breaks as a 'Minecraft YouTuber,' 'Canva dubplates,' 'Turkish pigeon,' and 'dental assistant' (both dubs teasingly calling him 'Harry' instead of Henry!). H:Breaks answered with Crafty ('the bar of 2024') and then detonated the entire studio with a reloaded Fiasco (NODB) closer ('I bet you don't wash your pillowcases... H:Breaks run them all up!') that saved the round.\n\nRound four (Instrumentals) saw both DJs dig deep despite brief livestream audio crackling. H:Breaks unleashed two genuine Birmingham exclusives—an unreleased Gala war rhythm ('only two people on this planet have it') and a fierce Grizzla dub—while Hump impressed by debuting his own Conflict-influenced self-production ('Interesting Conflict'), an unreleased futuristic Scottish grime cut from Mx ('Hungry for Attention'), and a rare 2004 Skepta vinyl rip of 'Pulse Eskimo.' With the in-studio panel deadlocked 1-1, remote judge 929 cast the deciding vote for H:Breaks by the slimmest of margins—sending H:Breaks into the Group 2 Semi-Final against DJ Hadz while Big Mikee declared DJ Hump 'a massive problem' for the Rumble.",
+  performanceAnalysis: [
+    {
+      performer: "H:Breaks",
+      overview:
+        "Representing Birmingham's Sigil Radio, H:Breaks survived the closest clash of the entire tournament through deep local grime knowledge, unmatched Midlands exclusives, and clutch closing selections. His historic SHM/NODB Birmingham counter in Round 1, 3-for-3 Midlands sweep in Round 2, reloaded Fiasco dubplate in Round 3, and Gala/Grizzla exclusives in Round 4 edged him past his friend 2-1.",
+      lyricalThemes:
+        "OG Birmingham grime heritage (SHM, NODB countering Slash); 3-for-3 Midlands exclusives (Nottingham, Coventry, Mayday & Kola B); J-Walks, Crafty, and reloaded Fiasco (NODB) dubplates; exclusive Gala and Grizzla war rhythms.",
+      keyTechnicalHighlights: [
+        {
+          title: "Round 1 Birmingham History Counter (SHM & NODB)",
+          description:
+            "Showed receipts for authentic 2000s Birmingham grime and countered Hump's Slash track directly with historic rivals NODB.",
+        },
+        {
+          title: "Round 2 Unreleased Midlands Sweep",
+          description:
+            "Beat Hump to the punch on Nottingham's J-John tune before dropping unreleased Coventry (Kazzy) and Mayday/Kola B exclusives.",
+        },
+        {
+          title: "Clutch Reloaded Fiasco Closer & Gala War Dub",
+          description:
+            "Recovered from Mayday's hilarious 'Minecraft YouTuber' torture dub by shutting down Round 3 with Fiasco (NODB), then sealed Round 4 with Gala and Grizzla.",
+        },
+      ],
+    },
+    {
+      performer: "DJ Hump",
+      overview:
+        "With just two years on decks and six months of producing, DJ Hump put on a star-making performance that pushed H:Breaks to a 2-1 tiebreaker. He brought physical 2004 Run The Road CD nostalgia, produced his own beats for both Kola B's opening dubplate and Round 4, and delivered the funniest, nastiest dubplate barrage of the entire opening round (Kola B, King Kai, and Mayday's 'War Torture Riddim').",
+      lyricalThemes:
+        "Physical 2004 Run The Road CD flex; all-direct Round 3 dubplate assault (Kola B on Hump's beat, King Kai, Mayday 'Minecraft YouTuber / dental assistant'); self-produced Conflict-inspired instrumental and rare 2004 Skepta 'Pulse Eskimo.'",
+      keyTechnicalHighlights: [
+        {
+          title: "Round 3 All-Direct Dubplate Clinic",
+          description:
+            "Flipped H:Breaks' Round 2 Kola B play into a direct Kola B dub on his own beat, then unleashed King Kai and Mayday's unforgettable 'War Torture' roast.",
+        },
+        {
+          title: "Six-Month Self-Productions & Run The Road CD",
+          description:
+            "Impressed Big Mikee and the judges by bringing a genuine 2004 Run The Road Vol. 1 CD in Round 1 and dropping his own 'Interesting Conflict' beat in Round 4.",
+        },
+        {
+          title: "Rare 2004 Skepta 'Pulse Eskimo' Closer",
+          description:
+            "Closed Round 4 with one of grime's most sought-after vinyl-only instrumentals to win the final round on in-studio cards.",
+        },
+      ],
+    },
+  ],
+  notableBars: [
+    {
+      performer: "H:Breaks",
+      theme: "Round 1 Foundation (Crazy Titch)",
+      bar: "Setting it back to the foundations—2003, Crazy Titch, 'I Can See You'... Don't follow me, don't make me laugh, get your ears round this!",
+      explanation:
+        "H:Breaks answered P Money immediately by digging all the way back to 2003 Crazy Titch.",
+    },
+    {
+      performer: "H:Breaks",
+      theme: "Round 1 OG Birmingham History (SHM)",
+      bar: "This is for the OG Brum heads—SHM, Smiley Soldiers, B10! ... I'm a student of the underground, B6 slash Birmingham, got one bar, two bars, three new bars!",
+      explanation:
+        "Deep local Birmingham digging that earned instant studio respect from Big Mikee and the judges.",
+    },
+    {
+      performer: "H:Breaks",
+      theme: "Round 1 Historic Counter (NODB)",
+      bar: "Keeping it Birmingham—big up NODB! ... Study war with a gist, my warlord / They spit fraud, back to the drawing board / In flight like bloodclaat Concorde!",
+      explanation:
+        "The decisive Round 1 counter-action answering Hump's Slash selection with historic Birmingham rivals NODB.",
+    },
+    {
+      performer: "H:Breaks",
+      theme: "Round 2 Coventry Exclusive (Kazzy)",
+      bar: "No date check on this one, unreleased Coventry crew—Kazzy! I don't compare numbers, I compare big bars in abundance / If you want to compete, phone me, you'll get airtime free!",
+      explanation:
+        "Part of H:Breaks' 3-for-3 Midlands Round 2 sweep that won over both Chapo and 929.",
+    },
+    {
+      performer: "H:Breaks",
+      theme: "Round 2 Unreleased Exclusive (Mayday & Kola B)",
+      bar: "Want me to share your tune with no pay? Do I look like you? I spit flames and they spit for change... They used to think their bars were hard until I started serving mine!",
+      explanation:
+        "An unreleased Mayday & Kola B collaboration that had judges wishing they had it in their own bags.",
+    },
+    {
+      performer: "H:Breaks",
+      theme: "Round 3 Dubplate (J-Walks)",
+      bar: "H:Breaks go put Hump in the black bin, turn a current DJ to an ashbin... He's got dead tracks, no contacts, that's why it's all shit on his USBs / Clash him with H, that's the standard set of the Champions League!",
+      explanation:
+        "Immediate high-energy reply to Hump's Kola B opener, firing directly at Hump's USBs and blends.",
+    },
+    {
+      performer: "H:Breaks",
+      theme: "Round 3 Dubplate (Crafty)",
+      bar: "Got the bar of 2024 on my dubplate—Crafty! ... We don't go chat, we step solo!",
+      explanation:
+        "Brought heavyweight lyricism into Round 3 before saving his biggest bomb for last.",
+    },
+    {
+      performer: "H:Breaks",
+      theme: "Round 3 Reloaded Closer (Fiasco — NODB)",
+      bar: "Best dub of the first round—Fiasco, NODB! ... I bet you don't wash your pillowcases... H:Breaks, run them all up!",
+      explanation:
+        "Drew multiple studio wheel-ups and saved H:Breaks' clash after Mayday's brutal 'War Torture' send.",
+    },
+    {
+      performer: "DJ Hump",
+      theme: "Pre-Clash Attitude",
+      bar: "He's my boy, I can't lie—but war is war, innit? For the next hour, I don't even know this guy!",
+      explanation:
+        "Set the competitive tone immediately despite clashing his own mate in Round 1.",
+    },
+    {
+      performer: "DJ Hump",
+      theme: "Round 1 Opener (P Money — What Did He Say?)",
+      bar: "Watch how I end your career, smack up your engineer and stab the guy that signed you... If I was in your shoes right now, I'd be like—what did he say?!",
+      explanation:
+        "Came out firing with pure 2008 P Money clash aggression.",
+    },
+    {
+      performer: "DJ Hump",
+      theme: "Round 1 Physical CD Flex",
+      bar: "I don't think it can get more legit than this—Run The Road CD, 2004, Volume One: Jammer 'Destruction VIP' featuring Wiley and D Double E!",
+      explanation:
+        "Following Wisa's vinyl the week before, Hump held up an original 2004 Run The Road CD live on camera.",
+    },
+    {
+      performer: "DJ Hump",
+      theme: "Round 3 Counter Dubplate (Kola B on Hump's Beat)",
+      bar: "You've given me a real good free ball with this one—Kola B dubplate on my rhythm! ... He's got no rizz and he's a shit DJ / You hit the decks and the dance goes dead!",
+      explanation:
+        "Instantly flipped H:Breaks' Round 2 Kola B play into a direct dubplate over Hump's own beat—leaving H:Breaks admitting 'that one hurt.'",
+    },
+    {
+      performer: "DJ Hump",
+      theme: "Round 3 Dubplate (King Kai)",
+      bar: "All my dubs are direct! ... For that performance you get a B—that's a bullet with a sound extension, one for your head Breaks, one for your knee / You're in 0121 Harry, you'd be better off being in Manny!",
+      explanation:
+        "A same-morning Birmingham dubplate from King Kai over Distinct's 'Birdie Dub' that kept relentless pressure on H:Breaks.",
+    },
+    {
+      performer: "DJ Hump",
+      theme: "Round 3 Comedy Torture (Mayday — War Torture Riddim)",
+      bar: "H:Breaks, you look like a Minecraft YouTuber! You look like a bedroom DJ starter pack / You look like a Turkish pigeon—you definitely call Big Mikee 'Big Michael'! / How can I take investment advice when H:Breaks makes his dubplates on Canva?!",
+      explanation:
+        "The funniest, most merciless dubplate roasting of the entire DJ Edition, leaving the whole studio in stitches.",
+    },
+    {
+      performer: "DJ Hump",
+      theme: "Round 3 Torture Closer (Mayday)",
+      bar: "Got two flat-screen TVs on your face, but still got no vision / You look like a fed, look like you've never been fed / Clash Hump and you end up dead—you look like a dental assistant!",
+      explanation:
+        "Mayday's 'dental assistant' punchline capped an unforgettable Round 3 that won Round 3 on 929's card.",
+    },
+    {
+      performer: "DJ Hump",
+      theme: "Round 4 Closer (Skepta — Pulse Eskimo)",
+      bar: "Old school instrumental, 2004, produced by Skepta—people thought it was Wiley because of the name, this is 'Pulse Eskimo!'",
+      explanation:
+        "Dropped one of grime's rarest vinyl-only classics after showcasing his own six-month-old 'Interesting Conflict' beat.",
+    },
+  ],
+  coolMoments: [
+    "DJ Hump held up an original 2004 Run The Road Vol. 1 CD live on camera in Round 1.",
+    "Hump flipped H:Breaks' Round 2 Kola B track by immediately opening Round 3 with a direct Kola B dubplate over his own beat.",
+    "Mayday's 'War Torture Riddim' dubplate ('Minecraft YouTuber', 'Big Michael', 'Canva', 'dental assistant') had the entire BSR studio crying with laughter.",
+    "H:Breaks answered with a reloaded Fiasco (NODB) dubplate and edged a 2-1 tiebreaker that every judge called 'final-level.'",
+  ],
+  oddMoments: [
+    "Both King Kai and Mayday mistakenly called Henry 'Harry' on their dubplates—H:Breaks laughed it off on mic ('I've had that my whole life!'), while Judge Chapo initially thought it was a Harry Potter joke.",
+    "Livestream audio crackling briefly disrupted two Round 4 instrumentals before Big Mikee muted the mics to fix it for Hump's closing 'Pulse Eskimo.'",
+  ],
 };
 
 prizefighterClashData["ozone-season-5-dj-edition-2025-wisa-vs-blakey-boy-semi-final"] = {
   winner: "Blakey Boy",
   resultSource: "official",
+  score: "3-0 Unanimous Decision (929, Chapo & DJ Free)",
   host: "DJ Big Mikee (BSR Live)",
+  judges: ["Chapo", "DJ Free", "929"],
+  judgementSummary: {
+    verdict: "Blakey Boy wins 3-0 (Unanimous — Advances to Season 5 DJ Edition Final)",
+    summary:
+      "Bolton's Blakey Boy defeated Bristol's Wisa by unanimous 3-0 decision across Chapo, DJ Free, and remote judge 929 in an electric Group 1 Semi-Final ahead of special guests Raider and Grim Sickers. Although Wisa brought lethal direct dubplates from J-Man & AK, Arma, and a massive Deadly closer alongside three self-produced Round 4 war rhythms (including a Louis B collaboration), Blakey Boy's devastating Skepta counter-action and Wiley 'Checkmate' shirt-banter in Round 1, an unheard Grandmixxer-produced Novelist 56-bar exclusive in Round 2, Blizzard's viral comedy-war dubplate ('BSR stands for Blakey Spins Redheads') in Round 3, and exclusive Charisma/Blizzard and Owly Beats instrumentals in Round 4 swept all three judges.",
+  },
+  clashSummary:
+    "The first Semi-Final of the Ozone Prizefighter Season 5 DJ Edition (2025) pitted Bristol's vinyl-wielding producer WISA against Bolton's Treehouse favourite BLAKEY BOY in a sweltering Birmingham Sounds Radio studio—with a place in the Grand Final on the line and special guests Raider (Stay Fresh) and Grim Sickers waiting in the wings to perform after the verdict. With Chapo and DJ Free judging in-studio and 929 locked in remotely, both DJs came swinging from the very first tune.\n\nRound one (Old-School Nostalgic Vocals) produced instant counter-action and top-tier studio banter. Wisa opened on vinyl with D Double E & Footsie's classic 'Scars,' before admitting his second vinyl had a scratch and switching to digital for a fierce 2006 Skits Beatz / Trim cut. Blakey Boy immediately fired back with 'Counteraction time—you got that from the charity shop!' and dropped Skepta's 'Record Breaker' freestyle to neutralise Wisa's momentum. Wisa revealed a special chequered T-shirt and dropped New Brand Flex, only for Blakey to roast the shirt live on mic ('That top is dead, lad... looks like a chessboard') and brilliantly tie it straight into Wiley & Frisco's 'Checkmate' to take the round on 929 and DJ Free's cards.\n\nRound two (New, Up-to-Date & Unreleased Vocals) was Blakey Boy's cleanest sweep of the night. Opening with Frost's heavy multi-MC cut, Blakey then dropped the biggest exclusive of the entire tournament so far: an unheard, unreleased 56-bar Novelist track produced by Grandmixxer ('Free Gaza') that even left Wisa shaking his head ('I ain't heard that, that's cold still'), before repping Birmingham with DH & Trudge Brown. Wisa answered strongly with Milli Major & Scorcher ('Gunfinger') and Merky/Merston's 'Daily Duppy Pt. 4,' but lost ground when he played K Dot's 'Shelly Ann'—which Yuri Stevens had already played against Blakey in the opening round (cleared on VAR as Wisa's first play, yet still docked by judges for repetition). All three judges gave Round 2 to Blakey Boy.\n\nRound three (Vocal Dubplates Only) was an all-time Prizefighter classic. Returning from Glastonbury on a six-day turnaround, Wisa launched a full assault on Blakey's Treehouse crew: J-Man & AK ('cutting down your treehouse... Snakey Boy... Temu dubs made in China'), a heavyweight Arma dancehall-grime dubplate ('Blakey love water'), and a ferocious Birmingham closer from Deadly produced by 091 Bristol ('snap your USB stick... send a DJ back to Bolton... Blakey's a little man, Wisa's a big man!'). Blakey—who brushed off Wisa's Glastonbury excuses because he'd just come back from five days in Spain—replied with Treehouse soldiers P1 Caps & Keem, a fiery Vante dubplate ('They know about Blakey Boy in Bristol, they don't know about Wisa in Bolton!'), and then dropped the viral 'end-game war dub' of the entire series by Manchester's Blizzard: 'Wisa's pronouns are sun and stroke... BSR stands for Blakey Spins Redheads... googled Bristol grime, it said did you mean Brixton grime?... when you go to B&Q your head blends into the sign!' Even DJ Free, who edged Round 3 to Wisa for Deadly's dub, admitted Blizzard's verse had the whole room howling.\n\nRound four (Instrumentals) pitted Wisa's three self-produced war rhythms (including 'Shellman,' a BeatBoss-flavoured collaboration with Louis B, and 'Private Cooler') against Blakey's vault of unreleased northern bombs: Mesotron's 'Mirrors,' an exclusive Blizzard remix of Charisma's 'Gear Mover,' and a lethal unreleased BeatBoss champion cut from Bolton's Owly Beats ('Furious'). Remote judge 929 gave Round 4 to Wisa for self-production, while Chapo and DJ Free sided with Blakey's weight and exclusives. All three judges—929, Chapo, and DJ Free—sent Blakey Boy through 3-0 unanimously to the Prizefighter Season 5 DJ Edition Grand Final.",
+  performanceAnalysis: [
+    {
+      performer: "Blakey Boy",
+      overview:
+        "Blakey Boy delivered a championship-calibre semi-final performance, sweeping all three judges 3-0 in a razor-tight war. He combined live mic banter (roasting Wisa's chessboard T-shirt right into Wiley & Frisco's 'Checkmate'), an untouchable Round 2 Novelist exclusive, Blizzard's all-time classic comedy-war dubplate in Round 3, and exclusive northern BeatBoss instrumentals in Round 4.",
+      lyricalThemes:
+        "Skepta 'Record Breaker' counter-action & chessboard-to-'Checkmate' banter; unheard Grandmixxer-produced Novelist 56-bar exclusive; P1 Caps, Vante, and Blizzard's viral 'Blakey Spins Redheads' dubplate; Mesotron, Charisma/Blizzard, and Owly Beats exclusives.",
+      keyTechnicalHighlights: [
+        {
+          title: "Round 1 Skepta Counter & 'Checkmate' Shirt Flip",
+          description:
+            "Answered Wisa's vinyl flex with Skepta's 'Record Breaker' and turned Wisa's chequered T-shirt into a hilarious setup for Wiley & Frisco's 'Checkmate.'",
+        },
+        {
+          title: "Round 2 Unheard Novelist 56-Bar Exclusive",
+          description:
+            "Swept Round 2 unanimously with an unreleased Grandmixxer-produced Novelist track ('Free Gaza') plus Birmingham representation via DH & Trudge Brown.",
+        },
+        {
+          title: "Round 3 Blizzard 'End-Game War Dub'",
+          description:
+            "Neutralized Wisa's massive Arma and Deadly dubplates with Blizzard's uproarious, razor-sharp ginger/Bristol roast ('BSR stands for Blakey Spins Redheads').",
+        },
+      ],
+    },
+    {
+      performer: "Wisa",
+      overview:
+        "Bristol's Wisa pushed Blakey Boy to the absolute limit despite a six-day Glastonbury turnaround and a scratched vinyl in Round 1. His Round 3 dubplate trio (J-Man & AK, Arma, and a monstrous Deadly closer) won Round 3 on DJ Free's card and forced a deadlock on 929's, while his three self-produced Round 4 instrumentals (including a Louis B collab) earned him Round 4 from 929.",
+      lyricalThemes:
+        "Vinyl purism (D Double E & Footsie 'Scars'); 'cutting down the Treehouse' dubplate theme (J-Man & AK, Arma, Deadly 'Send a DJ Back to Bolton'); self-produced Round 4 war rhythms with Louis B.",
+      keyTechnicalHighlights: [
+        {
+          title: "Round 3 Heavyweight Dubplate Trio (J-Man/AK, Arma & Deadly)",
+          description:
+            "Delivered arguably the hardest pure war dub of the night with Birmingham's Deadly ('snap your USB stick... send a DJ back to Bolton').",
+        },
+        {
+          title: "Round 4 All-Self-Produced War Rhythms",
+          description:
+            "Built all three Round 4 instrumentals himself—including a BeatBoss-ready collaboration with Louis B—winning the round on remote judge 929's scorecard.",
+        },
+        {
+          title: "Six-Day Post-Glastonbury Turnaround",
+          description:
+            "Pulled together a semi-final-calibre dubplate and production package in less than a week with zero excuses on air.",
+        },
+      ],
+    },
+  ],
+  notableBars: [
+    {
+      performer: "Blakey Boy",
+      theme: "Round 1 Counter-Action (Skepta — Record Breaker)",
+      bar: "Counteraction time—you got that from the charity shop! ... It's the record breaker, Joseph Junior Adenuga / There's only one Skepta, so I've got to lick down any imposters!",
+      explanation:
+        "Blakey's razor-sharp Skepta counter earned direct credit from 929 for tipping Round 1 in his favour.",
+    },
+    {
+      performer: "Blakey Boy",
+      theme: "Round 1 Shirt Banter & Closer (Wiley & Frisco)",
+      bar: "Tell you what, that top is dead, lad—looks like a chessboard! Going to get him in checkmate—Wiley & Frisco: pawns, horses, bishops, castles, kings, queens... your life is in checkmate!",
+      explanation:
+        "Turned Wisa's special chequered shirt into a live studio setup for 'Checkmate'—specifically praised by Judge DJ Free.",
+    },
+    {
+      performer: "Blakey Boy",
+      theme: "Round 2 Unreleased Exclusive (Novelist prod. Grandmixxer)",
+      bar: "Unreleased Novelist, produced by Grandmixxer—56 bars of Nov! ... I'm a real-life OG and cream of the crop, could never compete with Nov / Victor, no victim, double the powder in my shells!",
+      explanation:
+        "The single biggest Round 2 exclusive of the tournament, sweeping all three judges unanimously.",
+    },
+    {
+      performer: "Blakey Boy",
+      theme: "Round 2 Birmingham Nod (DH & Trudge Brown)",
+      bar: "Hello my name's DH, your new personal dentist... Coming like a broom when I swept in / Ain't talking shorts when I say boxer—keep running your lips to get boxed up!",
+      explanation:
+        "Smart hometown representation in the Birmingham studio that sealed Round 2.",
+    },
+    {
+      performer: "Blakey Boy",
+      theme: "Round 3 Treehouse Dubplate (P1 Caps)",
+      bar: "It's P to the 1, how could you not rate me? You're fucking with me if you're fucking with Blakey / DJ Wisa, you look like I shook you—Treehouse crew do it big or mega!",
+      explanation:
+        "Blakey's Bolton/Treehouse captain firing straight back at Wisa's 'cutting down the treehouse' opener.",
+    },
+    {
+      performer: "Blakey Boy",
+      theme: "Round 3 Dubplate (Vante)",
+      bar: "Your dubs are bogus—how can you win war if you don't have soldiers? / They know about Blakey Boy in Bristol, but they don't know about Wisa in Bolton! / Should've left them vinyls at your yard!",
+      explanation:
+        "A direct, hard-hitting Vante dubplate attacking Wisa's reach and his trademark vinyls.",
+    },
+    {
+      performer: "Blakey Boy",
+      theme: "Round 3 Viral War Dub (Blizzard — Part 1)",
+      bar: "Wisa's pronouns are sun and stroke! Can't watch TV without sunscreen on... Zero grime scene in Bristol, only trip-hop and jungle folk / He says he's strawberry blonde to birds—when he goes to the barbers he gets a short back and orange Mirinda!",
+      explanation:
+        "Blizzard's opening burst instantly turned the semi-final on its head, leaving all three judges crying with laughter.",
+    },
+    {
+      performer: "Blakey Boy",
+      theme: "Round 3 Viral War Dub (Blizzard — Part 2)",
+      bar: "BSR stands for Blakey Spins Redheads! We know gingers don't have souls—turns out you don't have grime either! / When I googled Bristol grime, they said 'Did you mean Brixton grime?' / When you go to B&Q, your head blends into the sign!",
+      explanation:
+        "Arguably the most memorable dubplate verse of the entire Season 5 DJ Edition, sealing Blakey's ticket to the Final.",
+    },
+    {
+      performer: "Wisa",
+      theme: "Round 1 Vinyl Opener (D Double E & Footsie — Scars)",
+      bar: "Another vinyl that did bits last time—D Double & Footsie! ... This tune is called Scars, I built it when I was chilling in my yard / You'll mentally and physically get scars!",
+      explanation:
+        "Wisa opened the semi-final leaning straight into his vinyl purist identity.",
+    },
+    {
+      performer: "Wisa",
+      theme: "Round 2 Street Banger (Milli Major & Scorcher)",
+      bar: "Act like a vet, but he ain't Wiley / Even got Star Wars and I'm with Lucas—no lightsabers, just got shooters / Push up your gun finger!",
+      explanation:
+        "Kept Round 2 gritty with a heavy London gunfinger anthem.",
+    },
+    {
+      performer: "Wisa",
+      theme: "Round 2 Closer (Merston — Daily Duppy Pt. 4)",
+      bar: "20 years deep in this, still on form, you ain't deep in it / Parked outside on a double yellow line!",
+      explanation:
+        "A sharp Round 2 closer praised by Judge DJ Free after the K Dot repetition setback.",
+    },
+    {
+      performer: "Wisa",
+      theme: "Round 3 Dubplate (J-Man & AK — Treehouse Attack)",
+      bar: "This is cutting down your treehouse! ... Man like Snakey Boy, send man back to Bolton / Heard you're from Bolton, you're not special like Jay-Jay Okocha / Go home with your Temu dubs—your collection was made in China!",
+      explanation:
+        "Brilliant Bolton Wanderers (Jay-Jay Okocha) and 'Temu dubs' wordplay opening Wisa's Round 3 onslaught.",
+    },
+    {
+      performer: "Wisa",
+      theme: "Round 3 Heavyweight Dubplate (Arma)",
+      bar: "The tree's halfway cut down—Arma! ... Blakey love water, but when Wisa buck him he'm the water / Big Wisa back bow, not actor, run with the fada!",
+      explanation:
+        "A huge Arma dubplate that had the entire studio nodding in respect.",
+    },
+    {
+      performer: "Wisa",
+      theme: "Round 3 Deadly Closer (Part 1)",
+      bar: "Oi Blakey Boy, your dubplates are shit—I should snap your USB stick! / Wisa spun his dub and it rocked the boat and got Blakey feeling seasick / Take them dead dubplates back to Bolton!",
+      explanation:
+        "Birmingham's Deadly over 091 Bristol production delivered pure, uncompromising clash destruction.",
+    },
+    {
+      performer: "Wisa",
+      theme: "Round 3 Deadly Closer (Part 2)",
+      bar: "Disrespect style: Blakey's a little man, he's a lad—Wisa's a big man, he's a dad! / You might have won the war with Yuri, but you won't win the war with Wisa / Send a DJ back to Bolton!",
+      explanation:
+        "Deadly's relentless 'Send a DJ back to Bolton' hook won Round 3 on Judge DJ Free's scorecard.",
+    },
+    {
+      performer: "Wisa",
+      theme: "Round 4 Self-Produced War Dubs",
+      bar: "Again, three tunes that I've built for you—'Shellman', a collaboration between me and BeatBoss legend Louis B, and 'Private Cooler'... Blakey Boy only come around last year!",
+      explanation:
+        "Wisa's all-self-produced instrumental round won Round 4 on remote judge 929's card.",
+    },
+  ],
+  coolMoments: [
+    "Blakey Boy's spontaneous Round 1 banter roasting Wisa's chequered T-shirt as a 'chessboard' right before dropping Wiley & Frisco's 'Checkmate.'",
+    "Blakey Boy debuting an unheard 56-bar Novelist track produced by Grandmixxer ('Free Gaza') in Round 2.",
+    "Round 3's back-to-back clash of titans: Wisa's Arma and Deadly dubplates answered immediately by Blizzard's legendary 'BSR stands for Blakey Spins Redheads' war dub.",
+    "Special guests Raider (Stay Fresh) and Grim Sickers stepped up immediately after the clash to showcase their EP 'Parliamentary Procedure' and shell a live BSR set.",
+  ],
+  oddMoments: [
+    "Wisa had to switch from vinyl to digital for his second Round 1 track after discovering a scratch on the record.",
+    "Wisa played K Dot's 'Shelly Ann' in Round 2 without realizing Yuri Stevens had already played it against Blakey in the opening round (having driven back to Bristol before that clash).",
+  ],
 };
 
 prizefighterClashData["ozone-season-5-dj-edition-2025-dj-hadz-vs-h-breaks-semi-final"] = {

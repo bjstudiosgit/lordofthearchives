@@ -1,6 +1,8 @@
 import { formatBattleDate } from "../../data/battleDates";
 import { getArchiveMcName } from "../../data/archiveMcProfiles";
-import { clashMoneyBattles, getClashMoneyMcHref } from "../../data/clashMoney";
+import { clashMoneyBattles, getClashMoneyClashData, getClashMoneyMcHref, getClashMoneyMcId } from "../../data/clashMoney";
+import archiveVideoViews from "../../data/archiveVideoViews.json";
+import { formatViewCount } from "../../data/viewCounts";
 import {
   BattleArchiveRow,
   BattleArchiveTable,
@@ -133,6 +135,10 @@ export default function ClashMoneyPage() {
           <BattleArchiveTable>
             {section.battles.map((battle, index) => {
               const battleHref = `/clash-money/${battle.slug}`;
+              const clashData = getClashMoneyClashData(battle.slug);
+              const hasArchiveData = Boolean(clashData?.clashSummary?.trim());
+              const winnerId = clashData?.winner ? getClashMoneyMcId(clashData.winner) : undefined;
+              const views = (archiveVideoViews as Record<string, number>)[battle.videoId];
 
               return (
                 <BattleArchiveRow key={battle.id} href={battleHref}>
@@ -143,12 +149,17 @@ export default function ClashMoneyPage() {
                   />
                   <BattleMatchupCell>
                     <BattleSides
-                      sides={[battle.mc1, battle.mc2].map((side) => ({
-                        participants: side.split(" & ").map((part) => ({
-                          name: getArchiveMcName(part),
-                          href: getClashMoneyMcHref(part),
-                        })),
-                      }))}
+                      sides={[battle.mc1, battle.mc2].map((side) => {
+                        const parts = side.split(" & ");
+                        const sideIds = parts.map(getClashMoneyMcId);
+                        return {
+                          isWinner: Boolean(winnerId && sideIds.includes(winnerId)),
+                          participants: parts.map((part) => ({
+                            name: getArchiveMcName(part),
+                            href: getClashMoneyMcHref(part),
+                          })),
+                        };
+                      })}
                       battleHref={battleHref}
                       vsAriaLabel={`View ${battle.mc1} vs ${battle.mc2}`}
                     />
@@ -158,8 +169,11 @@ export default function ClashMoneyPage() {
                     dateTime={battle.releaseDate || undefined}
                     title="YouTube release date"
                   />
-                  <BattleViewsCell label={"\u2014"} ariaLabel="Views unavailable" />
-                  <BattleStatusCell status="Catalogued" />
+                  <BattleViewsCell
+                    label={views ? formatViewCount(views) : "\u2014"}
+                    ariaLabel={views ? `${formatViewCount(views)} views` : "Views unavailable"}
+                  />
+                  <BattleStatusCell status={hasArchiveData ? "Archived" : "Catalogued"} />
                 </BattleArchiveRow>
               );
             })}

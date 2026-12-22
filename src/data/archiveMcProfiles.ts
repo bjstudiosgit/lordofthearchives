@@ -5,6 +5,7 @@ import { prizefighterBattles } from "./prizefighter";
 import { formatBattleDate } from "./battleDates";
 import { getTalkIsCheapBattleSlug, getTalkIsCheapClashData, talkIsCheapSeries } from "./talkIsCheap";
 import clashMoneyBattles from "./clashMoneyData.json";
+import { getClashMoneyClashData } from "./clashMoneyClashData";
 import kotrBattles from "./kotrData.json";
 import { pengameBattles } from "./pengameBattles";
 import { gzoneBattles } from "./gzone";
@@ -189,6 +190,8 @@ const catalogueBattles: ArchiveBattle[] = [
     };
   }),
   ...clashMoneyBattles.map((battle): ArchiveBattle => {
+    const clashData = getClashMoneyClashData(battle.slug);
+    const winner = clashData?.winner ? [...battle.mc1.split(" & "), ...battle.mc2.split(" & ")].find((name) => getClashMoneyMcId(name) === getClashMoneyMcId(clashData.winner!)) : undefined;
     const sides = [battle.mc1.split(" & "), battle.mc2.split(" & ")];
     return {
       id: battle.id,
@@ -201,7 +204,8 @@ const catalogueBattles: ArchiveBattle[] = [
       archiveHref: "/clash-money",
       battleHref: `/clash-money/${battle.slug}`,
       videoUrl: battle.videoUrl,
-      note: battle.series === "Trials" ? "Clash Money Trials clash" : "Clash Money main stage clash",
+      winner,
+      note: clashData?.judgementSummary?.verdict ?? (clashData?.winner ? `${getArchiveMcName(clashData.winner)} wins` : battle.series === "Trials" ? "Clash Money Trials clash" : "Clash Money main stage clash"),
     };
   }),
   ...kotrBattles.map((battle): ArchiveBattle => {

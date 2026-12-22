@@ -2,11 +2,14 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import { notFound, permanentRedirect } from "next/navigation";
 import React from "react";
-import { ArrowLeft, ArrowRight, Calendar, ExternalLink, Play, ShieldCheck, Trophy, Users } from "lucide-react";
+import { ArrowLeft, ArrowRight, ExternalLink, ShieldCheck, Trophy } from "lucide-react";
 import YouTubeFacade from "../../../components/YouTubeFacade";
+import ShareBattleButton from "../../../components/ShareBattleButton";
 import { formatBattleDate } from "../../../data/battleDates";
-import { getArchiveMcHref, getArchiveMcName } from "../../../data/archiveMcProfiles";
-import { clashMoneyBattles, clashMoneyRedirects, getClashMoneyBattleBySlug, getClashMoneyMcHref } from "../../../data/clashMoney";
+import { allProfileMcs, getArchiveMcName } from "../../../data/archiveMcProfiles";
+import { clashMoneyBattles, clashMoneyRedirects, getClashMoneyBattleBySlug, getClashMoneyClashData, getClashMoneyMcHref, getClashMoneyMcId } from "../../../data/clashMoney";
+import archiveVideoViews from "../../../data/archiveVideoViews.json";
+import { formatViewCount } from "../../../data/viewCounts";
 
 const SITE_URL = "https://www.lordofthearchives.co.uk";
 
@@ -32,15 +35,18 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
   const battle = getClashMoneyBattleBySlug(slug);
   if (!battle) return { title: "Battle Not Found" };
 
+  const clashData = getClashMoneyClashData(battle.slug);
   const battleUrl = `${SITE_URL}/clash-money/${slug}`;
   const title = `${battle.mc1} vs ${battle.mc2} | Clash Money Battle`;
-  const description = `Watch ${battle.mc1} vs ${battle.mc2} from Clash Money ${battle.series} (${formatBattleDate(battle.releaseDate)}). Battle recording, MC profiles and archive details.`;
+  const description = clashData?.clashSummary
+    ? `Clash summary, performance analysis, technical highlights and archived bars for ${battle.mc1} vs ${battle.mc2} in Clash Money ${battle.series} (${formatBattleDate(battle.releaseDate)}).`
+    : `Watch ${battle.mc1} vs ${battle.mc2} from Clash Money ${battle.series} (${formatBattleDate(battle.releaseDate)}). Battle recording, MC profiles and archive details.`;
   const thumbnailUrl = `https://img.youtube.com/vi/${battle.videoId}/maxresdefault.jpg`;
 
   return {
     title,
     description,
-    robots: { index: false, follow: true },
+    robots: { index: Boolean(clashData?.clashSummary?.trim()), follow: true },
     alternates: { canonical: battleUrl },
     openGraph: {
       title,
@@ -97,9 +103,58 @@ export default async function ClashMoneyBattlePage({ params }: Props) {
   const previous = seriesBattles[index - 1];
   const next = seriesBattles[index + 1];
 
+  const clashData = getClashMoneyClashData(battle.slug);
+  const hasArchiveData = Boolean(clashData?.clashSummary?.trim());
+  const winnerId = clashData?.winner ? getClashMoneyMcId(clashData.winner) : undefined;
+  const side1Ids = battle.mc1.split(" & ").map(getClashMoneyMcId);
+  const side2Ids = battle.mc2.split(" & ").map(getClashMoneyMcId);
+  const side1Won = Boolean(winnerId && side1Ids.includes(winnerId));
+  const side2Won = Boolean(winnerId && side2Ids.includes(winnerId));
+  const is1v1 = !battle.mc1.includes(" & ") && !battle.mc2.includes(" & ");
+  const side1Profile = is1v1 ? allProfileMcs.find((mc) => mc.id === getClashMoneyMcId(battle.mc1)) : undefined;
+  const side2Profile = is1v1 ? allProfileMcs.find((mc) => mc.id === getClashMoneyMcId(battle.mc2)) : undefined;
+  const allBattleMcs = [...battle.mc1.split(" & "), ...battle.mc2.split(" & ")];
+
+  const getPerformerSortIndex = (performer: string) => {
+    const performerId = getClashMoneyMcId(performer);
+    const matchIndex = allBattleMcs.findIndex((name) => getClashMoneyMcId(name) === performerId);
+    return matchIndex === -1 ? 999 : matchIndex;
+  };
+
+  const orderedPerformanceAnalysis = clashData?.performanceAnalysis
+    ? [...clashData.performanceAnalysis].sort(
+        (a, b) => getPerformerSortIndex(a.performer) - getPerformerSortIndex(b.performer),
+      )
+    : undefined;
+
+  const notableBarsByPerformer = clashData?.notableBars?.reduce<
+    Record<string, NonNullable<typeof clashData.notableBars>>
+  >((groups, item) => {
+    const performer = getArchiveMcName(item.performer || "Notable Bars");
+    groups[performer] = groups[performer] || [];
+    groups[performer].push(item);
+    return groups;
+  }, {});
+
+  const orderedBarEntries = notableBarsByPerformer
+    ? Object.entries(notableBarsByPerformer).sort(
+        ([perfA], [perfB]) => getPerformerSortIndex(perfA) - getPerformerSortIndex(perfB),
+      )
+    : undefined;
+
+  const resultSubtitle =
+    clashData?.resultSource === "lota"
+      ? "LOTA Result"
+      : clashData?.winner
+        ? "Official Judges' Decision"
+        : "Awaiting Decision";
+
+  const views = (archiveVideoViews as Record<string, number>)[battle.videoId];
   const battleUrl = `${SITE_URL}/clash-money/${slug}`;
   const battleTitle = `${battle.mc1} vs ${battle.mc2}`;
-  const description = `Watch ${battle.mc1} vs ${battle.mc2} from Clash Money ${battle.series} (${formatBattleDate(battle.releaseDate)}). Battle recording, MC profiles and archive details.`;
+  const description = clashData?.clashSummary
+    ? `Clash summary, performance analysis, technical highlights and archived bars for ${battle.mc1} vs ${battle.mc2} in Clash Money ${battle.series} (${formatBattleDate(battle.releaseDate)}).`
+    : `Watch ${battle.mc1} vs ${battle.mc2} from Clash Money ${battle.series} (${formatBattleDate(battle.releaseDate)}). Battle recording, MC profiles and archive details.`;
 
   const videoStructuredData = {
     "@context": "https://schema.org",
@@ -181,6 +236,216 @@ export default async function ClashMoneyBattlePage({ params }: Props) {
               </section>
             </div>
 
+            {(hasArchiveData || clashData?.winner) && (
+              <section className="rounded-3xl border border-white/5 bg-zinc-900/50 p-4 sm:p-8">
+                <div className="mb-8 text-center">
+                  <h2 className="font-display text-2xl uppercase italic text-white">Battle Result</h2>
+                  <p className="mt-2 text-sm uppercase tracking-widest text-zinc-400">{resultSubtitle}</p>
+                </div>
+
+                <div className="relative grid grid-cols-2 gap-4 md:gap-8">
+                  <div className="absolute left-1/2 top-1/2 z-10 flex h-12 w-12 -translate-x-1/2 -translate-y-1/2 items-center justify-center rounded-full border border-white/10 bg-zinc-950 font-display italic text-zinc-400">
+                    VS
+                  </div>
+
+                  {/* MC1 Result */}
+                  <div
+                    className={`relative overflow-hidden rounded-2xl border p-4 text-center sm:p-6 md:p-8 ${
+                      side1Won
+                        ? "border-brand bg-brand/5 ring-2 ring-brand ring-offset-4 ring-offset-zinc-950"
+                        : "border-white/5 bg-zinc-900/30"
+                    }`}
+                  >
+                    <div className="relative z-10 flex items-center justify-center gap-2 sm:gap-3">
+                      {side1Won && <Trophy size={18} className="shrink-0 text-brand sm:h-[22px] sm:w-[22px]" />}
+                      {side1Profile ? (
+                        <Link
+                          href={`/mc/${side1Profile.slug}`}
+                          className="inline-block font-display text-lg uppercase italic transition-colors hover:text-brand sm:text-2xl md:text-3xl"
+                        >
+                          {getArchiveMcName(battle.mc1)}
+                        </Link>
+                      ) : (
+                        <span className="font-display text-lg uppercase italic sm:text-2xl md:text-3xl">
+                          {battle.mc1}
+                        </span>
+                      )}
+                    </div>
+                  </div>
+
+                  {/* MC2 Result */}
+                  <div
+                    className={`relative overflow-hidden rounded-2xl border p-4 text-center sm:p-6 md:p-8 ${
+                      side2Won
+                        ? "border-brand bg-brand/5 ring-2 ring-brand ring-offset-4 ring-offset-zinc-950"
+                        : "border-white/5 bg-zinc-900/30"
+                    }`}
+                  >
+                    <div className="relative z-10 flex items-center justify-center gap-2 sm:gap-3">
+                      {side2Won && <Trophy size={18} className="shrink-0 text-brand sm:h-[22px] sm:w-[22px]" />}
+                      {side2Profile ? (
+                        <Link
+                          href={`/mc/${side2Profile.slug}`}
+                          className="inline-block font-display text-lg uppercase italic transition-colors hover:text-brand sm:text-2xl md:text-3xl"
+                        >
+                          {getArchiveMcName(battle.mc2)}
+                        </Link>
+                      ) : (
+                        <span className="font-display text-lg uppercase italic sm:text-2xl md:text-3xl">
+                          {battle.mc2}
+                        </span>
+                      )}
+                    </div>
+                  </div>
+                </div>
+
+                {hasArchiveData && clashData?.clashSummary && (
+                  <div className="mt-10 border-t border-white/10 pt-8 text-left">
+                    <h3 className="mb-4 font-display text-xl uppercase italic text-white">Clash Summary</h3>
+                    <div className="space-y-4">
+                      {clashData.clashSummary.split(/\n\n+/).map((paragraph, i) => (
+                        <p key={i} className="font-light leading-relaxed text-zinc-300">
+                          {paragraph}
+                        </p>
+                      ))}
+                    </div>
+                  </div>
+                )}
+
+                {hasArchiveData && orderedPerformanceAnalysis && orderedPerformanceAnalysis.length > 0 && (
+                  <div className="mt-10 border-t border-white/10 pt-8 text-left">
+                    <h3 className="mb-6 font-display text-xl uppercase italic text-white">Performance Analysis</h3>
+                    <div className="grid gap-6 md:grid-cols-2">
+                      {orderedPerformanceAnalysis.map((analysis) => (
+                        <article
+                          key={analysis.performer}
+                          className="rounded-2xl border border-white/5 bg-zinc-950/50 p-4 sm:p-6"
+                        >
+                          <h4 className="mb-4 font-display text-lg uppercase italic text-brand">
+                            {getArchiveMcName(analysis.performer)}
+                          </h4>
+                          {analysis.overview.split(/\n\n+/).map((paragraph, i) => (
+                            <p key={i} className="mb-4 font-light leading-relaxed text-zinc-300">
+                              {paragraph}
+                            </p>
+                          ))}
+                          {analysis.lyricalThemes && (
+                            <p className="font-light leading-relaxed text-zinc-300">
+                              <span className="font-bold text-white">Lyrical Themes: </span>
+                              {analysis.lyricalThemes}
+                            </p>
+                          )}
+                        </article>
+                      ))}
+                    </div>
+                  </div>
+                )}
+
+                {hasArchiveData &&
+                  orderedPerformanceAnalysis &&
+                  orderedPerformanceAnalysis.some(
+                    (a) => a.keyTechnicalHighlights && a.keyTechnicalHighlights.length > 0,
+                  ) && (
+                    <div className="mt-10 border-t border-white/10 pt-8 text-left">
+                      <h3 className="mb-6 font-display text-xl uppercase italic text-white">
+                        Key Technical Highlights
+                      </h3>
+                      <div className="grid gap-6 md:grid-cols-2">
+                        {orderedPerformanceAnalysis.map((analysis) => (
+                          <div
+                            key={analysis.performer}
+                            className="rounded-2xl border border-white/5 bg-zinc-950/50 p-4 sm:p-6"
+                          >
+                            <h4 className="mb-4 font-display text-lg uppercase italic text-brand">
+                              {getArchiveMcName(analysis.performer)}
+                            </h4>
+                            <div className="space-y-4">
+                              {(analysis.keyTechnicalHighlights ?? []).map((highlight) => (
+                                <div key={highlight.title} className="border-l-2 border-brand/60 pl-4">
+                                  <p className="mb-1 font-bold text-white">{highlight.title}</p>
+                                  <p className="font-light leading-relaxed text-zinc-300">{highlight.description}</p>
+                                </div>
+                              ))}
+                            </div>
+                          </div>
+                        ))}
+                      </div>
+                    </div>
+                  )}
+
+                {hasArchiveData && orderedBarEntries && orderedBarEntries.length > 0 && (
+                  <div className="mt-10 border-t border-white/10 pt-8 text-left">
+                    <h3 className="mb-6 font-display text-xl uppercase italic text-white">
+                      Archived Bars &amp; Breakdown
+                    </h3>
+                    <div className="grid gap-6 md:grid-cols-2">
+                      {orderedBarEntries.map(([performer, bars]) => (
+                        <article
+                          key={performer}
+                          className="rounded-2xl border border-white/5 bg-zinc-950/50 p-4 sm:p-6"
+                        >
+                          <h4 className="mb-5 font-display text-lg uppercase italic text-brand">{performer}</h4>
+                          <div className="space-y-5">
+                            {bars.map((item, idx) => (
+                              <div key={`${performer}-${idx}`} className="border-l-2 border-brand/60 pl-4">
+                                {item.theme && (
+                                  <p className="mb-2 text-[10px] font-bold uppercase tracking-[0.18em] text-brand/80">
+                                    {item.theme}
+                                  </p>
+                                )}
+                                <p className="italic leading-relaxed text-white">&ldquo;{item.bar}&rdquo;</p>
+                                {item.explanation && (
+                                  <p className="mt-2 text-sm leading-relaxed text-zinc-400">{item.explanation}</p>
+                                )}
+                              </div>
+                            ))}
+                          </div>
+                        </article>
+                      ))}
+                    </div>
+                  </div>
+                )}
+
+                {hasArchiveData &&
+                  ((clashData?.coolMoments && clashData.coolMoments.length > 0) ||
+                    (clashData?.oddMoments && clashData.oddMoments.length > 0)) && (
+                    <div className="mt-10 border-t border-white/10 pt-8 text-left">
+                      <h3 className="mb-6 font-display text-xl uppercase italic text-white">Clash Highlights</h3>
+                      <div className="rounded-2xl border border-white/5 bg-zinc-950/50 p-4 sm:p-6">
+                        <ul className="list-inside list-disc space-y-3 font-light leading-relaxed text-zinc-300">
+                          {[...(clashData?.coolMoments ?? []), ...(clashData?.oddMoments ?? [])].map((moment, idx) => (
+                            <li key={idx} className="pl-2 marker:text-brand">
+                              {moment}
+                            </li>
+                          ))}
+                        </ul>
+                      </div>
+                    </div>
+                  )}
+
+                {hasArchiveData && clashData?.postBattleContext && (
+                  <div className="mt-10 border-t border-white/10 pt-8 text-left">
+                    <h3 className="mb-6 font-display text-xl uppercase italic text-white">Post-Battle Context</h3>
+                    <div className="rounded-2xl border border-white/5 bg-zinc-950/50 p-4 sm:p-6">
+                      <p className="whitespace-pre-wrap font-light leading-relaxed text-zinc-300">
+                        {clashData.postBattleContext}
+                      </p>
+                    </div>
+                  </div>
+                )}
+
+                {clashData?.judgementSummary && (
+                  <div className="mt-10 border-t border-white/10 pt-8 text-left">
+                    <h3 className="mb-6 font-display text-xl uppercase italic text-white">Judgement Summary</h3>
+                    <div className="rounded-2xl border border-white/5 bg-zinc-950/50 p-4 sm:p-6">
+                      <p className="mb-3 font-bold text-brand">{clashData.judgementSummary.verdict}</p>
+                      <p className="font-light leading-relaxed text-zinc-300">{clashData.judgementSummary.summary}</p>
+                    </div>
+                  </div>
+                )}
+              </section>
+            )}
+
             {/* Navigation Between Battles */}
             <nav aria-label="Adjacent battles" className="flex items-center justify-between border-t border-white/10 pt-6">
               {previous ? (
@@ -241,9 +506,23 @@ export default async function ClashMoneyBattlePage({ params }: Props) {
                     </dd>
                   </div>
                 )}
+                {views && (
+                  <div>
+                    <dt className="text-xs uppercase tracking-wider text-zinc-500">Views</dt>
+                    <dd className="mt-1 font-semibold text-zinc-100">{formatViewCount(views)}</dd>
+                  </div>
+                )}
+                {clashData?.score && (
+                  <div>
+                    <dt className="text-xs uppercase tracking-wider text-zinc-500">Decision</dt>
+                    <dd className="mt-1 font-semibold text-zinc-100">{clashData.score}</dd>
+                  </div>
+                )}
                 <div>
                   <dt className="text-xs uppercase tracking-wider text-zinc-500">Status</dt>
-                  <dd className="mt-1 font-semibold text-brand">Catalogued</dd>
+                  <dd className={`mt-1 font-semibold ${hasArchiveData ? "text-emerald-400" : "text-brand"}`}>
+                    {hasArchiveData ? "Archived" : "Catalogued"}
+                  </dd>
                 </div>
                 {battle.sourceUrl && (
                   <div className="border-t border-white/5 pt-4">
@@ -267,6 +546,7 @@ export default async function ClashMoneyBattlePage({ params }: Props) {
                   </div>
                 )}
               </dl>
+              <ShareBattleButton title={`${battleTitle} | Clash Money`} />
             </div>
           </aside>
         </div>

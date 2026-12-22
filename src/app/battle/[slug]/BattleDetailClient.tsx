@@ -53,7 +53,7 @@ export default function BattleDetailClient({
   const themeHoverTextClass = isGzone ? "hover:text-gzone" : "hover:text-brand";
   const isLotm = battle.theme === "lotm";
   const backHref = battle.theme === "dont-flop" ? "/dont-flop" : isGzone ? "/gzone" : isLotm ? "/lord-of-the-mics" : "/pengame";
-  const backLabel = battle.theme === "dont-flop" ? "Back to Don?t Flop" : isGzone ? "Back to Gzone" : isLotm ? "Back to LOTM" : "Back to PenGame";
+  const backLabel = battle.theme === "dont-flop" ? "Back to Don't Flop" : isGzone ? "Back to Gzone" : isLotm ? "Back to LOTM" : "Back to PenGame";
   const battleHref = battle.theme === "dont-flop" ? `/dont-flop/${slug}` : `/battle/${slug}`;
   const battlePropertyItems = propertyItems
     .filter((item) => item.battleHref === battleHref)
