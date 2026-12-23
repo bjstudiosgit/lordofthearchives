@@ -265,6 +265,267 @@ export const clashMoneyClashData: Record<string, ClashMoneyClashRecord> = {
         "In this live Clash Money grime clash (where Trickyy competed under his earlier alias Tricksta), one judge initially tried to call the battle a draw ('Both of them went in mad—I'm calling it a draw'), before the panel ruled out a draw and awarded the official victory to Tricksta/Trickyy on the strength of earning more reloads ('The reloads did show it—Tricksta got more reloads. Moses went in though as well, both smashed it. Tricksta!').",
     },
   },
+
+  "deco-vs-trickyy": {
+    winner: "Trickyy",
+    resultSource: "official",
+    score: "5-0 (Unanimous Judges' Decision)",
+    host: "Clash Money Trials (Nottingham)",
+    judges: ["Judge 1", "Blunted", "The Professor", "Judge 4", "Judge 5"],
+    judgementSummary: {
+      verdict: "Trickyy (as Tricksta) wins 5-0 (Unanimous Judges' Decision)",
+      summary:
+        "All five Clash Money Trials judges—including Blunted and The Professor—awarded this three-round Nottingham basement clash unanimously to Trickyy (battling here under his earlier alias Tricksta). Every judge praised Trickyy's superior preparation, flows, complexity, and punchlines, while noting that Deco visibly read his rounds off his phone with shaking hands and was advised to treat the debut as a learning curve and memorise his material next time.",
+    },
+    clashSummary:
+      "Filmed in a packed, sweltering Nottingham basement for Clash Money Trials (uploaded 16 May 2015), local teenager DECO stepped up against Lancashire visitor TRICKYY—competing at the time under his earlier battle name Tricksta—in a three-round acapella tryout where the host even joked the winner would walk away with a Toffee Crisp. Having decided off camera to go first, Trickyy brought seasoned composure, sharp grime-influenced delivery, and zero hesitation, while Deco—still literally in school—landed a handful of genuinely funny local digs despite reading his lyrics off his phone.\n\nRound one saw Trickyy immediately go for the jugular, mocking Deco's pouting profile photos, dropping ruthless family and age angles ('I'm just glad that I'm not his dad—so is Chris Feeney and the rest of the lads'), comparing Deco to 'Roger from American Dad,' exposing his bad-boy persona as 'curtain twitching like a nosy neighbour,' and joking that 'it's Clash Money, but I ain't seen no cash for this clash' before closing with 'leave your slides gashed looking like bangers and mash.' Deco opened his first by turning his youth into an angle ('You've just been schooled by someone who's literally still at school!') before pausing mid-round to check his phone ('Um, one sec'). He recovered to land the biggest laugh of his entire performance—an ATM/Jobseeker's jab ('check his local ATM every fortnight at about 11:59 withdrawing his Jobseeker's') that even made Trickyy laugh and admit aloud, 'I can't front, that's been me many times!'\n\nRound two belonged cleanly to Trickyy. Opening by checking the pronunciation of his opponent's name ('Is it Deco or Deco?'), he flipped it into a sharp football punchline ('I'll take a red card just to take out this Deco'), mocked Deco and 'ten of his mates who all chip £2 on a tenner's of his,' contrasted their upbringings ('When I was your age I was peddling gear, and you still pedal a push bike with your foot as a brake'), and delivered a dark topical punchline referencing the 2015 Germanwings tragedy ('get dropped on purpose like a Germanwings—lock the pilot out his seat'). Deco fired back with solid written angles—accusing Trickyy of faking his Facebook out of shame, mocking a SoundCloud track crying about his ex, comparing him to a 'tribute act for MC Devvo,' and closing with a 'Die Hard With a Vengeance' bar—though his phone-reading undercut his conviction.\n\nRound three sealed the whitewash. Trickyy tore into Deco's cypher video ('one can't keep in time, the other can't rhyme or spit'), advised him to 'try really projecting instead of seeking attention,' claimed his secret obsession was Googling Justin Bieber, dropped a sharp geography flip ('I came all the way from Lancashire today just to come tie you in knots'), and closed with a cheeky photo-ID punchline that drew big laughs and applause. Deco stumbled at the start of his third ('Wait, wait') before recovering to attack Trickyy's longevity ('spraying out in '08, but you still ain't got 10k views to your name') and youth-looking appearance ('this guy still gets ID'd for filters and Rizla'). All five judges unanimously gave the battle 5-0 to Trickyy (Tricksta), praising his flows, punchlines, and stage readiness while encouraging Deco to come back prepared without his phone.",
+    performanceAnalysis: [
+      {
+        performer: "Trickyy",
+        overview:
+          "Battling under his earlier alias Tricksta, Trickyy delivered a composed, polished 5-0 tryout clinic. He controlled the Nottingham basement from his first bar, blending clean grime-derived cadences, sharp football and topical punchlines, and confident stage presence without a single stumble—earning instant credibility on the Clash Money Trials roster.",
+        lyricalThemes:
+          "Deco's pouting profile pics and youth ('Roger from American Dad', push-bike brake, photo-ID closer); 'Deco' football red-card wordplay; Clash Money / no-cash humour; dark 2015 Germanwings topical scheme; roasting Deco's cypher video and Justin Bieber punchline; Lancashire-to-Nottingham ('tie you in knots') geography flip.",
+        keyTechnicalHighlights: [
+          {
+            title: "Round 1 Stage Command & Relentless Imagery",
+            description:
+              "Immediately established the gap in experience with punchy multi-syllabics ('Roger from American Dad', 'curtain twitching like a nosy neighbour', 'bangers and mash').",
+          },
+          {
+            title: "Round 2 'Deco' Red-Card Flip & Topical Germanwings Scheme",
+            description:
+              "Opened by clarifying Deco's pronunciation to set up a crisp football punchline, then stacked sharp age-gap and dark topical wordplay.",
+          },
+          {
+            title: "Round 3 Cypher Breakdown & 'Lancashire / Tie You in Knots' Closer",
+            description:
+              "Closed out the 5-0 sweep with ruthless cypher-video critique, crisp wordplay ('Lancashire / tie you in knots'), and a crowd-pleasing photo-ID closer.",
+          },
+        ],
+      },
+      {
+        performer: "Deco",
+        overview:
+          "Despite being visibly nervous, reading his bars from his phone with shaking hands, and slipping at the start of Round 3, school-aged Deco showed genuine flashes of writing wit. His Round 1 Jobseeker's ATM joke got a huge room laugh and a candid co-sign from Trickyy himself, and his MC Devvo, SoundCloud ex, and '08 views angles gave him respectable material even in a clear 5-0 defeat.",
+        lyricalThemes:
+          "Being literally still in school ('early April Fools'); Jobseeker's ATM fortnightly joke; bags under the eyes and smack/crack wordplay; Trickyy's Facebook name and SoundCloud breakup song; MC Devvo tribute-act lookalike; spraying since '08 without 10k views and getting ID'd for filters and Rizla.",
+        keyTechnicalHighlights: [
+          {
+            title: "Round 1 'Still at School' & Jobseeker's ATM Haymaker",
+            description:
+              "Landed the single biggest laugh of his night with the 11:59 fortnightly Jobseeker's bar—earning an audible laugh and admission from Trickyy.",
+          },
+          {
+            title: "Round 2 SoundCloud Ex & MC Devvo Lookalike Angles",
+            description:
+              "Showed real research and UK comedic instinct with his SoundCloud breakup jab and MC Devvo resemblance bar.",
+          },
+          {
+            title: "Round 3 Longevity & 'ID'd for Filters' Closer",
+            description:
+              "Recovered from an early restart to close with sharp bars attacking Trickyy's view count since '08 and youthful look.",
+          },
+        ],
+      },
+    ],
+    notableBars: [
+      {
+        performer: "Trickyy",
+        theme: "Opening / Profile Pics (Round 1)",
+        bar: "You told me it was Deco, I was like, 'All right, sick'—then I checked him out, pictures of him pouting on his profile pics!",
+        explanation: "Immediately undercuts Deco's credibility by mocking his social-media selfies.",
+      },
+      {
+        performer: "Trickyy",
+        theme: "Family Angle (Round 1)",
+        bar: "I know it's kind of low and I shouldn't have even looked at that—I'm just glad that I'm not his dad, so is Chris Feeney and the rest of the lads!",
+        explanation: "Ruthless local-name-drop punchline that set a ruthless early tone.",
+      },
+      {
+        performer: "Trickyy",
+        theme: "Race / Pace Metaphor (Round 1)",
+        bar: "See, if this was a race, you'd be left at the back—I'd be setting the fastest lap records and that!",
+        explanation: "Clean grime-rooted braggadocio flexing his pace and experience.",
+      },
+      {
+        performer: "Trickyy",
+        theme: "Lookalike Roast (Round 1)",
+        bar: "You look like Roger from American Dad!",
+        explanation: "Sharp animated lookalike jab that landed cleanly in the basement.",
+      },
+      {
+        performer: "Trickyy",
+        theme: "Paranoia Imagery (Round 1)",
+        bar: "I'm here to expose this faker—he'll be at the window curtain twitching like a nosy neighbour!",
+        explanation: "Dismantles Deco's tough-guy persona with classic British suburban imagery.",
+      },
+      {
+        performer: "Trickyy",
+        theme: "League Flip & Closer (Round 1)",
+        bar: "So it's Clash Money, but I ain't seen no cash for this clash—leave your slides gashed looking like bangers and mash!",
+        explanation: "Clever meta-flip on the league's name paired with a vivid Round 1 closer.",
+      },
+      {
+        performer: "Trickyy",
+        theme: "Name Flip / Football (Round 2)",
+        bar: "Is it Deco or Deco? I ain't about to let no dead bloke get through my defence, so I'll take a red card just to take out this Deco!",
+        explanation: "Crowd-pleasing football wordplay flipping Deco's name into former Chelsea/Portugal midfielder Deco.",
+      },
+      {
+        performer: "Trickyy",
+        theme: "Broke / Weed Angle (Round 2)",
+        bar: "I'm about to tear this kid in front of ten of his mates who all chip £2 on a tenner's of his!",
+        explanation: "Hilarious UK teenager joke mocking Deco and his mates pooling £2 each for a ten-bag.",
+      },
+      {
+        performer: "Trickyy",
+        theme: "Age-Gap Contrast (Round 2)",
+        bar: "When I was your age, I was peddling gear—and you still pedal a push bike with your foot as a brake!",
+        explanation: "Crisp 'peddling / pedal' homophone highlighting the gap in life experience.",
+      },
+      {
+        performer: "Trickyy",
+        theme: "Topical Dark Humour (Round 2)",
+        bar: "Stop flexing your arms on the urban ting, 'cause you'll get dropped on purpose like a Germanwings—lock the pilot out his seat and that!",
+        explanation: "Shock-value topical punchline referencing the March 2015 Germanwings flight crash.",
+      },
+      {
+        performer: "Trickyy",
+        theme: "Cypher Critique (Round 3)",
+        bar: "You and your boys bouncing around in that cypher vid thinking you were kind of sick—one can't keep in time, the other can't rhyme or spit!",
+        explanation: "Direct research angle tearing apart Deco's online cypher footage.",
+      },
+      {
+        performer: "Trickyy",
+        theme: "Delivery Advice (Round 3)",
+        bar: "This adolescent isn't even a worthy contestant—you ain't ever progressing, so here's a suggestion: try really projecting instead of seeking attention!",
+        explanation: "Tight multi-syllabic rhyme chain lecturing Deco on stage craft.",
+      },
+      {
+        performer: "Trickyy",
+        theme: "Pop-Culture Jab (Round 3)",
+        bar: "After this battle you'll be feeling rejection—especially when I tell them all his secret obsession is searching pictures on Google of Justin Bieber's erection!",
+        explanation: "Comedic shock punchline continuing the '-ection' rhyme scheme.",
+      },
+      {
+        performer: "Trickyy",
+        theme: "Geography Wordplay (Round 3)",
+        bar: "So stop thinking that you might have a shot—I came all the way from Lancashire today just to come tie you in knots!",
+        explanation: "Slick wordplay flipping Nottingham ('Notts') into 'tie you in knots' after travelling from Lancashire.",
+      },
+      {
+        performer: "Trickyy",
+        theme: "Age / Photo-ID Closer (Round 3)",
+        bar: "After this she can come ride on my cock—but first I want to see some form of photo ID to make sure that she's right for the job!",
+        explanation: "Cheeky Round 3 closer drawing huge laughter and applause from the Nottingham crowd.",
+      },
+      {
+        performer: "Deco",
+        theme: "Opening Flip (Round 1)",
+        bar: "So this guy here thinks it's funny to clash a minor—really you must think I'm good-looking!",
+        explanation: "Turns the age gap straight back on Trickyy in his opening bars.",
+      },
+      {
+        performer: "Deco",
+        theme: "School Wordplay (Round 1)",
+        bar: "When you said you were gonna clash my name I raw thought you had me on for an early April Fools—you've just been schooled by someone who's literally still at school!",
+        explanation: "Clever double meaning on 'schooled' leaning proudly into his own age.",
+      },
+      {
+        performer: "Deco",
+        theme: "Jobseeker's Haymaker (Round 1)",
+        bar: "If you really want to catch this guy, then check his local ATM every fortnight at about 11:59 withdrawing his Jobseeker's!",
+        explanation: "Biggest laugh of Deco's entire battle—even Trickyy laughed and admitted 'I can't front, that's been me many times!'",
+      },
+      {
+        performer: "Deco",
+        theme: "Appearance Roast (Round 1)",
+        bar: "Withdrawing his Jobseeker's P's, you ain't over the grease—and them bags under your eyes go way more deep than you've had no sleep!",
+        explanation: "Follows up the ATM punchline with a sharp look-based dig.",
+      },
+      {
+        performer: "Deco",
+        theme: "Smack / Crack Wordplay (Round 1)",
+        bar: "I'm smelling some smack hidden in between this crack, and that's the favourite place where the fiend loves to search for his bags!",
+        explanation: "Gritty Round 1 closer tying back to the 'bags under your eyes' setup.",
+      },
+      {
+        performer: "Deco",
+        theme: "Opening Threat (Round 2)",
+        bar: "I'm going to make you hurt and cry, you're not certified—if this twat says 'you know' one more time, I'm going to buck him in the face!",
+        explanation: "Mocks Trickyy's verbal filler to open Round 2.",
+      },
+      {
+        performer: "Deco",
+        theme: "Facebook Angle (Round 2)",
+        bar: "Don't underestimate me 'cause I'm at the peak of my game—do you have to fake your Facebook 'cause you've got shame to your name?",
+        explanation: "Calls out Trickyy's online alias with a clean internal rhyme.",
+      },
+      {
+        performer: "Deco",
+        theme: "SoundCloud Ex Angle (Round 2)",
+        bar: "How can he think his lyrics will get him a wage when he made a song crying about his ex on his SoundCloud page?",
+        explanation: "Effective research bar exposing an emotional track from Trickyy's catalogue.",
+      },
+      {
+        performer: "Deco",
+        theme: "Goalkeeper Wordplay (Round 2)",
+        bar: "No wonder she cheated with your messed-up facial features—and he loves juggling balls, but nothing like goalkeepers!",
+        explanation: "Piles on after the SoundCloud angle with a quick punchline.",
+      },
+      {
+        performer: "Deco",
+        theme: "MC Devvo Lookalike (Round 2)",
+        bar: "I'm a polite guy, I usually say hello—but I looked at your face and thought you were a tribute act for MC Devvo!",
+        explanation: "Spot-on UK cult-comedy lookalike dig referencing Yorkshire character MC Devvo.",
+      },
+      {
+        performer: "Deco",
+        theme: "Research / Movie Closer (Round 2)",
+        bar: "I hope you've learnt one lesson: do your research before you walk through the entrance—like Bruce Willis, Die Hard With a Vengeance!",
+        explanation: "Closes Round 2 with a classic action-film punchline.",
+      },
+      {
+        performer: "Deco",
+        theme: "Grime / Aggression (Round 3)",
+        bar: "You swore this ain't grime at all—swinging paws, I'll be licking jaws, you'll get the full force, I'ma win this war!",
+        explanation: "Recovers from an early Round 3 restart with rapid grime-style internal rhymes.",
+      },
+      {
+        performer: "Deco",
+        theme: "Views / Longevity Angle (Round 3)",
+        bar: "So I see you've been doing your thing since back in day, spraying out in '08—but you still ain't got 10k views to your name!",
+        explanation: "Strong veteran-vs-newcomer angle questioning Trickyy's online traction since 2008.",
+      },
+      {
+        performer: "Deco",
+        theme: "Chipmunk / Grime Scene (Round 3)",
+        bar: "Tricksta's a chipmunk, just a grime-scene leech!",
+        explanation: "Takes a quick jab at Trickyy's stature and grime-scene credentials.",
+      },
+      {
+        performer: "Deco",
+        theme: "ID'd Closer (Round 3)",
+        bar: "This guy still gets ID'd for filters and Rizla—get out of the spot, like bye-bye, see you later!",
+        explanation: "Flips Trickyy's age jokes back on him to close out Round 3.",
+      },
+    ],
+    oddMoments: [
+      "The host kicked off the Nottingham basement battle by joking that 'the winner wins a Toffee Crisp tonight!'",
+      "Midway through Round 1, Deco had to pause ('Um, one sec') to read his lyrics off his phone with visibly shaking hands—something multiple judges cited directly in their 5-0 verdict.",
+      "When Deco dropped his fortnightly 11:59 ATM Jobseeker's joke, Trickyy broke character laughing and openly admitted: 'I can't front, that's been me many times!'",
+      "Deco stumbled at the opening of Round 3 ('Wait, wait') before restarting his grime-style opening lines.",
+    ],
+    coolMoments: [
+      "Trickyy opening Round 2 by asking 'Is it Deco or Deco?' before immediately turning it into 'I'll take a red card just to take out this Deco!'",
+      "Deco landing the biggest crowd laugh of his night with the '11:59 fortnightly Jobseeker's' ATM joke despite being a nervous school-aged debutant.",
+      "Trickyy's crisp Lancashire-to-Nottingham geography punchline: 'I came all the way from Lancashire today just to come tie you in knots!'",
+      "The Professor giving Deco encouraging post-battle feedback after the 5-0 verdict: 'That don't mean don't do it again, bro—take it as a learning curve.'",
+    ],
+    postBattleContext:
+      "This unanimous 5-0 Trials victory launched Trickyy (then competing as Tricksta) onto the Clash Money radar in Nottingham—leading directly into his memorable Clash Money Trials battle against Blunt Ted (where Blunt Ted famously pointed Deco out in the crowd to joke about Deco reading off his phone!). Trickyy would later go on to win a Clash Money grime clash against Moses and become an Ozone Prizefighter 2024 Season 1 & Season 3 finalist and Season 3 champion.",
+  },
 };
 
 export const getClashMoneyClashData = (slug: string): ClashMoneyClashRecord | undefined =>

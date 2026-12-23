@@ -80,7 +80,7 @@ export default async function UrbanRoostersBattlePage({ params }: Props) {
   const isTeamBattle = leftSide.length > 1 || rightSide.length > 1;
 
   const hasArchiveData = Boolean(battle.clashSummary?.trim());
-  const isDraw = battle.winner?.toLowerCase() === "draw";
+  const isDraw = Boolean(battle.winner?.toLowerCase().includes("draw"));
   const winnerNormalized =
     battle.winner && battle.winner !== "unknown" && !isDraw
       ? battle.winner.toLowerCase()
@@ -95,8 +95,8 @@ export default async function UrbanRoostersBattlePage({ params }: Props) {
     return false;
   };
 
-  const leftWon = sideMatchesWinner(leftSide, leftLabel);
-  const rightWon = sideMatchesWinner(rightSide, rightLabel);
+  const leftWon = isDraw || sideMatchesWinner(leftSide, leftLabel);
+  const rightWon = isDraw || sideMatchesWinner(rightSide, rightLabel);
 
   const resultSubtitle = isDraw
     ? "Official Draw"

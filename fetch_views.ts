@@ -3,6 +3,7 @@ import { pengameBattles } from "./src/data/pengameBattles";
 import { gzoneBattles } from "./src/data/gzone";
 import { talkIsCheapSeries } from "./src/data/talkIsCheap";
 import { archiveMcBattles } from "./src/data/archiveMcProfiles";
+import { prizefighterVideos } from "./src/data/prizefighterVideos";
 
 const pengameBattlesPath = "src/data/pengameBattles.ts";
 const gzoneBattlesPath = "src/data/gzone.ts";
@@ -52,6 +53,32 @@ function replaceGzoneBattleViews(source: string, episode: string, views: string)
 }
 
 async function fetchViews() {
+  const prizefighterIndex = process.argv.indexOf("--prizefighter");
+  if (prizefighterIndex !== -1) {
+    const archivePath = "src/data/archiveVideoViews.json";
+    const archiveViews: Record<string, number> = JSON.parse(fs.readFileSync(archivePath, "utf8"));
+    const pfIds = [...new Set(Object.values(prizefighterVideos).filter((id): id is string => Boolean(id)))];
+    let updated = 0;
+    let failed = 0;
+    for (const videoId of pfIds) {
+      try {
+        const response = await fetch(`https://returnyoutubedislikeapi.com/votes?videoId=${videoId}`, { signal: AbortSignal.timeout(20000) });
+        if (!response.ok) throw new Error(`HTTP ${response.status}`);
+        const json = await response.json();
+        if (!Number.isFinite(json.viewCount) || json.viewCount < 0) throw new Error("Invalid count");
+        archiveViews[videoId] = json.viewCount;
+        updated++;
+        console.log(`Prizefighter ${videoId}: ${json.viewCount.toLocaleString("en-GB")} views`);
+      } catch (error) {
+        failed++;
+        console.error(`Prizefighter ${videoId}: Error ${error}`);
+      }
+    }
+    fs.writeFileSync(archivePath, JSON.stringify(archiveViews, null, 2) + "\n");
+    console.log(`Done: ${updated}/${pfIds.length} updated, ${failed} failed.`);
+    if (failed > 0) process.exitCode = 1;
+    return;
+  }
   const talkIsCheapIndex = process.argv.indexOf("--talk-is-cheap");
   if (talkIsCheapIndex === -1) {
     const archivePath = "src/data/archiveVideoViews.json";

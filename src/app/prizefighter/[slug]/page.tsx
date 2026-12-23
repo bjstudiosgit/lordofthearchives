@@ -120,8 +120,11 @@ export default async function PrizefighterBattlePage({ params }: Props) {
       )
     : undefined;
 
-  const side1Won = battle.format === "1v1" && Boolean(winnerId && winnerId === getArchiveMcId(battle.side1));
-  const side2Won = battle.format === "1v1" && Boolean(winnerId && winnerId === getArchiveMcId(battle.side2));
+  const isDraw = Boolean(battle.winner?.toLowerCase().includes("draw"));
+  const side1Won =
+    battle.format === "1v1" && (isDraw || Boolean(winnerId && winnerId === getArchiveMcId(battle.side1)));
+  const side2Won =
+    battle.format === "1v1" && (isDraw || Boolean(winnerId && winnerId === getArchiveMcId(battle.side2)));
   const side1Profile = battle.format === "1v1"
     ? allProfileMcs.find((mc) => mc.id === getArchiveMcId(battle.side1))
     : undefined;
@@ -133,13 +136,15 @@ export default async function PrizefighterBattlePage({ params }: Props) {
   const hostCredit = getCreditPersonByName(hostDisplay);
 
   const resultSubtitle =
-    battle.resultSource === "lota"
-      ? "LOTA Result"
-      : battle.judgementSummary?.verdict.toLowerCase().includes("crowd")
-        ? "Official Crowd Decision"
-        : battle.winner
-          ? "Official Judges' Decision"
-          : "Awaiting Decision";
+    isDraw
+      ? battle.winner
+      : battle.resultSource === "lota"
+        ? "LOTA Result"
+        : battle.judgementSummary?.verdict.toLowerCase().includes("crowd")
+          ? "Official Crowd Decision"
+          : battle.winner
+            ? "Official Judges' Decision"
+            : "Awaiting Decision";
 
   const battleUrl = `${SITE_URL}/prizefighter/${slug}`;
   const displaySides = getBattleDisplaySides(battle);

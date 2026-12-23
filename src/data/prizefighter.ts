@@ -71,7 +71,7 @@ export const prizefighterEditions: PrizefighterEdition[] = [
     ["Jmarnz", "Gritz", "Final"],
     ["Gritz / Jmarnz / LZ / Young Stones", "Hatcha / Rhema / Adzie / BDot U", "Royal Rumble", "Multi-MC"],
   ]),
-  edition("Classic", "Prizefighter 2 (2014)", "2014", "Silk City Radio YouTube video", [
+  edition("Classic", "Prizefighter 2", "2014", "Silk City Radio YouTube video", [
     ["Trappy", "JNG", "Opening round"],
     ["Mennz", "Fumez", "Opening round"],
     ["Izzie Gibbs", "Grimsta", "Opening round"],
