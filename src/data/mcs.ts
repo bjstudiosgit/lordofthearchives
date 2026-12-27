@@ -1641,6 +1641,17 @@ export const mcs: MC[] = [
     "bio": "PenGame 2026 Champions League artist."
   },
   {
+    "id": "psychs",
+    "slug": "psychs",
+    "name": "PSYCHS",
+    "battles": 1,
+    "wins": 0,
+    "losses": 0,
+    "style": "Aggressive",
+    "image": "/pengame-logo.png",
+    "bio": "PenGame 2026 artist."
+  },
+  {
     "id": "rackz",
     "slug": "rackz",
     "name": "RACKZ",

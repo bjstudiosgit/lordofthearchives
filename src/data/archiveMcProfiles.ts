@@ -79,17 +79,20 @@ interface ArchiveBattle {
 
 const catalogueBattles: ArchiveBattle[] = [
   ...urbanRoostersBattles.map((battle): ArchiveBattle => {
+    const isDraw = Boolean(battle.winner?.toLowerCase().includes("draw"));
     const validWinner =
-      battle.winner && battle.winner !== "unknown" && battle.winner.toLowerCase() !== "draw"
+      !isDraw && battle.winner && battle.winner !== "unknown"
         ? battle.winner
         : undefined;
-    const winningSide = validWinner
-      ? battle.sides.find(
-          (side) =>
-            side.join(" & ").toLowerCase() === validWinner.toLowerCase() ||
-            (side.length === 1 && getArchiveMcId(side[0]) === getArchiveMcId(validWinner)),
-        )
-      : undefined;
+    const winningSide = isDraw
+      ? battle.sides.flat()
+      : validWinner
+        ? battle.sides.find(
+            (side) =>
+              side.join(" & ").toLowerCase() === validWinner.toLowerCase() ||
+              (side.length === 1 && getArchiveMcId(side[0]) === getArchiveMcId(validWinner)),
+          )
+        : undefined;
 
     return {
       id: "uruk-" + battle.id,
@@ -170,7 +173,9 @@ const catalogueBattles: ArchiveBattle[] = [
       battle.format === "Multi-MC"
         ? [...battle.side1.split(" / "), ...battle.side2.split(" / ")].map((name) => [name])
         : [battle.side1.split(" / "), battle.side2.split(" / ")];
-    const winner = battle.winner
+    const isDraw = Boolean(battle.winner?.toLowerCase().includes("draw"));
+    const winners = isDraw && battle.format === "1v1" ? sides.flat() : undefined;
+    const winner = !isDraw && battle.winner
       ? sides.flat().find((name) => getArchiveMcId(name) === getArchiveMcId(battle.winner!))
       : undefined;
     return {
@@ -186,6 +191,7 @@ const catalogueBattles: ArchiveBattle[] = [
       videoUrl: battle.videoId ? `https://www.youtube.com/watch?v=${battle.videoId}` : undefined,
       views: typeof battle.views === 'string' ? parseViewCount(battle.views) : battle.views,
       winner,
+      winners,
       note: battle.judgementSummary?.verdict ?? (winner ? `${getArchiveMcName(winner)} wins` : "Result not recorded"),
     };
   }),

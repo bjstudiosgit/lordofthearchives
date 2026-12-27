@@ -92,6 +92,7 @@ export const prizefighterEditions: PrizefighterEdition[] = [
     ["Tana", "Sykx", "Semi-final"],
     ["ShyShy", "Sykx", "Final", "1v1", "Playback Visuals YouTube video"],
     ["Tana / Sykx / ShyShy / Izzie Gibbs", "OutzAudio / Eze / TDott / Snipez", "Royal Rumble", "Multi-MC", "Playback Visuals YouTube video"],
+    ["Chucky", "Syco", "Elite taster", "1v1", "Ozone Media YouTube video"],
   ]),
   edition("Classic", "Prizefighter 4", "2014", "Playback Visuals YouTube video", [
     ["Young Farky", "TashOne", "Opening round"],
@@ -132,16 +133,12 @@ export const prizefighterEditions: PrizefighterEdition[] = [
   edition("Classic", "Prizefighter 8", "2015", "Radio audio", [
     ["Hoops", "Psolja", "Opening round", "1v1", "Playback Visuals YouTube video"],
     ["Kraftz", "Jay3", "Opening round", "1v1", "Playback Visuals YouTube video"],
-    ["Firedon", "Jay3", "Semi-final", "1v1", "Playback Visuals YouTube video"],
     ["Psolja", "RdoubleG", "Semi-final", "1v1", "Playback Visuals YouTube video"],
-    ["Firedon", "Psolja", "Final", "1v1", "Radio audio / DVD"],
+    ["Firedon", "Jay3", "Final", "1v1", "Playback Visuals YouTube video"],
   ]),
   edition("Classic", "Prizefighter Live", "2015", "Ozone Media YouTube video", [
     ["Kannan", "Swift", "Live clash"],
     ["Beaney Bwoii", "Haughton", "Live clash"],
-  ]),
-  edition("Classic", "Elite", "2015", "Ozone Media YouTube video", [
-    ["Chucky", "Syco", "Unspecified"],
   ]),
   edition("Classic", "Prizefighter 1 Season 2", "2015", "Ozone Media YouTube video", [
     ["Origin", "Haughton", "Opening round"],
@@ -165,6 +162,9 @@ export const prizefighterEditions: PrizefighterEdition[] = [
     ["Ace", "Tantskii", "Elite clash"],
     ["Meta", "Poet", "Elite clash"],
     ["Syco", "Militant", "Unspecified", "1v1", "Radio audio"],
+  ]),
+  edition("Classic", "Prizefighter 2017", "2017", "LJDubz' Lost Grime Media YouTube archive", [
+    ["Quaid", "Sinister", "Clash"],
   ]),
   edition("Classic", "DVD collection", "", "DVD / some YouTube", [
     ["Kannan", "Izzie Gibbz", "DVD clash"],
@@ -246,6 +246,7 @@ export const prizefighterBattleRedirects: Record<string, string> = {
   "ozone-season-2-2024-origin-vs-haughton-opening-round": "origin-vs-haughton",
   "ozone-season-4-2025-arkay-vs-7wxve-round-unverified": "arkay-vs-7wxve",
   "ozone-season-4-2025-therealrp-vs-ritchie-rich-round-unverified": "therealrp-vs-ritchie-rich",
+  "firedon-vs-psolja": "firedon-vs-jay3",
 };
 
 export const prizefighterBattles = prizefighterEditions.flatMap((edition) =>

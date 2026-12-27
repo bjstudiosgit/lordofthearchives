@@ -6269,15 +6269,15 @@ prizefighterClashData["ozone-season-4-2025-arkay-vs-zflop-opening-round"] = {
 };
 
 prizefighterClashData["ozone-season-2-2024-blxtz-vs-7wxve-opening-round"] = {
-  winner: "Blxtz",
+  winner: "Draw (Rematch Ordered)",
   resultSource: "official",
-  score: "Blxtz wins 2-0 on in-studio judges (Rematch also ordered)",
+  score: "Official Draw — Rematch Ordered (3–1 studio reloads to 7wxve; 2–0 in-studio lean to Blxtz)",
   host: "DJ Big Mikee (BSR Live)",
   judges: ["Haz", "Breezer", "Darkz"],
   judgementSummary: {
-    verdict: "Blxtz wins on in-studio judges' cards (Haz & Breezer; Rematch ordered)",
+    verdict: "Official Draw — Full Rematch Ordered (Neither MC Eliminated)",
     summary:
-      "Both in-studio judges—Haz and Breezer—selected Blxtz to take the clash on vocal dominance, aggression, and cleaner delivery across the three rounds. Although 7wxve racked up more studio wheel-ups (3 to Blxtz's 1) and remote judge Darkz had it 1-1 before losing Round 3 audio—prompting DJ Big Mikee to also order a full rematch in three weeks with ZK's £500 bounty rolling over—Blxtz takes the recorded verdict on the strength of the in-studio judges' cards.",
+      "After three explosive rounds, deliberations produced an official deadlock. In-studio judges Haz and Breezer praised Blxtz's vocal dominance, aggression, and cleaner delivery, while 7wxve out-reloaded Blxtz 3–1 with lethal, understated punchlines ('only dates under-16s,' 'Beavo,' and 'born after 2010') and remote judge Darkz had it deadlocked 1–1 before losing Round 3 audio. Weighing Blxtz's superior projection against 7wxve's higher reload count, DJ Big Mikee declared that neither MC deserved to be eliminated—ruling it an official draw and ordering a full rematch with ZK's £500 bounty rolling over.",
   },
   clashSummary:
     "Ozone Prizefighter Season 2 (2024) opened with instant fireworks as Burnley's BLXTZ (Trickyy's Dog Squad brother) collided with Sheffield's 7WXVE in a high-stakes opening-round war broadcast on BSR Live, sponsored by Cool Runnings Drinks and Midlands Music Scene. Adding even more fuel to the fire, ZK had called in live on air to put a £500 cash bounty on the clash if 7wxve managed to spin Blxtz. With Haz and Breezer judging in-studio and Darkz listening remotely, the clash turned into a classic battle of projection and delivery vs pure punchlines and wheel-ups.\n\nRound one saw Blxtz come out swinging with ferocious Dog Squad projection. Opening with 'I climbed to the top like a jungle gym... way too tricky but I'm not Ashley,' Blxtz fired relentless shock bars and grime swagger ('Henry VIII', 'Dog till I die', 'you lost the clash with Swiftzz and Khalid Beats—your girl wants another one, DJ Khaled!'), before earning a studio reload with his Oxfam / Gok Wan / Jobcentre pocket ('get sent back to your cardboard box pad, go pick up your new clothes from Oxfam'). He closed Round 1 declaring himself 'the winner of Season 2' with 'Control-Alt-Deleting you, up-down-left-right cheat code.' 7wxve answered with sharp, quiet venom—immediately earning a reload with his brutal 'Mikee told him to come with 16s, but he only dates under-16s!' punchline before keeping his foot on the gas despite a quieter mic presence.\n\nRound two cranked the tension up even further. Blxtz mocked 7wxve's catalogue ('searched online, you ain't got one song... hold tight all the Sheff town dons, but my bro really you are not one'), dropped '50 Cent' and 'period pad' shock bars, and called out 7wxve's name and mask ('wearing a mask when you send for a guy, now it's real life and it ain't a game'). 7wxve fired straight back with the funniest, hardest wheel-up of the round—'Simon weighs like three stone man, pedo tash, drives down schools in his pedo van... you know the rules like your Beavo fam!'—proving his pen could stop the room cold even at lower volume. Before Round 3, DJ Big Mikee even had both MCs remove their headphones and swap microphones live on air to prove the mic levels were fair and that it came down purely to vocal projection.\n\nRound three delivered a breathless finish. Blxtz came out at 'full volume, rolling loud—no volume, you're quiet like a mouse,' calling 7wxve a 'cameraman' with 'four times more streams on my last album,' dropping 'Of Mice and Men' wordplay ('cap to your back like George and Lennie'), and dismissing him as 'Phineas, where's Ferb?' 7wxve refused to blink, detonating the room again with another reloaded haymaker ('Simon only likes men, or girls that are born after the year 2010!') and a slick 'That's me / That's you' contrast ('roll to the clash for the win, that's me—get sent home with an L, that's you').\n\nDeliberations produced an unforgettable stalemate. Haz sided with Blxtz on aggression and dominance while telling 7wxve his bars were genuinely sick and urged him to project louder; Breezer scored Round 1 Blxtz and Round 3 7wxve, leaning Blxtz on delivery while noting 7wxve said more; and Darkz phoned in at 1-1 after losing Round 3 audio. Weighing Blxtz's superior delivery against 7wxve's higher wheel-up count, Big Mikee declared that neither MC deserved to be eliminated—ordering a full rematch in three weeks with ZK's £500 bounty rolling over.",
@@ -17503,22 +17503,22 @@ prizefighterClashData["classic-prizefighter-4-2014-kannan-vs-young-farky-clash"]
     "With this championship win over Young Farky, Sheffield's Kannan was crowned Classic Prizefighter 4 Champion—and went on to win the Royal Rumble as well to become the first-ever Double Champion in Prizefighter history (a feat not matched for a decade until Flowen in Ozone Season 6).",
 };
 
-prizefighterClashData["classic-prizefighter-8-2015-firedon-vs-jay3-semi-final"] = {
+prizefighterClashData["classic-prizefighter-8-2015-firedon-vs-jay3-final"] = {
   winner: "Firedon",
   resultSource: "official",
   host: "DJ Big Mikee (Silk City Radio / Playback Visuals)",
   judgementSummary: {
-    verdict: "Firedon wins (Official Prizefighter 8 Bracket Advancement)",
+    verdict: "Firedon wins (Official Classic Prizefighter 8 Final)",
     summary:
-      "Hailed live on air by DJ Big Mikee as 'one of the best clashes, trust me,' Birmingham veteran Firedon edged Yardley's Jay3 in a ferocious Classic Prizefighter 8 (2015) Semi-Final on Silk City Radio / Playback Visuals to book his place in the Grand Final against Psolja. Jay3 brought raw, gritty Birmingham authenticity and earned a studio round of applause plus a big Round 2 reload ('funky house sell-out,' 'bottomless trash chute,' 'stop singing in tune, you're not Drake,' 'gonna do what I did to Kraftz,' 'ain't progressed in five years,' and 'dried out like a raisin'), but Firedon's veteran poise, blistering delivery, and barrage of reloads ('extinguish your top man,' 'buying milk with the Metro / grandma looks like Razor,' 'Persil / Kleenex / three trophies for my mum's mantelpiece,' 'bin your phone / J3's more like a skid mark,' 'Pookie from New Jack / Wesley Blade,' and his closing 'beans on toast / Flawzz vs Chucky' bar) sent him straight to the Final.",
+      "Hailed live on air by DJ Big Mikee as 'one of the best clashes, trust me,' Birmingham veteran Firedon edged Yardley's Jay3 in a ferocious Classic Prizefighter 8 (2015) Final on Silk City Radio / Playback Visuals. Jay3 brought raw, gritty Birmingham authenticity and earned a studio round of applause plus a big Round 2 reload ('funky house sell-out,' 'bottomless trash chute,' 'stop singing in tune, you're not Drake,' 'gonna do what I did to Kraftz,' 'ain't progressed in five years,' and 'dried out like a raisin'), but Firedon's veteran poise, blistering delivery, and barrage of reloads ('extinguish your top man,' 'buying milk with the Metro / grandma looks like Razor,' 'Persil / Kleenex / three trophies for my mum's mantelpiece,' 'bin your phone / J3's more like a skid mark,' 'Pookie from New Jack / Wesley Blade,' and his closing 'beans on toast / Flawzz vs Chucky' bar) sealed the Prizefighter 8 championship.",
   },
   clashSummary:
-    "Filmed by Playback Visuals on DJ Big Mikee's Silk City Radio show, the Classic Prizefighter 8 (2015) Semi-Final between battle-hardened Birmingham veteran Firedon and gritty Yardley contender Jay3 (fresh off beating Kraftz in the opening round) delivered pure grime warfare from first bar to last—leaving DJ Big Mikee declaring at the close: 'Wow, that has gotta go down as one of the best clashes, trust me!'\n\nRound one exploded immediately. Firedon opened menacingly ('I'm the warmonger... creating more slumpers'), while Jay3 showed brief respect ('I ain't gonna lie bruv, I respect you, but it's business') before tearing straight into Firedon's catalogue ('old-timer... I'm a real grime MC, you do funky house and dance around on dead tunes!'). Firedon answered with back-to-back studio reloads—first 'I'll extinguish your top man... his mouth is like waves on the ocean 'cause it's always catching semen,' and then 'seen your mum in Tesco trying to buy milk with the Metro... grandma looks like Razor!' Jay3 refused to blink, closing Round 1 with raw autobiographical grit ('I've been to the bottom, lived in a bottomless trash chute... half your fanbase gassed you!') that earned an organic round of applause from the entire studio crew.\n\nRound two escalated into a reload clinic. Firedon immediately triggered another roaring wheel-up ('told your mum that my dick is the wave, now she's begging to surf it... Persil, Kleenex, cleavage!') while eyeing the championship hardware ('I want three trophies—something for my mum to put up on the mantelpiece!'). Jay3 hit back sharply ('funky house sell-out... stop singing in tune, you're not Drake, bruv') before detonating a loud Round 2 reload of his own ('he talks about blades and shotguns, ain't got one... right now I'm gonna do what I did to Kraftz!'). Unfazed, Firedon dropped one of the coldest crowd-pleasers of the entire clash, exposing Jay3's phone and dismissing him in one breath: 'Enough of the gimmicks J—just take your phone, go over there by the stairs, bin it! Not saying that J3's shit, what I'm saying is J3's more like a skid mark—you don't know he's there, but when you notice, you'll be pissed as fuck!' before closing Round 2 calling Jay3 'a fraud, indoors talking reckless.'\n\nRound three brought the semi-final to a breathtaking climax. Jay3 poured everything into his final rounds ('check out the size of his ears, when I watched this guy's vid I was in tears... you ain't progressed one bit in about five years... Firedon visits the shittest barber... wet like SpongeBob... 30, dried out like a raisin!'). Firedon answered with ruthless veteran authority—wheeling up 'your nan looks like Pookie from New Jack / call me Wesley, I got Blade' and 'bang out all your chlamydia teeth,' before shutting the door with his final 16: 'Your mum cooks beans on toast for your Sunday dinner... you're more fried than Kentucky... you win against me, that's lucky—like Flawzz in Prizefighter 6 vs Chucky! Anybody right now thinks he's winning? Cool, pigs must produce chicken!' Firedon took the official decision to advance to the Classic Prizefighter 8 Grand Final against Psolja.",
+    "Filmed by Playback Visuals on DJ Big Mikee's Silk City Radio show, the Classic Prizefighter 8 (2015) Final between battle-hardened Birmingham veteran Firedon and gritty Yardley contender Jay3 (fresh off beating Kraftz in the opening round) delivered pure grime warfare from first bar to last—leaving DJ Big Mikee declaring at the close: 'Wow, that has gotta go down as one of the best clashes, trust me!'\n\nRound one exploded immediately. Firedon opened menacingly ('I'm the warmonger... creating more slumpers'), while Jay3 showed brief respect ('I ain't gonna lie bruv, I respect you, but it's business') before tearing straight into Firedon's catalogue ('old-timer... I'm a real grime MC, you do funky house and dance around on dead tunes!'). Firedon answered with back-to-back studio reloads—first 'I'll extinguish your top man... his mouth is like waves on the ocean 'cause it's always catching semen,' and then 'seen your mum in Tesco trying to buy milk with the Metro... grandma looks like Razor!' Jay3 refused to blink, closing Round 1 with raw autobiographical grit ('I've been to the bottom, lived in a bottomless trash chute... half your fanbase gassed you!') that earned an organic round of applause from the entire studio crew.\n\nRound two escalated into a reload clinic. Firedon immediately triggered another roaring wheel-up ('told your mum that my dick is the wave, now she's begging to surf it... Persil, Kleenex, cleavage!') while eyeing the championship hardware ('I want three trophies—something for my mum to put up on the mantelpiece!'). Jay3 hit back sharply ('funky house sell-out... stop singing in tune, you're not Drake, bruv') before detonating a loud Round 2 reload of his own ('he talks about blades and shotguns, ain't got one... right now I'm gonna do what I did to Kraftz!'). Unfazed, Firedon dropped one of the coldest crowd-pleasers of the entire clash, exposing Jay3's phone and dismissing him in one breath: 'Enough of the gimmicks J—just take your phone, go over there by the stairs, bin it! Not saying that J3's shit, what I'm saying is J3's more like a skid mark—you don't know he's there, but when you notice, you'll be pissed as fuck!' before closing Round 2 calling Jay3 'a fraud, indoors talking reckless.'\n\nRound three brought the final to a breathtaking climax. Jay3 poured everything into his final rounds ('check out the size of his ears, when I watched this guy's vid I was in tears... you ain't progressed one bit in about five years... Firedon visits the shittest barber... wet like SpongeBob... 30, dried out like a raisin!'). Firedon answered with ruthless veteran authority—wheeling up 'your nan looks like Pookie from New Jack / call me Wesley, I got Blade' and 'bang out all your chlamydia teeth,' before shutting the door with his final 16: 'Your mum cooks beans on toast for your Sunday dinner... you're more fried than Kentucky... you win against me, that's lucky—like Flawzz in Prizefighter 6 vs Chucky! Anybody right now thinks he's winning? Cool, pigs must produce chicken!' Firedon took the official decision to claim Classic Prizefighter 8 honours.",
   performanceAnalysis: [
     {
       performer: "Firedon",
       overview:
-        "Firedon showcased every ounce of his veteran Midlands pedigree—combining surgical punchlines, relentless breath control, and five major studio reloads to edge out a ferocious challenge from Jay3 and punch his ticket to the Prizefighter 8 Final.",
+        "Firedon showcased every ounce of his veteran Midlands pedigree—combining surgical punchlines, relentless breath control, and five major studio reloads to edge out a ferocious challenge from Jay3 in the Prizefighter 8 Final.",
       lyricalThemes:
         "Extinguish / fire wordplay; Tesco / Metro newspaper & Razor; Persil / Kleenex & 'three trophies'; binning Jay3's phone & 'skid mark'; New Jack City / Wesley Blade; beans on toast & Prizefighter 6 callback.",
       keyTechnicalHighlights: [
@@ -17530,7 +17530,7 @@ prizefighterClashData["classic-prizefighter-8-2015-firedon-vs-jay3-semi-final"] 
         {
           title: "Round 3 'Flawzz vs Chucky' & 'Pigs Produce Chicken' Closer",
           description:
-            "Sealed one of Silk City Radio's greatest semi-finals with sharp Prizefighter lore and effortless wit.",
+            "Sealed one of Silk City Radio's greatest finals with sharp Prizefighter lore and effortless wit.",
         },
       ],
     },
@@ -17770,7 +17770,7 @@ prizefighterClashData["classic-prizefighter-8-2015-firedon-vs-jay3-semi-final"] 
     "During Firedon's Round 2 reload, he openly declared 'I want three trophies—something for my mum to put up on the mantelpiece!'",
   ],
   postBattleContext:
-    "With this classic semi-final victory, Firedon officially booked his place in the Classic Prizefighter 8 Grand Final against Leeds contender Psolja.",
+    "With this classic victory, Firedon claimed Classic Prizefighter 8 honours in one of DJ Big Mikee's all-time favourite Silk City Radio clashes.",
 };
 
 prizefighterClashData["classic-prizefighter-8-2015-hoops-vs-psolja-opening-round"] = {
@@ -30249,4 +30249,734 @@ prizefighterClashData["flowen-vs-7wxve"] = {
   ],
   postBattleContext:
     "This heated [WARZONE] grudge clash set the stage for both MCs' later runs in Ozone Prizefighter Season 6, where Flowen and 7wxve met again in the Grand Final.",
+};
+
+prizefighterClashData["lz-vs-hatcha-rematch"] = {
+  winner: "LZ",
+  resultSource: "official",
+  score: "Official Tournament Advancement (LZ advanced to Prizefighter 1 Semi-Final vs Gritz)",
+  host: "DJ Big Mikee (Silk City Radio)",
+  judgementSummary: {
+    verdict: "LZ wins (Official Prizefighter 1 Rematch Advancement)",
+    summary:
+      "In the fiercely awaited Classic Prizefighter 1 (2013) Opening-Round Rematch on DJ Big Mikee's Silk City Radio show (filmed by Ash on Cam), Newborns MC LZ settled the score against B31's Hatcha to advance to the Semi-Finals against Gritz. Hatcha swung hard with aggressive street bars, several studio reloads, and ruthless comebacks ('wearing the same PTs for months / Songs of Praise on BBC One,' 'fish market in town / McDonald's ramp,' 'looking like Hare Krishna / not even Jimmy can fix that,' 'Versace / Harley / Vanilla Ice,' 'LZ in the graveyard with Sox,' and 'mum's a roadman walks around with a bally / not Dappy'), but LZ controlled the rematch from start to finish—racking up massive wheel-ups with 'ask Ash to bring the cam / Sub-Zero,' 'where's your P110? Never gonna get on JDZ / Hitman threatened to punch your teeth out, sat in your room and cried' (double reload), 'grime scene catfish / William Stevenson,' 'Claire from Steps / kids' playground dance-off,' 'baby mum in Northfield looks like Hagrid,' calling out Hatcha's late recycling live on air ('Recycling!'), and shutting down Hatcha's designer-clothes talk at the bell ('this ain't Gok Wan's fashion show!').",
+  },
+  clashSummary:
+    "Following their official draw in the first clash, Newborns MC LZ and B31's Hatcha returned to DJ Big Mikee's Silk City Radio studio (with Ash on Cam filming) for the Classic Prizefighter 1 (2013) Opening-Round Rematch to decide who would face Gritz in the Semi-Finals. Fuelled by genuine bad blood and nonstop studio banter, the rematch boiled over from first bar to last.\n\nRound one exploded immediately. LZ opened aggressively ('on the map like Daps... beaten up by your stepdad'), while Hatcha hit back mocking LZ's clothes ('wearing the same PTs for months... auditioned for Songs of Praise on BBC One'). LZ quickly seized control with an early reload ('Mikee cut the beat, ask Ash to bring the cam... see what your B.O. does / finish him like Sub-Zero!'), before Hatcha countered with gritty street comedy ('mum smells like the fish market in town / standing at the bottom of McDonald's ramp begging for £2'). LZ then detonated a huge double reload flipping Hatcha's first-clash P110 diss straight back in his face: 'Man try talk about my P110—tell me, where's your P110? They told you no! That's why you're never gonna get on JDZ... when Hitman threatened to punch your teeth out, you sat down in your room and cried—mum said go get the Lucozade, wouldn't go outside!' LZ followed straight up with another reload exposing Hatcha's government name ('Hatcha's the grime scene catfish—William Stevenson, an Asian guy called Billy!').\n\nRound two kept both MCs trading haymakers. LZ dropped slick name-play ('not Will.i.am / snake bars reptilian / skills Brazilian / grime scene Jimmy Savile'), before Hatcha earned back-to-back studio reloads of his own ('suck your mum, dad, sister—looking like Hare Krishna / not even Jimmy can fix that!' and 'Versace, Versace / riding my dick like a Harley / Vanilla Ice'). LZ answered straight back with two more booming wheel-ups: 'See the H in the neck, girl looks like Claire from Steps—got caught in the kids' playground with your vest and pants off for a dance-off!' and 'saw you with your baby mum in Northfield and she looks like Hagrid—bought some air freshener 'cause it smells like cat piss!' Hatcha fired back naming LZ's past moment ('LZ in the graveyard with Sox!'), while LZ hit straight back with 'you left your shoes at Hitman's!'\n\nRound three turned into pure Silk City chaos. LZ brought back his viral 'last time you were wearing jeggings!' reload and mocked Hatcha's outfit obsession, while Hatcha rallied with a reloaded 'your mum's a roadman, walks around with a bally / put your cap on, you're not Dappy!' and 'taxi driver wouldn't pay him a fiver / take me back to Lee Bank.' When Hatcha repeated his opening-round PTs verse late in the clash, LZ immediately shouted 'Recycling! Recycling!' live on mic and closed with his signature 'bald patch / Jimmy Savile / linked up Mayhem' haymaker. As DJ Big Mikee called time, Hatcha boasted about rolling in Armani after LZ called his Gucci fake—only for LZ to drop the mic with one last zinger: 'Hatcha, this ain't Gok Wan's fashion show!' LZ took the official rematch decision to advance to the Classic Prizefighter 1 Semi-Finals against Gritz.",
+  performanceAnalysis: [
+    {
+      performer: "LZ",
+      overview:
+        "LZ turned in a commanding rematch performance—out-reloading Hatcha across all three rounds, flipping Hatcha's first-clash P110 angle cleanly, exposing Hatcha's real name ('William Stevenson'), and catching Hatcha recycling bars live on air.",
+      lyricalThemes:
+        "'Ask Ash to bring the cam / Sub-Zero'; 'where's your P110? / JDZ / Hitman threatened to punch your teeth out / Lucozade' double reload; 'grime scene catfish / William Stevenson'; 'reptilian / Brazilian'; 'Claire from Steps'; 'Northfield / Hagrid'; 'left your shoes at Hitman's'; 'jeggings'; 'recycling!'; 'Gok Wan's fashion show.'",
+      keyTechnicalHighlights: [
+        {
+          title: "Round 1 'Where's Your P110 / Hitman' Double Reload",
+          description:
+            "Turned Hatcha's biggest weapon from Clash 1 completely against him to take early control of the rematch.",
+        },
+        {
+          title: "Live 'Recycling!' Callout & 'Gok Wan's Fashion Show' Mic Drop",
+          description:
+            "Showed sharp live awareness exposing Hatcha's repeated bars and shutting down his designer-clothes banter.",
+        },
+      ],
+    },
+    {
+      performer: "Hatcha",
+      overview:
+        "B31's Hatcha refused to go quietly—landing loud Round 2 & Round 3 studio reloads ('Hare Krishna / Jimmy can't fix that,' 'Versace / Harley,' and 'mum's a roadman with a bally / not Dappy') and keeping the studio boiling from start to finish.",
+      lyricalThemes:
+        "'Same PTs for months / Songs of Praise'; 'fish market / McDonald's ramp'; 'Hare Krishna / not even Jimmy can fix that'; 'Versace / Harley / Vanilla Ice'; 'begging off Pressure and Sox'; 'LZ in the graveyard with Sox'; 'mum's a roadman with a bally / not Dappy'; 'Lee Bank / taxi driver'; Armani vs fake Gucci.",
+      keyTechnicalHighlights: [
+        {
+          title: "Round 2 'Hare Krishna' & 'Versace / Harley' Back-to-Back Reloads",
+          description:
+            "Swung momentum back sharply in the middle stanza with crisp cadence and humour.",
+        },
+      ],
+    },
+  ],
+  notableBars: [
+    {
+      performer: "LZ",
+      theme: "Round 1 On the Map Like Daps / Stepdad",
+      bar: "I'm on the map like Daps—first clash you was under attack! You're not the top boy, you're the little white lad—got beaten up by your stepdad!",
+      explanation: "Opened the rematch aggressively referencing their first clash.",
+    },
+    {
+      performer: "LZ",
+      theme: "Round 1 Ask Ash to Bring the Cam / Sub-Zero Reload",
+      bar: "Mikee cut the beat, ask Ash to bring the cam—let me show everyone how a pedo looks! Everyone leaves when you enter the room, see what your B.O. does? Finish him like Sub-Zero!",
+      explanation: "Triggered his first booming studio reload of the rematch.",
+    },
+    {
+      performer: "LZ",
+      theme: "Round 1 Where's Your P110 / Never Get on JDZ Double Reload",
+      bar: "Man try talk about my P110—tell me, where's your P110?! You tried to holler for the P110, they told you no! That's why you're never gonna get on JDZ!",
+      explanation: "Flipped Hatcha's best Clash 1 angle right back in his face for a massive double reload.",
+    },
+    {
+      performer: "LZ",
+      theme: "Round 1 Hitman Threatened to Punch Your Teeth Out / Lucozade",
+      bar: "When Hitman threatened to punch your teeth out, you sat down in your room and cried! When your mum said go to the shop and get the Lucozade, you wouldn't go outside!",
+      explanation: "Savage Birmingham street receipt that kept the studio howling.",
+    },
+    {
+      performer: "LZ",
+      theme: "Round 1 Grime Scene Catfish / William Stevenson Reload",
+      bar: "Hatcha's the grime scene catfish—William Stevenson, that's your name right?! An Asian guy called Billy! Find his name on the sex offenders blacklist!",
+      explanation: "Exposed Hatcha's government name for another loud Round 1 reload.",
+    },
+    {
+      performer: "LZ",
+      theme: "Round 2 Not Will.i.am / Reptilian / Brazilian",
+      bar: "You're not Will.i.am, you're not a baller—you snake bars, reptilian! I'm on the ball, got the skills Brazilian—if this clash was in terms of spray, you'd be bronze, I'd be one million!",
+      explanation: "Crisp multi-syllabic wordplay opening Round 2.",
+    },
+    {
+      performer: "LZ",
+      theme: "Round 2 Claire from Steps & Playground Dance-Off Reload",
+      bar: "See the H in the neck done—your girl looks like Claire from Steps done! Got caught in the kids' playground with your vest and pants off, said you're there for the dance-off!",
+      explanation: "Hilarious callback to his Clash 1 'H from Steps' reload.",
+    },
+    {
+      performer: "LZ",
+      theme: "Round 2 Baby Mum in Northfield Looks Like Hagrid Reload",
+      bar: "I saw the state of your mum, why would anyone bash it? Saw you with your baby mum in Northfield and she looks like Hagrid! Bought some air freshener 'cause it smells like cat piss!",
+      explanation: "Explosive Round 2 studio wheel-up.",
+    },
+    {
+      performer: "LZ",
+      theme: "Round 2 Left Your Shoes at Hitman's",
+      bar: "Ding dong—you left your shoes at Hitman's! Need some food in the system 'cause you're walking around like a stick man!",
+      explanation: "Quick, punchy local receipt mid-clash.",
+    },
+    {
+      performer: "LZ",
+      theme: "Round 3 Last Time Wearing Jeggings Reload",
+      bar: "28 no job, he's so sad—wears thongs and a bra to a clash! Last time you were wearing jeggings, so no wonder a man got gassed!",
+      explanation: "Callback to their Clash 1 trousers argument earning another loud wheel-up.",
+    },
+    {
+      performer: "LZ",
+      theme: "Round 3 Private Twitter & Jeremy Kyle Lie Test",
+      bar: "Hollering underage kids for BBM pics of their privates—saw your mum on Jeremy Kyle doing a lie test!",
+      explanation: "Classic 2013 UK grime references keeping Round 3 relentless.",
+    },
+    {
+      performer: "LZ",
+      theme: "Round 3 Tramp on Payday & Big Issue",
+      bar: "I don't recognise you like a tramp on payday—you look like you sell the Big Issue!",
+      explanation: "Sharp punchlines riding the beat smoothly.",
+    },
+    {
+      performer: "LZ",
+      theme: "Round 3 Headlines vs Headlice & Marvin's Room",
+      bar: "Started from the bottom and you stayed there—I make headlines, you look like you got headlice! Left your girl in Marvin's Room!",
+      explanation: "Brought back his cleanest Drake wordplay for the rematch crowd.",
+    },
+    {
+      performer: "LZ",
+      theme: "Round 3 Live 'Recycling!' Callout",
+      bar: "Recycling! Recycling! You already spat that PTs bar in Round 1!",
+      explanation: "Caught Hatcha repeating his opening verse live on mic to swing the judges decisively.",
+    },
+    {
+      performer: "LZ",
+      theme: "Post-Clash Gok Wan's Fashion Show Closer",
+      bar: "Hatcha, this ain't fucking Gok Wan's fashion show! Every clash you come here talking about what clothes you're wearing!",
+      explanation: "Iconic closing mic drop shutting down Hatcha's Armani/Gucci flex.",
+    },
+    {
+      performer: "Hatcha",
+      theme: "Round 1 Same PTs for Months / Songs of Praise",
+      bar: "You've been wearing the same PTs for months, ain't got no Air Max in your drum—auditioned for Songs of Praise on BBC One!",
+      explanation: "Opened the rematch with sharp wardrobe and TV comedy.",
+    },
+    {
+      performer: "Hatcha",
+      theme: "Round 1 Fish Market & McDonald's Ramp",
+      bar: "Your mum smells like the fish market in town—standing at the bottom of the McDonald's ramp begging off everybody for £2!",
+      explanation: "Classic Birmingham city-centre imagery firing back in Round 1.",
+    },
+    {
+      performer: "Hatcha",
+      theme: "Round 1 Billy Born Addicted to Smack",
+      bar: "Billy was born addicted to smack—his mum was a heroin dealer, dad's on crack! LZ in the place looking sweaty and fat!",
+      explanation: "Aggressive direct response matching LZ's intensity.",
+    },
+    {
+      performer: "Hatcha",
+      theme: "Round 1 Ring Me a Taxi",
+      bar: "Your dad's German, your mum's an Iraqi—ring me a taxi!",
+      explanation: "Blunt, confrontational Round 1 banter.",
+    },
+    {
+      performer: "Hatcha",
+      theme: "Round 2 Hare Krishna / Not Even Jimmy Can Fix That Reload",
+      bar: "Suck your mum, your dad, your sister—got a big bag of dubs looking like Hare Krishna! Not even Jimmy can fix that!",
+      explanation: "Detonated a loud Round 2 studio wheel-up.",
+    },
+    {
+      performer: "Hatcha",
+      theme: "Round 2 Versace / Harley / Vanilla Ice Reload",
+      bar: "Versace, Versace, Versace—your mum was riding my dick like a Harley! Can't resurrect when you're already dead—Vanilla Ice!",
+      explanation: "Back-to-back Round 2 reload riding the beat cleanly.",
+    },
+    {
+      performer: "Hatcha",
+      theme: "Round 2 Stop Begging Off Pressure and Sox",
+      bar: "Run LZ down bare face, no mask—stop begging off Pressure and Sox! Ask Graham how he got slapped on road!",
+      explanation: "Continued his B31 local name-drop assault.",
+    },
+    {
+      performer: "Hatcha",
+      theme: "Round 2 HD Footage & 0.8 Draw",
+      bar: "LZ I've got your mum on HD footage—giving out shots for a 0.8 draw! Just wants a Jaykae tour!",
+      explanation: "Sharp Birmingham scene reference keeping Round 2 heated.",
+    },
+    {
+      performer: "Hatcha",
+      theme: "Round 2 Barack Obama & Osama",
+      bar: "Come to your yard with a gun and armour—I'll show you about Barack Obama, yeah you look like Osama!",
+      explanation: "High-tempo 140 BPM delivery.",
+    },
+    {
+      performer: "Hatcha",
+      theme: "Round 2 LZ in the Graveyard With Sox",
+      bar: "LZ forgets that we remember LZ in the graveyard with Sox!",
+      explanation: "Personal Birmingham studio callout firing straight back at LZ's Hitman bar.",
+    },
+    {
+      performer: "Hatcha",
+      theme: "Round 3 Wake Up You're Dreaming / Hitman Lips Bleeding",
+      bar: "Wake up, you're dreaming—late night me and your girl have been meeting! Hitman's gonna leave your lips bleeding!",
+      explanation: "Aggressive opening to the final stanza.",
+    },
+    {
+      performer: "Hatcha",
+      theme: "Round 3 Mum's a Roadman With a Bally / Not Dappy Reload",
+      bar: "Your mum's a roadman, she walks around with a bally! Put your cap on, you're not Dappy—shitting yourself, no nappy!",
+      explanation: "Scored a loud Round 3 reload with infectious grime comedy.",
+    },
+    {
+      performer: "Hatcha",
+      theme: "Round 3 Taxi Driver / Take Me Back to Lee Bank",
+      bar: "Your dad's a taxi driver—told you I won't pay him a fiver, take me back to Lee Bank!",
+      explanation: "Local Birmingham area drop landing cleanly.",
+    },
+    {
+      performer: "Hatcha",
+      theme: "Round 3 Rip You Like Predator",
+      bar: "LZ I'm gonna rip you like Predator—Hatcha's gonna bury ya, put your face in a pit bull terrier!",
+      explanation: "Menacing late-round flow.",
+    },
+    {
+      performer: "Hatcha",
+      theme: "Post-Clash Rolled in Armani Closer",
+      bar: "This guy told me my Gucci was fake—so today man rolled in Armani!",
+      explanation: "Sparked the hilarious closing fashion exchange with LZ right as Big Mikee called time.",
+    },
+  ],
+  oddMoments: [
+    "Late in Round 3, Hatcha started repeating his Round 1 'wearing the same PTs for months' verse—and LZ immediately yelled 'Recycling! Recycling!' live on mic.",
+    "At the very end of the clash, Hatcha started flexing his Armani outfit because LZ had called his Gucci fake, prompting LZ to shout: 'Hatcha, this ain't Gok Wan's fashion show!'",
+  ],
+  coolMoments: [
+    "LZ flipping Hatcha's Clash 1 P110 bar right back at him ('tell me, where's your P110? Never gonna get on JDZ / Hitman / Lucozade') for a huge Round 1 double reload.",
+    "LZ's Round 2 'baby mum in Northfield looks like Hagrid' and 'Claire from Steps' reloads.",
+    "Hatcha's Round 2 'Hare Krishna / Versace' back-to-back reloads and Round 3 'mum's a roadman walks around with a bally.'",
+  ],
+  postBattleContext:
+    "With this official rematch victory, LZ advanced to the Classic Prizefighter 1 Semi-Finals against Gritz, while both MCs returned on Finals Day for the 8-MC Royal Rumble.",
+};
+
+prizefighterClashData["grhymz-vs-shelton"] = {
+  winner: "Shelton",
+  resultSource: "official",
+  score: "Official Judges' Decision (Shelton advanced to Season 2 Semi-Final vs 7wxve)",
+  host: "DJ Big Mikee (Ozone Media / Birmingham Sounds Radio)",
+  judgementSummary: {
+    verdict: "Shelton wins (Official Judges' Decision — Ozone Prizefighter Season 2 Opening Round)",
+    summary:
+      "In a fierce Midlands-vs-Blackpool opening-round clash from Ozone Prizefighter Season 2 (2024) on Ozone Media, Blackpool's Shelton edged Birmingham's Grhymz via official judges' review (announced the following week under Big Mikee's classic review format) to advance to the Semi-Finals against 7wxve. Grhymz brought venomous personal bars and huge studio reloads ('first name's Liam / bullied by your stepdad,' 'send you back to your seaside city / Mandy looks like Miss Piggy / I never got spun by RGG!,' his massive 'heard you got fucked, robbed, boxed by Afghan Dan!' reload, 'Uncle Paris / PTSD,' and 'GoPro / smelling like a hobo / Eskimo'), but Shelton's towering projection, relentless comedy, and nuclear Round 2 & 3 reloads ('XL Bully putting you down / lose your PIP,' 'Brumtown Chris Brown,' his double-reloaded 'bugs in his bedroom infesting / my name's Grhymz I'm a Rasta, got caught nicking in Asda, police car Vauxhall Astra, smoke Black Mamba,' 'it's 2024 and this dickhead's got slits in his eyebrow / Grhymz or Creams,' 'drip's off Vinted / transvestites ringing him,' 'ducked out the Rumble / Mr Tumble,' and 'S-H-E-L-T-O-N / got spun by RGG') booked his semi-final slot.",
+  },
+  clashSummary:
+    "Ozone Prizefighter Season 2 (2024) opened with a wild Birmingham-vs-Blackpool collision as local contender Grhymz clashed with Blackpool's self-proclaimed grime king Shelton inside the Birmingham Sounds Radio booth. With DJ Big Mikee switching back to the classic Prizefighter review format (letting judges watch the footage back and announce the decision the following week to avoid live controversy), both MCs left everything on the mic across three blistering rounds.\n\nRound one exploded immediately. Shelton came out swinging at full volume ('came to Brumtown to dump on this dumb clown... think you're an XL Bully, so I'm putting you down... lazy prick, you don't work 'cause you'll lose your PIP... Ford Ka vs Subaru whip / Vladimir Putin's kids!'). Grhymz fired straight back with personal Blackpool research ('first name's Liam... bullied by your stepdad... even your own daughters don't like you'), before Shelton scored an early reload ('killer man kick, killer antics—kill everybody in the house where he lives!'). Grhymz hit back hard with his own loud wheel-up ('six-foot king show no pity—send you back to your seaside city! Your mum Mandy looks like Miss Piggy—I never got spun by RGG!'). Shelton answered ('you look like a Brumtown Chris Brown—rimmed out, watch him limp out!'), before Grhymz detonated one of the funniest reloads of Season 2: 'Heard you got fucked by Afghan Dan, heard you got robbed by Afghan Dan, heard you got boxed by Afghan Dan!' drawing huge studio laughs ('man's from Blackpool, gotta mention Afghan Dan!').\n\nRound two belonged emphatically to Shelton. After Grhymz came out dark ('kidnapped two of your daughters / Nicole and Mandy'), Shelton tore the booth down with a massive double reload combining shock comedy and an unforgettable Grhymz impression: 'Grhymz is a junkie—got bugs in his bedroom infesting... my name's Grhymz, I'm a Rasta, got caught nicking in Asda, in a police car Vauxhall Astra, red pen I'm a gangster—Grhymz, I look grim 'cause I smoke Black Mamba!' Grhymz countered with a rapid 'know for a fact' scheme, only for Shelton to detonate another roaring wheel-up roasting Grhymz's face and name: 'Total Wipeout—it's 2024 and this dickhead's got slits in his eyebrow! Talk about teeth, yours are yellow and crooked... nobody knew if it was Grhymz or Creams—he eats dog food straight out of a tin!'\n\nRound three sealed Shelton's semi-final berth. Shelton wheeled up again mocking Grhymz's wardrobe ('Blackpool beatdown—robs meal deals, thinks his drip's minted, it's off Vinted! Grhymz has got transvestites ringing him!'), exposed his past Prizefighter record ('ducked out the Rumble / chicks on Bumble / hand-signing Mr Tumble'), and flipped Grhymz's own spelling gimmick right back at him ('try that G-R-H-Y-M-Z flow with me? S-H-E-L-T-O-N—he got spun by R-G-G!'). Grhymz rallied fiercely ('who the fuck is Paris? / PTSD / Liam don't panic,' 'looking down whilst wearing a GoPro / smelling like a hobo / Eskimo,' and 'fuck all the hype about Blxtz and Shelton—ZK can wait in line, them two trophies are mine / mutton and rice!'). Big Mikee hailed it as 'mad levels—a sick clash!' and after judges reviewed the tape, Blackpool's Shelton took the official decision to advance to the Season 2 Semi-Final against 7wxve.",
+  performanceAnalysis: [
+    {
+      performer: "Shelton",
+      overview:
+        "Blackpool's Shelton brought huge vocal presence, hilarious Birmingham-targeted comedy, and four massive reloads—especially his Round 2 'nicking in Asda / Vauxhall Astra / Black Mamba' double reload and 'slits in his eyebrow in 2024' roast—to advance cleanly.",
+      lyricalThemes:
+        "Blackpool Grime King; 'XL Bully / lose your PIP'; 'killer antics' reload; 'Brumtown Chris Brown'; 'bugs in his bedroom / nicking in Asda / Vauxhall Astra / Black Mamba' double reload; 'slits in his eyebrow in 2024 / Grhymz or Creams' reload; 'drip's off Vinted / transvestites' reload; 'Mr Tumble'; 'S-H-E-L-T-O-N / spun by RGG.'",
+      keyTechnicalHighlights: [
+        {
+          title: "Round 2 'Nicking in Asda / Black Mamba' Double Reload",
+          description:
+            "Delivered a hilarious, rhythmic Grhymz impression that swung the entire clash in Blackpool's favour.",
+        },
+        {
+          title: "Round 2 'Slits in His Eyebrow in 2024' & Round 3 'Off Vinted' Reloads",
+          description:
+            "Kept the studio roaring with sharp, modern visual roasts and clean spelling flips.",
+        },
+      ],
+    },
+    {
+      performer: "Grhymz",
+      overview:
+        "Birmingham's Grhymz gave Shelton a ferocious battle—bringing deep Blackpool research (Liam, Mandy, Nicole, Afghan Dan, Pleasure Beach) and detonating the clash's funniest regional reload ('boxed by Afghan Dan!') before falling just short on the judges' review.",
+      lyricalThemes:
+        "'First name's Liam / bullied by your stepdad'; 'seaside city / Mandy looks like Miss Piggy / never got spun by RGG' reload; 'fucked, robbed, boxed by Afghan Dan!' reload; 'know for a fact' scheme; 'Uncle Paris / PTSD'; 'GoPro / hobo / Eskimo'; calling out Blxtz, Shelton & ZK.",
+      keyTechnicalHighlights: [
+        {
+          title: "Round 1 'Afghan Dan' Reload",
+          description:
+            "Weaponised Blackpool's most famous grime meme for an instant studio eruption.",
+        },
+      ],
+    },
+  ],
+  notableBars: [
+    {
+      performer: "Shelton",
+      theme: "Round 1 XL Bully & Lose Your PIP",
+      bar: "Came to Brumtown to dump on this dumb clown—think you're an XL Bully, so I'm putting you down! Lazy prick, you don't work 'cause you'll lose your PIP!",
+      explanation: "Opened Round 1 with booming Blackpool confidence and timely 2024 UK comedy.",
+    },
+    {
+      performer: "Shelton",
+      theme: "Round 1 Ford Ka vs Subaru & Vladimir Putin's Kids",
+      bar: "You're like a Ford Ka, I'm a Subaru whip—kill him off quick on voodoo shit, evil like Vladimir Putin's kids!",
+      explanation: "High-tempo opener establishing strong vocal presence.",
+    },
+    {
+      performer: "Shelton",
+      theme: "Round 1 Killer Man Kick / Killer Antics Reload",
+      bar: "I'll kill a man quick with a killer man kick, killer antics—kill his marj, kill his aunties, kill everybody in the house where he lives!",
+      explanation: "Triggered Shelton's first studio reload in Round 1.",
+    },
+    {
+      performer: "Shelton",
+      theme: "Round 1 Brumtown Chris Brown & Watch Him Limp Out",
+      bar: "Get off your high horse, dismount—you look like a Brumtown Chris Brown! Get chinned out, never rimmed out—I'll dead-leg him and watch him limp out!",
+      explanation: "Sharp lookalike and multi-syllabic pocket answering Grhymz's reload.",
+    },
+    {
+      performer: "Shelton",
+      theme: "Round 2 Bugs in His Bedroom Infesting Double Reload",
+      bar: "Grhymz is a junkie—got bugs in his bedroom infesting, fingered his sis on the incest ting! Went to pen on the nonce's wing!",
+      explanation: "Launched the biggest double reload of the clash in Round 2.",
+    },
+    {
+      performer: "Shelton",
+      theme: "Round 2 My Name's Grhymz, Nicking in Asda / Vauxhall Astra",
+      bar: "My name's Grhymz, I'm a Rasta—got caught nicking in Asda! I was in a police car, Vauxhall Astra—and a red pen, I'm a gangster!",
+      explanation: "Hilarious, dead-on character impression that brought the whole BSR booth down.",
+    },
+    {
+      performer: "Shelton",
+      theme: "Round 2 Look Grim 'Cause I Smoke Black Mamba",
+      bar: "Getting smoked by Shelly like ganja—Grhymz, I look grim 'cause I smoke Black Mamba!",
+      explanation: "Capped his double-reloaded Round 2 verse with a killer name-flip.",
+    },
+    {
+      performer: "Shelton",
+      theme: "Round 2 Slits in His Eyebrow in 2024 Reload",
+      bar: "Total Wipeout—it's 2024 and this dickhead's got slits in his eyebrow! Needs a reality check, tell him sign out!",
+      explanation: "Explosive visual roast earning another loud Round 2 reload.",
+    },
+    {
+      performer: "Shelton",
+      theme: "Round 2 Yellow Crooked Teeth & Spraying Lynx",
+      bar: "Talk about teeth, yours are yellow and crooked, dirty muppet! I can smell it from here, he stinks—trying to cover it, see him outside spraying Lynx!",
+      explanation: "Relentless personal comedy piling on the pressure.",
+    },
+    {
+      performer: "Shelton",
+      theme: "Round 2 Grhymz or Creams / Dog Food Out a Tin",
+      bar: "Breath needs mints, stench on your gums from smoking dimps—nobody knew if it was Grhymz or Creams, he eats dog food straight out of a tin!",
+      explanation: "Clever Season 2 nickname jab closing Round 2 strongly.",
+    },
+    {
+      performer: "Shelton",
+      theme: "Round 3 Blackpool Beatdown & Drip's Off Vinted",
+      bar: "He'll get the Blackpool beatdown—robs meal deals, ain't got P's to eat out! Thinks his drip's minted, but it's off Vinted!",
+      explanation: "Sharp modern fashion roast opening Round 3.",
+    },
+    {
+      performer: "Shelton",
+      theme: "Round 3 Transvestites Ringing Him Reload",
+      bar: "Grhymz has got transvestites ringing him—it's only chicks with dicks that are into him!",
+      explanation: "Triggered another roaring Round 3 studio wheel-up.",
+    },
+    {
+      performer: "Shelton",
+      theme: "Round 3 Ducked Out the Rumble / Mr Tumble",
+      bar: "He was the guy who ducked out the Rumble—after this clash he best stay for the Rumble! Chicks on Bumble, remind me of hand-signing Mr Tumble!",
+      explanation: "Hilarious CBeebies lookalike combined with Prizefighter history.",
+    },
+    {
+      performer: "Shelton",
+      theme: "Round 3 Overdose / Comatose / Basic Lyrics",
+      bar: "I pray you don't die from an overdose—hospital bedside, comatose! Coming with them basic lyrics and watered flows!",
+      explanation: "Heavy, commanding cadence late in Round 3.",
+    },
+    {
+      performer: "Shelton",
+      theme: "Round 3 S-H-E-L-T-O-N / Spun by R-G-G Closer",
+      bar: "Try that G-R-H-Y-M-Z flow with me? I can do it too fam, don't think it's unique: S-H-E-L-T-O-N, I'm a lyrical G—he got spun by R-G-G!",
+      explanation: "Clinical spelling flip sealing Shelton's official judges' decision.",
+    },
+    {
+      performer: "Grhymz",
+      theme: "Round 1 First Name's Liam & Daughters Don't Like You",
+      bar: "It's Shelton—look, your first name's Liam! Bullied by your stepdad, slapped from the AM till the PM—even your own daughters don't like you, that's why you can't see 'em!",
+      explanation: "Opened Round 1 with ruthless personal Blackpool receipts.",
+    },
+    {
+      performer: "Grhymz",
+      theme: "Round 1 Six-Foot King / Seaside City Reload",
+      bar: "Six-foot king shall show no pity—why do you look like a homeless nitty? Walk on road and beg for a ciggy, I'll send you back to your seaside city!",
+      explanation: "Detonated a loud Round 1 studio reload.",
+    },
+    {
+      performer: "Grhymz",
+      theme: "Round 1 Mandy Looks Like Miss Piggy & Never Spun by RGG",
+      bar: "Your mum Mandy looks like Miss Piggy—you had to mention RGG, but I never got spun by RGG!",
+      explanation: "Immediate on-air defence of his RGG record.",
+    },
+    {
+      performer: "Grhymz",
+      theme: "Round 1 Don't Grunt Like a Badger",
+      bar: "Liam, don't shout and please don't grunt like a badger—little small yute, I'm a big tall lad!",
+      explanation: "Set up his biggest reload of the clash mocking Shelton's voice and height.",
+    },
+    {
+      performer: "Grhymz",
+      theme: "Round 1 Boxed by Afghan Dan Reload",
+      bar: "Heard you got fucked by Afghan Dan, heard you got robbed by Afghan Dan, heard you got boxed by Afghan Dan! One punch to your face made you cry and you ran!",
+      explanation: "The funniest regional reload of Season 2—drawing instant laughs across the booth.",
+    },
+    {
+      performer: "Grhymz",
+      theme: "Round 2 Fuck Blackpool Grime",
+      bar: "Wave this pistol and say fuck Blackpool grime—on Prizefighter I'm going in sick!",
+      explanation: "High-energy aggression opening Round 2.",
+    },
+    {
+      performer: "Grhymz",
+      theme: "Round 2 Nicole & Mandy",
+      bar: "Nicole's been begging to climb this dick—Mandy wants to whine off her hips!",
+      explanation: "Continued his personal Blackpool family angle.",
+    },
+    {
+      performer: "Grhymz",
+      theme: "Round 2 Know for a Fact Barrage",
+      bar: "I know for a fact it's true what I said—I know for a fact that your yard is a mess, and I know for a fact now you're feeling stressed!",
+      explanation: "Signature rhythmic Grhymz cadence answering Shelton's double reload.",
+    },
+    {
+      performer: "Grhymz",
+      theme: "Round 3 Who the Fuck Is Paris / Uncle Paris",
+      bar: "Yo Mr Shelton, I don't have a clue who the fuck is Paris—heard your mum got fucked in Paris, heard you got touched by your Uncle Paris!",
+      explanation: "Dark, punchy wordplay opening Round 3.",
+    },
+    {
+      performer: "Grhymz",
+      theme: "Round 3 PTSD / Liam Don't Panic",
+      bar: "PTSD memories kicking in rapid—still hear whispers, Liam don't panic! Full of white noise like the TV static!",
+      explanation: "Crisp multi-syllabic pocket mid-Round 3.",
+    },
+    {
+      performer: "Grhymz",
+      theme: "Round 3 Wearing a GoPro & Smelling Like a Hobo",
+      bar: "I'm looking down whilst wearing a GoPro—he's laughing at his own jokes, chatting to the po-po! Smell like B.O., smelling like a hobo!",
+      explanation: "Sharp height and hygiene comedy.",
+    },
+    {
+      performer: "Grhymz",
+      theme: "Round 3 Green Toes & Eskimo",
+      bar: "Watch his feet, he's got green toes—it's like every MC's lending him flows! Get your own, you ain't cold like me, I'm an Eskimo!",
+      explanation: "Clean punchlines accusing Shelton of biting styles.",
+    },
+    {
+      performer: "Grhymz",
+      theme: "Round 3 Fuck Blxtz, Shelton & ZK Wait in Line",
+      bar: "Fuck all the hype about Blxtz and Shelton—ZK you can just wait in line! None of these men can make it to the finals, them two trophies are mine!",
+      explanation: "Bold Season 2 roster callout firing up the booth.",
+    },
+    {
+      performer: "Grhymz",
+      theme: "Round 3 Linking Up Liam on Pleasure Beach",
+      bar: "7wxve begging for a bill's not fine—linking up Liam on Pleasure Beach right on Mandy!",
+      explanation: "Spot-on Blackpool Pleasure Beach reference.",
+    },
+    {
+      performer: "Grhymz",
+      theme: "Round 3 Mutton and Rice Closer",
+      bar: "I said that I'm nice—and I told them to call me mutton and rice!",
+      explanation: "Playful closing punchline drawing 'Mad levels!' praise from DJ Big Mikee.",
+    },
+  ],
+  oddMoments: [
+    "After Grhymz's Round 1 'boxed by Afghan Dan' reload, the studio cracked up laughing: 'Man's from Blackpool, gotta mention Afghan Dan!'",
+    "At the end of the clash, DJ Big Mikee announced he was returning to the classic Prizefighter judging system—letting the judges watch the video back and announce the breakdown the following week to avoid live controversy.",
+  ],
+  coolMoments: [
+    "Shelton's Round 2 double reload ('my name's Grhymz, I'm a Rasta, got caught nicking in Asda, police car Vauxhall Astra, smoke Black Mamba!').",
+    "Grhymz's Round 1 'heard you got fucked, robbed, boxed by Afghan Dan!' reload.",
+    "Shelton's Round 2 'it's 2024 and this dickhead's got slits in his eyebrow' and Round 3 'drip's off Vinted / S-H-E-L-T-O-N.'",
+  ],
+  postBattleContext:
+    "Following the judges' video review, Blackpool's Shelton was awarded the official win to advance to the Ozone Prizefighter Season 2 Semi-Final against 7wxve, while Grhymz returned on Finals Day for the 5-MC Royal Rumble (and later clashed Big Smokez in the BSR Grudge Match).",
+};
+
+prizefighterClashData["kannan-vs-izzie-gibbz"] = {
+  winner: "Izzie Gibbz",
+  resultSource: "lota",
+  score: "LOTA Editorial Verdict (Unjudged Classic Prizefighter DVD Clash)",
+  host: "DJ Big Mikee (Grime Prizefighter DVD)",
+  judgementSummary: {
+    verdict: "Izzie Gibbz edges Kannan (LOTA Editorial Verdict — Unjudged DVD Clash)",
+    summary:
+      "Billed as 'Invasion Alert vs Scum Fam,' this ferocious, deeply personal Classic Prizefighter DVD clash between Northampton's Izzie Gibbs and Birmingham's Kannan lived up to every ounce of its hype ('Sticky, massive clash, trust me!'). Kannan brought relentless, venomous grit and landed some of the hardest body blows Izzie ever faced ('send on Grime Report looking like a cosmonaut,' 'why the fuck you buy those Nike gloves?,' 'puts a fag in his mouth, he ain't smoking a Benson' reload, 'bottom lip like Joe Black, guess that's why your name is Linton,' his roaring 'did a Fire in the Booth, offbeat for like 15 minutes!' reload, 'beat Sox for the biggest crackhead award,' 'gets paid for writing words, bang him he'll give you a sentence for free,' and 'LDP come and change his nappy'). However, Izzie Gibbs edges the LOTA editorial verdict with sharper punchlines, devastating scene receipts, and explosive studio presence—landing 'made three bags off Reload, you haven't moved three packs on the road,' 'face like D2, lips like Villain,' 'AK told me about your DM begging for a feature,' 'in the trap—just an excuse to wear the same clothes,' 'had a verse on Black Bin Bag, never black-bin-bagged no one,' and his brutal instant comeback to Kannan's Fire in the Booth angle ('where's yours fam? You'll get one when your hairline grows back!').",
+  },
+  clashSummary:
+    "One of the headline wars of the Classic Prizefighter DVD collection, 'Invasion Alert vs Scum Fam' pitted Northampton heavyweight Izzie Gibbs against Birmingham's Kannan in a tense, nose-to-nose clash hosted by DJ Big Mikee. With genuine personal friction, scene politics, and crew pride on the line, both MCs unloaded three blistering rounds.\n\nRound one ignited immediately. Izzie Gibbs came out flexing his breakthrough anthem and roasting Kannan's catalogue ('I made three bags off \"Reload\"—you haven't moved three packs on the road! You're the only Kannan that doesn't make the .45 fly... I know why you got signed to Invasion: face like D2, lips like Villain!'), before dropping a sharp behind-the-scenes receipt ('AK told me about your DM—\"AK follow me, can I please get a feature?\"'). Kannan fired straight back with pure Birmingham venom, mocking Izzie's Grime Report appearance ('looking like a cosmonaut... Izzie Gibbs ain't never done no shooting, why the fuck you buy those Nike gloves?') and earning a loud studio reload ('I know Izzy's a chi-chi, so when he puts a fag in his mouth, he ain't smoking a Benson!') before targeting Izzie's real name and label ('Israel... bottom lip like Joe Black, guess that's why your name is Linton... Dice Recordings!').\n\nRound two escalated into non-stop haymakers. Izzie tore into Kannan's street claims and clash record with surgical humour ('Kannan told me he was in the trap—just an excuse to wear the same clothes!... You've lost every single clash you had—yeah you had a verse on \"Black Bin Bag,\" but you never black-bin-bagged no one!'). When Kannan mocked Izzie's Fire in the Booth ('that weren't fire, did someone turn the hose on?'), Izzie immediately fired back with one of the sharpest comebacks of the DVD: 'About Fire in the Booth—now where's yours fam? You'll get one when your hairline grows back!' Kannan kept swinging hard, mocking Izzie's tone and yelling over interruptions ('stop talking when I'm spitting fam! ... I guess you peaked too early 'cause you weren't ready for your Fire in the Booth!').\n\nRound three turned into an all-out war of attrition. Kannan detonated his loudest reload of the entire clash tearing into Izzie's BBC 1Xtra session ('did a Fire in the Booth, got one bag of hate—offbeat for like 15 minutes! Big up you for your Invasion achievement—beat Sox for the biggest crackhead award!'), before switching into gritty real talk ('90% of the week you're in studio—what do you know about homeless starving? Said he gets paid for writing words, bang him he'll give you a sentence for free!'). Izzie refused to flinch, reclaiming his Fire in the Booth pride ('word on the road is a Fire in the Booth—I'm still inspiring the youth... up in her mind like jet lag... more heat than Cancun!'), before Kannan closed with one final comedic blitz ('keeps saying he got pepper, you must have got salt... got grounded for drinking the milk from the bowl... LDP come and change his nappy!'). With no official judges on the DVD, LOTA awards a razor-thin editorial edge to Izzie Gibbs for the cleaner, funnier, more memorable quotables across a bona fide grime classic.",
+  performanceAnalysis: [
+    {
+      performer: "Izzie Gibbz",
+      overview:
+        "Northampton's Izzie Gibbs brought star power, ruthless comedic timing, and devastating scene receipts—weaponising his 'Reload' earnings, AK's DMs, Kannan's 'Black Bin Bag' verse, and his hairline comeback to edge one of the toughest battles of his career.",
+      lyricalThemes:
+        "'Three bags off Reload'; 'only Kannan that doesn't make the .45 fly'; 'face like D2, lips like Villain'; AK feature DM receipt; 'in the trap—excuse to wear the same clothes'; 'never black-bin-bagged no one'; 'get a Fire in the Booth when your hairline grows back'; 'inspiring the youth / jet lag / Cancun.'",
+      keyTechnicalHighlights: [
+        {
+          title: "Round 1 'Reload' Opener & AK DM Receipt",
+          description:
+            "Established immediate status separation with sharp career flexes and personal behind-the-scenes bars.",
+        },
+        {
+          title: "Round 2 'Black Bin Bag' & 'When Your Hairline Grows Back' Counter",
+          description:
+            "Landed the clash's cleanest, most quotable comebacks right under heavy Birmingham fire.",
+        },
+      ],
+    },
+    {
+      performer: "Kannan",
+      overview:
+        "Representing Scum Fam and Birmingham, Kannan gave Izzie Gibbs arguably his hardest Prizefighter test—combining ferocious street conviction with ruthless comedy ('smoking a Benson' reload, 'offbeat for 15 minutes' Fire in the Booth reload, 'beat Sox for biggest crackhead award,' and 'sentence for free').",
+      lyricalThemes:
+        "'Grime Report cosmonaut / Nike gloves'; 'puts a fag in his mouth, not a Benson' reload; 'Israel / Joe Black / Linton'; 'Fire in the Booth offbeat for 15 minutes' reload; 'beat Sox for biggest crackhead award'; '90% of the week in studio / sentence for free'; 'pepper / salt'; 'LDP change his nappy.'",
+      keyTechnicalHighlights: [
+        {
+          title: "Round 3 'Fire in the Booth Offbeat 15 Minutes' Reload",
+          description:
+            "Detonated the loudest studio reaction of his performance attacking Izzie's biggest career milestone.",
+        },
+        {
+          title: "Round 3 'Sentence for Free' Real-Talk Scheme",
+          description:
+            "Blended authentic Birmingham street grit with razor-sharp double-meaning wordplay.",
+        },
+      ],
+    },
+  ],
+  notableBars: [
+    {
+      performer: "Izzie Gibbz",
+      theme: "Round 1 Three Bags Off 'Reload'",
+      bar: "Them boy there beg for a reload—I made three bags off 'Reload,' you haven't moved three packs on the road!",
+      explanation: "Opened the DVD clash flexing real music money over Kannan's street claims.",
+    },
+    {
+      performer: "Izzie Gibbz",
+      theme: "Round 1 Only Kannan That Doesn't Make the .45 Fly",
+      bar: "No Chip, but I'm from the school of rhyme—you're the only Kannan that doesn't make the .45 fly!",
+      explanation: "Crisp name-flip and grime homage landing early in Round 1.",
+    },
+    {
+      performer: "Izzie Gibbz",
+      theme: "Round 1 Face Like D2, Lips Like Villain",
+      bar: "Ain't been trapping, you've been trapped in a bin—I know why you got signed to Invasion: face like D2, lips like Villain!",
+      explanation: "Hilarious Birmingham crew lookalike bar aimed straight at Invasion Alert.",
+    },
+    {
+      performer: "Izzie Gibbz",
+      theme: "Round 1 AK Feature DM Receipt",
+      bar: "AK told me about your DM—you was like 'Oh my days, AK follow me, can I please get a feature?!'",
+      explanation: "Embarrassing behind-the-scenes receipt exposing Kannan begging for collaborations.",
+    },
+    {
+      performer: "Izzie Gibbz",
+      theme: "Round 2 In the Trap — Excuse to Wear the Same Clothes",
+      bar: "Don't chat crap about coming from the road—Kannan told me that he was in the trap, just an excuse to wear the same clothes!",
+      explanation: "One of the funniest grime one-liners of the entire DVD.",
+    },
+    {
+      performer: "Izzie Gibbz",
+      theme: "Round 2 Spitting Like Jammer / Blacked Out Like Banner",
+      bar: "Never stood in the cold gripping that hammer, getting hook in your nose spitting like Jammer—come to your manor blacked out like Banner!",
+      explanation: "High-energy Northampton cadence riding the 140 BPM instrumental cleanly.",
+    },
+    {
+      performer: "Izzie Gibbz",
+      theme: "Round 2 Never Black-Bin-Bagged No One",
+      bar: "You've lost every single clash you had, why the fuck would you win this one? Yeah you had a verse on 'Black Bin Bag,' but you never black-bin-bagged no one!",
+      explanation: "Surgical callback to Kannan's most famous feature flipping it into a clash-record roast.",
+    },
+    {
+      performer: "Izzie Gibbz",
+      theme: "Round 2 Get a Fire in the Booth When Your Hairline Grows Back",
+      bar: "About Fire in the Booth—now where's yours fam? You'll get one when your hairline grows back!",
+      explanation: "Devastating instant comeback shutting down Kannan's Fire in the Booth mockery.",
+    },
+    {
+      performer: "Izzie Gibbz",
+      theme: "Round 2 Booth Making Tunes vs Twos on a Zoot",
+      bar: "I was in the booth making tunes with you, swear down—you was with your crew trying to get twos on a zoot, swear down!",
+      explanation: "Sharp rhythmic contrast highlighting Izzie's career trajectory.",
+    },
+    {
+      performer: "Izzie Gibbz",
+      theme: "Round 2 Known for Dumping Corpses",
+      bar: "I've been known for dumping corpses—stunt on me, leave something broken! Stay home and wank to Tweenies!",
+      explanation: "Menacing delivery mixed with classic UK children's-TV comedy.",
+    },
+    {
+      performer: "Izzie Gibbz",
+      theme: "Round 2 Stand on My Own in the Darkness",
+      bar: "Only see the light when the star's lit—regardless, I'll stand on my own in the darkness! This is the horizon of arson!",
+      explanation: "Polished lyrical pocket showcasing Izzie's songwriting craft.",
+    },
+    {
+      performer: "Izzie Gibbz",
+      theme: "Round 3 Fuck Them One-Line Flows",
+      bar: "Fuck them one-line flows—lies were told and the light was shown, right at home in a righteous zone!",
+      explanation: "Confident Round 3 pocket brushing off Kannan's style critiques.",
+    },
+    {
+      performer: "Izzie Gibbz",
+      theme: "Round 3 Fire in the Booth — Still Inspiring the Youth",
+      bar: "Now let me say something about this Fire in the Booth—word on the road is a Fire in the Booth, I'm still inspiring the youth!",
+      explanation: "Proudly owned his BBC 1Xtra milestone right after Kannan's reload.",
+    },
+    {
+      performer: "Izzie Gibbz",
+      theme: "Round 3 Up in Her Mind Like Jet Lag",
+      bar: "Put my dick in your wifey's headback—now I'm up in her mind like jet lag!",
+      explanation: "Clean, crowd-pleasing wordplay mid-Round 3.",
+    },
+    {
+      performer: "Izzie Gibbz",
+      theme: "Round 3 More Heat Than Cancun Closer",
+      bar: "Whip his arse to go bamboo—you'll have more heat than Cancun!",
+      explanation: "Energetic closing punch capping a razor-close DVD classic.",
+    },
+    {
+      performer: "Kannan",
+      theme: "Round 1 Grime Report Cosmonaut & Nike Gloves",
+      bar: "Your send on Grime Report, you look like a cosmonaut! Izzie Gibbs ain't never done no shooting—why the fuck you buy those Nike gloves?! Behind the shop bin looting!",
+      explanation: "Opened Kannan's account aggressively dismantling Izzie's badman image.",
+    },
+    {
+      performer: "Kannan",
+      theme: "Round 1 Not Smoking a Benson Reload",
+      bar: "Creps are dench, oh no, did you lend them? I know Izzy's a chi-chi, so when he puts a fag in his mouth, he ain't smoking a Benson!",
+      explanation: "Detonated Kannan's first booming studio reload in Round 1.",
+    },
+    {
+      performer: "Kannan",
+      theme: "Round 1 Israel / ADHD Thrown in a Bin",
+      bar: "Israel, you've been sucking on ass—ADHD gets thrown in a bin, you got thrown your chance too fast!",
+      explanation: "Directly attacked Izzie's real name and rapid rise.",
+    },
+    {
+      performer: "Kannan",
+      theme: "Round 1 Survived Abortion & Dice Recordings",
+      bar: "Why do you look like you survived abortion? Take a risk with you—that's why they call it Dice Recordings!",
+      explanation: "Clever label-name flip mixed with ruthless shock comedy.",
+    },
+    {
+      performer: "Kannan",
+      theme: "Round 1 Bottom Lip Like Joe Black / Linton",
+      bar: "You're not Dizzee Rascal, you're just a willy—got a bottom lip like Joe Black, guess that's why your name is Linton!",
+      explanation: "Sharp double-meaning surname punchline closing Round 1 strongly.",
+    },
+    {
+      performer: "Kannan",
+      theme: "Round 2 Turn the Hose On",
+      bar: "Giving shit about your Fire in the Booth—that weren't fire, did someone turn the hose on?!",
+      explanation: "Launched his running Fire in the Booth attack.",
+    },
+    {
+      performer: "Kannan",
+      theme: "Round 2 Peaked Too Early",
+      bar: "I guess you peaked too early 'cause you weren't ready for your Fire in the Booth—even if I was tied to a chair, this G can't harm me!",
+      explanation: "Fearless Birmingham bravado answering Izzie's Round 2 surge.",
+    },
+    {
+      performer: "Kannan",
+      theme: "Round 3 Fire in the Booth Offbeat 15 Minutes Reload",
+      bar: "Smoked spice and mixed me with it—did a Fire in the Booth, got one bag of hate, offbeat for like 15 minutes!",
+      explanation: "Triggered Kannan's loudest reload of the entire clash.",
+    },
+    {
+      performer: "Kannan",
+      theme: "Round 3 Beat Sox for Biggest Crackhead Award",
+      bar: "Big up you for your Invasion achievement—beat Sox for the biggest crackhead award!",
+      explanation: "Hilarious Birmingham-specific roast keeping the booth howling.",
+    },
+    {
+      performer: "Kannan",
+      theme: "Round 3 90% of the Week in Studio",
+      bar: "How am I meant to believe you're banging shots and getting in keys, when 90% of the week you're in studio?! What do you know about homeless starving?!",
+      explanation: "Raw, authentic real-talk questioning Izzie's street credibility.",
+    },
+    {
+      performer: "Kannan",
+      theme: "Round 3 Give You a Sentence for Free",
+      bar: "Said he gets paid for writing words—but bang him, he'll give you a sentence for free!",
+      explanation: "Brilliant double-meaning snitch wordplay standing out as Kannan's sharpest pen bar.",
+    },
+    {
+      performer: "Kannan",
+      theme: "Round 3 Keeps Saying He Got Pepper, Must Have Got Salt",
+      bar: "He keeps saying he got pepper—my brother, you must have got salt! Stop using Clipz ad-libs!",
+      explanation: "Clever seasoning flip and ad-lib callout.",
+    },
+    {
+      performer: "Kannan",
+      theme: "Round 3 Flow's All Over the Place Like Your Wifey",
+      bar: "Put you in a choke for a laugh—your flow's all over the place like your wifey!",
+      explanation: "Crisp delivery keeping his final round relentless.",
+    },
+    {
+      performer: "Kannan",
+      theme: "Round 3 Grounded for Drinking Milk From the Bowl",
+      bar: "Izzie don't shot, he's a posh yute—got grounded for drinking the milk from the bowl! Crying in his room kicking his models!",
+      explanation: "Hilarious suburban comedy tearing down Izzie's image.",
+    },
+    {
+      performer: "Kannan",
+      theme: "Round 3 LDP Come and Change His Nappy Closer",
+      bar: "I can tell he's shitting in his pants already—LDP come and change him his nappy!",
+      explanation: "Crowd-pleasing closer capping an unforgettable Invasion Alert vs Scum Fam war.",
+    },
+  ],
+  oddMoments: [
+    "Midway through Round 2, Kannan snapped mid-verse over Izzie talking during his round ('Yo, shut up man—stop talking when I'm spitting, fam!') before running the bar straight back.",
+  ],
+  coolMoments: [
+    "Izzie Gibbs' Round 2 instant comeback to Kannan's Fire in the Booth angle ('About Fire in the Booth—where's yours fam? You'll get one when your hairline grows back!') and 'in the trap—just an excuse to wear the same clothes!'",
+    "Kannan's Round 3 'did a Fire in the Booth, offbeat for like 15 minutes / beat Sox for the biggest crackhead award' reload.",
+    "Kannan's clinical Round 3 double entendre: 'Said he gets paid for writing words—bang him, he'll give you a sentence for free!'",
+  ],
+  postBattleContext:
+    "Widely remembered as one of the fiercest Invasion Alert vs Scum Fam clashes of the Classic Prizefighter DVD era, cementing both Izzie Gibbs' and Kannan's reputations as elite live grime clashers.",
 };

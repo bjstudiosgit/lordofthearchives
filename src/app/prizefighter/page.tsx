@@ -140,7 +140,8 @@ export default function PrizefighterPage() {
                         prizefighterClashData[getLegacyPrizefighterBattleSlug(edition, battle)] ??
                         prizefighterClashData[slug];
                       const isArchived = Boolean(clashData?.clashSummary?.trim());
-                      const winnerId = clashData?.winner ? getArchiveMcId(clashData.winner) : undefined;
+                      const isDraw = Boolean(clashData?.winner?.toLowerCase().includes("draw"));
+                      const winnerId = !isDraw && clashData?.winner ? getArchiveMcId(clashData.winner) : undefined;
 
                       const allParticipants = [...battle.side1.split(" / "), ...battle.side2.split(" / ")];
                       const battleLabel =
@@ -163,7 +164,7 @@ export default function PrizefighterPage() {
                               participants: side.split(" / ").map((name) => ({
                                 name: getArchiveMcName(name),
                                 href: getArchiveMcHref(name),
-                                isWinner: winnerId === getArchiveMcId(name),
+                                isWinner: isDraw || winnerId === getArchiveMcId(name),
                               })),
                             }));
                       const battleSuffix = /rematch/i.test(battle.round) ? "(Rematch)" : undefined;
